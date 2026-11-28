@@ -1,0 +1,299 @@
+{
+ "slug": "come-cotas-30-11-por-que-seu-fundo-pode-aparecer-com-menos-cotas",
+ "capa": "dia",
+ "title": "Come-cotas cai na segunda (30/11): por que seu fundo pode aparecer com menos cotas",
+ "subtitle": "O Imposto de Renda semestral alcança fundos de renda fixa, DI, multimercado e cambiais. Veja quem paga, quem fica de fora e um exemplo com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-11-28",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Come-cotas de 30/11: veja quais fundos pagam, as alíquotas de 15% e 20%, o que fica de fora e um exemplo prático com R$ 100.",
+ "focus_kw": "come-cotas novembro 2026",
+ "tags": [
+  "Come-cotas",
+  "Fundos de renda fixa",
+  "Fundo DI",
+  "Imposto de Renda",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Lei 14.754/2023 (Câmara dos Deputados): tributação periódica dos fundos",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14754-12-dezembro-2023-795058-normaatualizada-pl.pdf",
+   "at": "12/12/2023"
+  },
+  {
+   "t": "Lei 11.053/2004 (Planalto): fundos de curto prazo",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm",
+   "at": "29/12/2004"
+  },
+  {
+   "t": "Lei 11.033/2004 (Planalto): tabela regressiva do Imposto de Renda",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm",
+   "at": "21/12/2004"
+  },
+  {
+   "t": "Renova Invest: datas do come-cotas em 2026",
+   "url": "https://renovainvest.com.br/blog/come-cotas/",
+   "at": "02/07/2026"
+  },
+  {
+   "t": "Investir e Coçar: come-cotas, CDB, Tesouro e fundos exclusivos",
+   "url": "https://investirecocaresocomecar.com.br/o-que-e-come-cotas/",
+   "at": "07/11/2026"
+  },
+  {
+   "t": "Bora Investir (B3): quem fica fora da antecipação, como FIIs e previdência",
+   "url": "https://borainvestir.b3.com.br/noticias/imposto-de-renda/come-cotas-e-cobrado-hoje-entenda-esse-imposto-e-como-ele-afeta-seus-investimentos/",
+   "at": "30/05/2025"
+  },
+  {
+   "t": "Safra (O Especialista): come-cotas e IOF",
+   "url": "https://oespecialista.safra.com.br/come-cotas-o-que-e-e-como-afeta-os-investimentos/",
+   "at": "18/11/2025"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota",
+   "at": "04/11/2026"
+  },
+  {
+   "t": "B3: indicadores financeiros (CDI)",
+   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
+   "at": "28/11/2026 12:00"
+  }
+ ],
+ "source_doc": "1No4A9EpoRCckAVexHASJltW7PS9UqMmBOT09PS5WPFY (Relatório de Mercado 28/11 12h: Selic, CDI, cotações e imagem do Gemini; o come-cotas é pesquisa própria do Claude na web, pois o relatório não traz seção de renda fixa)",
+ "source_topic": "Come-cotas de 30/11/2026 em fundos de renda fixa, DI, multimercado e cambiais",
+ "image": "assets/covers/come-cotas-30-11-por-que-seu-fundo-pode-aparecer-com-menos-cotas.jpg",
+ "image_alt": "Mão retira uma moeda de uma das pilhas sobre uma mesa",
+ "body": [
+  {
+   "type": "p",
+   "text": "Nesta segunda-feira, **30 de novembro**, último dia útil do mês, é dia de **come-cotas**: a cobrança antecipada de Imposto de Renda em vários fundos de investimento. Ela acontece no último dia útil de **maio e de novembro**, mesmo sem pedido de resgate, como determina a Lei 14.754/2023."
+  },
+  {
+   "type": "h2",
+   "text": "Como funciona"
+  },
+  {
+   "type": "p",
+   "text": "O imposto incide sobre o **rendimento** ainda não tributado, e não sobre o dinheiro que você aplicou. O pagamento sai em **cotas**, que são as fatias do fundo: o investidor passa a ter uma quantidade menor delas. Sem ganho, não há base para a cobrança."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tipo de fundo",
+    "Alíquota no come-cotas"
+   ],
+   "rows": [
+    [
+     "Longo prazo (prazo médio da carteira acima de 365 dias)",
+     "15%"
+    ],
+    [
+     "Curto prazo (prazo médio de até 365 dias)",
+     "20%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Essa classificação olha o prazo médio dos títulos que o fundo carrega, e não o tempo em que o seu dinheiro está aplicado."
+  },
+  {
+   "type": "h2",
+   "text": "Quem paga e quem fica de fora"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pagam:** em regra, fundos de renda fixa (inclusive DI), multimercados e cambiais. Desde 2024, os fundos exclusivos também entraram.",
+    "**CDB e Tesouro Direto:** não são fundos e não têm come-cotas. Mas um fundo que compra esses títulos pode ter.",
+    "**Fundos de ações e ETFs de ações:** ficam fora da cobrança semestral quando cumprem os requisitos da lei; o imposto vem depois, no resgate ou na venda.",
+    "**FIIs, como MXRF11 e GARE11:** não têm come-cotas e seguem regra própria de imposto.",
+    "**Previdência (PGBL e VGBL):** a tributação ocorre no resgate."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/come-cotas-30-11-por-que-seu-fundo-pode-aparecer-com-menos-cotas-1.jpg",
+   "alt": "Avenida em um centro financeiro com prédios espelhados, ônibus, carros e pedestres",
+   "caption": "Centro financeiro em dia de sol. Imagem ilustrativa gerada por IA (Gemini)."
+  },
+  {
+   "type": "h2",
+   "text": "No resgate, pode haver complemento"
+  },
+  {
+   "type": "p",
+   "text": "O come-cotas é um adiantamento. No resgate, a alíquota considera há quanto tempo o dinheiro está aplicado, e é cobrada a diferença em relação ao que já foi pago."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tempo de aplicação",
+    "Fundo de longo prazo",
+    "Fundo de curto prazo"
+   ],
+   "rows": [
+    [
+     "Até 180 dias",
+     "22,5%",
+     "22,5%"
+    ],
+    [
+     "181 a 360 dias",
+     "20%",
+     "20%"
+    ],
+    [
+     "361 a 720 dias",
+     "17,5%",
+     "20%"
+    ],
+    [
+     "Acima de 720 dias",
+     "15%",
+     "20%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Resgatar antes da data não elimina o imposto, porque o resgate também é tributado. E resgates com menos de 30 dias podem ter **IOF**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no dia do come-cotas",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: você aplicou R$ 100 e recebeu 100 cotas de R$ 1,00. Na data da cobrança, cada cota vale R$ 1,06. O saldo é de R$ 106 e o ganho, de R$ 6."
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Longo prazo (15%)",
+      "Curto prazo (20%)"
+     ],
+     "rows": [
+      [
+       "Imposto sobre os R$ 6",
+       "R$ 0,90",
+       "R$ 1,20"
+      ],
+      [
+       "Cotas descontadas",
+       "cerca de 0,85",
+       "cerca de 1,13"
+      ],
+      [
+       "Cotas que sobram",
+       "cerca de 99,15",
+       "cerca de 98,87"
+      ],
+      [
+       "Saldo depois",
+       "R$ 105,10",
+       "R$ 104,80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A cota continua valendo R$ 1,06. O que diminui é a quantidade."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O efeito no longo prazo"
+  },
+  {
+   "type": "p",
+   "text": "O valor recolhido antes deixa de render. Na simulação **ilustrativa** abaixo, R$ 100 rendem 13,65% ao ano (o CDI atual, mantido constante só para a conta), sem taxas e com resgate no fim. A **Selic** está em 13,75% ao ano."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Prazo",
+    "Sem come-cotas (IR de 15% no fim)",
+    "Com come-cotas (fundo de longo prazo)"
+   ],
+   "rows": [
+    [
+     "2 anos",
+     "R$ 124,79",
+     "R$ 124,43"
+    ],
+    [
+     "10 anos",
+     "R$ 320,57",
+     "R$ 298,24"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A conta isola o efeito do imposto. Na prática, rentabilidade, taxas, risco e prazo de resgate mudam entre os produtos, e a tabela não diz qual é melhor. Entenda o [CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi) e veja a comparação entre [Tesouro Selic e CDB](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "O que conferir: na lâmina ou no extrato, se o fundo é de curto ou longo prazo e quantas cotas você tinha antes e depois do dia 30. Conteúdo educativo, sem recomendação de investimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: come-cotas",
+   "center": "Come-cotas",
+   "branches": [
+    {
+     "label": "Quando",
+     "items": [
+      "Maio e novembro",
+      "Último dia útil",
+      "30/11 em 2026"
+     ]
+    },
+    {
+     "label": "Quanto",
+     "items": [
+      "15% no longo prazo",
+      "20% no curto prazo",
+      "Só sobre o ganho"
+     ]
+    },
+    {
+     "label": "Quem paga",
+     "items": [
+      "Renda fixa e DI",
+      "Multimercado",
+      "Cambial"
+     ]
+    },
+    {
+     "label": "Sem come-cotas",
+     "items": [
+      "CDB e Tesouro",
+      "FIIs e previdência",
+      "Ações, se elegíveis"
+     ]
+    },
+    {
+     "label": "No resgate",
+     "items": [
+      "Complemento pelo prazo",
+      "IOF antes de 30 dias"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Antes de olhar só o rendimento",
+   "text": "Veja [onde deixar a reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e como a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) afeta o seu dinheiro."
+  }
+ ],
+ "canva_media_id": "MAHcOBQCDIo"
+}
