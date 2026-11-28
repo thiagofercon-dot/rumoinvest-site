@@ -1,0 +1,328 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-28-11-ibovespa-chega-ao-ultimo-pregao-de-novembro-com-alta-de-5-15",
+ "title": "Fechamento de sábado: Ibovespa chega ao último pregão de novembro com alta de 5,15%",
+ "subtitle": "Dólar ainda sobe 1,31% no mês, apesar do tombo de sexta. Antes de segunda-feira, a Opep+ se reúne no domingo, e o sábado teve Lula em defesa de Trabuco.",
+ "category": "mercado",
+ "date": "2026-11-28",
+ "time": "19:00",
+ "sentiment": "Otimista",
+ "meta": "Fechamento 28/11: Ibovespa sobe 5,15% e dólar 1,31% em novembro. Veja Opep+, Trabuco, conta de luz, Bitcoin e a agenda de segunda, 30/11.",
+ "focus_kw": "fechamento do mercado 28/11/2026",
+ "tags": [
+  "Fechamento de mercado",
+  "Ibovespa novembro",
+  "Dólar hoje",
+  "Opep+",
+  "Fundos imobiliários",
+  "Bitcoin hoje"
+ ],
+ "sources": [
+  {
+   "t": "Correio Braziliense: dólar tem maior queda semanal desde 2008",
+   "url": "https://www.correiobraziliense.com.br/economia/2026/11/7545954-dolar-tem-maior-queda-semanal-em-relacao-ao-real-desde-a-crise-de-2008.html",
+   "at": "28/11/2026 09:25"
+  },
+  {
+   "t": "Agência Brasil/Imirante: dólar cai quase 4% (mês e semana)",
+   "url": "https://m.imirante.com/noticias/brasil/2026/11/27/dolar-cai-quase-4-apos-anuncio-novo-ministro-fazenda",
+   "at": "27/11/2026 20:26"
+  },
+  {
+   "t": "Gazeta Mercantil: Ibovespa na semana, no mês e no trimestre",
+   "url": "https://gazetamercantil.com/ibovespa-hoje",
+   "at": "27/11/2026 18:00"
+  },
+  {
+   "t": "Agência Brasil: fechamento de outubro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/dolar-fecha-r-544-e-registra-maior-alta-semanal-desde-2008",
+   "at": "30/10/2026 19:40"
+  },
+  {
+   "t": "Money Times: Ibovespa fecha em queda, mas sobe mais de 6% na semana",
+   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/",
+   "at": "27/11/2026 18:31"
+  },
+  {
+   "t": "Suno: IFIX fecha a semana em alta",
+   "url": "https://www.suno.com.br/noticias/ifix-fecha-semana-com-alta-de-5/",
+   "at": "27/11/2026 18:59"
+  },
+  {
+   "t": "Agência Brasil: Lula sobre Trabuco",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
+   "at": "28/11/2026 15:01"
+  },
+  {
+   "t": "Metrópoles: Aneel mantém bandeira verde em dezembro",
+   "url": "https://www.metropoles.com/brasil/aneel-mantem-bandeira-verde-na-conta-de-luz-de-dezembro-sem-custo-extra",
+   "at": "27/11/2026 21:18"
+  },
+  {
+   "t": "Opep: comunicado de 1º de novembro",
+   "url": "https://www.opec.org/pr-detail/620-1-november-2026.html",
+   "at": "01/11/2026"
+  },
+  {
+   "t": "CNN Brasil/Reuters: Opep+ e as cotas de 2027",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/opep-mantem-metas-de-producao-de-petroleo-para-dezembro-em-meio-a-guerra/",
+   "at": "01/11/2026 10:45"
+  },
+  {
+   "t": "Click Petróleo e Gás: expectativa para a reunião da Opep+",
+   "url": "https://clickpetroleoegas.com.br/petroleo-volta-a-subir-apos-ataque-a-refinaria-de-400-mil-barris-por-dia-e-decisao-da-opep-se-aproxima-ctl01/",
+   "at": "27/11/2026 14:06"
+  },
+  {
+   "t": "Escritório de Estatísticas da China: PMI de outubro",
+   "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+   "at": "01/11/2026 09:30"
+  },
+  {
+   "t": "Lundgreen's: agenda da China de 30/11 a 4/12",
+   "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-30-november-4-december-2026/",
+   "at": "27/11/2026"
+  },
+  {
+   "t": "Safras & Mercado: agenda de 30/11 a 4/12",
+   "url": "https://safras.com.br/de-30-de-novembro-e-4-de-dezembro-mercado-acompanha-indicadores-do-agro",
+   "at": "27/11/2026"
+  },
+  {
+   "t": "Veja: agenda da semana",
+   "url": "https://veja.abril.com.br/coluna/macro-intelligence/agenda-semana-tera-pib-do-brasil-e-payroll-dos-eua/",
+   "at": "27/11/2026"
+  },
+  {
+   "t": "Agência Brasil: prazo da 1ª parcela do 13º",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o",
+   "at": "24/11/2026"
+  },
+  {
+   "t": "Google Finance: cotações de referência",
+   "url": "https://www.google.com/finance",
+   "at": "27/11/2026 18:04 e 28/11/2026 18:16"
+  },
+  {
+   "t": "Status Invest: agenda de proventos",
+   "url": "https://statusinvest.com.br/acoes/proventos/ibovespa",
+   "at": "28/11/2026 18:16"
+  },
+  {
+   "t": "Investing.com Brasil: criptomoedas",
+   "url": "https://br.investing.com/crypto",
+   "at": "28/11/2026 18:16"
+  },
+  {
+   "t": "crypto.news: Bitcoin no mês e fluxo dos ETFs",
+   "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026",
+   "at": "28/11/2026"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 28/11 - 18h (Drive id 14YYH0i3BjHImY-cK0ToRj2m0D59sF1YXdgqUsoUAUbU)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa acumula alta de 5,15% em novembro, após queda de 9,88% em outubro",
+  "Dólar comercial fechou sexta a R$ 5,516, com alta de 1,31% no mês",
+  "Segunda tem Focus, Caged, PTAX de fim de mês e prazo da 1ª parcela do 13º"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "A B3 não abriu neste **sábado (28/11)**, e o placar que vale é o de sexta (27): o **Ibovespa** terminou aos **176.573 pontos** (-0,13% no dia) e o **dólar** comercial, a **R$ 5,516** (-3,97%). Segunda (30) é o **último pregão de novembro**. O termômetro é **Otimista**. Veja o [fechamento de sexta](#materia-fechamento-de-mercado-27-11-dolar-cai-a-r-5-52-e-ibovespa-sobe-6-13-na-semana)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-28-11-ibovespa-chega-ao-ultimo-pregao-de-novembro-com-alta-de-5-15-1.jpg",
+   "alt": "Avenida com trânsito e torres envidraçadas em um centro financeiro ao entardecer",
+   "caption": "Entardecer em um centro financeiro. Imagem ilustrativa gerada por IA (Gemini)."
+  },
+  {
+   "type": "h2",
+   "text": "O placar de novembro até agora"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "27/11",
+    "Semana",
+    "Novembro"
+   ],
+   "rows": [
+    [
+     "Ibovespa",
+     "176.573,35 pontos",
+     "+6,13%",
+     "+5,15%"
+    ],
+    [
+     "Dólar comercial",
+     "R$ 5,516",
+     "-7,07%",
+     "+1,31%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A alta da Bolsa no mês vem depois de um outubro difícil, quando o índice caiu **9,88%**. Por isso, o saldo do quarto trimestre ainda é negativo em **5,24%**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: porcentagens não se somam",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: R$ 100 seguindo o Ibovespa desde o começo de outubro virariam **R$ 90,12** no fim do mês (-9,88%)."
+    },
+    {
+     "type": "p",
+     "text": "Os 5,15% de novembro incidem sobre R$ 90,12, não sobre R$ 100: dá cerca de **R$ 94,76**, ainda 5,24% abaixo do início."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fim de semana: Fazenda, energia e petróleo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fazenda:** em transmissão ao vivo neste sábado, Lula defendeu **Luiz Carlos Trabuco**, indicado para comandar a pasta no mandato que começa em 5 de janeiro, e disse que “vocês vão ter muito orgulho” dele.",
+    "**Conta de luz:** a Aneel anunciou na sexta **bandeira verde** em dezembro, como em novembro, sem cobrança extra.",
+    "**Opep+:** o grupo de produtores de petróleo se reúne neste **domingo (29)**, com as cotas de 2027 em discussão. Fontes ouvidas pela Reuters indicaram até sexta que os limites atuais podem ser mantidos no 1º trimestre, sem decisão formal. O tema afeta o petróleo e ações do setor, como **PETR4**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Segunda-feira (30/11): o que acompanhar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Noite de domingo no Brasil:** PMI oficial da indústria da China (segunda no horário local). Outubro marcou 49,3 (abaixo de 50 é contração).",
+    "**8h25 e 8h30:** Boletim Focus e balanço orçamentário.",
+    "**14h30:** Caged, com as vagas formais de outubro.",
+    "**Câmbio:** é dia de formação da **PTAX** de fim de mês, taxa do Banco Central usada como referência em contratos. Isso pode aumentar o vaivém do dólar.",
+    "**Seu bolso:** vence o prazo da 1ª parcela do **13º**, há [come-cotas](#materia-come-cotas-30-11-por-que-seu-fundo-pode-aparecer-com-menos-cotas) em parte dos fundos e termina a janela das [cotas do PIS/Pasep](#materia-cotas-antigas-do-pis-pasep-como-consultar-e-pedir-ate-30-11) para o lote de 28/12.",
+    "**Depois:** PIB do 3º trimestre na quarta (2/12) e payroll, o relatório de emprego dos EUA, na sexta (4/12)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos e FIIs: preços de partida"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-28-11-ibovespa-chega-ao-ultimo-pregao-de-novembro-com-alta-de-5-15-2.jpg",
+   "alt": "Galpão logístico com caminhões e prédios de escritórios iluminados ao anoitecer",
+   "caption": "Galpão logístico e escritórios, tipos de imóveis presentes em FIIs. Imagem ilustrativa gerada por IA (Gemini); não representa um fundo específico."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ativo",
+    "Preço (27/11)",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "BBAS3",
+     "R$ 16,90",
+     "+2,18%"
+    ],
+    [
+     "TAEE4",
+     "R$ 13,84",
+     "+1,10%"
+    ],
+    [
+     "BMGB4",
+     "R$ 5,25",
+     "+1,94%"
+    ],
+    [
+     "MTRE3",
+     "R$ 3,45",
+     "+4,55%"
+    ],
+    [
+     "MXRF11",
+     "R$ 8,96",
+     "+3,11%"
+    ],
+    [
+     "GARE11",
+     "R$ 8,29",
+     "+1,47%"
+    ],
+    [
+     "HGLG11",
+     "R$ 146,30",
+     "+0,92%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, subiu 5,14% na semana. Nos proventos, **MDIA3, SAUD3 e RAIL3** têm pagamento agendado para segunda; **BMGB4** paga R$ 0,10 por ação em 4/12, e **ISAE4**, em 7/12, só a quem tinha a ação na data-com, já encerrada. Preços coletados perto das 18h podem diferir do fechamento final."
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: o mercado que não fecha"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ativo",
+    "US$",
+    "R$",
+    "Variação 24h"
+   ],
+   "rows": [
+    [
+     "Bitcoin",
+     "59.272,66",
+     "329.502,64",
+     "-1,13%"
+    ],
+    [
+     "Ethereum",
+     "1.645,01",
+     "9.144,79",
+     "-1,73%"
+    ],
+    [
+     "Tether (USDT)",
+     "0,9992",
+     "5,5547",
+     "+0,02%"
+    ],
+    [
+     "BNB",
+     "550,72",
+     "3.061,51",
+     "-0,35%"
+    ],
+    [
+     "USDC",
+     "0,9998",
+     "5,5580",
+     "0,00%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Coleta às 18h16 deste sábado, com dólar de referência de **R$ 5,5591**, diferente do fechamento comercial. Segundo o site crypto.news, o Bitcoin caiu **26,3%** entre 28/10 e 27/11, e os ETFs à vista dos EUA (fundos negociados em Bolsa) tiveram saída líquida de **US$ 5,78 bilhões** em novembro, até o dia 27."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ],
+ "image": "assets/covers/fechamento-28-11-ibovespa-chega-ao-ultimo-pregao-de-novembro-com-alta-de-5-15.jpg",
+ "image_alt": "Ampulheta com a areia correndo ao lado de notas de real e moedas, com prédios iluminados ao anoitecer",
+ "canva_media_id": "MAHcPnac3f8"
+}
