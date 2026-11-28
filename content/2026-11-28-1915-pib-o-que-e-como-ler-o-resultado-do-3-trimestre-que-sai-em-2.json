@@ -1,0 +1,248 @@
+{
+ "slug": "pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro",
+ "title": "PIB: o que é e como ler o resultado do 3º trimestre que sai em 2/12",
+ "subtitle": "O IBGE divulga na quarta-feira o número oficial. Duas prévias apontaram queda, mas não são o PIB. Aprenda a interpretar o dado sem susto.",
+ "category": "educacao",
+ "date": "2026-11-28",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "PIB: o que é, como se calcula e como ler o resultado do 3º trimestre de 2026, que o IBGE divulga em 2/12. Veja prévias e exemplo em reais.",
+ "focus_kw": "PIB",
+ "tags": [
+  "PIB",
+  "O que é PIB",
+  "PIB 3º trimestre 2026",
+  "IBC-Br",
+  "Recessão técnica"
+ ],
+ "sources": [
+  {
+   "t": "Agência Gov/IBGE: PIB do 2º trimestre",
+   "url": "https://agenciagov.ebc.com.br/noticias/202609/pib-cresce-0-5-no-segundo-trimestre-aponta-ibge",
+   "at": "01/09/2026 09:28"
+  },
+  {
+   "t": "Agência Brasil: PIB do 2º trimestre e conceito",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pib-do-brasil-cresce-05-no-segundo-trimestre-mostra-ibge",
+   "at": "01/09/2026 09:13"
+  },
+  {
+   "t": "TV Sim: IBC-Br do 3º trimestre e data do PIB",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/16/ibc-br-terceiro-trimestre-recua-09-pior-ano",
+   "at": "16/11/2026 15:48"
+  },
+  {
+   "t": "Melhor Investimento: Monitor do PIB da FGV",
+   "url": "https://melhorinvestimento.net/noticias/monitor-do-pib-terceiro-trimestre-2026",
+   "at": "18/11/2026 12:49"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "PIB do 3º trimestre",
+  "ref": "28/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 28/11 19:15)",
+ "source_topic": "PIB: conceito, cálculo sem dupla contagem, resultado do 2º trimestre, prévias (IBC-Br e Monitor da FGV) e leitura do dado do 3º trimestre que sai em 2/12",
+ "image": "assets/covers/pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro.jpg",
+ "image_alt": "Pães, saco de farinha e feixe de trigo no balcão de uma padaria, com o padeiro ao fundo",
+ "canva_media_id": "MAHcPu3pNjU",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **PIB** é assunto em alta: o IBGE divulga na quarta-feira, **2 de dezembro**, o resultado do 3º trimestre de 2026. Antes dele, duas prévias indicaram queda da atividade."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o PIB"
+  },
+  {
+   "type": "p",
+   "text": "**Produto Interno Bruto** é o conjunto dos bens e serviços produzidos em um lugar durante um período, medido em dinheiro. Entram apenas os produtos finais, para não contar a mesma coisa duas vezes."
+  },
+  {
+   "type": "p",
+   "text": "Ele mede produção, não bem-estar. Sozinho, o número não mostra como a renda está distribuída nem as condições de vida da população."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o PIB do pãozinho",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo** usado pela Agência Brasil: o produtor vende trigo, o moinho faz farinha e a padaria faz pão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor",
+      "Entra no PIB?"
+     ],
+     "rows": [
+      [
+       "Trigo",
+       "R$ 100",
+       "Não, está dentro do pão"
+      ],
+      [
+       "Farinha",
+       "R$ 200",
+       "Não, está dentro do pão"
+      ],
+      [
+       "Pão (produto final)",
+       "R$ 300",
+       "Sim"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O PIB é de R$ 300, e não de R$ 600. Já nas porcentagens: se uma produção imaginária de R$ 100 caísse 0,9%, passaria a R$ 99,10."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Onde a economia está"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "Quem calcula",
+    "Resultado"
+   ],
+   "rows": [
+    [
+     "PIB do 2º tri (oficial)",
+     "IBGE",
+     "+0,5% sobre o 1º tri e +2,0% em um ano"
+    ],
+    [
+     "IBC-Br do 3º tri (prévia)",
+     "Banco Central",
+     "-0,9% sobre o 2º tri"
+    ],
+    [
+     "Monitor do PIB do 3º tri (prévia)",
+     "FGV Ibre",
+     "-0,2% sobre o 2º tri"
+    ],
+    [
+     "PIB do 3º tri (oficial)",
+     "IBGE",
+     "Sai em 2/12"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No 2º trimestre, o PIB somou **R$ 3,4 trilhões**. O IBC-Br e o Monitor usam metodologias diferentes, e **nenhum deles é o PIB oficial**. O número de quarta pode ficar distante das duas prévias."
+  },
+  {
+   "type": "h2",
+   "text": "Queda em um trimestre é recessão?"
+  },
+  {
+   "type": "p",
+   "text": "A expressão **recessão técnica** costuma ser usada quando o PIB cai por dois trimestres seguidos. Como o 2º trimestre teve alta, um resultado negativo no 3º, sozinho, não atenderia a esse critério."
+  },
+  {
+   "type": "h2",
+   "text": "Como ler o número na quarta-feira"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Base de comparação:** contra o trimestre anterior ou contra o mesmo período de 2025? São contas diferentes.",
+    "**Setores:** no 2º trimestre, agropecuária subiu 2,8%, indústria 0,1% e serviços 0,2% sobre o trimestre anterior.",
+    "**Quem gasta:** naquele período, o consumo das famílias caiu 0,4% e o investimento produtivo subiu 1,2%.",
+    "**Emprego:** compare com a [taxa de desemprego](#materia-taxa-de-desemprego-em-5-1-como-o-ibge-calcula-e-por-que-mexe-com-os-juros), que olha outro lado da economia.",
+    "**Erro comum:** tomar a prévia como resultado final."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que isso tem a ver com investimentos"
+  },
+  {
+   "type": "p",
+   "text": "O ritmo da economia pode influenciar expectativas de lucros, crédito, [contas públicas](#materia-superavit-primario-o-que-e-e-por-que-mexe-com-juros-e-dolar) e a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). O efeito não é igual para todos: um banco como o do papel **BBAS3**, uma transmissora como a **TAEE4** e fundos imobiliários como **MXRF11** e **GARE11** têm fontes de receita diferentes. Um único dado não define o desempenho de nenhum deles."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: PIB",
+   "center": "PIB",
+   "branches": [
+    {
+     "label": "Conceito",
+     "items": [
+      "Produção em um período",
+      "Só produtos finais",
+      "Não mede bem-estar"
+     ]
+    },
+    {
+     "label": "2º tri",
+     "items": [
+      "+0,5% no trimestre",
+      "R$ 3,4 trilhões"
+     ]
+    },
+    {
+     "label": "Prévias do 3º tri",
+     "items": [
+      "IBC-Br -0,9%",
+      "Monitor FGV -0,2%"
+     ]
+    },
+    {
+     "label": "Quarta, 2/12",
+     "items": [
+      "Base de comparação",
+      "Setores",
+      "Consumo e investimento"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o PIB?",
+     "a": "É a medida, em dinheiro, dos bens e serviços finais produzidos em um lugar durante um período."
+    },
+    {
+     "q": "O IBC-Br é o PIB?",
+     "a": "Não. É um indicador de atividade do Banco Central, usado como sinal antecipado, com metodologia própria."
+    },
+    {
+     "q": "Quando sai o PIB do 3º trimestre de 2026?",
+     "a": "O IBGE tem divulgação prevista para quarta-feira, 2 de dezembro."
+    },
+    {
+     "q": "PIB negativo significa recessão?",
+     "a": "Um trimestre de queda, isoladamente, não atende ao critério popular de recessão técnica, que considera dois seguidos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Siga aprendendo",
+   "text": "Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e compare [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "resumo": [
+  "O IBGE divulga o PIB do 3º trimestre em 2 de dezembro.",
+  "IBC-Br (-0,9%) e Monitor da FGV (-0,2%) são prévias, não o número oficial.",
+  "O PIB do 2º trimestre subiu 0,5% e somou R$ 3,4 trilhões."
+ ]
+}

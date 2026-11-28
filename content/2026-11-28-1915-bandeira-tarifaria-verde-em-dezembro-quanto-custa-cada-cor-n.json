@@ -1,0 +1,252 @@
+{
+ "slug": "bandeira-tarifaria-verde-em-dezembro-quanto-custa-cada-cor-na-conta-de-luz",
+ "title": "Bandeira tarifária verde em dezembro: quanto custa cada cor na conta de luz",
+ "subtitle": "A Aneel manteve a conta de luz sem cobrança extra pelo terceiro mês seguido. Aprenda a calcular o adicional de cada cor e veja o que continua pesando na fatura.",
+ "category": "educacao",
+ "date": "2026-11-28",
+ "time": "19:15",
+ "sentiment": "Otimista",
+ "meta": "Bandeira tarifária verde em dezembro: veja quanto custa cada cor na conta de luz, como calcular o adicional e o que continua pesando na fatura.",
+ "focus_kw": "bandeira tarifária",
+ "tags": [
+  "Bandeira tarifária",
+  "Bandeira verde dezembro",
+  "Conta de luz",
+  "Aneel",
+  "Como economizar energia"
+ ],
+ "sources": [
+  {
+   "t": "Agência Brasil: Aneel mantém bandeira verde para dezembro",
+   "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/aneel-mantem-bandeira-tarifaria-verde-para-dezembro",
+   "at": "27/11/2026 20:29"
+  },
+  {
+   "t": "Imirante/Agência Brasil: valores das bandeiras",
+   "url": "https://m.imirante.com/noticias/brasil/2026/11/27/conta-luz-tera-bandeira-tarifaria-verde-dezembro",
+   "at": "27/11/2026 20:33"
+  },
+  {
+   "t": "Metrópoles: justificativa da Aneel",
+   "url": "https://www.metropoles.com/brasil/aneel-mantem-bandeira-verde-na-conta-de-luz-de-dezembro-sem-custo-extra",
+   "at": "27/11/2026 21:18"
+  },
+  {
+   "t": "DOL: meses de bandeira amarela e verde",
+   "url": "https://dol.com.br/noticias/brasil/969611/consumidores-nao-terao-taxa-extra-na-conta-de-luz-em-dezembro",
+   "at": "28/11/2026 12:22"
+  },
+  {
+   "t": "Taesa: apresentação institucional",
+   "url": "https://ri.taesa.com.br/wp-content/uploads/2026/04/Apresentacao-Institucional-TAESA-4Q25.pdf",
+   "at": "03/2026"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Bandeira tarifária de dezembro",
+  "ref": "28/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 28/11 19:15)",
+ "source_topic": "Bandeira tarifária verde em dezembro: o que são as bandeiras, valores por 100 kWh, cálculo na conta e relação com transmissoras (TAEE4)",
+ "image": "assets/covers/bandeira-tarifaria-verde-em-dezembro-quanto-custa-cada-cor-na-conta-de-luz.jpg",
+ "image_alt": "Abajur aceso ao lado de uma janela com vista para a represa de uma hidrelétrica ao anoitecer",
+ "canva_media_id": "MAHcPpnWTK8",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **bandeira tarifária** de dezembro será **verde**, ou seja, sem cobrança extra na conta de luz. A Aneel (Agência Nacional de Energia Elétrica) fez o anúncio na sexta-feira (27/11). É o terceiro mês seguido nessa cor, depois de a bandeira amarela vigorar entre maio e setembro. É um assunto em alta que mexe com o orçamento de quase toda casa."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a bandeira tarifária"
+  },
+  {
+   "type": "p",
+   "text": "É um sinal mensal sobre o custo de gerar energia. Segundo a Agência Brasil, as cores são definidas a partir da previsão de variação desse custo em cada mês. Quando os reservatórios das hidrelétricas estão baixos, usinas termelétricas, mais caras, costumam ser mais acionadas."
+  },
+  {
+   "type": "p",
+   "text": "Para dezembro, a Aneel explicou que, “com o período chuvoso, os níveis dos reservatórios melhoraram”, o que reduz a necessidade de acionar as térmicas."
+  },
+  {
+   "type": "h2",
+   "text": "Quanto custa cada cor"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bandeira",
+    "Adicional a cada 100 kWh",
+    "Em 200 kWh (ilustrativo)"
+   ],
+   "rows": [
+    [
+     "Verde",
+     "Sem cobrança",
+     "R$ 0,00"
+    ],
+    [
+     "Amarela",
+     "R$ 1,88",
+     "R$ 3,76"
+    ],
+    [
+     "Vermelha, patamar 1",
+     "R$ 4,46",
+     "R$ 8,92"
+    ],
+    [
+     "Vermelha, patamar 2",
+     "R$ 7,87",
+     "R$ 15,74"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A última coluna é uma conta **ilustrativa** e considera só o adicional. A fatura final inclui outros valores."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o adicional em 3 passos",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma casa consome 150 kWh no mês. Primeiro, divida o consumo por 100 (dá 1,5). Depois, multiplique pelo valor da cor. Por fim, lembre que na verde o resultado é zero."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cor",
+      "Conta",
+      "Adicional"
+     ],
+     "rows": [
+      [
+       "Verde",
+       "1,5 × R$ 0",
+       "R$ 0,00"
+      ],
+      [
+       "Amarela",
+       "1,5 × R$ 1,88",
+       "R$ 2,82"
+      ],
+      [
+       "Vermelha 2",
+       "1,5 × R$ 7,87",
+       "R$ 11,81"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bandeira verde não é garantia de conta menor"
+  },
+  {
+   "type": "p",
+   "text": "A cor verde apenas retira o adicional. O total continua dependendo do consumo, da tarifa da distribuidora, de tributos e de encargos. Alguns cuidados:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Compare o consumo em kWh**, e não só o valor em reais, de um mês para o outro.",
+    "**Calor** pode manter ventilador, ar-condicionado e geladeira trabalhando mais.",
+    "**Consumo consciente** continua recomendado pela Aneel, mesmo sem taxa extra.",
+    "**Orçamento:** não conte com a bandeira verde o ano inteiro. Uma [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) ajuda a absorver meses mais caros."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Segundo a Agência Brasil, a bandeira de janeiro será anunciada em **23 de dezembro**."
+  },
+  {
+   "type": "h2",
+   "text": "E para quem acompanha ações de energia?"
+  },
+  {
+   "type": "p",
+   "text": "A bandeira fala da conta do consumidor, mas as empresas do setor ganham dinheiro de formas diferentes. A transmissora Taesa, das ações **TAEE4**, informa que recebe a **RAP** (Receita Anual Permitida) com base na disponibilidade das linhas, independentemente do volume de energia transportado. Segundo a empresa, a RAP é ajustada pela inflação (IPCA ou [IGP-M](#materia-igp-m-sobe-1-24-em-novembro-como-calcular-o-reajuste-do-aluguel)) e os contratos são de 30 anos."
+  },
+  {
+   "type": "p",
+   "text": "Isso não elimina riscos: falhas nas linhas podem reduzir a receita, e dívida, regras do setor e preço da ação também contam. Veja mais em [BBAS3 e TAEE4](#materia-bbas3-e-taee4-o-que-os-resultados-recentes-mostram-sobre-duas-pagadoras-de-dividendos)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: bandeira tarifária",
+   "center": "Bandeira tarifária",
+   "branches": [
+    {
+     "label": "Dezembro",
+     "items": [
+      "Verde",
+      "Sem adicional",
+      "3º mês seguido"
+     ]
+    },
+    {
+     "label": "Valores/100 kWh",
+     "items": [
+      "Amarela R$ 1,88",
+      "Vermelha 1 R$ 4,46",
+      "Vermelha 2 R$ 7,87"
+     ]
+    },
+    {
+     "label": "O que pesa",
+     "items": [
+      "Consumo em kWh",
+      "Tarifa e tributos"
+     ]
+    },
+    {
+     "label": "Próximo passo",
+     "items": [
+      "Anúncio em 23/12",
+      "Evitar desperdício"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que significa bandeira verde?",
+     "a": "Que não há cobrança adicional de bandeira naquele mês. Os demais itens da conta continuam sendo cobrados."
+    },
+    {
+     "q": "Quanto custa a bandeira amarela?",
+     "a": "R$ 1,88 a cada 100 kWh consumidos."
+    },
+    {
+     "q": "A conta de dezembro vai ficar mais barata?",
+     "a": "Não necessariamente. Se o consumo, a tarifa ou outros itens subirem, o total pode aumentar mesmo com a bandeira verde."
+    },
+    {
+     "q": "Quando sai a bandeira de janeiro?",
+     "a": "Em 23 de dezembro, segundo a Agência Brasil."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Organize o orçamento",
+   "text": "Anote o consumo dos últimos meses e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) depois que as contas essenciais estiverem em dia."
+  }
+ ],
+ "resumo": [
+  "A Aneel manteve a bandeira verde em dezembro, sem cobrança extra.",
+  "A amarela custa R$ 1,88 e a vermelha patamar 2, R$ 7,87 a cada 100 kWh.",
+  "Bandeira verde não significa conta menor: consumo, tarifa e tributos continuam."
+ ]
+}
