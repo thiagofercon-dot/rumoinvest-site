@@ -1,0 +1,223 @@
+{
+ "slug": "pagar-iptu-a-vista-ou-investir-como-fazer-a-conta-com-a-restituicao-do-ir",
+ "title": "Pagar IPTU à vista ou investir? Faça a conta antes de usar a restituição do IR",
+ "subtitle": "O lote residual do Imposto de Renda cai na segunda (30/11) e cidades já anunciam descontos no IPTU 2027. Veja como comparar desconto e rendimento.",
+ "category": "educacao",
+ "date": "2026-11-28",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Pagar IPTU à vista ou investir? Compare o desconto com o rendimento do Tesouro Selic e veja como consultar o lote residual do IRPF 2026.",
+ "focus_kw": "pagar IPTU à vista ou investir",
+ "tags": [
+  "Pagar IPTU à vista ou investir",
+  "IPTU 2027 desconto",
+  "Restituição IRPF 2026",
+  "Lote residual",
+  "Tesouro Selic"
+ ],
+ "sources": [
+  {
+   "t": "Agência Gov/Receita Federal: lote residual do IRPF 2026",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-segunda-feira-23",
+   "at": "23/11/2026 07:22"
+  },
+  {
+   "t": "O São Gonçalo: descontos do IPTU 2027",
+   "url": "https://www.osaogoncalo.com.br/sao-goncalo/180638/iptu-2027-contribuintes-de-sao-goncalo-poderao-acumular-ate-30-de-desconto",
+   "at": "27/11/2026 14:04"
+  },
+  {
+   "t": "Sou CG: IPTU 2027 em Campo Grande",
+   "url": "https://soucg.com.br/capital/iptu-2027-pagamento-a-vista-garante-20-de-desconto-ate-janeiro/",
+   "at": "26/11/2026 16:46"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota",
+   "at": "04/11/2026"
+  },
+  {
+   "t": "Bora Investir (B3): tributação do Tesouro Direto",
+   "url": "https://borainvestir.b3.com.br/noticias/imposto-de-renda/renda-fixa-imposto-de-renda/como-declarar-investimentos-do-tesouro-direto-no-imposto-de-renda-2026/",
+   "at": "01/06/2026 10:06"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Lote residual do IRPF e IPTU 2027",
+  "ref": "28/11"
+ },
+ "source_doc": "1g4YolyLViP_QvG8Mp3x8I5j0-sXCVP0CNSMRvZzxBAU",
+ "source_topic": "Lote residual do IRPF 2026 e IPTU 2027: consulta, descontos, comparação entre pagar à vista e deixar rendendo no Tesouro Selic",
+ "image": "assets/covers/pagar-iptu-a-vista-ou-investir-como-fazer-a-conta-com-a-restituicao-do-ir.jpg",
+ "image_alt": "Miniatura de casa, chaves e cofrinho verde sobre uma mesa de madeira",
+ "canva_media_id": "MAHcOAzt2Qc",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Pagar IPTU à vista ou investir** o dinheiro? A dúvida é assunto em alta porque duas datas se encontram: na segunda (30/11), a Receita Federal credita o **lote residual do IRPF 2026**, com 223.793 restituições que somam cerca de **R$ 666,3 milhões**, e prefeituras já anunciam regras do **IPTU 2027**."
+  },
+  {
+   "type": "h2",
+   "text": "Como consultar a restituição"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Em gov.br/receitafederal, entre em **Meu Imposto de Renda** e em **Consultar minha restituição**, ou use o aplicativo da Receita.",
+    "O crédito é feito somente em conta do titular da declaração.",
+    "Se não cair, reagende pelo Banco do Brasil em até 1 ano (bb.com.br/irpf, 4004-0001 nas capitais ou 0800-729-0001 nas demais localidades).",
+    "Desconfie de links recebidos por mensagem: digite o endereço oficial."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cada cidade tem sua regra de IPTU"
+  },
+  {
+   "type": "p",
+   "text": "Em **São Gonçalo (RJ)**, o desconto na cota única pode chegar a **30%**, em três partes de 10%: pagamento em cota única, tributos municipais em dia de 2022 a 2026 (referência em 21/12/2026) e atualização cadastral até 11/12/2026. No parcelado, o teto é de 20%."
+  },
+  {
+   "type": "p",
+   "text": "Já **Campo Grande (MS)** divulgou **20%** na cota única paga até 11/01/2027, para quem não tem débitos em dívida ativa. Confira sempre o carnê ou o site da sua prefeitura."
+  },
+  {
+   "type": "h2",
+   "text": "A conta: desconto contra rendimento"
+  },
+  {
+   "type": "p",
+   "text": "O que importa é a **diferença** entre pagar tudo agora e pagar parcelado. Com a [Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) em **13,75% ao ano**, uma aplicação que acompanhe a taxa renderia perto de 1,08% ao mês antes do imposto, ou cerca de 0,84% depois do IR de 22,5% (aproximação, sem outras taxas)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 700 agora ou 10 parcelas de R$ 80?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: IPTU de R$ 1.000 com os descontos máximos de São Gonçalo e todas as condições cumpridas. O número de parcelas ainda não foi divulgado; supomos 10, com a primeira na mesma data da cota única."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Opção",
+      "Total pago",
+      "Primeiro pagamento"
+     ],
+     "rows": [
+      [
+       "Cota única (30%)",
+       "R$ 700",
+       "R$ 700"
+      ],
+      [
+       "Parcelado (20%)",
+       "R$ 800",
+       "R$ 80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Guardando os R$ 700 a 0,84% ao mês e tirando R$ 80 a cada parcela, o dinheiro paga nove delas e faltam cerca de **R$ 76** para a décima. Nesse cenário, o desconto vence: equivale a um ganho próximo de **3,1% ao mês**."
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Com um desconto pequeno, o resultado pode se inverter. Em outro exemplo ilustrativo, R$ 970 à vista contra 10 parcelas de R$ 100, deixar o dinheiro rendendo à mesma taxa daria uma pequena vantagem. Refaça a conta com os seus números."
+  },
+  {
+   "type": "h2",
+   "text": "Onde deixar o dinheiro até o vencimento"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro Selic** ou aplicação de liquidez diária: costuma oscilar pouco, mas o rendimento paga IR de 22,5% até 180 dias, com alíquotas menores em prazos longos, e IOF em resgates com menos de 30 dias.",
+    "**FIIs**, como MXRF11 e GARE11: o rendimento varia e a cota pode cair justamente perto do vencimento. Não combinam com dinheiro de data marcada.",
+    "**Dívida cara**, como o [rotativo do cartão](#materia-juros-compostos-no-cartao-por-que-a-divida-do-rotativo-cresce-tao-rapido), costuma vir antes de qualquer aplicação."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Pagar à vista não vale se esvaziar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e empurrar você para o crédito no primeiro imprevisto. Se sobrar dinheiro depois das contas e da reserva, aí sim faz sentido estudar objetivos mais longos, conhecendo a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Regras de IPTU mudam de cidade para cidade, e rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IPTU e restituição",
+   "center": "Dinheiro extra",
+   "branches": [
+    {
+     "label": "Restituição",
+     "items": [
+      "Crédito em 30/11",
+      "Conta do titular",
+      "Resgate no BB"
+     ]
+    },
+    {
+     "label": "IPTU",
+     "items": [
+      "Regra municipal",
+      "Prazos de desconto",
+      "Cota única ou parcelas"
+     ]
+    },
+    {
+     "label": "Conta",
+     "items": [
+      "Diferença do desconto",
+      "Rendimento líquido",
+      "Prazo"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Reserva preservada",
+      "Dívida cara primeiro",
+      "FII oscila"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando cai o lote residual do IRPF 2026?",
+     "a": "O crédito está previsto para o dia 30 de novembro de 2026."
+    },
+    {
+     "q": "Todo município dá desconto no IPTU à vista?",
+     "a": "As regras são municipais. Percentual, prazo e condições variam, por isso vale conferir na sua prefeitura."
+    },
+    {
+     "q": "Vale deixar o dinheiro do IPTU em FIIs?",
+     "a": "FIIs oscilam e não têm rendimento garantido. Para uma conta com data certa, o risco de faltar dinheiro é relevante."
+    },
+    {
+     "q": "O Tesouro Selic paga imposto?",
+     "a": "Sim. Há IR sobre o rendimento pela tabela regressiva e IOF se o resgate ocorrer em menos de 30 dias."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Veja [quanto guardar na reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "resumo": [
+  "O lote residual do IRPF 2026 tem crédito previsto para segunda (30/11).",
+  "As regras de desconto do IPTU 2027 mudam de cidade para cidade.",
+  "Compare o desconto à vista com o rendimento líquido e preserve a reserva."
+ ]
+}

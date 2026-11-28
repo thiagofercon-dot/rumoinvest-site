@@ -1,0 +1,258 @@
+{
+ "slug": "bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio",
+ "title": "Bitcoin atingiu o fundo? Por que ninguém sabe ainda e como funciona o preço médio",
+ "subtitle": "A moeda voltou a ficar abaixo de US$ 60 mil neste sábado e os analistas se dividem. Entenda o que é fundo de mercado, suporte e preço médio.",
+ "category": "educacao",
+ "date": "2026-11-28",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Bitcoin atingiu o fundo? Entenda o que é fundo de mercado, por que ele só fica claro depois e como funciona o preço médio, com exemplo em reais.",
+ "focus_kw": "Bitcoin atingiu o fundo",
+ "tags": [
+  "Bitcoin hoje",
+  "Bitcoin atingiu o fundo",
+  "Preço médio",
+  "Suporte e resistência",
+  "Criptomoedas para iniciantes"
+ ],
+ "sources": [
+  {
+   "t": "BitNotícias: preço do Bitcoin em 28/11",
+   "url": "https://bitnoticias.com.br/mercado/preco-do-bitcoin-hoje-28-de-novembro-de-2026",
+   "at": "28/11/2026 06:22"
+  },
+  {
+   "t": "BPMoney: Bitcoin reage após cair a US$ 55 mil",
+   "url": "https://bpmoney.com.br/economia/bitcoin-btc-reage-apos-cair-a-us-55-mil-mas-recuperacao-ainda-e-fragil-diz-bitget/",
+   "at": "23/11/2026 11:02"
+  },
+  {
+   "t": "Bitcoin.com News: análise de Matt Mena (21shares)",
+   "url": "https://news.bitcoin.com/pt/market-updates/analista-alerta-bitcoin-pode-cair-a-us-48-500-se-romper-us-53-mil",
+   "at": "25/11/2026 23:10"
+  },
+  {
+   "t": "Bitcoin.com News: analistas divididos sobre dezembro",
+   "url": "https://news.bitcoin.com/pt/market-updates/bitcoin-enfrenta-momento-decisivo-em-dezembro-analistas-alertam-perdas",
+   "at": "28/11/2026 11:10"
+  },
+  {
+   "t": "BitNotícias: cobertura de 21/11 (máxima histórica)",
+   "url": "https://bitnoticias.com.br/mercado/preco-do-bitcoin-hoje-21-de-novembro-de-2026/",
+   "at": "21/11/2026 07:09"
+  },
+  {
+   "t": "CVM: alerta sobre criptoativos (maio de 2018)",
+   "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_criptoativos_10052018.pdf"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Bitcoin: atingiu o fundo?",
+  "ref": "28/11"
+ },
+ "source_doc": "1g4YolyLViP_QvG8Mp3x8I5j0-sXCVP0CNSMRvZzxBAU",
+ "source_topic": "Bitcoin entre US$ 55 mil e US$ 59 mil: o que é fundo de mercado, suporte, matemática da recuperação e preço médio",
+ "image": "assets/covers/bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio.jpg",
+ "image_alt": "Moedas douradas sem símbolos afundando em água azul-escura, sem que o fundo apareça",
+ "canva_media_id": "MAHcOGSeVqY",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Bitcoin atingiu o fundo?** A pergunta é assunto em alta neste sábado (28/11). Às 6h22, a moeda era negociada a **US$ 59.557**, queda de 3,4% em 24 horas, segundo o BitNotícias. Uma semana antes, em 21/11, ela havia descido à região de **US$ 55 mil**, o menor nível desde setembro de 2024, de acordo com o BPMoney. A resposta honesta, por enquanto: ninguém sabe."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o fundo de um mercado"
+  },
+  {
+   "type": "p",
+   "text": "**Fundo** é o ponto mais baixo de uma queda antes de uma recuperação que se sustenta. O detalhe é que ele só fica claro **depois**: o preço que parece o piso hoje pode ser apenas uma pausa antes de uma nova baixa."
+  },
+  {
+   "type": "p",
+   "text": "**Suporte** é uma faixa de preço em que parte do mercado espera que apareçam compradores. Não é uma barreira garantida: suportes também são rompidos."
+  },
+  {
+   "type": "h2",
+   "text": "O que dizem os analistas"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quem",
+    "Leitura publicada entre 25 e 28/11"
+   ],
+   "rows": [
+    [
+     "Matt Mena (21shares)",
+     "Alta sustentada acima de US$ 65 mil reforçaria a hipótese de que US$ 55 mil foi o fundo. Perder a região de US$ 53 mil abriria espaço para quedas maiores"
+    ],
+    [
+     "Benjamin Cowen",
+     "O fundo pode vir por volta de meados de dezembro, seguido de recuperação relativamente curta"
+    ],
+    [
+     "Kyle du Plessis (Crypto Banter)",
+     "Considera possível um período prolongado de baixa"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As leituras não combinam entre si, e essa é uma informação útil: previsão é hipótese, não promessa."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio-1.jpg",
+   "alt": "Homem analisa um gráfico de preços em um tablet diante de um porto com refinaria",
+   "caption": "Imagem ilustrativa: o gráfico mostra o que já aconteceu, não onde a queda termina."
+  },
+  {
+   "type": "h2",
+   "text": "A matemática da recuperação"
+  },
+  {
+   "type": "p",
+   "text": "Perdas e ganhos não são simétricos. Um ativo que cai 50% precisa subir **100%** para voltar ao ponto de partida. Da máxima histórica citada pelo BitNotícias (US$ 126.080) até o preço da manhã deste sábado, a queda é de cerca de 53%. Para retornar ao topo, seria necessária uma alta próxima de 112%. É uma conta, não uma previsão de que isso vá acontecer."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: preço médio sem adivinhar o fundo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com preços inventados para um ativo qualquer: em vez de aplicar R$ 400 de uma vez, a pessoa separa R$ 100 por mês."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mês",
+      "Preço da unidade",
+      "Unidades compradas com R$ 100"
+     ],
+     "rows": [
+      [
+       "1",
+       "R$ 100",
+       "1,00"
+      ],
+      [
+       "2",
+       "R$ 80",
+       "1,25"
+      ],
+      [
+       "3",
+       "R$ 50",
+       "2,00"
+      ],
+      [
+       "4",
+       "R$ 80",
+       "1,25"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "São 5,5 unidades por R$ 400, um **preço médio de R$ 72,73**. No mês 4, a R$ 80, elas valem R$ 440. Quem tivesse aplicado os R$ 400 no mês 1 teria R$ 320. O contrário também acontece: se o preço só subisse, aplicar tudo no início daria resultado melhor; se continuasse caindo, as duas formas perderiam dinheiro."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Antes de qualquer decisão"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fatia:** quanto do seu patrimônio poderia cair pela metade sem atrapalhar as contas?",
+    "**Prazo:** dinheiro de emergência e de contas com data marcada não combina com ativo de preço instável.",
+    "**Riscos:** em alerta de 2018, a CVM cita alta volatilidade, perda parcial ou total do valor, fraudes e problemas de custódia, como a perda de senhas.",
+    "**Sinais de golpe:** promessa de rentabilidade alta ou garantida, pressa para entrar e ofertante sem registro."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O raciocínio vale para ações e FIIs?"
+  },
+  {
+   "type": "p",
+   "text": "Em parte. Ações de dividendos, como BBAS3 e TAEE4, e fundos imobiliários, como MXRF11 e GARE11, têm lucros ou aluguéis por trás, mas também caem e não têm garantia. Preço menor, sozinho, não significa barato. Para ir além, veja [o que é volatilidade](#materia-bitcoin-abaixo-de-us-60-mil-o-que-e-volatilidade-e-como-equilibrar-o-risco), a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e como montar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros, e criptoativos podem gerar perdas relevantes."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: o fundo do Bitcoin",
+   "center": "Atingiu o fundo?",
+   "branches": [
+    {
+     "label": "Conceitos",
+     "items": [
+      "Fundo só aparece depois",
+      "Suporte pode romper"
+     ]
+    },
+    {
+     "label": "Cenário",
+     "items": [
+      "US$ 55 mil em 21/11",
+      "US$ 59,5 mil em 28/11",
+      "Analistas divididos"
+     ]
+    },
+    {
+     "label": "Matemática",
+     "items": [
+      "Cair 50% exige subir 100%",
+      "Preço médio não garante lucro"
+     ]
+    },
+    {
+     "label": "Proteção",
+     "items": [
+      "Fatia pequena",
+      "Reserva separada",
+      "Alerta a golpes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Como saber se o Bitcoin chegou ao fundo?",
+     "a": "Com segurança, só olhando para trás, depois que uma recuperação se sustenta. Antes disso, existem apenas hipóteses."
+    },
+    {
+     "q": "O que é um suporte?",
+     "a": "É uma faixa de preço em que se espera maior interesse de compra. Ela pode ser rompida."
+    },
+    {
+     "q": "Comprar aos poucos garante lucro?",
+     "a": "Não. O preço médio reduz o peso de um único momento de entrada, mas não impede perdas se o ativo continuar caindo."
+    },
+    {
+     "q": "Dá para usar a reserva de emergência para aproveitar a queda?",
+     "a": "A reserva existe para imprevistos e precisa de liquidez e pouca oscilação, o oposto de um criptoativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de pensar em ativos voláteis, veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e entenda a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ],
+ "resumo": [
+  "O Bitcoin voltou a ficar abaixo de US$ 60 mil na manhã de sábado (28/11).",
+  "Os analistas estão divididos: o fundo de uma queda só fica claro depois.",
+  "Preço médio reduz o peso de um único momento de entrada, mas não garante lucro."
+ ]
+}
