@@ -1,0 +1,230 @@
+{
+ "slug": "caged-o-que-e-e-como-ler-o-saldo-de-empregos-com-carteira",
+ "title": "Caged: o que é e como ler o saldo de empregos com carteira assinada",
+ "subtitle": "Os números de outubro estão previstos para segunda-feira (30/11), às 14h30. Entenda admissões, desligamentos, saldo e por que o mercado acompanha.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "Caged: entenda o que é o saldo de empregos formais, a diferença para a PNAD, os números de setembro e o que observar no dado de outubro, em 30/11.",
+ "focus_kw": "Caged",
+ "tags": [
+  "Caged",
+  "O que é Caged",
+  "Novo Caged outubro 2026",
+  "Emprego formal",
+  "Carteira assinada"
+ ],
+ "sources": [
+  {
+   "t": "MTE: dados do Novo Caged de outubro serão apresentados em 30/11",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/dados-do-novo-caged-de-outubro-serao-apresentados-na-segunda-feira-30",
+   "at": "26/11/2026 16:40"
+  },
+  {
+   "t": "MTE: o que é o Novo Caged",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/o-pdet/o-que-e-o-novo-caged"
+  },
+  {
+   "t": "Agência Gov: Brasil gera 121,3 mil empregos formais em setembro",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-gera-121-3-mil-empregos-formais-em-setembro-e-saldo-no-ano-chega-a-1-24-milhao-de-novos-postos-com-carteira-assinada",
+   "at": "04/11/2026 15:44"
+  },
+  {
+   "t": "Jornal do Comércio: saldo de setembro no Caged",
+   "url": "https://www.jornaldocomercio.com/economia/2026/11/1269282-saldo-liquido-de-emprego-formal-e-positivo-em-121-305-vagas-em-setembro-no-caged.html",
+   "at": "04/11/2026 15:28"
+  },
+  {
+   "t": "Banco Central: meta da taxa Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Caged de outubro",
+  "ref": "29/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 29/11 19:15)",
+ "source_topic": "Novo Caged: definição, saldo (admissões menos desligamentos), dados de setembro, diferença para a PNAD e divulgação de outubro em 30/11",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Caged** é um assunto em alta porque o Ministério do Trabalho e Emprego marcou para segunda-feira, **30/11, às 14h30**, a apresentação dos dados de outubro. É um dos principais retratos do emprego com carteira assinada no país."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Novo Caged"
+  },
+  {
+   "type": "p",
+   "text": "A sigla vem de **Cadastro Geral de Empregados e Desempregados**. Hoje, as estatísticas do Novo Caged reúnem informações de três sistemas: **eSocial**, o próprio **Caged** e o **Empregador Web**. O foco é o **emprego formal**."
+  },
+  {
+   "type": "h2",
+   "text": "Admissões, desligamentos e saldo"
+  },
+  {
+   "type": "p",
+   "text": "A conta principal é simples: **saldo = admissões − desligamentos**. Saldo positivo quer dizer que o país abriu mais vagas formais do que fechou. Veja o resultado de setembro:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Setembro de 2026",
+    "Número"
+   ],
+   "rows": [
+    [
+     "Admissões",
+     "2.214.437"
+    ],
+    [
+     "Desligamentos",
+     "2.093.132"
+    ],
+    [
+     "Saldo",
+     "121.305 vagas"
+    ],
+    [
+     "Acumulado em 12 meses",
+     "787.073 vagas"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os serviços lideraram, com saldo de **81.241** vagas, seguidos por indústria (19.285), comércio (15.697) e construção (9.468). A agropecuária ficou negativa em 4.381. O salário médio real de admissão foi de **R$ 2.429,41**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o saldo em tamanho menor",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine uma cidade onde, no mês, **100 pessoas foram contratadas** e **95 saíram**. O saldo é de **+5**, mesmo com muita gente entrando e saindo."
+    },
+    {
+     "type": "p",
+     "text": "Setembro teve proporção parecida: perto de **95 desligamentos para cada 100 admissões**."
+    },
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo de orçamento:** quem entra ganhando R$ 2.429,41 e guarda 5% separa cerca de R$ 121,47 por mês, ou R$ 1.457,64 em 12 meses, sem contar rendimento."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Caged ou PNAD: qual a diferença"
+  },
+  {
+   "type": "p",
+   "text": "O Caged olha o emprego **formal**, a partir de registros. Já a **PNAD Contínua** é uma pesquisa do IBGE feita em domicílios, que também enxerga o trabalho informal e calcula a [taxa de desemprego](#materia-taxa-de-desemprego-em-5-1-como-o-ibge-calcula-e-por-que-mexe-com-os-juros). Um não substitui o outro."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o investidor acompanha"
+  },
+  {
+   "type": "p",
+   "text": "Mais vagas e renda podem sustentar o consumo. Se a demanda cresce muito, a inflação pode sentir, e isso entra na análise do Banco Central sobre a [Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes), hoje em **13,75% ao ano**. Juros, por sua vez, influenciam a renda fixa, as ações e os fundos imobiliários. Nenhum dado isolado define o próximo passo."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar no número de outubro"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Saldo** comparado ao mesmo mês do ano anterior, porque o emprego tem efeitos de temporada.",
+    "**Setores** que puxaram o resultado.",
+    "**Salário de admissão**, não só a quantidade de vagas.",
+    "**Revisões:** dados de meses anteriores podem ser ajustados com informações enviadas fora do prazo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ler o saldo como o total de pessoas contratadas.",
+    "Concluir que o desemprego caiu na mesma proporção das vagas abertas.",
+    "Mudar investimentos por causa de uma única divulgação. Primeiro vem a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Os dados de outubro ainda não haviam sido divulgados quando este texto foi escrito."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Caged",
+   "center": "Novo Caged",
+   "branches": [
+    {
+     "label": "Mede",
+     "items": [
+      "Emprego formal",
+      "Admissões",
+      "Desligamentos"
+     ]
+    },
+    {
+     "label": "Leitura",
+     "items": [
+      "Saldo",
+      "Setores",
+      "Salário de entrada"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Revisões",
+      "Sazonalidade",
+      "Não é a PNAD"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Consumo",
+      "Inflação",
+      "Juros"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que significa saldo positivo no Caged?",
+     "a": "Que houve mais admissões do que desligamentos com carteira assinada no período."
+    },
+    {
+     "q": "Quando sai o Caged de outubro de 2026?",
+     "a": "A apresentação está marcada para 30/11, às 14h30."
+    },
+    {
+     "q": "O Caged mede o desemprego?",
+     "a": "Não. A taxa de desemprego é calculada pelo IBGE na PNAD Contínua."
+    },
+    {
+     "q": "Os números podem mudar depois?",
+     "a": "Sim. Informações enviadas fora do prazo podem gerar revisões."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Do emprego ao primeiro investimento",
+   "text": "Recebeu o primeiro salário? Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e confira o [13º salário: prazo e cálculo](#materia-13o-salario-2026-prazo-da-1a-parcela-ate-30-11-como-calcular-e-o-que-fazer-com-o-dinheiro)."
+  }
+ ]
+}

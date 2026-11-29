@@ -1,0 +1,230 @@
+{
+ "slug": "ptax-o-que-e-a-taxa-do-dolar-e-por-que-o-fim-do-mes-mexe-com-ela",
+ "title": "PTAX: o que é a taxa do dólar e por que o fim do mês mexe com ela",
+ "subtitle": "Segunda-feira (30/11) é o último dia útil de novembro, quando o câmbio costuma ficar mais agitado. Entenda a conta feita pelo Banco Central.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "PTAX: entenda como o Banco Central calcula a taxa de referência do dólar, por que há disputa no fim do mês e a diferença para o dólar turismo.",
+ "focus_kw": "PTAX",
+ "tags": [
+  "PTAX",
+  "O que é PTAX",
+  "Dólar hoje",
+  "Taxa de câmbio",
+  "Dólar fim de mês"
+ ],
+ "sources": [
+  {
+   "t": "Resolução BCB nº 45/2020: metodologia da taxa PTAX",
+   "url": "https://legismap.com.br/leis-e-normas/resolucao-bcb-n-045-de-24-11-2020",
+   "at": "25/11/2020"
+  },
+  {
+   "t": "Investing.com (Reuters): dólar em dia de disputa pela PTAX",
+   "url": "https://br.investing.com/news/forex-news/dolar-sobe-ante-real-em-dia-de-disputa-pela-ptax-2109854",
+   "at": "30/10/2026 09:26"
+  },
+  {
+   "t": "BPMoney: disputa pela PTAX de fim de mês",
+   "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-sobe-r-5-40-formacao-ptax-30-10-2026/",
+   "at": "30/10/2026 10:35"
+  },
+  {
+   "t": "Serasa: o que é PTAX",
+   "url": "https://www.serasa.com.br/blog/o-que-e-ptax/",
+   "at": "18/09/2026"
+  },
+  {
+   "t": "InfoMoney: fechamento do mercado de 27/11",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
+   "at": "27/11/2026 18:04"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "PTAX de fim de mês",
+  "ref": "29/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 29/11 19:15)",
+ "source_topic": "PTAX: definição, cálculo pela Resolução BCB 45/2020 (quatro consultas), disputa de fim de mês em 30/11 e diferença para dólar comercial e turismo",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **PTAX** é um tema do momento porque segunda-feira, **30/11**, é o último dia útil de novembro, data em que essa taxa ganha peso extra. Ela chega depois de uma semana intensa: o dólar comercial fechou a sexta (27/11) perto de **R$ 5,52**, com queda de cerca de 7% na semana."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a PTAX"
+  },
+  {
+   "type": "p",
+   "text": "É a taxa de referência de **compra e de venda do dólar** divulgada pelo Banco Central. Ela não é o preço de um único negócio: resume cotações informadas pelos **dealers**, instituições credenciadas para operar com o Banco Central."
+  },
+  {
+   "type": "h2",
+   "text": "Como o Banco Central faz a conta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "São **quatro consultas** por dia útil, de 2 minutos cada.",
+    "Elas começam em um momento aleatório dentro das janelas das **10h, 11h, 12h e 13h** (os dez primeiros minutos de cada hora).",
+    "Em cada consulta, são **excluídas as duas maiores e as duas menores** cotações, e faz-se a média das demais.",
+    "A PTAX do dia é a **média das quatro consultas**, divulgada junto com o resultado da última."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a média na prática",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo**, com oito cotações de venda inventadas para a conta: 5,48; 5,49; 5,50; 5,50; 5,51; 5,52; 5,53 e 5,58."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Tira as duas menores",
+       "5,48 e 5,49 saem"
+      ],
+      [
+       "Tira as duas maiores",
+       "5,53 e 5,58 saem"
+      ],
+      [
+       "Média das quatro restantes",
+       "R$ 5,5075"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O valor de R$ 5,58, bem distante dos outros, não entra. É assim que a regra reduz o efeito de pontos fora da curva. Depois, o mesmo processo se repete nas outras três consultas."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que o fim do mês é agitado"
+  },
+  {
+   "type": "p",
+   "text": "A PTAX serve de referência para **liquidar contratos futuros de dólar**. No último dia do mês, quem está comprado (ganha com alta) e quem está vendido (ganha com queda) costumam tentar levar a taxa para o lado que favorece suas posições. O resultado pode ser mais **volatilidade**, principalmente pela manhã, nos horários de coleta."
+  },
+  {
+   "type": "p",
+   "text": "Por isso, um movimento forte do dólar nesse período nem sempre vem de uma notícia nova."
+  },
+  {
+   "type": "h2",
+   "text": "PTAX não é o preço que você paga"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dólar comercial:** usado em operações entre empresas, bancos e investidores; muda ao longo do dia.",
+    "**PTAX:** média oficial do dia, usada em contratos e cálculos.",
+    "**Dólar turismo:** preço na casa de câmbio, em geral mais alto por causa de custos e margem."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Exemplo ilustrativo:** uma empresa tem US$ 10 mil a pagar. A R$ 5,50, são R$ 55.000; a R$ 5,55, R$ 55.500. Cinco centavos mudam R$ 500. Já com R$ 100 e um preço hipotético de R$ 5,50, dá para comprar cerca de US$ 18,18, sem contar taxas e impostos."
+  },
+  {
+   "type": "h2",
+   "text": "O que isso tem a ver com seus investimentos"
+  },
+  {
+   "type": "p",
+   "text": "O câmbio pode afetar custos, receitas de exportadoras, inflação e expectativas de [juros](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Para quem acompanha ações como BBAS3 e TAEE4 ou fundos como MXRF11 e GARE11, o efeito costuma ser indireto. Um dia de disputa pela PTAX, sozinho, não muda os fundamentos de uma empresa. Veja também [como o dólar alto chega ao bolso](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comprar ou vender moeda às pressas por causa de uma oscilação de poucas horas.",
+    "Comparar a PTAX com o preço da casa de câmbio como se fossem a mesma coisa.",
+    "Supor que a queda de uma semana vai continuar na seguinte."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Variações passadas não garantem resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: PTAX",
+   "center": "PTAX",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Referência do dólar",
+      "Divulgada pelo BC"
+     ]
+    },
+    {
+     "label": "Cálculo",
+     "items": [
+      "Quatro consultas",
+      "Corta extremos",
+      "Média do dia"
+     ]
+    },
+    {
+     "label": "Fim do mês",
+     "items": [
+      "Contratos futuros",
+      "Comprados x vendidos",
+      "Mais volatilidade"
+     ]
+    },
+    {
+     "label": "Atenção",
+     "items": [
+      "Não é o turismo",
+      "Evitar pressa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Que horas sai a PTAX?",
+     "a": "Ela é divulgada com o resultado da última consulta do dia, feita a partir das 13h."
+    },
+    {
+     "q": "Quem calcula a PTAX?",
+     "a": "O Banco Central, com base em cotações informadas por instituições credenciadas."
+    },
+    {
+     "q": "Por que o dólar oscila mais no último dia do mês?",
+     "a": "Porque a taxa é referência para contratos futuros e quem tem posições tenta puxá-la a seu favor."
+    },
+    {
+     "q": "Posso comprar dólar pela PTAX?",
+     "a": "Em geral não. Bancos e casas de câmbio somam custos e margem ao preço."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Entenda o que move o câmbio",
+   "text": "Leia por que [o cenário fiscal pesa no dólar](#materia-dolar-perto-de-r-6-o-que-faz-o-cambio-subir-e-como-isso-afeta-o-seu-bolso) e compare [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ]
+}
