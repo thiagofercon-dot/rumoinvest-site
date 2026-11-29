@@ -1,0 +1,238 @@
+{
+ "slug": "tesouro-direto-melhor-outubro-e-tesouro-reserva-no-fim-de-semana",
+ "capa": "dia",
+ "title": "Tesouro Direto tem o melhor outubro da história: entenda o Tesouro Reserva, que funciona no fim de semana",
+ "subtitle": "Vendas somaram R$ 10,56 bilhões no mês. Veja como funciona o título que rende 100% da Selic, o que o IOF faz nos primeiros 30 dias e um exemplo com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-11-29",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Reserva: como funciona o título a 100% da Selic, IOF, IR e exemplo com R$ 100. Tesouro Direto teve o melhor outubro da história.",
+ "focus_kw": "Tesouro Reserva",
+ "tags": [
+  "Tesouro Reserva",
+  "Tesouro Direto",
+  "Tesouro Selic",
+  "IOF",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Ministério da Fazenda: balanço do Tesouro Direto de outubro",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira",
+   "at": "27/11/2026 14:33"
+  },
+  {
+   "t": "Agência Brasil: melhor outubro da história do Tesouro Direto",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia",
+   "at": "27/11/2026 18:01"
+  },
+  {
+   "t": "Ministério da Fazenda: lançamento do Tesouro Reserva",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/maio/tesouro-nacional-b3-e-bb-lancam-tesouro-reserva-com-operacao-24h-nos-7-dias-da-semana",
+   "at": "26/10/2026 11:42"
+  },
+  {
+   "t": "B3 Educação: Tesouro Reserva",
+   "url": "https://edu.b3.com.br/en/w/tesouro-reserva",
+   "at": "29/11/2026 13:10"
+  },
+  {
+   "t": "InfoMoney: guia do Tesouro Reserva",
+   "url": "https://www.infomoney.com.br/guias/tesouro-reserva/",
+   "at": "05/11/2026"
+  },
+  {
+   "t": "Safra (O Especialista): tabelas de IR e IOF na renda fixa",
+   "url": "https://oespecialista.safra.com.br/tabela-regressiva-ir-iof-renda-fixa/",
+   "at": "23/11/2026"
+  },
+  {
+   "t": "InfoMoney: taxas do Tesouro Direto em 27/11",
+   "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-27112026/",
+   "at": "27/11/2026"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota",
+   "at": "04/11/2026"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 29/11 13:10); complemento: 16rK-rCvQQg0Vl3MpcA4fbRYvDH7UtMa2BfX3rmBXkzM (Relatório de Mercado 29/11 07h, seção Renda Fixa)",
+ "source_topic": "Tesouro Direto: melhor outubro da história (balanço de 27/11/2026) e Tesouro Reserva",
+ "canva_media_id": "MAHcUF5KbgI",
+ "image": "assets/covers/tesouro-direto-melhor-outubro-e-tesouro-reserva-no-fim-de-semana.jpg",
+ "image_alt": "Mãos seguram um celular à mesa, ao lado de um cofrinho, moedas e uma xícara de café",
+ "body": [
+  {
+   "type": "p",
+   "text": "No fim de semana, os títulos tradicionais do Tesouro Direto aceitam apenas **agendamentos**. A exceção é o **Tesouro Reserva**, lançado em 11 de maio e que, segundo o Ministério da Fazenda, opera 24 horas por dia, sete dias por semana. Ele ajudou o programa a ter o **melhor outubro da história**, conforme balanço divulgado na sexta-feira (27/11)."
+  },
+  {
+   "type": "h2",
+   "text": "Os números de outubro"
+  },
+  {
+   "type": "p",
+   "text": "As vendas a pessoas físicas somaram **R$ 10,56 bilhões**, em 1.222.698 operações. Resgates e vencimentos ficaram em R$ 7,69 bilhões, e a diferença, de R$ 2,87 bilhões. Ou seja: para cada R$ 100 que entraram, cerca de R$ 73 saíram."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tipo de título",
+    "Vendas",
+    "Fatia"
+   ],
+   "rows": [
+    [
+     "Ligados à Selic (Tesouro Selic e Reserva)",
+     "R$ 5,11 bi",
+     "48,4%"
+    ],
+    [
+     "Ligados à inflação (IPCA+, Renda+, Educa+ e outros)",
+     "R$ 3,08 bi",
+     "29,1%"
+    ],
+    [
+     "Prefixados",
+     "R$ 2,37 bi",
+     "22,4%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Segundo a Agência Brasil, o Tesouro Reserva respondeu por R$ 1,26 bilhão (11,9% do total), e 80,2% das operações foram de até R$ 5 mil. O recorde geral do programa segue sendo o de agosto, com R$ 15 bilhões."
+  },
+  {
+   "type": "h2",
+   "text": "Como funciona o Tesouro Reserva"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Rendimento:** 100% da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes), hoje em 13,75% ao ano, a partir do primeiro dia útil após a aplicação.",
+    "**Valores:** mínimo de R$ 1 e limite de aplicação de R$ 500 mil por investidor ao mês.",
+    "**Horário:** aplicação e resgate pelo Pix, inclusive aos domingos. B3 e InfoMoney informam uma pausa diária entre 0h e 1h.",
+    "**Preço:** não tem marcação a mercado, ou seja, o saldo não oscila com o sobe e desce dos juros, como pode ocorrer no prefixado e no IPCA+.",
+    "**Vencimento:** 1º de janeiro de 2036, segundo o InfoMoney, com possibilidade de resgate antes.",
+    "**Onde:** na informação mais recente que encontramos (05/11), só para clientes do Banco do Brasil, no app Investimentos BB. Em 26/10, o Ministério da Fazenda dizia que outras instituições estavam em testes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Impostos, taxa e garantia"
+  },
+  {
+   "type": "p",
+   "text": "O **Imposto de Renda** incide só sobre o rendimento: 22,5% até 180 dias, 20% de 181 a 360, 17,5% de 361 a 720 e 15% acima disso. Resgates antes de 30 dias pagam **IOF**, também sobre o rendimento: 96% no 1º dia, 66% no 10º, 3% no 29º e zero a partir do 30º."
+  },
+  {
+   "type": "p",
+   "text": "A **taxa de custódia da B3** é de 0,20% ao ano, com isenção até R$ 10 mil; acima disso, vale sobre o excedente. A garantia é do **governo federal**. O título não conta com o FGC, o fundo que protege produtos como [CDB, LCI e LCA](#materia-cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no Tesouro Reserva",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com a Selic parada em 13,75% ao ano e sem custódia. A conta usa 7 dias úteis para 10 dias corridos, 21 para 30 dias e 252 para um ano (365 dias). Ganho bruto: R$ 0,36, R$ 1,08 e R$ 13,75."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Prazo",
+      "IOF",
+      "IR",
+      "Total"
+     ],
+     "rows": [
+      [
+       "10 dias",
+       "R$ 0,24",
+       "R$ 0,03",
+       "R$ 100,09"
+      ],
+      [
+       "30 dias",
+       "zero",
+       "R$ 0,24",
+       "R$ 100,84"
+      ],
+      [
+       "1 ano",
+       "zero",
+       "R$ 2,41",
+       "R$ 111,34"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Nos primeiros dias, o IOF leva a maior parte do ganho, mas não incide sobre os R$ 100 aplicados."
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No fechamento de sexta (27/11), o Tesouro Selic 2031 pagava Selic + 0,1131% ao ano; o Prefixado 2029, 13,80%; e o IPCA+ 2032, IPCA + 7,35%. Vender esses dois últimos antes do vencimento pode dar ganho ou perda. Compare [Tesouro Selic e CDB](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Reserva",
+   "center": "Tesouro Reserva",
+   "branches": [
+    {
+     "label": "Outubro",
+     "items": [
+      "R$ 10,56 bi no Tesouro",
+      "Reserva: R$ 1,26 bi",
+      "Selic lidera: 48,4%"
+     ]
+    },
+    {
+     "label": "Como rende",
+     "items": [
+      "100% da Selic",
+      "A partir de R$ 1",
+      "Sem marcação a mercado"
+     ]
+    },
+    {
+     "label": "Acesso",
+     "items": [
+      "Resgate via Pix",
+      "Fim de semana",
+      "BB (info de 05/11)"
+     ]
+    },
+    {
+     "label": "Custos",
+     "items": [
+      "IR regressivo",
+      "IOF antes de 30 dias",
+      "Custódia acima de R$ 10 mil"
+     ]
+    },
+    {
+     "label": "Garantia",
+     "items": [
+      "Governo federal",
+      "Sem FGC"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Antes de escolher onde guardar",
+   "text": "Entenda [quanto guardar na reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e compare prazos, custos e acesso ao dinheiro."
+  }
+ ]
+}
