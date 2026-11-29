@@ -1,0 +1,260 @@
+{
+ "slug": "articulacao-politica-o-que-e-base-aliada-e-por-que-mexe-com-dolar-e-juros",
+ "title": "Articulação política: o que é base aliada e por que o Congresso mexe com dólar e juros",
+ "subtitle": "Com a equipe econômica de 2027 em formação, o assunto é a conta de votos no Congresso. Veja quantos votos cada tipo de proposta exige e como isso chega aos seus investimentos.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Articulação política: entenda o que é base aliada, quantos votos uma PEC exige e por que as negociações no Congresso afetam dólar, juros e Bolsa.",
+ "focus_kw": "articulação política",
+ "tags": [
+  "Articulação política",
+  "Base aliada",
+  "Quórum de PEC",
+  "Efeito Trabuco",
+  "Política fiscal",
+  "Dólar e juros"
+ ],
+ "sources": [
+  {
+   "t": "Câmara dos Deputados: regras de votação",
+   "url": "https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/votacao"
+  },
+  {
+   "t": "Senado Federal (Jovem Senador): como são feitas as leis",
+   "url": "https://www12.senado.leg.br/jovemsenador/home/paginas/como-sao-feitas-as-leis"
+  },
+  {
+   "t": "Bloomberg Línea: UBS sobre Trabuco e negociação",
+   "url": "https://www.bloomberglinea.com.br/brasil/trabuco-dependera-de-lula-nas-decisoes-impopulares-para-nao-repetir-levy-diz-ubs/",
+   "at": "27/11/2026 11:35"
+  },
+  {
+   "t": "Agenda do Poder: novo ajuste no Congresso",
+   "url": "https://agendadopoder.com.br/escolha-de-trabuco-para-a-fazenda-pode-acelerar-novo-pacote-de-ajuste-fiscal-no-congresso/",
+   "at": "27/11/2026 01:26"
+  },
+  {
+   "t": "Aliados Brasil (Metrópoles): emendas para 2027",
+   "url": "https://www.aliadosbrasiloficial.com.br/noticia/trabuco-defende-rever-gastos-mas-congresso-articula-mais-emendas-para-2027",
+   "at": "28/11/2026 08:31"
+  },
+  {
+   "t": "Rádio Pampa (Estadão Conteúdo): dólar em 27/11",
+   "url": "https://www.radiopampa.com.br/efeito-trabuco-dolar-recua-a-a-r-551-e-tem-maior-queda-semanal-em-18-anos/",
+   "at": "28/11/2026 21:30"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Articulação política para 2027",
+  "ref": "29/11"
+ },
+ "source_doc": "1ng8oCvQFRMfYTk1CINq6mC5NGJ1-9ofXRGI9l5xPMJs",
+ "source_topic": "Efeito Trabuco e articulação política para 2027: base aliada, quórum de votações, emendas, orçamento e efeito em dólar e juros",
+ "image": "assets/covers/articulacao-politica-o-que-e-base-aliada-e-por-que-mexe-com-dolar-e-juros.jpg",
+ "image_alt": "Congresso Nacional em Brasília refletido no espelho d'água ao amanhecer",
+ "canva_media_id": "MAHcS2XTFFE",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **articulação política** para 2027 está entre os assuntos em alta. Na quinta-feira (26/11), Luiz Carlos Trabuco aceitou o convite para comandar a Fazenda a partir de 2027. Na sexta, o dólar fechou a **R$ 5,5156** e acumulou queda de **7,07% na semana**, a maior desde outubro de 2008, segundo o Estadão Conteúdo (via Rádio Pampa)."
+  },
+  {
+   "type": "p",
+   "text": "Agora a atenção se volta a uma pergunta: o que o governo conseguirá aprovar no Congresso?"
+  },
+  {
+   "type": "h2",
+   "text": "O que é articulação política e base aliada"
+  },
+  {
+   "type": "p",
+   "text": "**Articulação política** é a negociação para reunir votos em torno de propostas. A **base aliada** é o conjunto de partidos e parlamentares que apoiam o governo. Já **Centrão** é o apelido de um bloco de partidos cujo apoio costuma ser negociado tema a tema."
+  },
+  {
+   "type": "h2",
+   "text": "Quantos votos cada proposta exige"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tipo",
+    "Câmara",
+    "Senado"
+   ],
+   "rows": [
+    [
+     "**Lei ordinária**",
+     "Maioria simples, com ao menos 257 presentes",
+     "Maioria simples, com ao menos metade presente"
+    ],
+    [
+     "**Lei complementar**",
+     "257 votos",
+     "41 votos"
+    ],
+    [
+     "**Emenda à Constituição (PEC)**",
+     "308 votos, em dois turnos",
+     "49 votos, em dois turnos"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Por mudar a Constituição, a **PEC** exige três quintos de cada Casa. Por isso, anunciar uma proposta é só o começo: ela pode ser alterada, adiada ou rejeitada."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta de votos",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com número inventado: um governo conta com **280 deputados** para uma proposta."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Proposta",
+      "Votos necessários",
+      "Com 280 votos"
+     ],
+     "rows": [
+      [
+       "Lei complementar",
+       "257",
+       "Passa na Câmara, com 23 de folga"
+      ],
+      [
+       "PEC",
+       "308 em cada turno",
+       "Faltam 28 votos"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "E ainda seria preciso passar pelo Senado. É nessa distância entre o apoio disponível e o necessário que entra a negociação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que está na mesa agora"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Gastos obrigatórios:** a imprensa relata a expectativa de que o governo envie ainda neste ano novas propostas para conter despesas, entre elas uma PEC.",
+    "**Negociação:** em avaliação citada pela Bloomberg Línea, o banco UBS diz que o próximo passo fiscal precisa ser construído com lideranças aliadas, inclusive do Centrão, e não depende só da Fazenda.",
+    "**Emendas:** são fatias do orçamento indicadas por parlamentares. Segundo o Metrópoles (via Aliados Brasil), um relatório preliminar aponta que podem chegar a **R$ 57,5 bilhões** em 2027, valor que ainda pode mudar.",
+    "**Calendário:** a votação do orçamento de 2027 é esperada até 17 de dezembro, segundo a mesma reportagem."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso chega ao dólar e aos juros"
+  },
+  {
+   "type": "p",
+   "text": "O caminho costuma ser este: chance de aprovar medidas → expectativa sobre contas públicas e dívida → percepção de risco → preço do **dólar**, taxas do **Tesouro Direto** e ações. A reação vale nos dois sentidos, e expectativas mudam rápido. O dólar também responde a fatores externos."
+  },
+  {
+   "type": "p",
+   "text": "Exemplo **ilustrativo**: pela queda semanal informada, US$ 100 passaram de cerca de **R$ 594** para cerca de **R$ 552**, diferença próxima de R$ 42, sem IOF nem a margem de quem vende a moeda. É um retrato do que já ocorreu, não uma previsão."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar sem cair no barulho"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Anúncio não é lei:** acompanhe se o texto foi enviado, votado nas duas Casas e promulgado ou sancionado.",
+    "**Texto final:** mudanças durante a tramitação alteram o impacto.",
+    "**Seu prazo:** títulos prefixados e IPCA+ oscilam antes do vencimento; vender antes pode gerar ganho ou perda.",
+    "**Empresas e fundos:** BBAS3, TAEE4, MXRF11, GARE11 e ações abaixo de R$ 10 também sentem mudanças de juros, mas cada um tem riscos próprios."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Aprofunde com [o que faz o ministro da Fazenda](#materia-ministro-da-fazenda-o-que-faz-e-por-que-o-nome-de-trabuco-mexe-com-dolar-juros-e-bolsa), [o que é superávit primário](#materia-superavit-primario-o-que-e-e-por-que-mexe-com-juros-e-dolar) e [por que os juros do Tesouro caem com a Selic parada](#materia-juros-do-tesouro-em-queda-por-que-a-taxa-cai-com-a-selic-parada)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e sem posição partidária. Não há recomendação de compra ou venda, e rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: articulação política",
+   "center": "Votos no Congresso",
+   "branches": [
+    {
+     "label": "Conceitos",
+     "items": [
+      "Base aliada",
+      "Centrão",
+      "Emendas"
+     ]
+    },
+    {
+     "label": "Quórum",
+     "items": [
+      "PEC: 308 e 49",
+      "Complementar: 257 e 41",
+      "Ordinária: maioria simples"
+     ]
+    },
+    {
+     "label": "Agenda",
+     "items": [
+      "Contenção de gastos",
+      "Orçamento de 2027"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Dólar",
+      "Juros",
+      "Ações e FIIs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é base aliada?",
+     "a": "É o grupo de partidos e parlamentares que apoia o governo nas votações. O apoio pode variar conforme o tema."
+    },
+    {
+     "q": "Quantos votos uma PEC precisa para ser aprovada?",
+     "a": "Pelo menos 308 deputados e 49 senadores, em dois turnos em cada Casa."
+    },
+    {
+     "q": "Por que o dólar reage à política?",
+     "a": "Porque as votações influenciam a expectativa sobre as contas públicas e o risco do país, entre vários outros fatores."
+    },
+    {
+     "q": "Devo mudar meus investimentos a cada notícia de Brasília?",
+     "a": "A decisão depende do seu objetivo, prazo e tolerância a risco. Notícias mudam rápido, e uma reserva de emergência ajuda a evitar decisões apressadas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda a base de tudo com o guia sobre a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e organize sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "resumo": [
+  "Articulação política é a negociação para reunir votos no Congresso.",
+  "Uma PEC exige 308 deputados e 49 senadores, em dois turnos.",
+  "Expectativas sobre aprovações podem mexer com dólar, juros e Bolsa."
+ ]
+}

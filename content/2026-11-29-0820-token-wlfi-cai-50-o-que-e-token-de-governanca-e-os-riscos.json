@@ -1,0 +1,259 @@
+{
+ "slug": "token-wlfi-cai-50-o-que-e-token-de-governanca-e-os-riscos",
+ "title": "Token WLFI cai 50%: o que é um token de governança e o que a queda ensina",
+ "subtitle": "O criptoativo ligado à World Liberty Financial perdeu cerca de metade do valor em um dia. Entenda o que quem tem o token recebe, o que é liquidação e por que alavancagem amplia perdas.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Token WLFI cai 50%: entenda o que é token de governança, como funcionam alavancagem e liquidação e o que conferir antes de comprar criptoativos.",
+ "focus_kw": "Token WLFI",
+ "tags": [
+  "Token WLFI",
+  "Token de governança",
+  "Criptomoedas para iniciantes",
+  "Alavancagem",
+  "Liquidação em cripto"
+ ],
+ "sources": [
+  {
+   "t": "The Block: WLFI atinge mínima histórica",
+   "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+   "at": "28/11/2026 17:33"
+  },
+  {
+   "t": "Yahoo Finance/Investing.com: token cai cerca de 50%",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html",
+   "at": "28/11/2026 15:55"
+  },
+  {
+   "t": "SpazioCrypto: resposta da Binance",
+   "url": "https://en.spaziocrypto.com/markets/wlfi-drops-50-percent-binance-reviews-futures-auto-closures/",
+   "at": "29/11/2026 06:41"
+  },
+  {
+   "t": "Blockworks: ficha de transparência do WLFI",
+   "url": "https://blockworks.com/token-transparency/filing/world-liberty-financial",
+   "at": "18/08/2026"
+  },
+  {
+   "t": "DiarioBitcoin: Bitcoin em 29/11",
+   "url": "https://www.diariobitcoin.com/analisis/bitcoin-btc-el-29-de-noviembre-de-2026-cotiza-cerca-de-usd-59-000-bajo-presion/",
+   "at": "29/11/2026 02:02"
+  },
+  {
+   "t": "KuCoin (dados SoSoValue): ETFs de Bitcoin em 27/11",
+   "url": "https://kucoin.com/pt/news/flash/bitcoin-spot-etfs-record-389m-net-outflow-on-nov-27-eighth-consecutive-day-of-outflows",
+   "at": "28/11/2026 05:33"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Token WLFI cai 50%",
+  "ref": "29/11"
+ },
+ "source_doc": "1ng8oCvQFRMfYTk1CINq6mC5NGJ1-9ofXRGI9l5xPMJs",
+ "source_topic": "Token WLFI despenca 50% e Bitcoin abaixo de US$ 59 mil: token de governança, alavancagem, liquidação e riscos",
+ "image": "assets/covers/token-wlfi-cai-50-o-que-e-token-de-governanca-e-os-riscos.jpg",
+ "image_alt": "Ficha metálica sem símbolos rachada ao meio sobre uma mesa escura",
+ "canva_media_id": "MAHcS1-eK6Q",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **token WLFI** virou assunto em alta neste fim de semana. Ligado à World Liberty Financial, projeto apoiado por Trump, ele saiu de cerca de **US$ 0,039** na sexta-feira (27/11) para perto de **US$ 0,018** na manhã de sábado, uma queda de aproximadamente 50%, segundo a Investing.com (via Yahoo Finance)."
+  },
+  {
+   "type": "p",
+   "text": "O The Block registrou mínima histórica de **US$ 0,0158** na Binance, por volta das 3h de sábado no horário de Brasília."
+  },
+  {
+   "type": "h2",
+   "text": "O que é um token de governança"
+  },
+  {
+   "type": "p",
+   "text": "**Token** é um registro digital em uma rede de blockchain. Cada projeto define para que ele serve. No **token de governança**, a função é votar em propostas do projeto."
+  },
+  {
+   "type": "p",
+   "text": "No caso do WLFI, uma ficha de transparência da Blockworks, datada de 18/08, afirma que a única utilidade do token é a governança do protocolo e que ele **não confere outros direitos**."
+  },
+  {
+   "type": "p",
+   "text": "É diferente de uma **ação** (parte de uma empresa) ou de uma cota de **fundo imobiliário**, que têm direitos definidos em regras próprias, ainda que sem garantia de ganho."
+  },
+  {
+   "type": "h2",
+   "text": "O que aconteceu no sábado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Queda rápida:** segundo o The Block, o preço caiu quase 40% em 15 minutos, de cerca de US$ 0,0345 para US$ 0,0211, já na madrugada de sábado.",
+    "**Versão do projeto:** a World Liberty diz que a Binance fechou automaticamente posições em contratos futuros do token e que não teve participação nisso.",
+    "**Resposta da corretora:** a Binance informou que está revisando as negociações. Até a publicação consultada, não havia explicado a causa.",
+    "**Liquidações:** mais de US$ 15 milhões em posições alavancadas foram encerradas em 24 horas, a maioria apostando na alta, segundo dados da CoinGlass citados pelo The Block."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Alavancagem, liquidação e garantia"
+  },
+  {
+   "type": "p",
+   "text": "**Alavancagem** é operar um valor maior do que o dinheiro depositado. Se o preço vai contra a posição e a margem não basta, a corretora a encerra: é a **liquidação**. Em contratos futuros, algumas plataformas também têm a **desalavancagem automática**, que pode fechar posições até de quem estava ganhando."
+  },
+  {
+   "type": "p",
+   "text": "Há ainda o uso do token como **garantia** de empréstimo. O The Block relata que a World Liberty tomou recursos oferecendo WLFI como garantia e, com a queda, reforçou a operação: 4,99 bilhões de tokens passaram a cobrir uma dívida de US$ 21,5 milhões."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como a alavancagem multiplica a queda",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 100 depositados controlando uma posição três vezes maior (R$ 300), sem contar taxas, câmbio ou as regras de cada plataforma."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Queda do preço",
+      "Sem alavancagem (R$ 100)",
+      "Alavancado 3x (R$ 100)"
+     ],
+     "rows": [
+      [
+       "10%",
+       "Sobram R$ 90",
+       "Sobram R$ 70"
+      ],
+      [
+       "20%",
+       "Sobram R$ 80",
+       "Sobram R$ 40"
+      ],
+      [
+       "34%",
+       "Sobram R$ 66",
+       "A perda (R$ 102) supera o depósito"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na prática, a liquidação costuma acontecer **antes** de o depósito zerar. Já quem aplicasse R$ 100 no WLFI a US$ 0,039 e visse o preço em US$ 0,018 teria cerca de **R$ 46**, desconsiderando o câmbio."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O resto do mercado cripto"
+  },
+  {
+   "type": "p",
+   "text": "O **Bitcoin** rondava **US$ 59,3 mil** na madrugada deste domingo, segundo o DiarioBitcoin. Nos Estados Unidos, os ETFs à vista da moeda (fundos negociados em Bolsa) tiveram saída líquida de **US$ 389 milhões** em 27/11, o oitavo dia seguido de resgates, de acordo com dados da SoSoValue publicados pela KuCoin."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/token-wlfi-cai-50-o-que-e-token-de-governanca-e-os-riscos-1.jpg",
+   "alt": "Balança dourada com moedas em um prato e a maquete de um prédio envidraçado no outro",
+   "caption": "Imagem ilustrativa: antes de investir, vale pesar o risco de cada tipo de ativo."
+  },
+  {
+   "type": "h2",
+   "text": "O que conferir antes de comprar um criptoativo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Direitos:** o que o token entrega a quem o compra? Voto não é o mesmo que participação em lucros.",
+    "**Alavancagem:** ela aumenta a velocidade da perda.",
+    "**Prazo do dinheiro:** reserva de emergência e contas com data marcada não combinam com ativos voláteis."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Na B3, ações abaixo de R$ 10, como BMGB4 (R$ 5,25 em 27/11), e fundos como MXRF11 (R$ 8,96) e GARE11 (R$ 8,29) **também caem**, assim como BBAS3 e TAEE4. Rendimentos podem mudar, e preço baixo não significa oportunidade."
+  },
+  {
+   "type": "p",
+   "text": "Para continuar, entenda [por que ninguém sabe onde está o fundo do Bitcoin](#materia-bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio), [como evitar fraudes financeiras](#materia-como-evitar-fraudes-financeiras-o-que-e-scp-e-o-que-conferir-antes-de-investir) e a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Preços de criptoativos mudam a qualquer hora, e há risco de perda parcial ou total. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: token e risco",
+   "center": "Token WLFI",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Registro em blockchain",
+      "Voto na governança",
+      "Sem outros direitos"
+     ]
+    },
+    {
+     "label": "A queda",
+     "items": [
+      "Cerca de 50% em um dia",
+      "Mínima de US$ 0,0158",
+      "Binance revisa o caso"
+     ]
+    },
+    {
+     "label": "Mecanismos",
+     "items": [
+      "Alavancagem",
+      "Liquidação",
+      "Token como garantia"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Ler os direitos",
+      "Evitar dívida para apostar",
+      "Separar a reserva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem tem WLFI recebe dividendos?",
+     "a": "Segundo a ficha de transparência da Blockworks, a única utilidade do token é a governança, sem outros direitos."
+    },
+    {
+     "q": "Token é a mesma coisa que ação?",
+     "a": "Não necessariamente. Uma ação é parte de uma empresa. Um token tem apenas os direitos previstos pelo projeto que o criou."
+    },
+    {
+     "q": "O que é ser liquidado?",
+     "a": "É ter uma posição alavancada encerrada pela plataforma porque a garantia deixou de ser suficiente."
+    },
+    {
+     "q": "Um ativo que cai 50% volta ao normal se subir 50%?",
+     "a": "Não. Depois de cair pela metade, é preciso subir 100% para voltar ao preço inicial, e não há garantia de que isso aconteça."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de pensar em ativos voláteis, monte a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "resumo": [
+  "O token WLFI perdeu cerca de metade do valor entre sexta (27/11) e sábado.",
+  "É um token de governança: dá voto no projeto, sem outros direitos, segundo ficha da Blockworks.",
+  "Alavancagem acelera perdas e pode levar à liquidação da posição."
+ ]
+}
