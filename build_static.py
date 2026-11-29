@@ -10,7 +10,7 @@ root = os.path.dirname(os.path.abspath(__file__))
 out = os.path.join(root, 'site')
 CATS = ['mercado', 'dividendos', 'fiis', 'renda-fixa', 'acoes', 'educacao']
 SECS = ['mercado', 'acoes', 'fiis', 'renda-fixa', 'educacao']
-LEG = ['privacidade', 'termos', 'sobre', 'editorial', 'contato', 'ferramentas', 'calculadora-juros-compostos', 'tesouro-selic-vs-poupanca', 'simulador-de-aportes']
+LEG = ['privacidade', 'termos', 'sobre', 'editorial', 'contato', 'ferramentas', 'calculadora-juros-compostos', 'tesouro-selic-vs-poupanca', 'simulador-de-aportes', 'calendario-de-dividendos']
 
 arts = []
 for f in sorted([x for x in glob.glob(os.path.join(root, 'content', '*.json')) if 'pendentes' not in x]):
@@ -24,6 +24,7 @@ tpl = open(os.path.join(root, 'template.html'), encoding='utf-8').read()
 qf = os.path.join(root, 'data', 'cotacoes.json')
 tpl = tpl.replace('__QUOTES__', json.dumps(json.load(open(qf, encoding='utf-8')), ensure_ascii=False))
 tpl = tpl.replace('__BOLSAS__', json.dumps(json.load(open(os.path.join(root, 'data', 'bolsas.json'), encoding='utf-8')), ensure_ascii=False).replace('</', '<\\/'))
+tpl = tpl.replace('__DIVS__', json.dumps(json.load(open(os.path.join(root, 'data', 'dividendos.json'), encoding='utf-8')), ensure_ascii=False).replace('</', '<\\/'))
 
 def rep(old, new):
     global tpl
@@ -42,7 +43,7 @@ rep("window.addEventListener('hashchange',route);route();",
 if(g===''||g==='inicio')a.setAttribute('href','./');
 else if(g.startsWith('materia-'))a.setAttribute('href','materia/'+g.slice(8)+'/');
 else if(g.startsWith('secao-'))a.setAttribute('href','secao/'+g.slice(6)+'/');
-else if(['privacidade','termos','sobre','editorial','contato','ferramentas','calculadora-juros-compostos','tesouro-selic-vs-poupanca','simulador-de-aportes'].includes(g))a.setAttribute('href',g+'/');
+else if(['privacidade','termos','sobre','editorial','contato','ferramentas','calculadora-juros-compostos','tesouro-selic-vs-poupanca','simulador-de-aportes','calendario-de-dividendos'].includes(g))a.setAttribute('href',g+'/');
 else if(g.startsWith('busca-'))a.setAttribute('href','busca/?t='+g.slice(6));});}
 route();fixLinks();""")
 rep("const md=document.querySelector('meta[name=description]');",
