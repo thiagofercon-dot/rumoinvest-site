@@ -1,0 +1,232 @@
+{
+ "slug": "salario-minimo-2027-como-e-calculado-o-valor-previsto-de-r-1741",
+ "title": "Salário mínimo 2027: como se chega ao valor previsto de R$ 1.741",
+ "subtitle": "O número do Orçamento ainda não é definitivo: depende da inflação até novembro. Entenda a fórmula, o que muda junto com o piso e faça as contas.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Salário mínimo 2027: previsão de R$ 1.741, fórmula com INPC e PIB, o que muda no INSS, BPC e MEI e por que o valor oficial ainda pode mudar.",
+ "focus_kw": "salário mínimo 2027",
+ "tags": [
+  "Salário mínimo 2027",
+  "Valor do salário mínimo",
+  "INPC",
+  "Reajuste do INSS",
+  "Orçamento 2027"
+ ],
+ "sources": [
+  {
+   "t": "Agência Brasil: Orçamento de 2027 prevê R$ 1.741",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/orcamento-de-2027-preve-salario-minimo-de-r-1741",
+   "at": "31/08/2026 17:43"
+  },
+  {
+   "t": "Agência Câmara: projeto do Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1301496-orcamento-de-2027-tem-salario-minimo-de-r-1-741-e-reducao-de-despesas-com-pessoal",
+   "at": "31/08/2026 21:00"
+  },
+  {
+   "t": "IstoÉ Dinheiro: cálculo e impactos",
+   "url": "https://istoedinheiro.com.br/salario-minimo-2027-previsao-1741-calculo-inss-bpc",
+   "at": "23/11/2026 09:36"
+  },
+  {
+   "t": "Mercado&Consumo: INPC de outubro (IBGE)",
+   "url": "https://mercadoeconsumo.com.br/12/11/2026/economia/inpc-inflacao-que-corrige-salarios-acumula-449-em-12-meses/",
+   "at": "12/11/2026 14:02"
+  },
+  {
+   "t": "O Tempo: salário mínimo e piso do INSS",
+   "url": "https://www.otempo.com.br/economia/2026/11/9/salario-minimo-de-2027-pode-ficar-abaixo-dos-r-1741-previstos-veja-a-conta-do-piso-do-inss",
+   "at": "09/11/2026 10:23"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Salário mínimo 2027",
+  "ref": "29/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 29/11 13:25)",
+ "source_topic": "Salário mínimo 2027: previsão de R$ 1.741 no Orçamento, regra INPC + PIB com limite de 2,5%, simulação com INPC de outubro e efeitos em INSS, BPC e MEI",
+ "image": "assets/covers/salario-minimo-2027-como-e-calculado-o-valor-previsto-de-r-1741.jpg",
+ "image_alt": "Mulher escolhe frutas e verduras em uma feira livre, com sacola reutilizável no ombro",
+ "canva_media_id": "MAHcUOyUjV8",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **salário mínimo 2027** é um tema do momento porque falta pouco para a conta fechar. Hoje o piso é de **R$ 1.621**. O projeto de Orçamento enviado ao Congresso prevê **R$ 1.741**: R$ 120 a mais, ou 7,4%. **É uma previsão, não o valor final.**"
+  },
+  {
+   "type": "h2",
+   "text": "Como a conta é feita"
+  },
+  {
+   "type": "p",
+   "text": "A regra soma duas partes:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Inflação:** o INPC acumulado de dezembro de 2025 a novembro de 2026.",
+    "**Ganho real:** o crescimento do PIB de dois anos antes (no caso, 2025), com limite de **2,5%** acima da inflação."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O **INPC** é o índice do IBGE que mede a inflação das famílias com renda de 1 a 5 salários mínimos. Já o **ganho real** é o aumento que sobra depois de descontar a inflação. O [PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro) mede a produção da economia."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do R$ 1.741",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O Orçamento usou **INPC de 4,93%** e ganho real de **2,3%**:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Piso atual",
+       "R$ 1.621"
+      ],
+      [
+       "+ 4,93% de inflação",
+       "R$ 1.700,92"
+      ],
+      [
+       "+ 2,3% de ganho real",
+       "R$ 1.740,04"
+      ],
+      [
+       "Arredondado para cima",
+       "R$ 1.741"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Simulação ilustrativa, não é previsão:** em outubro, o INPC acumulava **4,49%** em 12 meses. Se o dado até novembro fosse exatamente esse, a mesma conta daria cerca de **R$ 1.732,74**, ou **R$ 1.733** com o arredondamento."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quando o valor será conhecido"
+  },
+  {
+   "type": "p",
+   "text": "A inflação de novembro é divulgada pelo IBGE em dezembro. Em agosto, a Agência Brasil informou que o governo atualizaria a proposta no início de dezembro, com a inflação do período completo. O novo piso passa a valer em **1º de janeiro de 2027**."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda junto com o piso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**INSS:** nenhum benefício pode ficar abaixo do mínimo. Quem recebe acima do piso tem reajuste pela inflação (INPC), sem o ganho real.",
+    "**BPC:** é pago no valor de um salário mínimo.",
+    "**Seguro-desemprego e abono PIS/Pasep:** a parcela mínima do seguro e o teto do abono acompanham o piso.",
+    "**MEI e segurado facultativo:** há contribuições calculadas sobre o mínimo. Na parcela de 5% do MEI, a conta passaria de R$ 81,05 para **R$ 87,05**, se o piso for de R$ 1.741."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como planejar sem contar com o que não veio"
+  },
+  {
+   "type": "p",
+   "text": "Exemplo **ilustrativo**: R$ 120 a mais por mês somam **R$ 1.440** em 12 meses. Parte disso apenas repõe preços que já subiram. Com INPC de 4,49%, uma compra de R$ 100 há um ano equivale, na média, a R$ 104,49 agora. Cada família sente de um jeito, como mostra o texto sobre a [inflação dos alimentos](#materia-inflacao-dos-alimentos-por-que-o-tomate-e-a-cesta-basica-subiram-e-como-proteger-seu-dinheiro)."
+  },
+  {
+   "type": "p",
+   "text": "Se sobrar R$ 12 por mês (10% do aumento previsto), são R$ 144 no ano, sem contar rendimento. É pouco, mas ajuda a criar o hábito."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Assumir parcelas hoje contando com um valor ainda não confirmado.",
+    "Achar que todo benefício do INSS sobe no mesmo percentual do mínimo.",
+    "Confundir aumento nominal (7,4% na previsão) com ganho de poder de compra."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Os valores de 2027 dependem de confirmação oficial."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Salário mínimo 2027",
+   "center": "Piso de 2027",
+   "branches": [
+    {
+     "label": "Valores",
+     "items": [
+      "Hoje: R$ 1.621",
+      "Previsão: R$ 1.741"
+     ]
+    },
+    {
+     "label": "Fórmula",
+     "items": [
+      "INPC até novembro",
+      "PIB de 2025",
+      "Limite de 2,5%"
+     ]
+    },
+    {
+     "label": "Afeta",
+     "items": [
+      "Piso do INSS e BPC",
+      "Seguro e abono",
+      "Contribuição do MEI"
+     ]
+    },
+    {
+     "label": "Atenção",
+     "items": [
+      "Valor não definitivo",
+      "Vale em 1º/1/2027"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual será o salário mínimo em 2027?",
+     "a": "A previsão do Orçamento é de R$ 1.741. O valor final depende da inflação acumulada até novembro e da publicação oficial."
+    },
+    {
+     "q": "O que é o INPC?",
+     "a": "É o índice do IBGE que mede a inflação das famílias com renda de 1 a 5 salários mínimos."
+    },
+    {
+     "q": "Aposentadoria acima do mínimo sobe igual?",
+     "a": "Não. Benefícios acima do piso são reajustados pela inflação medida pelo INPC, sem o ganho real."
+    },
+    {
+     "q": "Quando o novo valor começa a valer?",
+     "a": "Em 1º de janeiro de 2027."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Organize o dinheiro antes do reajuste",
+   "text": "Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e, se vai receber a gratificação de fim de ano, [como calcular o 13º salário](#materia-13o-salario-2026-prazo-da-1a-parcela-ate-30-11-como-calcular-e-o-que-fazer-com-o-dinheiro)."
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "slug": "taxa-de-investimento-o-que-e-e-por-que-a-meta-de-20-do-pib",
+ "title": "Taxa de investimento: o que é e por que se fala em 20% do PIB",
+ "subtitle": "O presidente Lula citou neste domingo a meta de passar de 20%. No último dado trimestral do IBGE, o índice foi de 16,1%. Entenda a diferença.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Taxa de investimento: o que é, o que entra na conta, o dado de 16,1% do PIB no 2º trimestre de 2026 e por que difere de investir na bolsa de valores.",
+ "focus_kw": "taxa de investimento",
+ "tags": [
+  "Taxa de investimento",
+  "O que é FBCF",
+  "Investimento do PIB",
+  "PIB 2026",
+  "Economia brasileira"
+ ],
+ "sources": [
+  {
+   "t": "InfoMoney/Agência O Globo: meta de investimento acima de 20% do PIB",
+   "url": "https://www.infomoney.com.br/politica/lula-diz-que-quer-elevar-taxa-de-investimento-do-pais-a-mais-de-20-do-pib/",
+   "at": "29/11/2026 10:05"
+  },
+  {
+   "t": "A Folha Hoje: declarações no evento do MEC",
+   "url": "https://afolhahoje.com/lula-investimentos-pib-pe-de-meia-universitario-29-novembro-2026/",
+   "at": "29/11/2026 12:05"
+  },
+  {
+   "t": "Agência Gov/IBGE: PIB do 2º trimestre",
+   "url": "https://agenciagov.ebc.com.br/noticias/202609/pib-cresce-0-5-no-segundo-trimestre-aponta-ibge",
+   "at": "01/09/2026 09:28"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Taxa de investimento do país",
+  "ref": "29/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 29/11 13:25)",
+ "source_topic": "Taxa de investimento (FBCF/PIB): declaração de 29/11 sobre meta acima de 20%, dado do IBGE de 16,1% no 2º tri, poupança e diferença para o investimento financeiro",
+ "image": "assets/covers/taxa-de-investimento-o-que-e-e-por-que-a-meta-de-20-do-pib.jpg",
+ "image_alt": "Dois profissionais de capacete observam um canteiro de obras com guindaste e máquinas ao amanhecer",
+ "canva_media_id": "MAHcUEmjH5M",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **taxa de investimento** virou assunto em alta neste domingo. Em um evento em Brasília, o presidente Lula disse que o país precisa investir **mais de 20% do PIB**. Segundo a reportagem, ele afirmou que hoje o índice é de **16,7%** e lembrou que chegou a **21% em 2010**."
+  },
+  {
+   "type": "p",
+   "text": "A matéria não informa o período do número de 16,7%. No dado trimestral do IBGE referente ao **2º trimestre de 2026**, a taxa foi de **16,1% do PIB**, abaixo dos 16,6% do mesmo período de 2025. Ao comparar índices, confira sempre o período."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a taxa de investimento"
+  },
+  {
+   "type": "p",
+   "text": "É quanto do [PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro) vai para aumentar ou renovar a capacidade de produzir. No nome técnico, **Formação Bruta de Capital Fixo (FBCF)**: máquinas, equipamentos, obras e também itens como o desenvolvimento de software."
+  },
+  {
+   "type": "p",
+   "text": "**Atenção:** comprar uma ação que já circula na bolsa ou aplicar em um título é investimento financeiro seu, mas não entra diretamente nessa conta. O dinheiro apenas muda de mãos ou financia alguém."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: de cada R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que a economia produza R$ 100."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Vai para investimento"
+     ],
+     "rows": [
+      [
+       "16,1% (2º tri de 2026)",
+       "R$ 16,10"
+      ],
+      [
+       "20% (patamar citado)",
+       "R$ 20,00"
+      ],
+      [
+       "Diferença",
+       "R$ 3,90"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Numa conta aproximada com o PIB de **R$ 3,4 trilhões** do 2º trimestre, 16,1% correspondem a cerca de R$ 550 bilhões. A 20%, seriam cerca de R$ 680 bilhões."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que mostraram os últimos números"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador (IBGE)",
+    "Resultado"
+   ],
+   "rows": [
+    [
+     "Investimento sobre o 1º tri de 2026",
+     "+1,2%"
+    ],
+    [
+     "Investimento sobre o 2º tri de 2025",
+     "+1,4%"
+    ],
+    [
+     "Acumulado em 4 trimestres até junho",
+     "-0,2%"
+    ],
+    [
+     "Taxa de poupança no 2º tri",
+     "16,6% (16,5% um ano antes)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Repare: o volume investido pode subir em uma comparação e cair em outra. E a **taxa** muda conforme o investimento cresce mais ou menos que o PIB. O resultado do 3º trimestre sai em **2 de dezembro**."
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa"
+  },
+  {
+   "type": "p",
+   "text": "Mais fábricas, equipamentos e infraestrutura podem ampliar a capacidade de produção no futuro. O ritmo costuma depender de fatores como juros, poupança, confiança e [contas públicas](#materia-superavit-primario-o-que-e-e-por-que-mexe-com-juros-e-dolar). Com crédito caro, projetos precisam render mais para valer a pena. Entenda o papel da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "p",
+   "text": "As declarações deste domingo, segundo A Folha Hoje, **não detalharam um instrumento de financiamento nem um calendário** para a meta."
+  },
+  {
+   "type": "h2",
+   "text": "O que o investidor iniciante pode observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Quanto a empresa investe:** nos balanços, esse gasto costuma aparecer como *capex*.",
+    "**Para que serve:** expandir é diferente de apenas repor equipamento gasto.",
+    "**Como é pago:** caixa próprio, dívida ou emissão de ações têm efeitos distintos, inclusive sobre dividendos.",
+    "**Sem atalhos:** isso vale para ações abaixo de R$ 10 ou para nomes como BBAS3 e TAEE4. Fundos como MXRF11 e GARE11 têm dinâmica própria, ligada a seus ativos.",
+    "**Erro comum:** concluir que investimento maior no país faz uma ação específica subir."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Taxa de investimento",
+   "center": "FBCF sobre o PIB",
+   "branches": [
+    {
+     "label": "O que entra",
+     "items": [
+      "Máquinas",
+      "Obras",
+      "Software"
+     ]
+    },
+    {
+     "label": "Números",
+     "items": [
+      "2º tri 2026: 16,1%",
+      "2º tri 2025: 16,6%",
+      "Citado: acima de 20%"
+     ]
+    },
+    {
+     "label": "Influências",
+     "items": [
+      "Juros",
+      "Poupança",
+      "Confiança"
+     ]
+    },
+    {
+     "label": "Observar",
+     "items": [
+      "Dado de 2/12",
+      "Período comparado",
+      "Capex das empresas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é taxa de investimento?",
+     "a": "É a parcela do PIB destinada à Formação Bruta de Capital Fixo, como máquinas, equipamentos e obras."
+    },
+    {
+     "q": "Qual é a taxa de investimento do Brasil?",
+     "a": "No 2º trimestre de 2026, o dado do IBGE foi de 16,1% do PIB, contra 16,6% um ano antes."
+    },
+    {
+     "q": "Comprar ações conta como investimento no PIB?",
+     "a": "A compra de uma ação já negociada na bolsa não entra diretamente nessa medida, porque não cria um novo bem de capital."
+    },
+    {
+     "q": "Quando sai o próximo número?",
+     "a": "O IBGE divulga o PIB do 3º trimestre em 2 de dezembro."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Do país para o seu bolso",
+   "text": "Compare [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) antes de escolher onde começar, sempre com a reserva em ordem."
+  }
+ ]
+}

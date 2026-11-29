@@ -1,0 +1,234 @@
+{
+ "slug": "mutirao-de-dividas-termina-em-30-11-como-renegociar-com-os-bancos",
+ "title": "Mutirão de dívidas termina em 30/11: como renegociar com os bancos",
+ "subtitle": "A campanha da Febraban acaba nesta segunda-feira. Veja o que entra, por onde negociar e como saber se a nova parcela cabe no bolso.",
+ "category": "educacao",
+ "date": "2026-11-29",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Mutirão de dívidas vai até 30/11: veja quais contas entram, como negociar com o banco ou pelo Consumidor.gov.br e como comparar o custo total.",
+ "focus_kw": "mutirão de dívidas",
+ "tags": [
+  "Mutirão de dívidas",
+  "Renegociação de dívidas",
+  "Febraban",
+  "Como limpar o nome",
+  "Consumidor.gov.br"
+ ],
+ "sources": [
+  {
+   "t": "Febraban: Mutirão de Negociação e Orientação Financeira",
+   "url": "https://portal.febraban.org.br/noticia/4511/pt-br/",
+   "at": "27/10/2026"
+  },
+  {
+   "t": "Meu Bolso em Dia (Febraban): como participar",
+   "url": "https://meubolsoemdia.com.br/Materias/mutirao-da-negociacao",
+   "at": "01/11/2026"
+  },
+  {
+   "t": "O Tempo: mutirão vai até 30 de novembro",
+   "url": "https://www.otempo.com.br/economia/2026/11/3/mutirao-de-negociacao-de-dividas-com-bancos-vai-ate-30-de-novembro-veja-como-participar",
+   "at": "03/11/2026 09:55"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Mutirão de renegociação de dívidas",
+  "ref": "29/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 29/11 13:25)",
+ "source_topic": "Mutirão de Negociação e Orientação Financeira (Febraban/BC), prazo 30/11: dívidas que entram, canais, comparação de custo total e golpes",
+ "image": "assets/covers/mutirao-de-dividas-termina-em-30-11-como-renegociar-com-os-bancos.jpg",
+ "image_alt": "Duas pessoas apertam as mãos sobre uma mesa com caderno, em um escritório claro",
+ "canva_media_id": "MAHcUKXmK_8",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **mutirão de dívidas** é assunto em alta porque está na reta final: a edição de novembro termina nesta **segunda-feira, 30/11**. Quem tem conta atrasada com banco ou financeira ainda pode pedir uma renegociação."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o mutirão"
+  },
+  {
+   "type": "p",
+   "text": "É uma campanha da **Febraban** (federação dos bancos) em parceria com o **Banco Central**, a Secretaria Nacional do Consumidor (Senacon) e os Procons. Segundo a Febraban, participam mais de **160 instituições financeiras e entidades parceiras**. Na edição de março de 2026, foram renegociados **2,7 milhões de contratos** em atraso."
+  },
+  {
+   "type": "p",
+   "text": "As condições podem incluir **prazo maior, juros menores**, mudança na forma de pagamento ou troca por uma linha de crédito mais barata. Cada instituição define as suas regras: não há desconto garantido."
+  },
+  {
+   "type": "h2",
+   "text": "Quais dívidas entram"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pode negociar",
+    "Fica de fora"
+   ],
+   "rows": [
+    [
+     "Cartão de crédito e cheque especial atrasados",
+     "Financiamento de carro, moto ou imóvel (com bem em garantia)"
+    ],
+    [
+     "Empréstimo pessoal e consignado em atraso",
+     "Outras dívidas com bens dados em garantia"
+    ],
+    [
+     "Outras linhas de bancos e financeiras, sem garantia",
+     "Dívidas prescritas"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como participar, passo a passo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Liste o que você deve.** O Registrato, serviço gratuito do Banco Central, mostra seus relacionamentos e empréstimos com instituições financeiras.",
+    "**Descubra quanto cabe no mês.** Anote renda, contas essenciais e o que sobra.",
+    "**Escolha o canal oficial:** o próprio banco, o Procon ou o portal Consumidor.gov.br, que exige conta gov.br nível **prata ou ouro**.",
+    "**Abra um pedido para cada instituição** com a qual tenha dívida.",
+    "**Compare a proposta** antes de aceitar e guarde o acordo por escrito."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: parcela menor pode custar mais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com valores hipotéticos, para uma dívida de **R$ 1.000**:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Proposta",
+      "Parcelas",
+      "Total pago"
+     ],
+     "rows": [
+      [
+       "A",
+       "12 x R$ 110",
+       "R$ 1.320"
+      ],
+      [
+       "B",
+       "24 x R$ 70",
+       "R$ 1.680"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A proposta B alivia o mês em R$ 40, mas custa **R$ 360 a mais** no fim. A melhor escolha é a de menor custo total **que você consiga pagar** até o último boleto."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cuidado com golpes"
+  },
+  {
+   "type": "p",
+   "text": "Negocie apenas pelos canais oficiais. **Desconfie de mensagens, links ou ligações** que ofereçam desconto em nome do mutirão e peçam pagamento antecipado ou dados bancários. Veja também [como evitar fraudes financeiras](#materia-como-evitar-fraudes-financeiras-o-que-e-scp-e-o-que-conferir-antes-de-investir)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Olhar só o valor da parcela e ignorar o total.",
+    "Fechar um acordo que não cabe no orçamento e voltar a atrasar.",
+    "Fazer um crédito novo sem comparar os juros com os da dívida antiga.",
+    "Achar que quem não consegue pagar o básico deve aceitar qualquer oferta: nesse caso, a orientação é **procurar o Procon**, inclusive sobre a Lei do Superendividamento."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dívida cara e investimentos"
+  },
+  {
+   "type": "p",
+   "text": "Juros de dívida em atraso costumam superar o rendimento de aplicações conservadoras. Por isso, vale fazer essa conta antes de aplicar em qualquer ativo, seja uma ação abaixo de R$ 10, BBAS3, TAEE4 ou um fundo como MXRF11 e GARE11. Entenda o mecanismo em [juros compostos no cartão](#materia-juros-compostos-no-cartao-por-que-a-divida-do-rotativo-cresce-tao-rapido) e as [regras do rotativo](#materia-rotativo-do-cartao-novas-regras-do-cmn-como-sair-da-divida-antes-de-investir)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda e sem indicação de instituição."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Mutirão de dívidas",
+   "center": "Renegociação até 30/11",
+   "branches": [
+    {
+     "label": "Entra",
+     "items": [
+      "Cartão",
+      "Cheque especial",
+      "Empréstimos sem garantia"
+     ]
+    },
+    {
+     "label": "Não entra",
+     "items": [
+      "Bem em garantia",
+      "Dívida prescrita"
+     ]
+    },
+    {
+     "label": "Canais",
+     "items": [
+      "Banco credor",
+      "Consumidor.gov.br",
+      "Procon"
+     ]
+    },
+    {
+     "label": "Antes de aceitar",
+     "items": [
+      "Custo total",
+      "Parcela que cabe",
+      "Acordo por escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Até quando vai o mutirão de dívidas?",
+     "a": "A edição de novembro de 2026 termina na segunda-feira, 30/11."
+    },
+    {
+     "q": "Posso renegociar o financiamento do carro ou da casa?",
+     "a": "Não pelo mutirão. Dívidas com bens em garantia, como veículos e imóveis, ficam de fora."
+    },
+    {
+     "q": "Preciso de conta gov.br?",
+     "a": "Para negociar pelo Consumidor.gov.br, sim, nos níveis prata ou ouro. Também é possível procurar os canais oficiais do banco ou o Procon."
+    },
+    {
+     "q": "O desconto é garantido?",
+     "a": "Não. Cada instituição define as condições que vai oferecer."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Depois do acordo, monte sua proteção",
+   "text": "Com as parcelas em dia, comece uma [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) para não depender do crédito caro no próximo imprevisto. E saiba [o que pode ser penhorado](#materia-penhora-de-conta-e-salario-o-que-pode-ser-bloqueado-e-como-se-defender) quando uma dívida vai à Justiça."
+  }
+ ]
+}
