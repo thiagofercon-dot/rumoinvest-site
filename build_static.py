@@ -23,6 +23,7 @@ for f in sorted([x for x in glob.glob(os.path.join(root, 'content', '*.json')) i
 tpl = open(os.path.join(root, 'template.html'), encoding='utf-8').read()
 qf = os.path.join(root, 'data', 'cotacoes.json')
 tpl = tpl.replace('__QUOTES__', json.dumps(json.load(open(qf, encoding='utf-8')), ensure_ascii=False))
+tpl = tpl.replace('__BOLSAS__', json.dumps(json.load(open(os.path.join(root, 'data', 'bolsas.json'), encoding='utf-8')), ensure_ascii=False).replace('</', '<\\/'))
 
 def rep(old, new):
     global tpl

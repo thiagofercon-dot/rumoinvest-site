@@ -159,6 +159,9 @@ figure.fig{margin:22px 0}figure.fig img{width:100%;display:block;border-radius:8
 .kpi.alt{background:#fff;color:var(--navy);border:1px solid var(--line)}.kpi.alt span{opacity:.7}
 .tools3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}.tcard2{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:8px;align-content:start}.tcard2 b{font:800 18px Inter,sans-serif;color:var(--navy2)}.tcard2 span{color:var(--muted);font-size:14.5px}.tcard2 em{font-style:normal;font-weight:700;color:var(--teal);font-size:13px}.tcard2:hover{border-color:var(--teal)}
 @media(max-width:860px){.tools3{grid-template-columns:1fr}}
+.bolsas .bsub{margin:-2px 0 8px;font:12.5px Inter,sans-serif;color:var(--muted)}.bolsas .breg{font:800 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin:12px 0 4px;padding-top:8px;border-top:1px solid var(--line)}.bolsas .breg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
+.bolsas .brow{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;padding:5px 0;font:13.5px Inter,sans-serif}.bolsas .bn{color:var(--ink);font-weight:600}.bolsas .bp{font-variant-numeric:tabular-nums;color:var(--ink)}.bolsas .bv{font-weight:700;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}.bolsas .up{color:#1a8f4d}.bolsas .dn{color:#c0392b}
+.bolsas .bfo{margin:12px 0 0;font:11px/1.5 Inter,sans-serif;color:var(--muted)}.bolsas .bfo a{display:inline;padding:0;text-decoration:underline}
 </style>
 <script>
 /* Google Analytics 4 — preencha o ID de medição (G-XXXXXXXXXX) para ativar */
@@ -185,7 +188,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div><h4>Aviso legal</h4><p>O conteúdo publicado no RumoInvest.com tem caráter exclusivamente informativo e educacional, não constituindo recomendação de compra, venda ou manutenção de ativos financeiros. Rentabilidade passada não garante resultados futuros.</p></div>
 </div></footer>
 <script>
-const QUOTES = __QUOTES__;
+const QUOTES = __QUOTES__;const BOLSAS = __BOLSAS__;
 const ARTICLES = __DATA__;
 const CATS = {mercado:'Mercado',dividendos:'Dividendos',fiis:'FIIs','renda-fixa':'Renda Fixa',acoes:'Ações',educacao:'Educação'};const MENU={mercado:'Mercados',acoes:'Ações',fiis:'Fundos Imobiliários','renda-fixa':'Renda Fixa',educacao:'Guias do Iniciante'};const GRP={acoes:['acoes','dividendos']};function menuKey(c){return c==='dividendos'?'acoes':c;}
 const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
@@ -223,6 +226,9 @@ function moreNews(b){[...document.querySelectorAll('#feed .row.hid')].slice(0,6)
 function curadoria(){const m=ARTICLES.find(a=>a.category==='mercado');if(!m)return null;const r=resumo(m);return h('div',{class:'card gcur'},h('div',{class:'sec-title first'},'Curadoria do Giga'),h('div',{class:'gcb'},h('img',{src:'assets/giga.jpg',alt:'Giga'}),h('div',{},h('b',{},'Resumo do mercado em 3 pontos'),h('ul',{},r.map(x=>h('li',{},x))))),h('a',{class:'cta',href:link(m)},'Leia a matéria completa →'));}
 function trilhas(){const T=[['Primeiros passos','Como sair da poupança e abrir conta na corretora.','como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes'],['Renda fixa na prática','Entendendo Tesouro Selic, CDI e liquidez diária.','tesouro-direto-com-selic-a-13-75-entenda-tesouro-selic-prefixado-e-ipca'],['Renda mensal com FIIs','Como funcionam os dividendos isentos de IR.','mxrf11-anuncia-r-0-10-por-cota-como-calcular-a-renda-mensal-de-um-fii-com-r-100'],['Ações na B3','Como escolher empresas sólidas e ações acessíveis.','acoes-abaixo-de-r-10-preco-da-cotacao-nao-e-sinonimo-de-empresa-barata']];return h('div',{class:'trilhas'},h('div',{class:'sec-title first'},'Trilhas para começar a investir'),h('div',{class:'tg'},T.map(x=>{const a=ARTICLES.find(y=>y.slug.startsWith(x[2].slice(0,40)));return h('a',{class:'tr',href:a?link(a):'#secao-educacao'},h('b',{},x[0]),h('span',{},x[1]));})));}
 function colCat(titulo,cats,key){const l=ARTICLES.filter(a=>cats.includes(a.category)).slice(0,3);return h('div',{},h('div',{class:'sec-title first'},titulo),l.length?l.map(a=>h('a',{class:'side-item',href:link(a)},cover(a),h('div',{},h('h3',{class:'t'},a.title),h('div',{class:'meta'},dt(a))))):h('div',{class:'meta'},'Em breve, novas matérias.'),h('a',{class:'cta',href:'#secao-'+key},'Ver tudo →'));}
+function bolsas(){if(!BOLSAS||!BOLSAS.regioes)return null;const c=h('div',{class:'card bolsas'},h('div',{class:'sec-title first'},'Bolsas do mundo'),h('p',{class:'bsub'},'Fechamento de '+BOLSAS.fechamento.slice(0,5)+' · pontos e variação do dia'));
+BOLSAS.regioes.forEach(r=>{c.append(h('div',{class:'breg'},r.nome));r.itens.forEach(i=>{const up=i.v>=0;c.append(h('div',{class:'brow'},h('span',{class:'bn'},i.t),h('span',{class:'bp'},i.p),h('span',{class:'bv '+(up?'up':'dn')},(up?'▲ +':'▼ ')+i.v.toFixed(2).replace('.',',')+'%')));});});
+c.append(h('p',{class:'bfo'},'Fontes: ',(BOLSAS.fontes||[]).flatMap((s,k)=>[k?' · ':'',h('a',{href:s.url,target:'_blank',rel:'noopener nofollow',class:'il',onclick:"gaEvt('clique_fonte',{})"},s.t)]),'. Atualizado em '+BOLSAS.updated+'. Dados de referência, sem recomendação de compra ou venda.'));return c;}
 function home(){nav('inicio');setTitle('RumoInvest — Notícias do mercado financeiro em linguagem simples');app.innerHTML='';if(!ARTICLES.length){app.append(h('div',{class:'empty'},'Em breve, as primeiras matérias.'));return;}
 const NEWS=ARTICLES.filter(a=>a.category!=='educacao');if(!NEWS.length){app.append(h('div',{class:'empty'},'Em breve, as primeiras notícias.'));return;}
 const top=NEWS.find(a=>a.capa==='dia')||NEWS[0];const used=[top];const dest=[];
@@ -238,7 +244,7 @@ const latest=NEWS.filter(a=>!used.includes(a));
 const list=h('div',{id:'feed'},h('div',{class:'sec-title first'},'Últimas notícias'),latest.map((a,i)=>{const r=rowItem(a);if(i>=6)r.classList.add('hid');return r;}));
 if(!latest.length)list.append(h('div',{class:'meta',style:'padding:14px 0'},'Novas matérias entram no ar todos os dias, no início da manhã, no meio do dia e no fechamento do mercado.'));
 if(latest.length>6)list.append(h('button',{class:'more',onclick:'moreNews(this)'},'Carregar mais notícias'));
-const aside=h('div',{style:'display:grid;gap:18px;align-content:start'},curadoria(),termometro(),eduCard(),trending());
+const aside=h('div',{style:'display:grid;gap:18px;align-content:start'},bolsas(),curadoria(),termometro(),eduCard(),trending());
 app.append(h('div',{class:'grid g68'},list,aside));
 app.append(trilhas());
 app.append(h('div',{class:'cols3'},colCat('Ações',['acoes','dividendos'],'acoes'),colCat('Fundos imobiliários',['fiis'],'fiis'),colCat('Renda fixa',['renda-fixa'],'renda-fixa')));}
