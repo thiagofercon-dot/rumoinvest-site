@@ -207,10 +207,10 @@ function dt(a,long){const[y,m,d]=a.date.split('-').map(Number);const w=new Date(
 function stamp(a){return dt(a,true)+(a.time?' às '+a.time.replace(':','h'):'');}
 function mins(a){const t=JSON.stringify(a.body);return Math.max(1,Math.round(t.split(/\s+/).length/190));}
 function seed(s){let x=0;for(const c of s)x=(x*31+c.charCodeAt(0))>>>0;return()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296;};}
-function cover(a,giga){if(a.image){const e=h('div',{class:'cover img cat-'+a.category});e.append(h('img',{class:'ph',src:a.image+'?v=nat1',alt:a.image_alt||a.title,loading:'lazy'}));e.append(h('span',{class:'lab chipl'},CATS[a.category]));return e;}const r=seed(a.slug);let p=[],y=62;for(let i=0;i<=8;i++){y=Math.max(18,Math.min(78,y+(r()-0.58)*20));p.push([i*12.5,y]);}
+function cover(a,giga){if(a.image){const e=h('div',{class:'cover img cat-'+a.category});e.append(h('img',{class:'ph',src:a.image+'?v=nat1',alt:a.image_alt||a.title,loading:'lazy'}));return e;}const r=seed(a.slug);let p=[],y=62;for(let i=0;i<=8;i++){y=Math.max(18,Math.min(78,y+(r()-0.58)*20));p.push([i*12.5,y]);}
 const pts=p.map(q=>q[0]+','+q[1].toFixed(1)).join(' ');const bars=[...Array(9)].map((_,i)=>`<rect x="${i*11+4}" y="${100-(20+r()*34)}" width="6" height="${20+r()*34}" fill="var(--c)" opacity=".10"/>`).join('');
 const svg=`<svg viewBox="0 0 100 100" preserveAspectRatio="none">${bars}<polyline points="${pts}" fill="none" stroke="var(--c)" stroke-width="1.6" vector-effect="non-scaling-stroke" opacity=".85"/><polyline points="${pts} 100,100 0,100" fill="var(--c)" opacity=".08"/></svg>`;
-const e=h('div',{class:'cover cat-'+a.category,html:svg});e.append(h('span',{class:'lab'},CATS[a.category]));if(giga)e.append(h('img',{class:'giga',src:'assets/giga.jpg',alt:'Giga, mascote da RumoInvest'}));return e;}
+const e=h('div',{class:'cover cat-'+a.category,html:svg});if(giga)e.append(h('img',{class:'giga',src:'assets/giga.jpg',alt:'Giga, mascote da RumoInvest'}));return e;}
 function chip(a){return h('span',{class:'chip cat-'+a.category},CATS[a.category]);}
 function slugify(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function link(a){return '#materia-'+a.slug;}
@@ -395,7 +395,7 @@ const el=h('article',{class:'full'},
 h('div',{class:'crumb'},h('a',{href:'#inicio'},'Home'),' › ',h('a',{href:'#secao-'+key},MENU[key]),' › '+curto),
 chip(a),h('h1',{},a.title),h('p',{class:'sub'},a.subtitle),
 h('div',{class:'byline'},h('span',{class:'meta'},h('b',{},'Por Redação RumoInvest'),' • Publicado em '+dmy(a)+(a.time?' às '+a.time.replace(':','h'):'')+(a.updated?' • Atualizado às '+a.updated.replace(':','h'):'')+' · '+mins(a)+' min de leitura'),a.sentiment?h('span',{class:'sent '+a.sentiment},'Termômetro: '+a.sentiment):null),a.trend?h('div',{style:'margin:8px 0'},h('span',{class:'rank'},'Assunto em alta'),h('span',{class:'term'},a.trend.term)):null,
-cover(a,a.giga_cover!==false&&a.category==='educacao'),h('p',{class:'capt'},(a.image_alt?a.image_alt.replace(/^Ilustração:\s*/i,'')+' · ':'')+'Imagem ilustrativa. Crédito: Canva.'),
+cover(a,a.giga_cover!==false&&a.category==='educacao'),h('p',{class:'capt'},(a.image_alt?a.image_alt.replace(/^Ilustração:\s*/i,'')+' · ':'')+'Imagem ilustrativa.'),
 rs.length?h('div',{class:'gres'},h('img',{src:'assets/giga.jpg',alt:'Giga'}),h('div',{},h('b',{},'Resumo do Giga'),h('ul',{},rs.map(x=>h('li',{},x))))):null,
 tocFor(a),h('div',{class:'body'},a.body.map(block)),
 rel.length?h('div',{class:'leia'},h('div',{class:'sec-title'},'Leia também'),rel.slice(0,3).map(x=>h('a',{class:'lk',href:link(x)},h('span',{class:'chip cat-'+x.category},CATS[x.category]),' '+x.title))):null,
