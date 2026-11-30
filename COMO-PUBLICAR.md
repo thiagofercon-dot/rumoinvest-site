@@ -30,10 +30,10 @@ O site é gerado a partir do repositório GitHub. Cada matéria é um arquivo co
 
 2H) IMAGENS DO GEMINI DENTRO DA MATÉRIA (além da capa)
 - O agente de pesquisa (Gemini) deixa imagens na pasta RumoInvest do Drive (id 1b5NOQIurvkwRGUVhedrZ9D1OulmXdYvV), junto do relatório do mesmo dia/horário, como arquivos png/jpg/webp ou embutidas no documento do relatório (nesse caso baixe com mcp__Google_Drive__download_file_content, exportando como docx/pdf, e extraia: unzip do docx -> word/media; ou pdfimages).
-- Use essas imagens como imagens ilustrativas DENTRO do corpo da matéria correspondente (bloco {"type":"image","src":"assets/figuras/SLUG-1.jpg","alt":"...","caption":"..."}), associando cada imagem ao tema/seção/termo do relatório. Se a matéria estiver sem capa e o Gemini tiver entregue foto para o tema, use a foto do Gemini como capa (assets/covers/SLUG.jpg, 1600x900, recorte central); só gere capa no Canva quando não houver foto do Gemini. REGRA: na legenda e no alt NUNCA cite IA nem Gemini; escreva apenas "Imagem ilustrativa." (+ "não representa um fundo específico." quando for FII). Se o Gemini entregar mais de uma imagem para o tema, use até 2 no corpo.
+- Use essas imagens como imagens ilustrativas DENTRO do corpo da matéria correspondente (bloco {"type":"image","src":"assets/figuras/SLUG-1.jpg","alt":"..."}), associando cada imagem ao tema/seção/termo do relatório. Se a matéria estiver sem capa e o Gemini tiver entregue foto para o tema, use a foto do Gemini como capa (assets/covers/SLUG.jpg, 1600x900, recorte central); só gere capa no Canva quando não houver foto do Gemini. REGRA: na legenda e no alt NUNCA cite IA nem Gemini; escreva apenas "Imagem ilustrativa." (+ "não representa um fundo específico." quando for FII). Se o Gemini entregar mais de uma imagem para o tema, use até 2 no corpo.
 - Converta para largura máx. 1200 px (ImageOps.contain, JPG qualidade 88) e inclua no mesmo commit da seção 2J. ANTES de usar, abra a imagem (Read) e confira: sem texto/letras errados, em português do Brasil, sem marca de terceiros, sem personagens protegidos e, para dinheiro, notas de real brasileiro (exceto mercado mundial). Se tiver problema, não use.
 - Se não houver imagem do Gemini para o tema, publique só com a capa do Canva e avise no resumo final (mesma linha de aviso da seção 2F). Não gere imagens extras no Canva para substituir.
-- Para ilustrações dentro do texto (tarefa de tendências): mesma rotina, salvando em assets/figuras/SLUG-N.jpg e inserindo o bloco {"type":"image","src":"assets/figuras/SLUG-N.jpg","alt":"...","caption":"..."}.
+- Para ilustrações dentro do texto (tarefa de tendências): mesma rotina, salvando em assets/figuras/SLUG-N.jpg e inserindo o bloco {"type":"image","src":"assets/figuras/SLUG-N.jpg","alt":"..."}.
 - Mapa mental: use o bloco {"type":"mindmap","title":"Mapa mental: ...","center":"Tema","branches":[{"label":"Ramo","items":["...","..."]}]} (3 a 5 ramos, 2 a 4 itens curtos cada).
 
 2C) TAREFA DE TENDÊNCIAS: ARTIGO EDUCATIVO (o relatório é só a base)
@@ -53,7 +53,7 @@ O site é gerado a partir do repositório GitHub. Cada matéria é um arquivo co
  "body": [ blocos... ]
 }
 Campos de imagem: "image" (capa, Canva), "image_alt", "canva_media_id"; imagens do corpo via bloco image.
-Blocos: {"type":"image","src":"assets/figuras/x.jpg","alt":"...","caption":"..."}  {"type":"mindmap","title":"...","center":"...","branches":[{"label":"...","items":["..."]}]}  {"type":"p","text":"..."}  {"type":"h2","text":"..."}  {"type":"ul","items":["..."]}  {"type":"callout","text":"..."}  {"type":"table","head":["A","B"],"rows":[["x","y"]]}  {"type":"giga","title":"Giga explica: ...","blocks":[ p / table ... ]}
+Blocos: {"type":"image","src":"assets/figuras/x.jpg","alt":"..."}  {"type":"mindmap","title":"...","center":"...","branches":[{"label":"...","items":["..."]}]}  {"type":"p","text":"..."}  {"type":"h2","text":"..."}  {"type":"ul","items":["..."]}  {"type":"callout","text":"..."}  {"type":"table","head":["A","B"],"rows":[["x","y"]]}  {"type":"giga","title":"Giga explica: ...","blocks":[ p / table ... ]}
 Use **negrito** dentro dos textos. Não use HTML.
 Categoria: mercado = abertura/intradia/fechamento e macro; fiis; dividendos; acoes (ações baratas e demais); renda-fixa (Tesouro, CDB, LCI/LCA, Selic aplicada); educacao (guias e "como investir").
 
@@ -136,3 +136,6 @@ Regras: só entram eventos com fonte confirmada (agenda Investidor10, B3/Bora In
 
 ## Regra: capa sem texto
 - A capa da matéria é SOMENTE a imagem (foto do Gemini ou Canva), sem texto, rótulo, nome de seção ou marca sobreposta. O site não coloca mais o nome da categoria sobre a capa; não altere o template para voltar com isso. Nunca escreva texto na imagem ao gerar/recortar capas.
+
+## Regra: imagens sem legenda
+- NENHUMA imagem (capa ou dentro da matéria) leva legenda, crédito ou texto explicativo visível. Não crie o campo "caption" nos blocos de imagem; o site não exibe legenda. Use só "alt" (texto de acessibilidade, descritivo, sem citar IA, Gemini ou Canva). As imagens devem falar por si para o leitor.

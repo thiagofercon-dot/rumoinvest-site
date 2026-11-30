@@ -106,8 +106,7 @@
   {
    "type": "image",
    "src": "assets/figuras/fechamento-de-mercado-27-11-dolar-cai-a-r-5-52-e-ibovespa-sobe-6-13-na-semana-1.jpg",
-   "alt": "Avenida com trânsito, pedestres e prédios iluminados ao entardecer",
-   "caption": "Fim de tarde em um centro financeiro. Imagem ilustrativa."
+   "alt": "Avenida com trânsito, pedestres e prédios iluminados ao entardecer"
   },
   {
    "type": "h2",
@@ -261,8 +260,7 @@
   {
    "type": "image",
    "src": "assets/figuras/fechamento-de-mercado-27-11-dolar-cai-a-r-5-52-e-ibovespa-sobe-6-13-na-semana-2.jpg",
-   "alt": "Moedas simbólicas de Bitcoin e Ethereum diante de telas com gráficos",
-   "caption": "Criptoativos oscilam muito em poucas horas. Imagem ilustrativa."
+   "alt": "Moedas simbólicas de Bitcoin e Ethereum diante de telas com gráficos"
   },
   {
    "type": "table",
