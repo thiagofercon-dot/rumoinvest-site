@@ -16,18 +16,7 @@
   "Renda Fixa",
   "Juro Real"
  ],
- "sources": [
-  {
-   "t": "InfoMoney: Focus eleva projeção de inflação e Selic para 2027, mas corta IPCA em 2026",
-   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/",
-   "at": "16/11/2026 08:36"
-  },
-  {
-   "t": "A Crítica de Campo Grande: Focus de 16/11 vê Selic de 13,75% no fim de 2026, PIB de 1,72% e dólar a R$ 5,40",
-   "url": "https://acritica.net/economia/focus-16-novembro-selic-13-75-pib-1-72-dolar-5-40-ipca/",
-   "at": "16/11/2026 07:46"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 17/11 13:10)",
  "source_topic": "Boletim Focus: expectativas para Selic e inflação",
  "image": "assets/covers/boletim-focus-o-que-o-mercado-espera-para-selic-e-inflacao.jpg",

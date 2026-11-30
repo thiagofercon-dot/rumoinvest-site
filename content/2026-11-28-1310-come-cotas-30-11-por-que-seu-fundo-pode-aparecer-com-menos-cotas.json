@@ -19,48 +19,19 @@
  "sources": [
   {
    "t": "Lei 14.754/2023 (Câmara dos Deputados): tributação periódica dos fundos",
-   "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14754-12-dezembro-2023-795058-normaatualizada-pl.pdf",
-   "at": "12/12/2023"
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14754-12-dezembro-2023-795058-normaatualizada-pl.pdf"
   },
   {
    "t": "Lei 11.053/2004 (Planalto): fundos de curto prazo",
-   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm",
-   "at": "29/12/2004"
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm"
   },
   {
    "t": "Lei 11.033/2004 (Planalto): tabela regressiva do Imposto de Renda",
-   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm",
-   "at": "21/12/2004"
-  },
-  {
-   "t": "Renova Invest: datas do come-cotas em 2026",
-   "url": "https://renovainvest.com.br/blog/come-cotas/",
-   "at": "02/07/2026"
-  },
-  {
-   "t": "Investir e Coçar: come-cotas, CDB, Tesouro e fundos exclusivos",
-   "url": "https://investirecocaresocomecar.com.br/o-que-e-come-cotas/",
-   "at": "07/11/2026"
-  },
-  {
-   "t": "Bora Investir (B3): quem fica fora da antecipação, como FIIs e previdência",
-   "url": "https://borainvestir.b3.com.br/noticias/imposto-de-renda/come-cotas-e-cobrado-hoje-entenda-esse-imposto-e-como-ele-afeta-seus-investimentos/",
-   "at": "30/05/2025"
-  },
-  {
-   "t": "Safra (O Especialista): come-cotas e IOF",
-   "url": "https://oespecialista.safra.com.br/come-cotas-o-que-e-e-como-afeta-os-investimentos/",
-   "at": "18/11/2025"
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"
   },
   {
    "t": "Banco Central: decisão do Copom sobre a Selic",
-   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota",
-   "at": "04/11/2026"
-  },
-  {
-   "t": "B3: indicadores financeiros (CDI)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "28/11/2026 12:00"
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
   }
  ],
  "source_doc": "1No4A9EpoRCckAVexHASJltW7PS9UqMmBOT09PS5WPFY (Relatório de Mercado 28/11 12h: Selic, CDI, cotações e imagem do Gemini; o come-cotas é pesquisa própria do Claude na web, pois o relatório não traz seção de renda fixa)",

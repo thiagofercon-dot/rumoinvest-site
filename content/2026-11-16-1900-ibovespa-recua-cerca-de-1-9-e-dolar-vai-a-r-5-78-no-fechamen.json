@@ -18,23 +18,7 @@
   "Vale",
   "Petrobras"
  ],
- "sources": [
-  {
-   "t": "BPMoney: Ibovespa fecha em queda com pressão fiscal e recuo de NY",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-pressao-fiscal-e-recuo-de-ny/",
-   "at": "16/11/2026 18:22"
-  },
-  {
-   "t": "TMC: Ibovespa fecha em queda de 1,91% nesta segunda (16/11), dados preliminares",
-   "url": "https://tmc.com.br/economia/ibovespa-fecha-em-queda-com-exterior-desfavoravel-e-duvidas-sobre-proximo-governo-lula/",
-   "at": "16/11/2026 18:46"
-  },
-  {
-   "t": "Misto Brasil: Ibovespa cai cerca de 2% e o dólar tem forte alta de 2,17%",
-   "url": "https://mistobrasil.com/2026/11/16/ibovespa-cai-cerca-de-2-e-o-dolar-tem-forte-alta-de-217/",
-   "at": "16/11/2026 17:46"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 16/11 19:00)",
  "source_topic": "fechamento",
  "image": "assets/covers/ibovespa-recua-1-9-e-dolar-vai-a-r-5-78-fechamento-de-16-11.jpg",

@@ -17,24 +17,7 @@
   "GARE11",
   "Renda fixa"
  ],
- "sources": [
-  {
-   "t": "InfoMoney: Isentos em queda, LCI e LCA remuneram menos e exigem atenção redobrada (levantamento Quantum Finance)",
-   "url": "https://www.infomoney.com.br/onde-investir/lci-lca-remuneracao-menor-2026/",
-   "at": "11/06/2026 05:00"
-  },
-  {
-   "t": "Estadão E-Investidor: LCI a 90% do CDI equivale a um CDB de quanto? Veja a conta",
-   "url": "https://www.estadao.com.br/einvestidor/estrategia-e-patrimonio/lci-a-90-do-cdi-equivale-a-um-cdb-de-quanto-veja-a-conta/",
-   "at": "18/11/2026"
-  },
-  {
-   "t": "Clube FII News: dividendos dos FIIs que serão distribuídos em novembro de 2026",
-   "url": "https://www.clubefiinews.com.br/mercado/dividendos-dos-fiis-que-serao-distribuidos-em-novembro-de-2026",
-   "at": "18/11/2026"
-  },
-  "Receita Federal: tabela regressiva do Imposto de Renda sobre renda fixa (Lei 11.033/2004)"
- ],
+ "sources": [],
  "source_doc": "109wsEK477zuaGIkfijPA0JLJboBaxZ2PbgClDe53fEE",
  "source_topic": "Renda fixa a 15,61% a.a. e títulos isentos",
  "trend": {

@@ -15,38 +15,7 @@
   "Alavancagem",
   "Liquidação em cripto"
  ],
- "sources": [
-  {
-   "t": "The Block: WLFI atinge mínima histórica",
-   "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-   "at": "28/11/2026 17:33"
-  },
-  {
-   "t": "Yahoo Finance/Investing.com: token cai cerca de 50%",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html",
-   "at": "28/11/2026 15:55"
-  },
-  {
-   "t": "SpazioCrypto: resposta da Binance",
-   "url": "https://en.spaziocrypto.com/markets/wlfi-drops-50-percent-binance-reviews-futures-auto-closures/",
-   "at": "29/11/2026 06:41"
-  },
-  {
-   "t": "Blockworks: ficha de transparência do WLFI",
-   "url": "https://blockworks.com/token-transparency/filing/world-liberty-financial",
-   "at": "18/08/2026"
-  },
-  {
-   "t": "DiarioBitcoin: Bitcoin em 29/11",
-   "url": "https://www.diariobitcoin.com/analisis/bitcoin-btc-el-29-de-noviembre-de-2026-cotiza-cerca-de-usd-59-000-bajo-presion/",
-   "at": "29/11/2026 02:02"
-  },
-  {
-   "t": "KuCoin (dados SoSoValue): ETFs de Bitcoin em 27/11",
-   "url": "https://kucoin.com/pt/news/flash/bitcoin-spot-etfs-record-389m-net-outflow-on-nov-27-eighth-consecutive-day-of-outflows",
-   "at": "28/11/2026 05:33"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "Token WLFI cai 50%",

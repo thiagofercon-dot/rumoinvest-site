@@ -15,18 +15,7 @@
   "Tesouro Direto",
   "Educação financeira"
  ],
- "sources": [
-  {
-   "t": "g1 Economia: dólar e mercado",
-   "url": "https://g1.globo.com/economia/",
-   "at": "24/11/2026 13:20"
-  },
-  {
-   "t": "Money Times: tempo real, 24/11/2026",
-   "url": "https://www.moneytimes.com.br/tempo-real-24-11-2026-davs/",
-   "at": "24/11/2026 13:20"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "Dólar cai quase 2% para R$ 5,80–5,85",

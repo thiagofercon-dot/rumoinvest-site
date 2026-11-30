@@ -18,21 +18,9 @@
  ],
  "sources": [
   {
-   "t": "InfoMoney: fechamento do Tesouro Direto em 27/11",
-   "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-27112026/",
-   "at": "27/11/2026 18:15"
-  },
-  {
-   "t": "Seu Dinheiro: taxas do Tesouro Direto após o anúncio na Fazenda",
-   "url": "https://www.seudinheiro.com/2026/renda-fixa/trabuco-day-no-tesouro-direto-taxas-dos-titulos-publicos-voltam-aos-niveis-anteriores-as-eleicoes-mlim/",
-   "at": "27/11/2026 16:15"
-  },
-  {
    "t": "Banco Central: decisão do Copom sobre a Selic",
-   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota",
-   "at": "04/11/2026"
-  },
-  "Google Finance: cotações de FIIs no fechamento de 27/11/2026 (18h03)"
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  }
  ],
  "trend": {
   "rank": 1,

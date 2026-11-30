@@ -17,14 +17,8 @@
  ],
  "sources": [
   {
-   "t": "G1 Economia: 13º salário 2026",
-   "url": "https://g1.globo.com/economia/",
-   "at": "21/11/2026 07:25"
-  },
-  {
    "t": "Banco Central do Brasil: Selic",
-   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic",
-   "at": "21/11/2026"
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
   }
  ],
  "trend": {

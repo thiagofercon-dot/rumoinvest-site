@@ -15,11 +15,7 @@
   "Renda Fixa",
   "Educação Financeira"
  ],
- "sources": [
-  "IBGE: IPCA de outubro de 2026 (divulgado em 12/11), via Agência Brasil",
-  "Banco Central do Brasil: comunicado e ata da 282ª reunião do Copom (3 e 4/11/2026)",
-  "Portal do Investidor (CVM): tributação da renda fixa"
- ],
+ "sources": [],
  "source_doc": "pesquisa-web-renda-fixa",
  "source_topic": "Inflação (IPCA) e juro real",
  "image": "assets/covers/inflacao-desacelera-em-outubro-e-selic-a-13-75-qua.jpg",

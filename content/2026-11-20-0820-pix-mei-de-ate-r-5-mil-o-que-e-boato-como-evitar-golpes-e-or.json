@@ -17,18 +17,7 @@
   "Educação financeira",
   "Reserva de emergência"
  ],
- "sources": [
-  {
-   "t": "G1 Economia: alerta contra boatos sobre o Pix MEI",
-   "url": "https://g1.globo.com/economia/",
-   "at": "20/11/2026 07:40"
-  },
-  {
-   "t": "Aos Fatos: Pix MEI",
-   "url": "https://www.aosfatos.org/noticias/governo-5000-mas-so-vai-pagar-363-pix-mei/",
-   "at": "20/11/2026"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "Pix MEI de até R$ 5 mil (alerta contra boatos)",

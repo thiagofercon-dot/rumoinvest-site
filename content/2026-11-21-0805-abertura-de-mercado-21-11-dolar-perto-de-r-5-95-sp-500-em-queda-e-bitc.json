@@ -16,38 +16,7 @@
   "Dividendos novembro 2026",
   "FIIs e Tesouro Direto"
  ],
- "sources": [
-  {
-   "t": "Google Finance: S&P 500, dólar e criptomoedas",
-   "url": "https://www.google.com/finance",
-   "at": "21/11/2026 07:55"
-  },
-  {
-   "t": "Investing.com: Ibovespa e criptomoedas",
-   "url": "https://br.investing.com/crypto",
-   "at": "21/11/2026 07:55"
-  },
-  {
-   "t": "B3: indicadores financeiros (DI Over)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "21/11/2026"
-  },
-  {
-   "t": "XP Investimentos: calendário de dividendos de novembro de 2026",
-   "url": "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/",
-   "at": "21/11/2026"
-  },
-  {
-   "t": "Status Invest: proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos",
-   "at": "21/11/2026"
-  },
-  {
-   "t": "Calculadoras: Tesouro Direto",
-   "url": "https://www.calculadora.com.br/tesouro/",
-   "at": "18/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "Relatório de Mercado - 21/11 - 07h (Drive id 1JwpHgOnUuMF7iKo--JnkOlfh2AdBq7qlrD0WugcrgkQ)",
  "source_topic": "abertura",
  "image": "assets/covers/abertura-de-mercado-21-11-dolar-perto-de-r-5-95-sp-500-em-queda-e-bitcoin-abaixo-de-us-58-mil.jpg",

@@ -15,28 +15,7 @@
   "IBC-Br",
   "Recessão técnica"
  ],
- "sources": [
-  {
-   "t": "Agência Gov/IBGE: PIB do 2º trimestre",
-   "url": "https://agenciagov.ebc.com.br/noticias/202609/pib-cresce-0-5-no-segundo-trimestre-aponta-ibge",
-   "at": "01/09/2026 09:28"
-  },
-  {
-   "t": "Agência Brasil: PIB do 2º trimestre e conceito",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pib-do-brasil-cresce-05-no-segundo-trimestre-mostra-ibge",
-   "at": "01/09/2026 09:13"
-  },
-  {
-   "t": "TV Sim: IBC-Br do 3º trimestre e data do PIB",
-   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/16/ibc-br-terceiro-trimestre-recua-09-pior-ano",
-   "at": "16/11/2026 15:48"
-  },
-  {
-   "t": "Melhor Investimento: Monitor do PIB da FGV",
-   "url": "https://melhorinvestimento.net/noticias/monitor-do-pib-terceiro-trimestre-2026",
-   "at": "18/11/2026 12:49"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 3,
   "term": "PIB do 3º trimestre",

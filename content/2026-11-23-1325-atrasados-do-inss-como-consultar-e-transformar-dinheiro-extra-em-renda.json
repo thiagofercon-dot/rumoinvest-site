@@ -15,18 +15,7 @@
   "Ações abaixo de 10 reais",
   "Educação Financeira"
  ],
- "sources": [
-  {
-   "t": "Folha de S.Paulo: Justiça libera R$ 2,8 bilhões em atrasados do INSS; veja quem recebe",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/11/justica-libera-r-28-bilhoes-em-atrasados-do-inss-veja-quem-recebe.shtml",
-   "at": "23/11/2026 13:00"
-  },
-  {
-   "t": "Bora Investir B3: salário mínimo 2027, proposta no Orçamento prevê R$ 1.741",
-   "url": "https://borainvestir.b3.com.br/noticias/salario-minimo-2027-proposta-no-orcamento-preve-valor-de-r-1-741-veja-calculo-e-impactos/",
-   "at": "23/11/2026 13:00"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "Atrasados do INSS (liberação de R$ 2,8 bilhões pela Justiça)",

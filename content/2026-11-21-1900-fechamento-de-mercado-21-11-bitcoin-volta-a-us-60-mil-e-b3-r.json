@@ -18,34 +18,8 @@
  ],
  "sources": [
   {
-   "t": "Investing.com: criptomoedas",
-   "url": "https://br.investing.com/crypto",
-   "at": "21/11/2026 18:02"
-  },
-  {
-   "t": "Google Finance: dólar, S&P 500, Ibovespa e criptomoedas",
-   "url": "https://www.google.com/finance",
-   "at": "21/11/2026 18:04"
-  },
-  {
-   "t": "G1 Economia",
-   "url": "https://g1.globo.com/economia/",
-   "at": "21/11/2026"
-  },
-  {
    "t": "MEC / Gov.br: Pé-de-Meia de novembro",
-   "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/novembro/parcela-do-pe-de-meia-comeca-a-ser-paga-segunda-23",
-   "at": "21/11/2026"
-  },
-  {
-   "t": "XP Investimentos: calendário de dividendos de novembro de 2026",
-   "url": "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/",
-   "at": "21/11/2026"
-  },
-  {
-   "t": "Status Invest: proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos",
-   "at": "21/11/2026"
+   "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/novembro/parcela-do-pe-de-meia-comeca-a-ser-paga-segunda-23"
   }
  ],
  "source_doc": "Relatório de Mercado - 21/11 - 18h (Drive id 1iyK_suaN-P_UbM3hRZc6Zqk9P4z6r-RRCinipE52nu8)",

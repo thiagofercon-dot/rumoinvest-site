@@ -16,38 +16,7 @@
   "Bitcoin hoje",
   "dividendos novembro 2026"
  ],
- "sources": [
-  {
-   "t": "Google Finance: dólar, S&P 500 e criptomoedas",
-   "url": "https://www.google.com/finance",
-   "at": "23/11/2026 07:25"
-  },
-  {
-   "t": "Investing.com: Ibovespa, futuros e criptomoedas",
-   "url": "https://br.investing.com/crypto",
-   "at": "23/11/2026 07:25"
-  },
-  {
-   "t": "B3: indicadores financeiros (DI Over)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "InfoMoney: mercado e câmbio",
-   "url": "https://www.infomoney.com.br/",
-   "at": "23/11/2026 07:25"
-  },
-  {
-   "t": "Status Invest: proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "Calculadoras: Tesouro Direto",
-   "url": "https://www.calculadora.com.br/tesouro/",
-   "at": "18/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "Relatório de Mercado - 23/11 - 07h (Drive id 1PIcpaBtAW-knZB5YsYh0rjN0vLA3wARe_HmRq3c8ZQ0)",
  "source_topic": "abertura",
  "image": "assets/covers/abertura-23-11-futuros-de-ny-sobem-mas-dolar-a-r-5-96-e-pauta-fiscal-mantem-b3-em-alerta.jpg",

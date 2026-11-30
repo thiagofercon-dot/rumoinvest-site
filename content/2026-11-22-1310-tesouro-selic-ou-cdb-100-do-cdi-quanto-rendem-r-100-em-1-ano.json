@@ -17,18 +17,7 @@
   "Selic 13,75%",
   "Renda Fixa"
  ],
- "sources": [
-  {
-   "t": "InfoMoney: Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro Selic e poupança (simulação Research XP)",
-   "url": "https://www.infomoney.com.br/onde-investir/selic-fica-em-1375-veja-quanto-rendem-r-10-mil-em-cdb-tesouro-selic-e-poupanca/",
-   "at": "04/11/2026 18:45"
-  },
-  {
-   "t": "CNN Brasil: Selic a 13,75%: quanto rendem R$ 1 mil na poupança, Tesouro Direto ou CDB?",
-   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/selic-a-1375-quanto-rendem-r-1-mil-na-poupanca-tesouro-direto-ou-cdb/",
-   "at": "04/11/2026 18:42"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 22/11 13:10; relatório de mercado de 22/11 12h sem seção de renda fixa)",
  "source_topic": "Tesouro Selic x CDB 100% CDI x LCI/LCA x poupança: R$ 100 em 1 ano",
  "image": "assets/covers/tesouro-selic-ou-cdb-100-do-cdi-r-100.jpg",

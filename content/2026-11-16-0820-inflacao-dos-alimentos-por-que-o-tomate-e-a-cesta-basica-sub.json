@@ -16,22 +16,7 @@
   "Poder de compra",
   "Educação Financeira"
  ],
- "sources": [
-  {
-   "t": "DIEESE: Pesquisa Nacional da Cesta Básica de Alimentos, outubro de 2026",
-   "url": "https://www.dieese.org.br/analisecestabasica/2026/202610cestabasica.pdf",
-   "at": "10/11/2026"
-  },
-  {
-   "t": "Jornal do Comércio: Dieese, cesta básica sobe nas 27 capitais em outubro; São Paulo segue com a cesta mais cara",
-   "url": "https://www.jornaldocomercio.com/economia/2026/11/1270152-dieese-cesta-basica-sobe-nas-27-capitais-em-outubro-sao-paulo-segue-com-a-cesta-mais-cara.html",
-   "at": "11/11/2026"
-  },
-  {
-   "t": "IBGE: IPCA de outubro de 2026 (divulgado em 12/11), via Agência Brasil",
-   "at": "12/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 16/11 08:20)",
  "source_topic": "Preço dos alimentos / tomate",
  "trend": {

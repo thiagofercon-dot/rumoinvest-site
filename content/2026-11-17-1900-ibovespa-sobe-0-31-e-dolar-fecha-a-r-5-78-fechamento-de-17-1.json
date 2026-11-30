@@ -17,38 +17,7 @@
   "BBAS3",
   "TAEE4"
  ],
- "sources": [
-  {
-   "t": "BP Money: Ibovespa fecha aos 169,8 mil; dólar sobe pela 4ª vez",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-031-169-mil-pontos-dolar-quarta-alta/",
-   "at": "17/11/2026 18:27"
-  },
-  {
-   "t": "TradeMap: Ibovespa fecha em alta com cenário fiscal e exterior",
-   "url": "https://trademap.com.br/noticias/news-8613932",
-   "at": "17/11/2026 18:28"
-  },
-  {
-   "t": "BB InvesTalk: Mercado agora, fechamento de 17/11",
-   "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-17-11-26",
-   "at": "17/11/2026 18:28"
-  },
-  {
-   "t": "Metrópoles: Dólar fecha em R$ 5,78; Bolsa sobe 0,31%",
-   "url": "https://www.metropoles.com/brasil/dolar-ibovespa-bolsa-17-novembro",
-   "at": "17/11/2026 17:46"
-  },
-  {
-   "t": "Fiis.com.br: IFIX fecha em ligeira alta de 0,05%; BROF11 lidera ganhos",
-   "url": "https://fiis.com.br/noticias/ifix-fechamento-17-11-2026-brof11/",
-   "at": "17/11/2026 18:31"
-  },
-  {
-   "t": "Suno Notícias: IFIX sobe 0,05% nesta terça e fecha aos 3.544,62 pontos",
-   "url": "https://www.suno.com.br/noticias/ifix-fecha-alta-terca-17-novembro/",
-   "at": "17/11/2026 18:38"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 17/11 19:00)",
  "source_topic": "fechamento",
  "image": "assets/covers/ibovespa-sobe-0-31-e-dolar-fecha-a-r-5-78-fechamento-de-17-11.jpg",

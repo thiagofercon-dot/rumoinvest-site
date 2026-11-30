@@ -17,22 +17,7 @@
   "Taxa DI",
   "S&P 500"
  ],
- "sources": [
-  {
-   "t": "Relatório de Mercado RumoInvest - 16/11 - 07h (indicadores, FIIs e ações)",
-   "at": "16/11/2026 07:58"
-  },
-  {
-   "t": "InfoMoney: Boletim Focus de 9/11/2026 (projeções para Selic, IPCA, PIB e dólar)",
-   "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-09112026/",
-   "at": "09/11/2026"
-  },
-  {
-   "t": "Exame: Ibovespa sobe com fiscal no radar e avança 2,35% na semana",
-   "url": "https://exame.com/invest/mercados/ibovespa-sobe-com-fiscal-no-radar-e-avanca-235-na-semana-dolar-supera-ganho-com-266/",
-   "at": "13/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "1B5rVxDncz4OASC8OKZM8n4uTpMY4exWWyiJC8yEwVAk (Relatório de Mercado - 16/11 - 07h)",
  "source_topic": "abertura",
  "image": "assets/covers/abertura-de-mercado-ibovespa-parte-de-172-5-mil-pontos.jpg",

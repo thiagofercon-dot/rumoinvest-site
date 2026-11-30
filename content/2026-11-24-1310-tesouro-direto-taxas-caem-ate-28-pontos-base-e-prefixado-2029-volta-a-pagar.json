@@ -17,28 +17,7 @@
   "Juros futuros",
   "Renda Fixa"
  ],
- "sources": [
-  {
-   "t": "Money Times: Taxas do Tesouro Direto despencam após aprovação de ajuste fiscal e sinalização de nova contenção de gastos",
-   "url": "https://www.moneytimes.com.br/taxas-do-tesouro-direto-despencam-apos-aprovacao-de-ajuste-fiscal-mlim/",
-   "at": "24/11/2026 11:51"
-  },
-  {
-   "t": "BPMoney: Taxas do Tesouro Direto desabam até 28 pontos após aval de Lula a PEC de gastos",
-   "url": "https://bpmoney.com.br/mercado/renda-fixa/tesouro-direto-taxas-caem-pec-gastos-pacote-fiscal/",
-   "at": "24/11/2026 11:18"
-  },
-  {
-   "t": "Tesouro Direto (Tesouro Nacional): taxas e preços dos títulos (tabela citada pelo Money Times)",
-   "url": "https://www.tesourodireto.com.br/",
-   "at": "24/11/2026 11:35"
-  },
-  {
-   "t": "Banco Central: Copom (Selic em 13,75% ao ano, decisão de 04/11)",
-   "url": "https://www.brasildefato.com.br/2026/11/04/banco-central-surpreende-e-mantem-juros-basicos-em-1375-ao-ano/",
-   "at": "04/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 24/11 13:10; relatório de mercado de 24/11 12h usado só como apoio, sem seção de renda fixa nem imagem do Gemini para o tema)",
  "source_topic": "Tesouro Direto: taxas caem até 28 pontos-base com pacote fiscal e PEC de gastos (24/11)",
  "image": "assets/covers/tesouro-direto-taxas-caem-pacote-fiscal.jpg",

@@ -16,38 +16,7 @@
   "Dividendos novembro 2026",
   "FIIs e Tesouro Direto"
  ],
- "sources": [
-  {
-   "t": "Google Finance: S&P 500, dólar e criptomoedas",
-   "url": "https://www.google.com/finance",
-   "at": "22/11/2026 07:50"
-  },
-  {
-   "t": "Investing.com: Ibovespa e criptomoedas",
-   "url": "https://br.investing.com/crypto",
-   "at": "22/11/2026 07:50"
-  },
-  {
-   "t": "B3: indicadores financeiros (DI Over)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "22/11/2026"
-  },
-  {
-   "t": "XP Investimentos: calendário de dividendos de novembro de 2026",
-   "url": "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/",
-   "at": "22/11/2026"
-  },
-  {
-   "t": "Status Invest: proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos",
-   "at": "22/11/2026"
-  },
-  {
-   "t": "Calculadoras: Tesouro Direto",
-   "url": "https://www.calculadora.com.br/tesouro/",
-   "at": "18/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "Relatório de Mercado - 22/11 - 07h (Drive id 1zS0jWq9cU11x4wGEercF56qY7kbrwLNQX4ewyhcThcQ)",
  "source_topic": "abertura",
  "image": "assets/covers/pre-semana-22-11-bitcoin-sobe-a-us-60-7-mil-e-b3-reabre-segunda-com-agenda-de-dividendos.jpg",

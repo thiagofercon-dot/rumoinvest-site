@@ -16,38 +16,7 @@
   "Dólar e Bolsa",
   "Política fiscal"
  ],
- "sources": [
-  {
-   "t": "InfoMoney: Ibovespa sobe com possibilidade de Trabuco na Fazenda",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-salta-3-e-supera-os-172-mil-pontos-com-possibilidade-de-trabuco-na-fazenda/",
-   "at": "26/11/2026 10:21"
-  },
-  {
-   "t": "InfoMoney: Ibovespa hoje, ao vivo (câmbio e juros futuros)",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26112026/",
-   "at": "26/11/2026 09:29"
-  },
-  {
-   "t": "FEEB-PR (texto do Estadão): Lula sondou Trabuco; banqueiro ainda avalia",
-   "url": "https://www.feebpr.org.br/noticias/lula-sondou-trabuco-para-o-ministerio-da-fazenda-banqueiro-ainda-avalia-proposta",
-   "at": "26/11/2026 07:24"
-  },
-  {
-   "t": "SBT News: quem é Trabuco, cotado por Lula",
-   "url": "https://sbtnews.sbt.com.br/noticia/politica/de-tecelao-a-banqueiro-quem-e-trabuco-cotado-por-lula",
-   "at": "26/11/2026"
-  },
-  {
-   "t": "Tribuna do Paraná: trajetória de Trabuco",
-   "url": "https://www.tribunapr.com.br/noticias/economia/trabuco-ganha-forca-como-candidato-a-fazenda-apos-reuniao-com-lula/",
-   "at": "25/11/2026 20:07"
-  },
-  {
-   "t": "B3 Bora Investir: atribuições do ministro da Fazenda e do presidente do BC",
-   "url": "https://borainvestir.b3.com.br/noticias/qual-a-diferenca-de-atribuicoes-entre-o-ministro-da-fazenda-e-o-presidente-do-bc/",
-   "at": "03/09/2024"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 1,
   "term": "Luiz Carlos Trabuco e o Ministério da Fazenda",

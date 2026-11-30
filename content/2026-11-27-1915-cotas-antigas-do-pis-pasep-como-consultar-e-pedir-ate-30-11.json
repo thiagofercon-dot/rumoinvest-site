@@ -19,18 +19,7 @@
  "sources": [
   {
    "t": "FGTS/Caixa: ressarcimento de cotas do PIS/Pasep e calendário",
-   "url": "https://www.fgts.gov.br/Paginas/trabalhador/ressarcimento-pis-pasep.aspx",
-   "at": "27/11/2026 19:20"
-  },
-  {
-   "t": "Agência Brasil: prazo e como pedir o dinheiro do fundo PIS/Pasep",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/termina-nesta-quarta-prazo-para-pedir-dinheiro-do-fundo-pispasep",
-   "at": "30/09/2026 14:48"
-  },
-  {
-   "t": "Gazeta Brasil: novo lote do ressarcimento do PIS/Pasep",
-   "url": "https://gazetabrasil.com.br/utilidade-publica/2026/11/25/caixa-libera-novo-lote-de-dinheiro-esquecido-do-pis-pasep-veja-quem-pode-receber/",
-   "at": "25/11/2026 13:36"
+   "url": "https://www.fgts.gov.br/Paginas/trabalhador/ressarcimento-pis-pasep.aspx"
   }
  ],
  "trend": {

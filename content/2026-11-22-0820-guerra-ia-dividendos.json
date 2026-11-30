@@ -17,14 +17,8 @@
  ],
  "sources": [
   {
-   "t": "InfoMoney",
-   "url": "https://www.infomoney.com.br/",
-   "at": "22/11/2026 07:50"
-  },
-  {
    "t": "Banco Central do Brasil: Selic",
-   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic",
-   "at": "22/11/2026"
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
   }
  ],
  "trend": {

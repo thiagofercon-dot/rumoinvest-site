@@ -15,33 +15,7 @@
   "Cotas de produção",
   "Petrobras PETR4"
  ],
- "sources": [
-  {
-   "t": "InfoMoney/Reuters: metas de dezembro mantidas",
-   "url": "https://www.infomoney.com.br/mercados/opep-mantem-metas-de-producao-de-petroleo-para-dezembro-antes-de-decisao-sobre-2027/",
-   "at": "01/11/2026 17:25"
-  },
-  {
-   "t": "Terra/Reuters: reunião sobre as cotas de 2027",
-   "url": "https://www.terra.com.br/noticias/mundo/opep-mantem-metas-de-producao-de-petroleo-para-dezembro-antes-de-decisao-sobre-2027,e36a382dbc5ec3d301ce5999bad1009c1rkzda8v.html",
-   "at": "01/11/2026"
-  },
-  {
-   "t": "IstoÉ Dinheiro: cotas de 2027",
-   "url": "https://istoedinheiro.com.br/opep-mantem-metas-producao-dezembro-cotas-2027",
-   "at": "02/11/2026 08:35"
-  },
-  {
-   "t": "IFM Noticias: expectativa para a reunião deste domingo",
-   "url": "https://ifmnoticias.com/economicas/la-opep-define-este-domingo-el-rumbo-de-su-produccion-de-petroleo-para-2027/",
-   "at": "28/11/2026 17:43"
-  },
-  {
-   "t": "Euribor.com.es: pontos de atrito antes da reunião",
-   "url": "https://www.euribor.com.es/2026/11/27/precio-petroleo-hoy-27-noviembre-2026/",
-   "at": "27/11/2026"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "Reunião da Opep+",

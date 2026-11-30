@@ -76,31 +76,5 @@
    "fechamento": "27/11/2026"
   }
  ],
- "fontes": [
-  {
-   "t": "AP (S&P 500 e Dow Jones)",
-   "url": "https://lancasteronline.com/business/stock_market/how-major-us-stock-indexes-fared-friday-11-27-2026/article_2125c22f-5bf4-540a-87b3-c5800c135a77.html",
-   "at": "27/11/2026"
-  },
-  {
-   "t": "Business Upturn (Nasdaq)",
-   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-to-close-out-the-week-as-nasdaq-leads-friday-surge/",
-   "at": "27/11/2026"
-  },
-  {
-   "t": "Agência Estado (Europa)",
-   "url": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031695-bolsas-da-europa-fecham-em-alta-com-avanco-de-techs-e-expectativas-sobre-futuro-do-bce",
-   "at": "27/11/2026"
-  },
-  {
-   "t": "BP Money (Stoxx 600)",
-   "url": "https://bpmoney.com.br/economia/internacional-economia/bolsas-europa-fecham-alta-tecnologia-expectativas-bce/",
-   "at": "27/11/2026"
-  },
-  {
-   "t": "Agência Estado / Dow Jones (Ásia)",
-   "url": "https://www.jornaldocomercio.com/economia/2026/11/1271971-bolsas-da-asia-fecham-em-forte-alta-com-salto-na-china-e-avanco-de-acoes-de-ia.html",
-   "at": "27/11/2026"
-  }
- ]
+ "fontes": []
 }

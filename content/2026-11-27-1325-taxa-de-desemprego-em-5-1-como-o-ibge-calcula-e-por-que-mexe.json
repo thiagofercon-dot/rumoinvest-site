@@ -16,33 +16,7 @@
   "IBGE desemprego",
   "Renda média do trabalhador"
  ],
- "sources": [
-  {
-   "t": "Agência Brasil: rendimento real do trabalhador cresce 3,5% em um ano",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/rendimento-real-do-trabalhador-cresceu-35-em-um-ano",
-   "at": "27/11/2026 09:51"
-  },
-  {
-   "t": "InfoMoney: desemprego em 5,1% e o que dizem os analistas sobre juros",
-   "url": "https://www.infomoney.com.br/economia/taxa-de-desemprego-outubro-2026-ibge/",
-   "at": "27/11/2026 12:00"
-  },
-  {
-   "t": "O Povo: taxa de desemprego fica em 5,1% no trimestre até outubro",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/11/27/taxa-de-desemprego-fica-em-51-no-trimestre-ate-outubro-revela-ibge.html",
-   "at": "27/11/2026 09:51"
-  },
-  {
-   "t": "Aos Fatos: como é calculado o desemprego no Brasil",
-   "url": "https://www.aosfatos.org/noticias/nao-sabe-como-e-calculado-o-desemprego-no-brasil-nos-desenhamos/",
-   "at": "05/04/2019 17:06"
-  },
-  {
-   "t": "CartaCapital: o que o IBGE considera desocupação e subutilização",
-   "url": "https://cartacapital.com.br/economia/ibge-23-8-da-forca-de-trabalho-brasileira-e-subutilizada",
-   "at": "17/08/2017 14:09"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 1,
   "term": "Taxa de desemprego (PNAD Contínua)",

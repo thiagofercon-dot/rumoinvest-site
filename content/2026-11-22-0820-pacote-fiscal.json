@@ -17,19 +17,8 @@
  ],
  "sources": [
   {
-   "t": "Folha Mercado",
-   "url": "https://www1.folha.uol.com.br/mercado/",
-   "at": "22/11/2026 07:50"
-  },
-  {
-   "t": "Agência Brasil: mercado reduz projeções para inflação e crescimento",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-reduz-projecoes-para-inflacao-e-crescimento-da-economia-em-202",
-   "at": "22/11/2026 07:50"
-  },
-  {
    "t": "Banco Central do Brasil: Selic",
-   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic",
-   "at": "22/11/2026"
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
   }
  ],
  "trend": {

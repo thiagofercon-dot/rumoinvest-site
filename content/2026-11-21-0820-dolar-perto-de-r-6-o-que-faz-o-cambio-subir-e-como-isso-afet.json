@@ -17,19 +17,8 @@
  ],
  "sources": [
   {
-   "t": "InfoMoney: mercados globais desabam em feriado na B3",
-   "url": "https://www.infomoney.com.br/mercados/mercados-globais-desabam-em-feriado-na-b3-e-goldman-alerta-quedas-devem-continuar/",
-   "at": "21/11/2026 07:25"
-  },
-  {
-   "t": "G1 Economia",
-   "url": "https://g1.globo.com/economia/",
-   "at": "21/11/2026 07:25"
-  },
-  {
    "t": "Banco Central do Brasil: Selic",
-   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic",
-   "at": "21/11/2026"
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
   }
  ],
  "trend": {

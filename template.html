@@ -234,7 +234,7 @@ function trilhas(){const T=[['Primeiros passos','Como sair da poupança e abrir 
 function colCat(titulo,cats,key){const l=ARTICLES.filter(a=>cats.includes(a.category)).slice(0,3);return h('div',{},h('div',{class:'sec-title first'},titulo),l.length?l.map(a=>h('a',{class:'side-item',href:link(a)},cover(a),h('div',{},h('h3',{class:'t'},a.title),h('div',{class:'meta'},dt(a))))):h('div',{class:'meta'},'Em breve, novas matérias.'),h('a',{class:'cta',href:'#secao-'+key},'Ver tudo →'));}
 function bolsas(){if(!BOLSAS||!BOLSAS.regioes)return null;const c=h('div',{class:'card bolsas'},h('div',{class:'sec-title first'},'Bolsas do mundo'),h('p',{class:'bsub'},'Último fechamento · pontos e variação do dia'));
 BOLSAS.regioes.forEach(r=>{c.append(h('div',{class:'breg'},r.nome));r.itens.forEach(i=>{const up=i.v>=0;c.append(h('div',{class:'brow'},h('span',{class:'bn'},i.t),h('span',{class:'bp'},i.p),h('span',{class:'bv '+(up?'up':'dn')},(up?'▲ +':'▼ ')+i.v.toFixed(2).replace('.',',')+'%')));});});
-c.append(h('p',{class:'bfo'},'Fontes: ',(BOLSAS.fontes||[]).flatMap((s,k)=>[k?' · ':'',h('a',{href:s.url,target:'_blank',rel:'noopener nofollow',class:'il',onclick:"gaEvt('clique_fonte',{})"},s.t)]),'. Atualizado em '+BOLSAS.updated+'. Dados de referência, sem recomendação de compra ou venda.'));return c;}
+c.append(h('p',{class:'bfo'},'Atualizado em '+BOLSAS.updated+'. Dados de referência, sem recomendação de compra ou venda.'));return c;}
 function home(){nav('inicio');setTitle('RumoInvest — Notícias do mercado financeiro em linguagem simples');app.innerHTML='';if(!ARTICLES.length){app.append(h('div',{class:'empty'},'Em breve, as primeiras matérias.'));return;}
 const NEWS=ARTICLES.filter(a=>a.category!=='educacao');if(!NEWS.length){app.append(h('div',{class:'empty'},'Em breve, as primeiras notícias.'));return;}
 const top=NEWS.find(a=>a.capa==='dia')||NEWS[0];const used=[top];const dest=[];
@@ -362,7 +362,7 @@ privacidade:['Política de Privacidade e Cookies',`<p>Esta política explica qua
 termos:['Termos de Uso e Aviso Legal',`<p>Ao usar o <b>RumoInvest.com</b>, você concorda com os termos abaixo.</p>
 <h2>1. Conteúdo educativo e informativo</h2><p>Todo o conteúdo tem caráter estritamente educativo e informativo. <b>Nada neste site é recomendação, oferta ou promessa de compra, venda ou manutenção de qualquer ativo</b>, nem consultoria ou análise de valores mobiliários personalizada. Cada pessoa tem objetivos, prazos e tolerância a risco diferentes.</p>
 <h2>2. Riscos</h2><p>Investimentos envolvem riscos, inclusive de perda do capital investido. Rentabilidade passada não garante resultados futuros. Antes de investir, avalie seu perfil e, se necessário, procure um profissional habilitado.</p>
-<h2>3. Como produzimos as matérias</h2><p>As matérias são elaboradas a partir de fontes oficiais e de mercado (BCB, IBGE, B3, CVM, Tesouro Nacional e outras), sempre indicadas com link, data e horário. Buscamos exatidão, mas dados de mercado mudam a todo instante e podem conter erros ou atrasos: confira sempre a fonte original antes de decidir.</p>
+<h2>3. Como produzimos as matérias</h2><p>As matérias são elaboradas a partir de fontes oficiais e de mercado (BCB, IBGE, B3, CVM, Tesouro Nacional e outras), quando governamentais, indicadas com link. Buscamos exatidão, mas dados de mercado mudam a todo instante e podem conter erros ou atrasos: confira sempre a fonte original antes de decidir.</p>
 <h2>4. Cotações</h2><p>As cotações na faixa do topo são informativas e podem ter defasagem. Não servem para operações.</p>
 <h2>5. Propriedade intelectual</h2><p>Textos, imagens e marca do RumoInvest são protegidos por direitos autorais. É permitido citar trechos curtos com link para a matéria original.</p>
 <h2>6. Limitação de responsabilidade</h2><p>O RumoInvest não se responsabiliza por decisões tomadas com base no conteúdo do site.</p>
@@ -400,7 +400,7 @@ rs.length?h('div',{class:'gres'},h('img',{src:'assets/giga.jpg',alt:'Giga'}),h('
 tocFor(a),h('div',{class:'body'},a.body.map(block)),
 rel.length?h('div',{class:'leia'},h('div',{class:'sec-title'},'Leia também'),rel.slice(0,3).map(x=>h('a',{class:'lk',href:link(x)},h('span',{class:'chip cat-'+x.category},CATS[x.category]),' '+x.title))):null,
 h('div',{class:'legal',html:'<b>Aviso Legal:</b> O conteúdo publicado no RumoInvest.com tem caráter exclusivamente informativo e educacional, não constituindo recomendação de compra, venda ou manutenção de ativos financeiros. Rentabilidade passada não garante resultados futuros.'}),
-a.sources&&a.sources.length?h('p',{class:'src'},h('b',{},'Fontes: '),a.sources.flatMap((s,i)=>{const o=typeof s==='string'?{t:s}:s;const lab=o.t+(o.at?' ('+o.at+')':'');return [i?' · ':'',o.url?h('a',{href:o.url,target:'_blank',rel:'noopener nofollow',class:'il'},lab):lab];})):null,
+a.sources&&a.sources.length?h('p',{class:'src'},h('b',{},'Fontes: '),a.sources.flatMap((s,i)=>{const o=typeof s==='string'?{t:s}:s;const lab=o.t;return [i?' · ':'',o.url?h('a',{href:o.url,target:'_blank',rel:'noopener nofollow',class:'il'},lab):lab];})):null,
 h('div',{class:'tags',style:'margin:14px 0'},(a.tags||[]).map(t=>h('a',{class:'tag',href:'#busca-'+slugify(t)},t))));
 app.append(el);
 setSeo(a);window.scrollTo(0,0);}

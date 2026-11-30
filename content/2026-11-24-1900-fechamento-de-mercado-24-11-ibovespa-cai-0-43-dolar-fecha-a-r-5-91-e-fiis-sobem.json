@@ -16,48 +16,7 @@
   "FIIs hoje",
   "Cotação Bitcoin"
  ],
- "sources": [
-  {
-   "t": "UOL Economia: dólar e Ibovespa no fechamento de 24/11/2026",
-   "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/24/dolar-ibovespa-fechamento-24-novembro-2026.ghtm",
-   "at": "24/11/2026 18:07"
-  },
-  {
-   "t": "Google Finance: Ibovespa, dólar, S&P 500, ações e FIIs",
-   "url": "https://www.google.com/finance",
-   "at": "24/11/2026 18:07"
-  },
-  {
-   "t": "InfoMoney: mercado e IFIX",
-   "url": "https://www.infomoney.com.br/",
-   "at": "24/11/2026"
-  },
-  {
-   "t": "Investing.com Brasil: criptomoedas",
-   "url": "https://br.investing.com/crypto",
-   "at": "24/11/2026 18:21"
-  },
-  {
-   "t": "Clube FII News: agenda econômica semanal",
-   "url": "https://www.clubefiinews.com.br/mercado/agenda-economica-semanal-inclui-ipca-15-igp-m-e-pnad",
-   "at": "24/11/2026"
-  },
-  {
-   "t": "XP Investimentos: calendário de dividendos de novembro de 2026",
-   "url": "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/",
-   "at": "24/11/2026"
-  },
-  {
-   "t": "Status Invest: proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos",
-   "at": "24/11/2026"
-  },
-  {
-   "t": "Rico: calendário de dividendos de FIIs",
-   "url": "https://riconnect.rico.com.vc/analises/fiis-calendario-de-dividendos/",
-   "at": "24/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "Relatório de Mercado - 24/11 - 18h (Drive id 1XsCwrb0ajLqPORd49JcZidxZW5Y3h2BseWTunRexkRY)",
  "source_topic": "fechamento",
  "image": "assets/covers/fechamento-de-mercado-24-11-ibovespa-cai-0-43-dolar-fecha-a-r-5-91-e-fiis-sobem.jpg",

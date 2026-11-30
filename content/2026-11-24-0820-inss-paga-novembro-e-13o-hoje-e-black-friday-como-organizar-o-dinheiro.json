@@ -16,18 +16,7 @@
   "Renda fixa hoje",
   "Educação financeira"
  ],
- "sources": [
-  {
-   "t": "g1 Economia",
-   "url": "https://g1.globo.com/economia/",
-   "at": "24/11/2026 07:33"
-  },
-  {
-   "t": "InfoMoney",
-   "url": "https://www.infomoney.com.br/",
-   "at": "24/11/2026 07:33"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 3,
   "term": "Calendário INSS novembro e 13º salário",

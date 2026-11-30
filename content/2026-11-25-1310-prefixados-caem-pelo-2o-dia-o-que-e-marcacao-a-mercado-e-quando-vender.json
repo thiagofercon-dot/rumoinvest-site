@@ -17,23 +17,7 @@
   "Renda Fixa",
   "PEC dos gastos"
  ],
- "sources": [
-  {
-   "t": "BPMoney: Prefixados do Tesouro caem pelo 2º dia enquanto Lula define PEC dos gastos obrigatórios",
-   "url": "https://bpmoney.com.br/mercado/renda-fixa/tesouro-direto-taxas-caem-pec-gastos-obrigatorios-25112026/",
-   "at": "25/11/2026 10:21"
-  },
-  {
-   "t": "Jornal do Comércio: Selic no fim de 2026 segue em 13,75%, projeta Focus",
-   "url": "https://www.jornaldocomercio.com/economia/2026/11/1271339-selic-no-fim-de-2026-segue-em-1375-projeta-focus.html",
-   "at": "23/11/2026 09:48"
-  },
-  {
-   "t": "InfoMoney: Ibovespa hoje ao vivo 25/11/2026 (juros futuros, taxas DI)",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-25112026/",
-   "at": "25/11/2026 12:15"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 25/11 13:10; Relatório de Mercado de 25/11 12h usado só como apoio para juros futuros, sem seção de renda fixa nem imagem do Gemini para o tema)",
  "source_topic": "Prefixados caem pelo 2º dia: marcação a mercado e venda antes do prazo (25/11)",
  "image": "assets/covers/prefixados-marcacao-a-mercado-pec.jpg",

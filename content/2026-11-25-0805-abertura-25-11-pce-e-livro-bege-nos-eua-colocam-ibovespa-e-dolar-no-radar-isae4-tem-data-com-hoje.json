@@ -18,54 +18,12 @@
  ],
  "sources": [
   {
-   "t": "Money Times: Morning Times 25/11/2026",
-   "url": "https://www.moneytimes.com.br/pce-e-livro-bege-nos-eua-mexem-com-bolsas-hoje-ibovespa-em-dolar-cai-nesta-quarta-feira-25-rens/",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "InfoMoney: Radar do Pregão 25/11/2026",
-   "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-25112026/",
-   "at": "25/11/2026 07:40"
-  },
-  {
    "t": "Banco Central: histórico das taxas de juros",
-   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
-   "at": "25/11/2026 07:40"
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
   {
    "t": "Banco Central: Comunicado nº 46.230 (Copom)",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46230",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "Tesouro Direto: preços e taxas",
-   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "Investing.com Brasil: criptomoedas e futuros",
-   "url": "https://br.investing.com/crypto",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "Status Invest: agenda de dividendos",
-   "url": "https://statusinvest.com.br/acoes/proventos/ibovespa",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "XP Investimentos: calendário de dividendos de novembro de 2026",
-   "url": "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "FIIs.com.br: XPML11 em novembro de 2026",
-   "url": "https://fiis.com.br/noticias/fundo-xpml11-dividendo-novembro-2026/",
-   "at": "25/11/2026 07:40"
-  },
-  {
-   "t": "FIIs.com.br: BTLG11 em novembro de 2026",
-   "url": "https://fiis.com.br/noticias/btlg11-anuncia-dividendos-novembro-veja/",
-   "at": "25/11/2026 07:40"
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46230"
   }
  ],
  "source_doc": "Relatório de Mercado - 25/11 - 07h (Drive id 1VIlKjehNZOF3UAHIC7_W-UBzD2xjSRNVn_AovaGgNYs)",

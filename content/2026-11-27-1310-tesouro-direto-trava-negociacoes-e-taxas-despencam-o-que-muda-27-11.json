@@ -19,59 +19,8 @@
  ],
  "sources": [
   {
-   "t": "Money Times: rali no Tesouro Direto tira plataforma do ar após confirmação de Trabuco",
-   "url": "https://www.moneytimes.com.br/rali-no-tesouro-direto-tira-plataforma-do-ar-apos-confirmacao-de-trabuco-na-fazenda-juros-caem-para-13-ao-ano-mlim/",
-   "at": "27/11/2026 11:03"
-  },
-  {
-   "t": "Times Brasil: Tesouro Direto aciona 'circuit breaker' pela 4ª vez na semana",
-   "url": "https://timesbrasil.com.br/brasil/tesouro-direto-aciona-circuit-breaker-pela-4a-vez-na-semana-apos-anuncio-de-trabuco-na-fazenda/",
-   "at": "27/11/2026 12:29"
-  },
-  {
-   "t": "BPMoney: taxas do Tesouro Direto despencam após anúncio de Trabuco",
-   "url": "https://bpmoney.com.br/mercado/renda-fixa/tesouro-direto-queda-taxas-trabuco-fazenda-ipca-abaixo-7/",
-   "at": "27/11/2026 11:27"
-  },
-  {
-   "t": "InvestNews: Tesouro Direto hoje (taxas, preços e aplicação mínima)",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-trabuco-fazenda-27112026/",
-   "at": "27/11/2026 09:49"
-  },
-  {
-   "t": "CNN Brasil: juros futuros desabam após confirmação de Trabuco",
-   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-hoje-27-novembro-2026/",
-   "at": "27/11/2026 11:01"
-  },
-  {
-   "t": "Revista Empreende: como ficam os pedidos durante a suspensão do Tesouro Direto",
-   "url": "https://revistaempreende.com.br/tesouro-direto-suspende-negociacoes-volatilidade-taxas-juros/",
-   "at": "27/10/2026 09:14"
-  },
-  {
    "t": "Portal do Investidor (CVM): títulos públicos e marcação a mercado",
-   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos",
-   "at": "27/11/2026 13:15"
-  },
-  {
-   "t": "B3: Tesouro Direto, Imposto de Renda e IOF",
-   "url": "https://www.b3.com.br/en/para-voce/tipos-de-investimentos/renda-fixa/tesouro-direto",
-   "at": "27/11/2026 13:15"
-  },
-  {
-   "t": "B3: tarifas do Tesouro Direto",
-   "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/",
-   "at": "27/11/2026 13:15"
-  },
-  {
-   "t": "Clube dos Poupadores: Tesouro Prefixado paga R$ 1.000 por título no vencimento",
-   "url": "https://clubedospoupadores.com/tesouro-direto/tesouro-prefixado-como-funciona.html",
-   "at": "03/07/2019"
-  },
-  {
-   "t": "Valor Final: calendário do Copom e Selic em 13,75%",
-   "url": "https://valorfinal.com.br/copom",
-   "at": "27/11/2026 13:15"
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos"
   }
  ],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 27/11 13:10; Relatório de Mercado de 27/11 12h, sem seção de renda fixa, usado como apoio para o contexto e imagem do Gemini)",

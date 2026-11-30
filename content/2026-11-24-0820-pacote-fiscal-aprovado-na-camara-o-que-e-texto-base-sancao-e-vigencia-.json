@@ -16,23 +16,7 @@
   "Ajuste fiscal",
   "Dólar e juros"
  ],
- "sources": [
-  {
-   "t": "InfoMoney: ajuste fiscal, Petrobras e confiança do consumidor",
-   "url": "https://www.infomoney.com.br/mercados/ajuste-fiscal-petrobras-confianca-consumidor-24112026/",
-   "at": "24/11/2026 07:33"
-  },
-  {
-   "t": "Bloomberg Línea: plano fiscal passa na Câmara após dólar superar R$ 6",
-   "url": "https://www.bloomberglinea.com.br/brasil/plano-fiscal-de-lula-passa-na-camara-apos-dolar-superar-r-6/",
-   "at": "24/11/2026 07:33"
-  },
-  {
-   "t": "InfoMoney Política: sanção e vigência em 2027, próximos passos do pacote fiscal",
-   "url": "https://www.infomoney.com.br/politica/sancao-e-vigencia-em-2027-entenda-os-proximos-passos-do-pacote-fiscal-de-lula/",
-   "at": "24/11/2026 07:33"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 1,
   "term": "Aprovação do pacote fiscal na Câmara dos Deputados",

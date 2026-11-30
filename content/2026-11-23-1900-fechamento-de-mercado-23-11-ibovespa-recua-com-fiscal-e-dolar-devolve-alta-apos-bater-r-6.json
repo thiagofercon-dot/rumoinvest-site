@@ -18,44 +18,8 @@
  ],
  "sources": [
   {
-   "t": "Google Finance: Ibovespa, dólar, S&P 500, ações e FIIs",
-   "url": "https://www.google.com/finance",
-   "at": "23/11/2026 18:10"
-  },
-  {
-   "t": "InfoMoney",
-   "url": "https://www.infomoney.com.br/",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "TradeMap: fechamento e juros futuros",
-   "url": "https://trademap.com.br/noticias/news-8629809",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "B3: indicadores financeiros (DI Over)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "23/11/2026 18:00"
-  },
-  {
    "t": "Banco Central: histórico da Selic",
-   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "XP Investimentos: calendário de dividendos de novembro de 2026",
-   "url": "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "Status Invest: proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "Clube FII News: agenda econômica semanal",
-   "url": "https://www.clubefiinews.com.br/mercado/agenda-economica-semanal-inclui-ipca-15-igp-m-e-pnad",
-   "at": "23/11/2026"
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   }
  ],
  "source_doc": "Relatório de Mercado - 23/11 - 18h (Drive id 1pWGSy0vjd5-JyFx3rDeAwfs4dK1VOWg4yHOekDu2b1E)",

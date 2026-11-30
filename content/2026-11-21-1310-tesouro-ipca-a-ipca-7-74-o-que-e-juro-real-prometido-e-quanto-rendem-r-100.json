@@ -17,18 +17,7 @@
   "Renda Fixa",
   "Boletim Focus"
  ],
- "sources": [
-  {
-   "t": "InvestNews: Tesouro Direto hoje: prefixados sobem e IPCA+ cai (taxas do Tesouro Nacional de 18/11/2026)",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-inflacao-implicita-18112026/",
-   "at": "18/11/2026 11:01"
-  },
-  {
-   "t": "InfoMoney: Focus eleva projeção de inflação e Selic para 2027, mas corta IPCA em 2026",
-   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/",
-   "at": "16/11/2026 08:36"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 21/11 13:10; relatório de mercado de 21/11 12h sem seção de renda fixa)",
  "source_topic": "Tesouro IPCA+ a IPCA + 7,74%: juro real prometido e R$ 100",
  "image": "assets/covers/tesouro-ipca-7-74-juro-real-prometido-r-100.jpg",

@@ -16,28 +16,7 @@
   "Petrobras",
   "Itaú"
  ],
- "sources": [
-  {
-   "t": "Exame: Ibovespa sobe com fiscal no radar e avança 2,35% na semana; dólar supera ganho, com 2,66%",
-   "url": "https://exame.com/invest/mercados/ibovespa-sobe-com-fiscal-no-radar-e-avanca-235-na-semana-dolar-supera-ganho-com-266/",
-   "at": "13/11/2026"
-  },
-  {
-   "t": "O Povo: Dólar fecha estável a R$ 5,65, mas sobe 2,63% na semana",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/11/13/dolar-fecha-estavel-a-rs-565-mas-sobe-263-na-semana.html",
-   "at": "13/11/2026"
-  },
-  {
-   "t": "Metrópoles: Dólar fecha a R$ 5,65, maior patamar desde junho de 2025; Bolsa sobe 0,66%",
-   "url": "https://www.metropoles.com/brasil/dolar-ibovespa-bolsa-13-novembro",
-   "at": "13/11/2026"
-  },
-  {
-   "t": "InfoMoney: Ibovespa retoma o caminho da vitória e tem segunda semana positiva; dólar sobe",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-13112026/",
-   "at": "13/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "pesquisa-web-mercado",
  "source_topic": "Fechamento semanal (13/11)",
  "image": "assets/covers/ibovespa-sobe-2-35-na-semana-e-dolar-vai-a-r-5-65-.jpg",

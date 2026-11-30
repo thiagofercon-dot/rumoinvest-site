@@ -16,18 +16,7 @@
   "Juros",
   "Investimentos para Iniciantes"
  ],
- "sources": [
-  {
-   "t": "O Povo: Dólar fecha estável a R$ 5,65, mas sobe 2,63% na semana",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/11/13/dolar-fecha-estavel-a-rs-565-mas-sobe-263-na-semana.html",
-   "at": "13/11/2026"
-  },
-  {
-   "t": "Metrópoles: Dólar fecha a R$ 5,65, maior patamar desde junho de 2025; Bolsa sobe 0,66%",
-   "url": "https://www.metropoles.com/brasil/dolar-ibovespa-bolsa-13-novembro",
-   "at": "13/11/2026"
-  }
- ],
+ "sources": [],
  "source_doc": "pesquisa-web-mercado",
  "source_topic": "Dólar alto",
  "image": "assets/covers/dolar-alto-como-ele-afeta-precos-juros-e-investime.jpg",

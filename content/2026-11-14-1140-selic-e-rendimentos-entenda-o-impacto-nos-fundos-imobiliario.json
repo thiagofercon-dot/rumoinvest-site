@@ -15,10 +15,7 @@
   "Educação Financeira",
   "Renda Passiva"
  ],
- "sources": [
-  "Banco Central do Brasil (Copom, reunião de 3 e 4/11/2026)",
-  "B3"
- ],
+ "sources": [],
  "body": [
   {
    "type": "p",

@@ -15,18 +15,7 @@
   "Tesouro Direto",
   "Educação financeira"
  ],
- "sources": [
-  {
-   "t": "UOL Economia: arrecadação de outubro de 2026",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/11/24/arrecadacao-outubro-2026.ghtm",
-   "at": "24/11/2026 13:20"
-  },
-  {
-   "t": "Folha de S.Paulo: arrecadação federal cresce 7,3% em outubro e bate recorde para o mês",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/11/arrecadacao-federal-cresce-73-em-outubro-e-bate-recorde-para-o-mes-mostra-receita.shtml",
-   "at": "24/11/2026 13:20"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 1,
   "term": "Arrecadação Federal bate recorde histórico em outubro",

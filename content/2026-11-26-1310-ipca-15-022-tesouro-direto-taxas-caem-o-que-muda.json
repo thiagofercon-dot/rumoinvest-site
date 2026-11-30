@@ -17,43 +17,7 @@
   "Selic 13,75%",
   "Renda Fixa"
  ],
- "sources": [
-  {
-   "t": "O Tempo / Agência Brasil: IPCA-15, prévia da inflação, chega a 0,22% em novembro",
-   "url": "https://www.otempo.com.br/economia/2026/11/26/ipca-15-previa-da-inflacao-chega-a-0-22-em-novembro",
-   "at": "26/11/2026 10:32"
-  },
-  {
-   "t": "Gazeta Mercantil: IPCA-15 desacelera para 0,22% em novembro (dados do IBGE e Focus)",
-   "url": "https://gazetamercantil.com/ipca-15-novembro-2026-inflacao-selic",
-   "at": "26/11/2026 11:53"
-  },
-  {
-   "t": "CNN Brasil: juros futuros em 26/11 e projeção da Reuters",
-   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-taxas-dis-26-novembro-2026/",
-   "at": "26/11/2026 10:58"
-  },
-  {
-   "t": "InvestNews: Tesouro Direto hoje, taxas caem em todos os títulos (dados do Tesouro Nacional)",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-queda-geral-prefixados-abaixo-de-15-26112026/",
-   "at": "26/11/2026 09:41"
-  },
-  {
-   "t": "Money Times: prefixados caem abaixo de 15% com Trabuco no radar e surpresa na inflação",
-   "url": "https://www.moneytimes.com.br/tesouro-direto-prefixados-caem-abaixo-de-15-com-trabuco-no-radar-e-surpresa-na-inflacao-jcav/",
-   "at": "26/11/2026 11:29"
-  },
-  {
-   "t": "B3: tarifas do Tesouro Direto",
-   "url": "https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/",
-   "at": "26/11/2026 13:00"
-  },
-  {
-   "t": "Mais Região: Copom mantém Selic em 13,75% e próxima reunião em 8 e 9/12",
-   "url": "https://www.maisregiao.com.br/noticia/95740/copom-interrompe-ciclo-de-cortes-e-mantem-selic-em-13-75-ao-ano",
-   "at": "04/11/2026 23:18"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 26/11 13:10; Relatório de Mercado de 26/11 12h, sem seção de renda fixa, usado como apoio para IPCA-15 e imagem do Gemini)",
  "source_topic": "IPCA-15 de novembro (0,22%) e queda das taxas do Tesouro Direto (26/11)",
  "image": "assets/covers/ipca-15-022-tesouro-direto-taxas-caem-o-que-muda.jpg",

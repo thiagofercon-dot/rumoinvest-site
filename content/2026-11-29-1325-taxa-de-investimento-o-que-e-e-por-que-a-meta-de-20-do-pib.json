@@ -15,23 +15,7 @@
   "PIB 2026",
   "Economia brasileira"
  ],
- "sources": [
-  {
-   "t": "InfoMoney/Agência O Globo: meta de investimento acima de 20% do PIB",
-   "url": "https://www.infomoney.com.br/politica/lula-diz-que-quer-elevar-taxa-de-investimento-do-pais-a-mais-de-20-do-pib/",
-   "at": "29/11/2026 10:05"
-  },
-  {
-   "t": "A Folha Hoje: declarações no evento do MEC",
-   "url": "https://afolhahoje.com/lula-investimentos-pib-pe-de-meia-universitario-29-novembro-2026/",
-   "at": "29/11/2026 12:05"
-  },
-  {
-   "t": "Agência Gov/IBGE: PIB do 2º trimestre",
-   "url": "https://agenciagov.ebc.com.br/noticias/202609/pib-cresce-0-5-no-segundo-trimestre-aponta-ibge",
-   "at": "01/09/2026 09:28"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 3,
   "term": "Taxa de investimento do país",

@@ -17,38 +17,7 @@
   "Futuros de Nova York",
   "IFIX"
  ],
- "sources": [
-  {
-   "t": "Money Times: Preocupação fiscal divide dia com crise da IA no mundo (futuros, Ásia, Europa, petróleo, agenda)",
-   "url": "https://www.moneytimes.com.br/preocupacao-fiscal-divide-dia-com-crise-da-ia-no-mundo-ibovespa-em-dolar-cai-nesta-terca-feira-17-rens/",
-   "at": "17/11/2026 07:08"
-  },
-  {
-   "t": "BB InvesTalk: Fechamento (16/11), Ibovespa cai 1,83% e dólar acelera 2,17%",
-   "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-16-11-26",
-   "at": "16/11/2026 18:30"
-  },
-  {
-   "t": "Fiis.com.br: IFIX despenca 1,85% e fecha aos 3.548 pontos",
-   "url": "https://fiis.com.br/noticias/ifix-hoje-fechamento-queda-fundos-imobiliarios/",
-   "at": "16/11/2026 18:19"
-  },
-  {
-   "t": "Congresso em Foco: Pauta do Senado inclui ajuste fiscal",
-   "url": "https://www.congressoemfoco.com.br/noticia/131601/pauta-do-senado-inclui-ajuste-fiscal-aprendizes-e-combate-a-violencia",
-   "at": "15/11/2026 19:00"
-  },
-  {
-   "t": "Forbes Brasil: Pré-mercado, foco nas perspectivas para as contas públicas e para a Nvidia",
-   "url": "https://forbes.com.br/forbes-money/2026/11/pre-mercado-foco-nas-perspectivas-para-as-contas-publicas-e-para-a-nvidia/",
-   "at": "13/11/2026 08:45"
-  },
-  {
-   "t": "Ativo Virtual: Agenda econômica, EUA testam o Ibovespa com varejo",
-   "url": "https://www.ativovirtual.com.br/avnews/artigos/agenda-economica-eua-testam-o-ibovespa-com-varejo",
-   "at": "17/11/2026 07:33"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 17/11 08:05)",
  "source_topic": "abertura",
  "image": "assets/covers/abertura-de-mercado-bolsas-em-queda-no-exterior-dolar-perto-de-r-5-7.jpg",

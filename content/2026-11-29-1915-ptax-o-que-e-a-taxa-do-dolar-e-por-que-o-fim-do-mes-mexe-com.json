@@ -15,33 +15,7 @@
   "Taxa de câmbio",
   "Dólar fim de mês"
  ],
- "sources": [
-  {
-   "t": "Resolução BCB nº 45/2020: metodologia da taxa PTAX",
-   "url": "https://legismap.com.br/leis-e-normas/resolucao-bcb-n-045-de-24-11-2020",
-   "at": "25/11/2020"
-  },
-  {
-   "t": "Investing.com (Reuters): dólar em dia de disputa pela PTAX",
-   "url": "https://br.investing.com/news/forex-news/dolar-sobe-ante-real-em-dia-de-disputa-pela-ptax-2109854",
-   "at": "30/10/2026 09:26"
-  },
-  {
-   "t": "BPMoney: disputa pela PTAX de fim de mês",
-   "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-sobe-r-5-40-formacao-ptax-30-10-2026/",
-   "at": "30/10/2026 10:35"
-  },
-  {
-   "t": "Serasa: o que é PTAX",
-   "url": "https://www.serasa.com.br/blog/o-que-e-ptax/",
-   "at": "18/09/2026"
-  },
-  {
-   "t": "InfoMoney: fechamento do mercado de 27/11",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
-   "at": "27/11/2026 18:04"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "PTAX de fim de mês",

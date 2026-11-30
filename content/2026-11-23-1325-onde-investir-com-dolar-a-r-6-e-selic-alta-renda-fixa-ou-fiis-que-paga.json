@@ -15,18 +15,7 @@
   "Selic 2027",
   "Educação Financeira"
  ],
- "sources": [
-  {
-   "t": "O Tempo: dólar abre em alta e supera R$ 6 com votação de pacote fiscal",
-   "url": "https://www.otempo.com.br/economia/2026/11/23/dolar-abre-em-alta-e-supera-r-6-com-votacao-de-pacote-fiscal-e-aversao-global-ao-risco-no-radar",
-   "at": "23/11/2026 13:00"
-  },
-  {
-   "t": "Folha de S.Paulo: economistas sobem previsão da inflação e do dólar (Boletim Focus)",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/11/economistas-sobem-previsao-da-inflacao-e-do-dolar-e-diminuem-a-do-pib-neste-ano.shtml",
-   "at": "23/11/2026 13:00"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 1,
   "term": "Dólar a R$ 6,00, pacote fiscal e Boletim Focus",

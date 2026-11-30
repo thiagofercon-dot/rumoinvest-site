@@ -3,6 +3,7 @@ root = os.path.dirname(os.path.abspath(__file__))
 arts = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(root, 'content', '*.json'))) if not f.endswith('imagens-pendentes.json')]
 for a in arts:
     for k in ('source_doc','source_topic','canva_media_id'): a.pop(k,None)
+    a['sources']=[{k:v for k,v in x.items() if k!='at'} for x in a.get('sources',[]) if isinstance(x,dict) and x.get('url') and __import__('re').search(r'(\.gov(\.[a-z]{2})?|\.leg\.br|\.jus\.br|\.mil\.br|europa\.eu|\.int)$',(__import__('urllib.parse',fromlist=['x']).urlparse(x['url']).hostname or '').lower())]
 slugs = [a['slug'] for a in arts]
 assert len(slugs) == len(set(slugs)), 'slugs repetidos'
 for a in arts:

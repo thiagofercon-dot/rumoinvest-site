@@ -18,44 +18,8 @@
  ],
  "sources": [
   {
-   "t": "InfoMoney: ajuste fiscal, Petrobras e confiança do consumidor",
-   "url": "https://www.infomoney.com.br/mercados/ajuste-fiscal-petrobras-confianca-consumidor-24112026/",
-   "at": "24/11/2026 07:35"
-  },
-  {
-   "t": "Estadão E-Investidor: futuros de NY",
-   "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-passam-a-cair-com-queda-de-acoes-de-chips-no-pre-mercado/",
-   "at": "24/11/2026 07:35"
-  },
-  {
-   "t": "Google Finance: Ibovespa, dólar, S&P 500, criptomoedas e cotações",
-   "url": "https://www.google.com/finance",
-   "at": "24/11/2026 07:35"
-  },
-  {
-   "t": "B3: indicadores financeiros (DI Over)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "24/11/2026 07:35"
-  },
-  {
    "t": "Banco Central: histórico das taxas de juros",
-   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
-   "at": "24/11/2026 07:35"
-  },
-  {
-   "t": "Agência Petrobras: Plano de Negócios 2027–2031",
-   "url": "https://agencia.petrobras.com.br/w/negocio/petrobras-aprova-plano-de-neg%C3%B3cios-2027-2031",
-   "at": "24/11/2026"
-  },
-  {
-   "t": "Investidor10: taxas do Tesouro Direto",
-   "url": "https://investidor10.com.br/tesouro-direto/investir/",
-   "at": "24/11/2026 07:35"
-  },
-  {
-   "t": "Investing.com: Ibovespa futuro",
-   "url": "https://br.investing.com/indices/ibovespa-futures",
-   "at": "24/11/2026 07:35"
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   }
  ],
  "source_doc": "Relatório de Mercado - 24/11 - 07h (Drive id 1uR3iA_kf_SE6RTA6Y1b174-P8wQtLljDx8bq_-gHkhg)",

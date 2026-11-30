@@ -15,11 +15,7 @@
   "Imposto de Renda",
   "Educação Financeira"
  ],
- "sources": [
-  "Portal do Investidor (gov.br/CVM): títulos bancários, tributação e FGC",
-  "B3 Bora Investir: LCI, LCA e CDB",
-  "Banco Central do Brasil / Copom (4/11/2026)"
- ],
+ "sources": [],
  "source_doc": "pesquisa-web-renda-fixa",
  "source_topic": "CDB, LCI e LCA",
  "image": "assets/covers/cdb-lci-e-lca-como-comparar-rendimento-imposto-e-s.jpg",

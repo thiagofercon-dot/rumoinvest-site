@@ -17,19 +17,7 @@
   "Juros futuros",
   "Imposto de Renda renda fixa"
  ],
- "sources": [
-  {
-   "t": "Money Times: Tesouro Direto hoje, Prefixado 2029 volta a pagar mais de 15% ao ano com pressão fiscal e juros dos EUA",
-   "url": "https://www.moneytimes.com.br/tesouro-direto-hoje-prefixado-2029-volta-a-pagar-mais-de-15-ao-ano-com-pressao-fiscal-e-juros-dos-eua-mlim/",
-   "at": "19/11/2026 12:40"
-  },
-  {
-   "t": "InvestNews: Tesouro Direto hoje, taxas recuam e Prefixado 2029 volta a pagar menos de 15% (taxas do Tesouro Nacional de 17/11)",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-queda-17112026/",
-   "at": "17/11/2026 09:42"
-  },
-  "Relatório de Mercado RumoInvest, edição intradia de 19/11 às 12h (juros futuros DI, manhã de 19/11)"
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório do Drive com seção de renda fixa em 19/11 13:10; relatório de mercado das 12h usado só para os juros futuros)",
  "source_topic": "Tesouro Prefixado 2029 acima de 15% e marcação a mercado",
  "image": "assets/covers/tesouro-prefixado-2029-volta-a-pagar-mais-de-15.jpg",

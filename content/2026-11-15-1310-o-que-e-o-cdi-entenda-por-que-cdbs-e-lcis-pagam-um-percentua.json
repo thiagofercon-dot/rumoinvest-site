@@ -16,28 +16,7 @@
   "Educação Financeira"
  ],
  "focus_kw": "O que é CDI",
- "sources": [
-  {
-   "t": "Rankia: Copom decide a Selic (4/11): quanto rende o CDI com 13,75% ou 13,50% (CDI de 13,65% ao ano, dado de 3/11/2026)",
-   "url": "https://rankia.com.br/copom-4-novembro-decisao-selic-quanto-rende-cdi/",
-   "at": "03/11/2026"
-  },
-  {
-   "t": "Investalk BB: O que é CDI e o que a sigla tem a ver com seus investimentos",
-   "url": "https://investalk.bb.com.br/noticias/quero-aprender/o-que-e-cdi-e-o-que-a-sigla-tem-a-ver-com-seus-investimentos",
-   "at": "15/11/2026 13:10"
-  },
-  {
-   "t": "Folha de Pernambuco: Banco Central mantém juros básicos em 13,75% ao ano (decisão do Copom de 4/11/2026)",
-   "url": "https://www.folhape.com.br/economia/banco-central-surpreende-e-mantem-juros-basicos-em-1375-ao-ano/522444/",
-   "at": "04/11/2026"
-  },
-  {
-   "t": "Valor Final: calendário do Copom (próxima reunião em 8 e 9/12/2026)",
-   "url": "https://valorfinal.com.br/copom",
-   "at": "15/11/2026 13:10"
-  }
- ],
+ "sources": [],
  "source_doc": "pesquisa-web-renda-fixa",
  "source_topic": "CDI e percentual do CDI",
  "image": "assets/covers/o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-.jpg",

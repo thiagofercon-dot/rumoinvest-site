@@ -17,33 +17,7 @@
   "CDB",
   "Renda Fixa"
  ],
- "sources": [
-  {
-   "t": "XP Investimentos: Boletim Focus — mercado projeta Selic de 13,00% ao fim de 2027",
-   "url": "https://conteudos.xpi.com.br/economia/boletim-focus-mercado-projeta-selic-de-1300-ao-fim-de-2027-23-11-2026/",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "InfoMoney: Boletim Focus eleva projeções para inflação e dólar e prevê Selic a 13% em 2027",
-   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/",
-   "at": "23/11/2026"
-  },
-  {
-   "t": "InfoMoney: Tesouro Direto hoje — inflação implícita (taxas de 18/11, fonte Tesouro Nacional)",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-inflacao-implicita-18112026/amp/",
-   "at": "18/11/2026 11:01"
-  },
-  {
-   "t": "Brasil de Fato: Banco Central mantém juros básicos em 13,75% ao ano",
-   "url": "https://www.brasildefato.com.br/2026/11/04/banco-central-surpreende-e-mantem-juros-basicos-em-1375-ao-ano/",
-   "at": "04/11/2026"
-  },
-  {
-   "t": "InfoMoney: Tesouro Direto hoje — prefixados sobem (IPCA de outubro: 4,63% em 12 meses)",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-12112026/amp/",
-   "at": "12/11/2026 10:05"
-  }
- ],
+ "sources": [],
  "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 23/11 13:10; relatório de mercado de 23/11 12h sem seção de renda fixa)",
  "source_topic": "Focus de 23/11: Selic 13% em 2027 e efeito em Tesouro Selic, prefixado e CDB",
  "image": "assets/covers/focus-selic-2027-tesouro.jpg",

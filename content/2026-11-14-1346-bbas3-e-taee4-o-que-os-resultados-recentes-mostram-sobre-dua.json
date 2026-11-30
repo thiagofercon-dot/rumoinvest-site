@@ -18,18 +18,8 @@
  ],
  "sources": [
   {
-   "t": "B3 (boletins e cotações)",
-   "url": "https://www.b3.com.br",
-   "at": "13/11/2026"
-  },
-  {
    "t": "CVM RAD (comunicados ao mercado)",
-   "url": "https://www.rad.cvm.gov.br",
-   "at": "13/11/2026"
-  },
-  {
-   "t": "Relatório de Fechamento RumoInvest",
-   "at": "13/11/2026"
+   "url": "https://www.rad.cvm.gov.br"
   }
  ],
  "source_doc": "Relatório de Fechamento RumoInvest - 13/11",

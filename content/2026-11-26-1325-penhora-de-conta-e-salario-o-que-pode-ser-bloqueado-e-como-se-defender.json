@@ -16,37 +16,7 @@
   "40 salários mínimos",
   "Bloqueio de conta"
  ],
- "sources": [
-  {
-   "t": "LegJur: Código de Processo Civil, art. 833",
-   "url": "https://www.legjur.com/legislacao/art/LEI_00131052015-833",
-   "at": "29/08/2026"
-  },
-  {
-   "t": "Projuris: Código de Processo Civil, art. 854",
-   "url": "https://www.projuris.com.br/novo-cpc/art-854-do-novo-cpc/"
-  },
-  {
-   "t": "Contábeis: STJ permite bloqueio antes de citação em execução fiscal",
-   "url": "https://www.contabeis.com.br/noticias/79727/stj-permite-bloqueio-antes-de-citacao-em-execucao-fiscal/",
-   "at": "04/10/2026"
-  },
-  {
-   "t": "Conjur: STJ define critérios para penhora excepcional do salário (Tema 1.230)",
-   "url": "https://conjur.com.br/2026-set-16/stj-define-criterios-para-penhora-excepcional-do-salario-do-devedor/",
-   "at": "16/09/2026 08:54"
-  },
-  {
-   "t": "Migalhas: teses sobre 40 salários mínimos (Tema 1.285)",
-   "url": "https://www.migalhas.com.br/quentes/468727/stj-poupanca-usada-como-conta-corrente-nao-afasta-impenhorabilidade",
-   "at": "17/11/2026"
-  },
-  {
-   "t": "Migalhas: prazo para alegar a proteção (Tema 1.235)",
-   "url": "https://www.migalhas.com.br/coluna/cpc-na-pratica/461699/stj-interpreta-restritivamente-o-art-833-x-do-cpc-15",
-   "at": "06/08/2026"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 3,
   "term": "Penhora e bloqueio de contas",

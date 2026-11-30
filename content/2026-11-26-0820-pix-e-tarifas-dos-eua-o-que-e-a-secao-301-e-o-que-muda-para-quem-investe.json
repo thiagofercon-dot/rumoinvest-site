@@ -16,28 +16,7 @@
   "Dólar hoje",
   "Educação financeira"
  ],
- "sources": [
-  {
-   "t": "Estado de Minas: EUA propõem nova tarifa sobre açúcar e aviões brasileiros",
-   "url": "https://www.em.com.br/economia/2026/11/7543945-eua-propoem-nova-tarifa-sobre-acucar-e-avioes-brasileiros-e-ampliam-pressao-sobre-o-governo-lula.html",
-   "at": "25/11/2026 11:27"
-  },
-  {
-   "t": "ND Mais: tarifas dos EUA sobre o Brasil, Seção 301 e Pix",
-   "url": "https://ndmais.com.br/economia/trump-tarifas-dos-eua-sobre-o-brasil-10-aeronaves-acucar-secao-301/",
-   "at": "25/11/2026 16:40"
-  },
-  {
-   "t": "TV Sim Brasil: reação do governo à proposta tarifária e o Pix",
-   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/25/tarifa-eua-avioes-acucar-mira-pix-lula",
-   "at": "25/11/2026 23:28"
-  },
-  {
-   "t": "Guia de TI: investigação dos EUA questiona regras do Pix, mas tarifas miram aviões e açúcar",
-   "url": "https://guiadeti.com.br/noticias/pix-questionado-investigacao-comercial-eua-brasil/",
-   "at": "26/11/2026 02:06"
-  }
- ],
+ "sources": [],
  "trend": {
   "rank": 2,
   "term": "Pix na mira dos EUA e novas tarifas ao Brasil",

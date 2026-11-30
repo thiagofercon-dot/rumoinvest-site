@@ -19,109 +19,12 @@
  ],
  "sources": [
   {
-   "t": "Money Times: Ibovespa fecha em queda, mas sobe mais de 6% na semana",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/",
-   "at": "27/11/2026 18:31"
-  },
-  {
-   "t": "Diário do Grande ABC: fechamento do mercado financeiro",
-   "url": "https://www.dgabc.com.br/Noticia/4371197/fechamento-do-mercado-financeiro",
-   "at": "27/11/2026 18:40"
-  },
-  {
-   "t": "FIIs.com.br: IFIX sobe 2,38% e ganha 5,14% na semana",
-   "url": "https://fiis.com.br/noticias/ifix-fechamento-alta-semana-271126/",
-   "at": "27/11/2026 18:50"
-  },
-  {
-   "t": "Bitcoin.com News: Wall Street tem melhor semana desde 2022",
-   "url": "https://news.bitcoin.com/pt/market-updates/bitcoin-fica-para-tras-wall-street-tem-melhor-semana-desde-2022/",
-   "at": "28/11/2026 05:40"
-  },
-  {
    "t": "Banco Central: decisão do Copom sobre a Selic",
-   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota",
-   "at": "04/11/2026"
-  },
-  {
-   "t": "B3: indicadores financeiros (CDI)",
-   "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/mercado-de-derivativos/indicadores/indicadores-financeiros/",
-   "at": "28/11/2026 07:20"
-  },
-  {
-   "t": "Safras & Mercado: agenda de 30/11 a 4/12",
-   "url": "https://safras.com.br/de-30-de-novembro-e-4-de-dezembro-mercado-acompanha-indicadores-do-agro",
-   "at": "27/11/2026"
-  },
-  {
-   "t": "XP Investimentos: projeção para o PIB do 3º trimestre",
-   "url": "https://conteudos.xpi.com.br/economia/pib-deve-registrar-queda-de-02-no-3o-trimestre/",
-   "at": "26/11/2026"
-  },
-  {
-   "t": "NeoFeed: expectativas para o PIB",
-   "url": "https://neofeed.com.br/experts/euforia-com-trabuco-ameniza-efeito-de-pib-negativo-mas-abre-brecha-para-mais-pressao-sobre-o-bc/",
-   "at": "27/11/2026 11:35"
-  },
-  {
-   "t": "TV Sim Brasil: IBC-Br do 3º trimestre (dados do Banco Central)",
-   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/16/ibc-br-terceiro-trimestre-recua-09-pior-ano",
-   "at": "16/11/2026 15:48"
-  },
-  {
-   "t": "Dados Brasil: calendário do IBGE e do Copom",
-   "url": "https://dadosbrasil.wiki.br/calendario/",
-   "at": "07/11/2026"
-  },
-  {
-   "t": "Agência Brasil: prazo da 1ª parcela do 13º",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o",
-   "at": "24/11/2026"
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
   },
   {
    "t": "FGTS/Caixa: ressarcimento de cotas do PIS/Pasep",
-   "url": "https://www.fgts.gov.br/Paginas/trabalhador/ressarcimento-pis-pasep.aspx",
-   "at": "27/11/2026 19:20"
-  },
-  {
-   "t": "Status Invest: agenda de proventos",
-   "url": "https://statusinvest.com.br/acoes/proventos/ibovespa",
-   "at": "28/11/2026 07:20"
-  },
-  {
-   "t": "InfoMoney: Porto (PSSA3) e proventos",
-   "url": "https://www.infomoney.com.br/mercados/porto-pssa3-fara-pagamento-de-dividendos-adicionais-na-sexta-feira/",
-   "at": "23/11/2026 07:27"
-  },
-  {
-   "t": "Rico: calendário de dividendos de FIIs",
-   "url": "https://riconnect.rico.com.vc/analises/fiis-calendario-de-dividendos/",
-   "at": "28/11/2026 07:20"
-  },
-  {
-   "t": "FIIs.com.br: XPML11 em novembro",
-   "url": "https://fiis.com.br/noticias/fundo-xpml11-dividendo-novembro-2026/",
-   "at": "28/11/2026 07:20"
-  },
-  {
-   "t": "FIIs.com.br: BTLG11 em novembro",
-   "url": "https://fiis.com.br/noticias/btlg11-anuncia-dividendos-novembro-veja/",
-   "at": "28/11/2026 07:20"
-  },
-  {
-   "t": "InfoMoney: Tesouro Direto no fechamento de 27/11",
-   "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-27112026/",
-   "at": "27/11/2026 18:15"
-  },
-  {
-   "t": "Investing.com Brasil: criptomoedas",
-   "url": "https://br.investing.com/crypto",
-   "at": "28/11/2026 07:20"
-  },
-  {
-   "t": "Google Finance: cotações de referência",
-   "url": "https://www.google.com/finance",
-   "at": "27/11/2026 18:03 e 28/11/2026 07:20"
+   "url": "https://www.fgts.gov.br/Paginas/trabalhador/ressarcimento-pis-pasep.aspx"
   }
  ],
  "source_doc": "Relatório de Mercado - 28/11 - 07h (Drive id 1z7DvKOOS6is5UrhsQPoWAyQhBiPAKGC5bBHpmSDLIy8)",
