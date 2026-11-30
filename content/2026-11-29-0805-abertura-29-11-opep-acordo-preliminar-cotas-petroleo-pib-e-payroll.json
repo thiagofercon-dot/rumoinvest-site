@@ -119,7 +119,7 @@
    "type": "image",
    "src": "assets/figuras/abertura-29-11-opep-acordo-preliminar-cotas-petroleo-pib-e-payroll-1.jpg",
    "alt": "Navio de carga ao lado de uma plataforma de petróleo no mar ao entardecer",
-   "caption": "Navio e plataforma de petróleo. Imagem ilustrativa gerada por IA (Gemini)."
+   "caption": "Navio e plataforma de petróleo. Imagem ilustrativa."
   },
   {
    "type": "h2",
@@ -248,7 +248,7 @@
    "type": "image",
    "src": "assets/figuras/abertura-29-11-opep-acordo-preliminar-cotas-petroleo-pib-e-payroll-2.jpg",
    "alt": "Galpões logísticos, torres de escritórios e avenida arborizada em uma grande cidade",
-   "caption": "Galpões e escritórios, tipos de imóveis presentes em FIIs. Imagem ilustrativa gerada por IA (Gemini); não representa um fundo específico."
+   "caption": "Galpões e escritórios, tipos de imóveis presentes em FIIs. Imagem ilustrativa; não representa um fundo específico."
   },
   {
    "type": "ul",
