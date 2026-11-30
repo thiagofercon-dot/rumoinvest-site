@@ -1,0 +1,218 @@
+{
+ "slug": "cyber-monday-a-vista-com-desconto-ou-parcelado-sem-juros-como-fazer-a-conta",
+ "title": "Cyber Monday: à vista com desconto ou parcelado sem juros? Faça a conta",
+ "subtitle": "Com R$ 1.000 como exemplo, entenda em 5 minutos quando o desconto compensa, o que a lei manda informar e o que conferir antes de comprar.",
+ "category": "educacao",
+ "date": "2026-11-30",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Cyber Monday: compare preço à vista e parcelado sem juros com um exemplo de R$ 1.000, calcule o desconto que compensa e conheça seus direitos.",
+ "focus_kw": "Cyber Monday à vista ou parcelado",
+ "tags": [
+  "Cyber Monday 2026",
+  "À vista ou parcelado",
+  "Parcelado sem juros",
+  "Desconto à vista",
+  "Direitos do consumidor"
+ ],
+ "sources": [
+  {
+   "t": "Planalto: Lei nº 13.455/2017, preços por forma de pagamento",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm"
+  },
+  {
+   "t": "Planalto: Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+   "url": "https://www.planalto.gov.br/CCIVIL_03/leis/L8078compilado.htm"
+  },
+  {
+   "t": "Procon-SP: como planejar compras com o 13º salário",
+   "url": "https://www.procon.sp.gov.br/13o-salario-a-vista-procon-sp-orienta-como-planejar-as-suas-compras/"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Cyber Monday 2026",
+  "ref": "30/11"
+ },
+ "source_doc": "Relatório de Tendências - 30/11 - 07h20 (Drive id 119TTnGipHz8EGxlQuWxr4Xc1T8IZ2cL1D3dESnh9v-Q)",
+ "source_topic": "Cyber Monday 30/11: preço à vista com desconto x parcelado sem juros",
+ "body": [
+  {
+   "type": "p",
+   "text": "Na **Cyber Monday**, nesta segunda-feira (30/11), a dúvida aparece na hora de fechar o carrinho: pagar à vista com desconto ou parcelar sem juros? A resposta depende de uma conta simples e de o dinheiro existir de verdade."
+  },
+  {
+   "type": "h2",
+   "text": "O que a lei manda informar"
+  },
+  {
+   "type": "p",
+   "text": "A Lei nº 13.455/2017 permite cobrar preços diferentes conforme o prazo ou o meio de pagamento. O desconto oferecido precisa aparecer em **local e formato visíveis**."
+  },
+  {
+   "type": "p",
+   "text": "Nas vendas com crédito ou financiamento, o Código de Defesa do Consumidor exige informação prévia sobre preço, juros, acréscimos, número de parcelas e **total a pagar com e sem financiamento**. Quem antecipa a quitação tem direito à redução proporcional dos juros e encargos."
+  },
+  {
+   "type": "h2",
+   "text": "A conta com R$ 1.000"
+  },
+  {
+   "type": "p",
+   "text": "Exemplo **ilustrativo**: um produto custa **R$ 920 à vista** ou **10 parcelas de R$ 100**, a primeira em um mês. Você tem R$ 1.000 guardados em uma aplicação com liquidez que rende o equivalente à Selic de 13,75% ao ano."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Escolha",
+    "O que acontece com os R$ 1.000",
+    "Sobra após 10 meses"
+   ],
+   "rows": [
+    [
+     "À vista",
+     "Paga R$ 920 e mantém R$ 80 aplicados",
+     "**cerca de R$ 86,95**"
+    ],
+    [
+     "Parcelado",
+     "Mantém tudo aplicado e saca R$ 100 por mês",
+     "**cerca de R$ 48,38**"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Neste caso, o desconto à vista deixa cerca de **R$ 38,57** a mais. Premissas simplificadas: rendimento de cerca de 1,08% ao mês antes do imposto e 0,84% depois de um IR de 22,5%, sem taxas e com a [Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) constante. Rendimentos reais variam."
+  },
+  {
+   "type": "h2",
+   "text": "E se o desconto for pequeno?"
+  },
+  {
+   "type": "p",
+   "text": "Com apenas **3% de desconto** (R$ 970), sobrariam R$ 30, que virariam cerca de R$ 32,61. Aí o parcelado, com R$ 48,38, fica na frente. Nessas premissas, o empate está perto de **4,5% de desconto**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o juro escondido no sem juros",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Quando a loja oferece R$ 920 à vista ou 10 vezes de R$ 100, escolher as parcelas significa abrir mão de R$ 80 de desconto. No exemplo **ilustrativo**, isso equivale a pagar cerca de **1,55% ao mês** para usar o prazo."
+    },
+    {
+     "type": "p",
+     "text": "É mais do que os 0,84% líquidos que o dinheiro renderia na hipótese acima. Por isso o desconto ganha."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/cyber-monday-a-vista-com-desconto-ou-parcelado-sem-juros-como-fazer-a-conta-1.jpg",
+   "alt": "Mulher apoia o celular sobre uma mesa de madeira e olha para o jardim"
+  },
+  {
+   "type": "h2",
+   "text": "Quando a conta muda"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Se pagar à vista zera a sua reserva**, um imprevisto pode levar a uma dívida cara.",
+    "**Se o dinheiro parado vai ser gasto**, a vantagem de parcelar desaparece.",
+    "**Se não há dinheiro para pagar à vista**, a pergunta é outra: a parcela cabe no orçamento até o fim?",
+    "**Se a fatura atrasar**, o [rotativo do cartão](#materia-juros-compostos-no-cartao-por-que-a-divida-do-rotativo-cresce-tao-rapido) pode apagar qualquer desconto."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Antes de clicar em comprar"
+  },
+  {
+   "type": "p",
+   "text": "O Procon-SP recomenda planejar, evitar o impulso, pesquisar preços e saber quanto é possível gastar sem prejudicar o orçamento. Some o frete e compare o **preço final**."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confira a loja e o destinatário do Pix: veja o guia de [golpes na Black Friday](#materia-golpes-na-black-friday-como-se-proteger-e-o-que-fazer-se-pagou-por-pix).",
+    "Em compras pela internet, há **7 dias** para desistir; entenda o [direito de arrependimento](#materia-direito-de-arrependimento-o-que-fazer-depois-da-black-friday-e-antes-da-cyber-monday).",
+    "Anote as parcelas já assumidas antes de criar outra."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O dinheiro das parcelas futuras não combina com ativos que oscilam, como ações abaixo de R$ 10 ou fundos como MXRF11 e GARE11. Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: à vista ou parcelado",
+   "center": "Cyber Monday",
+   "branches": [
+    {
+     "label": "Preço",
+     "items": [
+      "Valor final com frete",
+      "Desconto real",
+      "Total das parcelas"
+     ]
+    },
+    {
+     "label": "Conta",
+     "items": [
+      "Quanto o dinheiro rende",
+      "Descontar o imposto",
+      "Achar o empate"
+     ]
+    },
+    {
+     "label": "Orçamento",
+     "items": [
+      "Preservar a reserva",
+      "Somar parcelas antigas",
+      "Evitar o rotativo"
+     ]
+    },
+    {
+     "label": "Direitos",
+     "items": [
+      "Informação clara",
+      "7 dias on-line",
+      "Quitação antecipada"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A loja pode cobrar menos no pagamento à vista?",
+     "a": "Sim. A Lei nº 13.455/2017 permite diferenciar preços pelo prazo ou meio de pagamento, com o desconto informado de forma visível."
+    },
+    {
+     "q": "Parcelado sem juros sempre vale mais a pena?",
+     "a": "Não. Se houver desconto relevante à vista, parcelar significa abrir mão dele. Faça a conta com o preço final."
+    },
+    {
+     "q": "Qual desconto compensa pagar à vista?",
+     "a": "Depende de quanto seu dinheiro rende, do imposto e do número de parcelas. No exemplo ilustrativo com 10 parcelas, o empate ficou perto de 4,5%."
+    },
+    {
+     "q": "Posso antecipar parcelas de uma compra com juros?",
+     "a": "O Código de Defesa do Consumidor assegura a quitação antecipada com redução proporcional dos juros e encargos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de comprar ou investir, monte a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e depois veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/cyber-monday-a-vista-com-desconto-ou-parcelado-sem-juros-como-fazer-a-conta.jpg",
+ "canva_media_id": "MAHcY3mCgz4",
+ "image_alt": "Homem no sofá segura um cartão diante de um notebook, com caixas de encomenda ao lado"
+}

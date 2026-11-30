@@ -1,0 +1,238 @@
+{
+ "slug": "opep-adia-cotas-para-junho-e-por-que-o-brent-tem-dois-precos",
+ "title": "Opep+ adia cotas para junho: o que muda e por que o Brent tem dois preços",
+ "subtitle": "Próxima decisão sobre a produção fica para 6 de junho de 2027. Entenda a disputa sobre capacidade e a troca do contrato de petróleo nesta segunda.",
+ "category": "educacao",
+ "date": "2026-11-30",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Opep+ adia para junho a decisão sobre cotas de petróleo. Entenda capacidade de produção, contratos do Brent e o efeito do dólar no preço em reais.",
+ "focus_kw": "Opep+ cotas de petróleo",
+ "tags": [
+  "Opep+",
+  "Cotas de petróleo",
+  "Petróleo Brent",
+  "Contrato futuro",
+  "Petróleo e inflação"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 3,
+  "term": "Opep+ adia decisão sobre cotas",
+  "ref": "30/11"
+ },
+ "source_doc": "Relatório de Tendências - 30/11 - 07h20 (Drive id 119TTnGipHz8EGxlQuWxr4Xc1T8IZ2cL1D3dESnh9v-Q)",
+ "source_topic": "Opep+ pós-reunião de 29/11: adiamento para junho, capacidade sustentável e contratos do Brent",
+ "body": [
+  {
+   "type": "p",
+   "text": "A decisão sobre as próximas **cotas de petróleo da Opep+** ficou para junho. O grupo, que reúne países da Opep e aliados como a Rússia, fez no domingo (29/11) um encontro ministerial por videoconferência."
+  },
+  {
+   "type": "h2",
+   "text": "O que saiu da reunião"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tema",
+    "O que informa o comunicado"
+   ],
+   "rows": [
+    [
+     "Capacidade de produção",
+     "Avaliação aprovada como referência para as bases de 2027"
+    ],
+    [
+     "Pontos em aberto",
+     "Alguns países pediram novas conversas com os consultores, até o fim de março de 2027"
+    ],
+    [
+     "Próximos níveis de produção",
+     "Decisão em **6 de junho de 2027**, ou antes se o mercado permitir"
+    ],
+    [
+     "Acompanhamento",
+     "Comitê ministerial se reúne a cada dois meses"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Sobre o **1º trimestre de 2027**, a imprensa informa, com base em delegados, que os sete principais produtores do grupo vão manter as metas: Arábia Saudita, Rússia, Iraque, Kuwait, Cazaquistão, Argélia e Omã. O comunicado do encontro ampliado não detalha esse trimestre."
+  },
+  {
+   "type": "h2",
+   "text": "Por que a capacidade gera disputa"
+  },
+  {
+   "type": "p",
+   "text": "**Capacidade máxima sustentável** é, em linhas gerais, quanto um país consegue produzir de forma contínua. Ela ajuda a definir o ponto de partida das cotas. Uma base maior pode abrir espaço para vender mais, por isso a medição vira negociação. Segundo a imprensa, o Iraque contesta a estimativa feita para o país."
+  },
+  {
+   "type": "h2",
+   "text": "Por que aparecem dois preços para o Brent"
+  },
+  {
+   "type": "p",
+   "text": "O petróleo Brent é negociado em **contratos futuros**, cada um com um mês de entrega. Nesta segunda (30/11) é o último dia de negociação do contrato de janeiro. A partir de terça, o de fevereiro passa à frente nas telas."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Contrato Brent",
+    "Fechamento em 27/11 (por barril)"
+   ],
+   "rows": [
+    [
+     "Janeiro de 2027",
+     "US$ 95,44"
+    ],
+    [
+     "Fevereiro de 2027",
+     "US$ 90,84"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A diferença é de **US$ 4,60**. Quem comparar um contrato com o outro verá uma queda aparente de cerca de **4,8%**, mesmo sem nenhum deles ter se movido. Compare sempre o mesmo vencimento."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/opep-adia-cotas-para-junho-e-por-que-o-brent-tem-dois-precos-1.jpg",
+   "alt": "Navio-tanque em um porto ao nascer do sol, com moedas sobre o cais de pedra"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o barril também depende do dólar",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com valores redondos e hipotéticos:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Barril",
+      "Dólar",
+      "Preço em reais"
+     ],
+     "rows": [
+      [
+       "US$ 90",
+       "R$ 5,50",
+       "**R$ 495**"
+      ],
+      [
+       "US$ 90",
+       "R$ 5,80",
+       "**R$ 522**"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O barril não mudou em dólar, mas ficou cerca de 5,5% mais caro em reais. Para entender o câmbio de fim de mês, veja o que é a [PTAX](#materia-ptax-o-que-e-a-taxa-do-dolar-e-por-que-o-fim-do-mes-mexe-com-ela)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que isso tem a ver com o seu dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "Petróleo influencia combustíveis, frete e inflação, mas o repasse não é automático: câmbio, impostos e decisões das empresas pesam. A inflação, por sua vez, entra na conta da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes), que mexe com a renda fixa e pode afetar o preço de fundos imobiliários como MXRF11 e GARE11."
+  },
+  {
+   "type": "p",
+   "text": "Na Bolsa, petroleiras como a Petrobras (**PETR4**) têm receita ligada ao barril, mas a ação também reage a custos, dividendos, política e câmbio."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui em diante"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O fim de **março de 2027**, prazo das conversas sobre capacidade.",
+    "O encontro de **6 de junho de 2027**.",
+    "A produção efetiva, que pode ficar longe da cota.",
+    "**Erro comum:** comprar ou vender uma ação apenas pela manchete."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para a base do assunto, leia [o que é a Opep+](#materia-opep-o-que-e-e-por-que-a-reuniao-deste-domingo-importa-para-o-petroleo). Conteúdo educativo, sem recomendação de compra ou venda. Ações oscilam e rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Opep+ e Brent",
+   "center": "Petróleo",
+   "branches": [
+    {
+     "label": "Reunião",
+     "items": [
+      "Capacidade como referência",
+      "Conversas até março",
+      "Decisão em junho"
+     ]
+    },
+    {
+     "label": "Brent",
+     "items": [
+      "Contratos por mês",
+      "Janeiro vence 30/11",
+      "Comparar igual com igual"
+     ]
+    },
+    {
+     "label": "Câmbio",
+     "items": [
+      "Barril cotado em dólar",
+      "Real mais fraco encarece"
+     ]
+    },
+    {
+     "label": "Bolso",
+     "items": [
+      "Combustível e frete",
+      "Inflação e Selic",
+      "Ações oscilam"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando a Opep+ volta a decidir sobre a produção?",
+     "a": "O próximo encontro ministerial está marcado para 6 de junho de 2027, com possibilidade de decisão antes se o mercado permitir."
+    },
+    {
+     "q": "O que é uma cota de produção?",
+     "a": "É o limite de produção combinado para um país participante."
+    },
+    {
+     "q": "Por que vejo preços diferentes para o Brent?",
+     "a": "Entre outros motivos, as fontes podem mostrar contratos de meses diferentes ou horários distintos."
+    },
+    {
+     "q": "O adiamento muda o preço da gasolina agora?",
+     "a": "Não há efeito automático. O preço no Brasil depende de câmbio, impostos, decisões das empresas e outros fatores."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e como a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) afeta o seu dinheiro."
+  }
+ ],
+ "image": "assets/covers/opep-adia-cotas-para-junho-e-por-que-o-brent-tem-dois-precos.jpg",
+ "canva_media_id": "MAHcY971TXY",
+ "image_alt": "Tanques de petróleo e tubulações em um terminal à beira-mar ao entardecer"
+}
