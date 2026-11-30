@@ -18,6 +18,7 @@ for f in sorted([x for x in glob.glob(os.path.join(root, 'content', '*.json')) i
     for k in ('slug', 'title', 'subtitle', 'category', 'date', 'body'):
         assert k in a, f'{os.path.basename(f)}: falta {k}'
     assert a['category'] in CATS, a['slug']
+    for k in ('source_doc','source_topic','canva_media_id'): a.pop(k,None)
     arts.append(a)
 
 tpl = open(os.path.join(root, 'template.html'), encoding='utf-8').read()

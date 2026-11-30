@@ -1,6 +1,8 @@
 import json, glob, os
 root = os.path.dirname(os.path.abspath(__file__))
 arts = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(root, 'content', '*.json'))) if not f.endswith('imagens-pendentes.json')]
+for a in arts:
+    for k in ('source_doc','source_topic','canva_media_id'): a.pop(k,None)
 slugs = [a['slug'] for a in arts]
 assert len(slugs) == len(set(slugs)), 'slugs repetidos'
 for a in arts:
