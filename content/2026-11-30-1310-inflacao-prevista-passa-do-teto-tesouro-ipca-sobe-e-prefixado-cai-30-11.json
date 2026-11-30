@@ -1,0 +1,214 @@
+{
+ "slug": "inflacao-prevista-passa-do-teto-tesouro-ipca-sobe-e-prefixado-cai-30-11",
+ "capa": "dia",
+ "title": "Inflação prevista passa do teto: o que muda no Tesouro IPCA+ e no prefixado",
+ "subtitle": "O Focus de hoje projeta IPCA de 5,17% em 2026, acima do teto de 4,5%. Nesta manhã, o IPCA+ 2032 subiu e o prefixado caiu. Veja a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-11-30",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Focus projeta IPCA de 5,17% em 2026, acima do teto da meta. Veja o que muda no Tesouro IPCA+ e no prefixado, com exemplo de R$ 100.",
+ "focus_kw": "Tesouro IPCA+",
+ "tags": [
+  "Tesouro IPCA+",
+  "Tesouro Prefixado",
+  "Boletim Focus",
+  "Inflação",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: relatório Focus",
+   "url": "https://www.bcb.gov.br/en/publications/focusmarketreadout"
+  },
+  {
+   "t": "IBGE: IPCA de outubro de 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  },
+  {
+   "t": "Tesouro Nacional: taxa de custódia do Tesouro Direto",
+   "url": "https://www.gov.br/tesouronacional/pt-br/noticias/taxa-de-custodia-do-tesouro-direto-cai-para-0-20"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude para renda fixa; apoio: 1iXOqi9lFucxYfszX7a2Iemt9lsQ9Gl4ooXwVTsPb5-o (Relatório de Mercado 30/11 12h, sem seção de renda fixa; imagem do Gemini de macro usada no corpo)",
+ "source_topic": "Focus de 30/11: IPCA projetado acima do teto da meta (5,17% em 2026 e 5,19% em 2027) e Tesouro IPCA+ em alta com prefixado em queda (30/11)",
+ "canva_media_id": "MAHcaLJGxgw",
+ "image": "assets/covers/inflacao-prevista-passa-do-teto-tesouro-ipca-sobe-e-prefixado-cai-30-11.jpg",
+ "image_alt": "Carrinho de compras em miniatura com alimentos, pilhas de moedas e um cofrinho sobre uma mesa de madeira",
+ "body": [
+  {
+   "type": "p",
+   "text": "O mercado voltou a elevar as projeções de inflação. No **Boletim Focus** desta segunda-feira (30/11), pesquisa semanal do Banco Central com instituições financeiras e consultorias, a estimativa para o IPCA de 2026 passou de 5,15% para **5,17%**. A de 2027 foi de 5,12% para **5,19%**."
+  },
+  {
+   "type": "p",
+   "text": "As duas estão acima do **teto da meta**. O objetivo é inflação de 3% ao ano, com tolerância de 1,5 ponto, ou seja, até 4,5%. Em 12 meses até outubro, o IPCA medido pelo IBGE somou 4,63%. Para a Selic, hoje em 13,75%, o Focus manteve 13,75% no fim de 2026 e 13% no fim de 2027. O Copom volta a se reunir em 8 e 9 de dezembro."
+  },
+  {
+   "type": "h2",
+   "text": "O que aconteceu no Tesouro Direto"
+  },
+  {
+   "type": "p",
+   "text": "Na manhã de hoje, os dois principais tipos de título com prazo longo andaram em direções opostas:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título",
+    "Sexta (27/11)",
+    "Hoje (manhã)"
+   ],
+   "rows": [
+    [
+     "Prefixado 2029",
+     "13,80% ao ano",
+     "13,72% ao ano"
+    ],
+    [
+     "Prefixado 2032",
+     "14,17% ao ano",
+     "14,09% ao ano"
+    ],
+    [
+     "IPCA+ 2032",
+     "IPCA + 7,35%",
+     "IPCA + 7,44%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As taxas mudam ao longo do dia, então confira o valor na hora. No **prefixado**, você conhece a taxa desde o início, se ficar até o vencimento. No **IPCA+**, recebe a inflação do período mais uma taxa fixa, o chamado juro real."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/inflacao-prevista-passa-do-teto-tesouro-ipca-sobe-e-prefixado-cai-30-11-1.jpg",
+   "alt": "Vista aérea de um centro financeiro à beira-mar, com um porto de contêineres em primeiro plano"
+  },
+  {
+   "type": "h2",
+   "text": "A conta que compara os dois"
+  },
+  {
+   "type": "p",
+   "text": "Dividindo as taxas de 2032 (1,1409 por 1,0744), chega-se a cerca de **6,19% ao ano**. É a [inflação implícita](#materia-inflacao-implicita-no-tesouro-direto-chega-a-7-ao-ano-o-que-o-mercado-embute-nos-precos): a inflação média que faria os dois renderem o mesmo. Acima dela, o IPCA+ rende mais; abaixo, o prefixado leva vantagem. É uma aproximação, porque o prefixado vence em janeiro de 2032 e o IPCA+, em agosto."
+  },
+  {
+   "type": "p",
+   "text": "Esse número está acima dos 5,19% que o Focus projeta para 2027. Mas são medidas diferentes: a implícita cobre vários anos e também embute um prêmio pelo risco de a inflação surpreender. Projeções erram para os dois lados."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 100 rendendo a taxa contratada por um ano, com Imposto de Renda de 17,5% sobre o ganho. Não considera a taxa de custódia nem a variação de preço do título."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Bruto",
+      "Após IR"
+     ],
+     "rows": [
+      [
+       "Prefixado a 14,09%",
+       "R$ 114,09",
+       "R$ 111,62"
+      ],
+      [
+       "IPCA+ com inflação de 3%",
+       "R$ 110,66",
+       "R$ 108,80"
+      ],
+      [
+       "IPCA+ com inflação de 5,19%",
+       "R$ 113,02",
+       "R$ 110,74"
+      ],
+      [
+       "IPCA+ com inflação de 8%",
+       "R$ 116,04",
+       "R$ 113,23"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Com inflação de 5,19%, uma compra de R$ 100 passaria a custar R$ 105,19. O dinheiro após o IR ficaria acima disso nos dois títulos: cerca de 5,3% de ganho real no IPCA+ e 6,1% no prefixado. Se a inflação fosse de 8%, a ordem se inverteria."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Antes do vencimento, o preço oscila"
+  },
+  {
+   "type": "p",
+   "text": "Os dois títulos têm **marcação a mercado**: o preço muda todo dia. Em geral, quando a taxa sobe, o preço do título já comprado cai; quando a taxa cai, o preço sobe. Quem vende antes do prazo pode ganhar ou perder."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Imposto de Renda:** incide só sobre o rendimento, de 22,5% (até 180 dias) a 15% (acima de 720 dias).",
+    "**Custódia:** a B3 cobra taxa anual de 0,20% nesses títulos.",
+    "**Prazo:** para dinheiro de emergência, entenda antes [onde deixar a reserva](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: inflação e Tesouro Direto",
+   "center": "Inflação e Tesouro",
+   "branches": [
+    {
+     "label": "Focus 30/11",
+     "items": [
+      "IPCA 2026: 5,17%",
+      "IPCA 2027: 5,19%",
+      "Teto da meta: 4,5%"
+     ]
+    },
+    {
+     "label": "Prefixado",
+     "items": [
+      "2032: 14,09% ao ano",
+      "Taxa conhecida",
+      "Perde força se a inflação disparar"
+     ]
+    },
+    {
+     "label": "IPCA+",
+     "items": [
+      "2032: IPCA + 7,44%",
+      "Acompanha a inflação",
+      "Preço oscila"
+     ]
+    },
+    {
+     "label": "O que observar",
+     "items": [
+      "Implícita: 6,19%",
+      "Seu prazo",
+      "IR e custódia"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quer entender o juro real?",
+   "text": "Veja [o que é o juro prometido no Tesouro IPCA+](#materia-tesouro-ipca-a-ipca-7-74-o-que-e-juro-real-prometido-e-quanto-rendem-r-100)."
+  }
+ ]
+}
