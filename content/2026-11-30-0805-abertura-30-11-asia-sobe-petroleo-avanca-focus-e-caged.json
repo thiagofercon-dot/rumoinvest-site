@@ -1,0 +1,240 @@
+{
+ "capa": "dia",
+ "slug": "abertura-30-11-asia-sobe-petroleo-avanca-focus-e-caged",
+ "title": "Abertura 30/11: Ásia sobe, petróleo avança e dia tem Focus e Caged",
+ "subtitle": "Último pregão de novembro começa com bolsas asiáticas em alta, apesar de a indústria da China seguir em contração. Ibovespa chega com ganho de 5,15% no mês.",
+ "category": "mercado",
+ "date": "2026-11-30",
+ "time": "08:05",
+ "sentiment": "Otimista",
+ "meta": "Abertura 30/11: Ásia fecha em alta, petróleo sobe e agenda traz Focus, Caged e PTAX. Veja Ibovespa, dólar, dividendos, FIIs e Bitcoin.",
+ "focus_kw": "abertura de mercado 30/11/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Bolsas da Ásia",
+  "Petróleo Brent",
+  "Caged",
+  "Dividendos"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: apresentação do Novo Caged de outubro",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/dados-do-novo-caged-de-outubro-serao-apresentados-na-segunda-feira-30"
+  },
+  {
+   "t": "Governo da China (SCIO): PMI da indústria de novembro",
+   "url": "http://english.scio.gov.cn/pressroom/2026-11/30/content_118794606.html"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 30/11 - 07h (Drive id 1fFsvMp-W5NyUw206YBIKkNxcjb82LWE5BDm7KkDn6F8)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Bolsas da Ásia fecham em alta, com salto de 6,21% do Kospi",
+  "Ibovespa chega ao último pregão do mês com +5,15% e dólar comercial a R$ 5,516",
+  "Dia tem Boletim Focus, leilões do Banco Central e Caged às 14h30"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "O **último pregão de novembro**, nesta segunda-feira (30/11), começa com apetite por risco no exterior: as bolsas da **Ásia** fecharam em alta, os futuros dos **Estados Unidos** subiam cedo e o **petróleo** avançava. Termômetro: **Otimista**. No Brasil, o dia tem Boletim Focus, Caged e formação da PTAX."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-30-11-asia-sobe-petroleo-avanca-focus-e-caged-1.jpg",
+   "alt": "Avenida de um centro financeiro com ônibus, carros, pedestres e prédios ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: Ásia sobe e China segue em contração"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bolsa (30/11)",
+    "Fechamento",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "Kospi (Coreia do Sul)",
+     "5.221,17",
+     "+6,21%"
+    ],
+    [
+     "Nikkei 225 (Japão)",
+     "60.070,75",
+     "+2,32%"
+    ],
+    [
+     "Xangai Composto (China)",
+     "3.674,49",
+     "+1,89%"
+    ],
+    [
+     "Hang Seng (Hong Kong)",
+     "22.902,43",
+     "+0,92%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Pesaram a volta às ações de tecnologia, a cobrança de recursos para um **fundo de estabilização** do mercado na Coreia e a promessa de Pequim de manter dinheiro abundante e apoiar a Bolsa."
+  },
+  {
+   "type": "p",
+   "text": "Isso apesar de o **PMI** oficial da indústria chinesa, termômetro de atividade, marcar **49,4** em novembro, ante 49,3 em outubro. Abaixo de 50 indica contração. Já o índice de produção voltou a crescer, a 50,5."
+  },
+  {
+   "type": "p",
+   "text": "Por volta das 7h52, o contrato **US 500**, referência para o futuro do S&P 500, subia **0,39%**, a 7.325,80 pontos."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo e minério"
+  },
+  {
+   "type": "p",
+   "text": "O **Brent** para fevereiro, que fechou sexta a US$ 90,84, operava na faixa de **US$ 91 a US$ 92** o barril nesta manhã, conforme o horário da cotação. A **Opep+**, grupo de produtores, decidiu no domingo não ajustar a produção no 1º trimestre de 2027. Mesmo com o repique, o petróleo caminha para forte queda em novembro."
+  },
+  {
+   "type": "p",
+   "text": "Na B3, o tema interessa a **PETR4**, **PRIO3** e **BRAV3**. O **minério de ferro**, ligado a **VALE3**, **CSNA3** e **GGBR4**, vem de US$ 90,69 por tonelada na sexta (+0,06%)."
+  },
+  {
+   "type": "h2",
+   "text": "De onde a Bolsa parte"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "27/11",
+    "Dia",
+    "Novembro"
+   ],
+   "rows": [
+    [
+     "Ibovespa",
+     "176.573,35 pontos",
+     "-0,13%",
+     "+5,15%"
+    ],
+    [
+     "Dólar comercial",
+     "R$ 5,516",
+     "-3,97%",
+     "+1,31%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **Selic** está em **13,75% ao ano**. O câmbio e os juros futuros abrem às 9h; o mercado à vista de ações, às 10h."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o placar do mês só fecha hoje",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: R$ 100 que acompanhassem o Ibovespa desde o começo de novembro valiam **R$ 105,15** na sexta. Se o índice cair 1% hoje, o saldo vai a cerca de **R$ 104,10**; se subir 1%, a **R$ 106,20**."
+    },
+    {
+     "type": "p",
+     "text": "Último dia do mês também forma a [PTAX](#materia-ptax-o-que-e-a-taxa-do-dolar-e-por-que-o-fim-do-mes-mexe-com-ela), taxa de câmbio do Banco Central usada em contratos, o que pode aumentar o vaivém do dólar."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Agenda desta segunda (horário de Brasília)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**8h25:** Boletim Focus, com as projeções de economistas.",
+    "**10h30:** dois leilões de linha do Banco Central (venda de dólares com recompra), de até US$ 2 bilhões cada.",
+    "**14h30:** [Caged](#materia-caged-o-que-e-e-como-ler-o-saldo-de-empregos-com-carteira) de outubro; o mercado espera cerca de 100 mil vagas formais.",
+    "**15h30:** Tesouro Nacional comenta a dívida pública de outubro.",
+    "**Na semana:** PIB do 3º trimestre na quarta (2/12) e payroll, o emprego nos EUA, na sexta (4/12)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para o seu bolso, vence hoje o prazo da 1ª parcela do **13º salário**, há [come-cotas](#materia-come-cotas-30-11-por-que-seu-fundo-pode-aparecer-com-menos-cotas) em parte dos fundos e termina a janela das [cotas do PIS/Pasep](#materia-cotas-antigas-do-pis-pasep-como-consultar-e-pedir-ate-30-11)."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos e fundos imobiliários"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-30-11-asia-sobe-petroleo-avanca-focus-e-caged-2.jpg",
+   "alt": "Torre de escritórios envidraçada ao lado de um centro comercial com palmeiras e pedestres"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hoje (30/11):** pagamentos previstos de **MDIA3**, **SAUD3** e **RAIL3** a quem tinha direito.",
+    "**4/12:** **BMGB4** paga R$ 0,10 por ação. Exemplo ilustrativo: 100 ações com direito somam R$ 10, antes de eventual imposto.",
+    "**7/12:** pagamento da **ISAE4**; a data-com, prazo para ter direito, já passou."
+   ]
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ativo",
+    "Preço (27/11)",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "BBAS3",
+     "R$ 16,90",
+     "+2,18%"
+    ],
+    [
+     "TAEE4",
+     "R$ 13,84",
+     "+1,10%"
+    ],
+    [
+     "MXRF11",
+     "R$ 8,96",
+     "+3,11%"
+    ],
+    [
+     "GARE11",
+     "R$ 8,29",
+     "+1,47%"
+    ],
+    [
+     "HGLG11",
+     "R$ 146,30",
+     "+0,92%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cripto"
+  },
+  {
+   "type": "p",
+   "text": "Por volta das 7h51, o **Bitcoin** valia **US$ 59.567,96** (+1,21% em 24 horas), o **Ethereum**, US$ 1.660,91 (+2,09%), e a **Solana**, US$ 71,39 (+2,51%). Os preços mudam a todo momento."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ],
+ "image": "assets/covers/abertura-30-11-asia-sobe-petroleo-avanca-focus-e-caged.jpg",
+ "image_alt": "Xícara de café e caderno sobre a mesa diante de prédios ao nascer do sol",
+ "canva_media_id": "MAHcY5fU670"
+}
