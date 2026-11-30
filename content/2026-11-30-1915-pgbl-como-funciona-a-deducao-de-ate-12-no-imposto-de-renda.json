@@ -1,0 +1,236 @@
+{
+ "slug": "pgbl-como-funciona-a-deducao-de-ate-12-no-imposto-de-renda",
+ "title": "PGBL: como funciona a dedução de até 12% no Imposto de Renda antes de 31/12",
+ "subtitle": "Contribuições feitas dentro de 2026 podem reduzir a base do imposto na declaração de 2027. Veja as condições, a conta em reais e por que o imposto é adiado, não perdoado.",
+ "category": "educacao",
+ "date": "2026-11-30",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "PGBL: veja quem pode deduzir até 12% no Imposto de Renda, o prazo dentro de 2026, a conta em reais, o imposto no resgate e os erros comuns.",
+ "focus_kw": "PGBL",
+ "tags": [
+  "PGBL",
+  "PGBL ou VGBL",
+  "Dedução no Imposto de Renda",
+  "Previdência privada",
+  "Imposto de Renda 2027",
+  "Planejamento financeiro"
+ ],
+ "sources": [
+  {
+   "t": "Receita Federal: quanto é possível deduzir com previdência privada",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/deducoes/despesa-de-previdencia-privada"
+  },
+  {
+   "t": "Planalto: Lei nº 9.532/1997, artigo 11",
+   "url": "https://planalto.gov.br/CCIVIL_03/leis/L9532.htm"
+  },
+  {
+   "t": "Susep: PGBL e VGBL",
+   "url": "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/providencia-complementar-aberta/pgbl-vgbl"
+  },
+  {
+   "t": "Câmara dos Deputados: regra para escolha da tributação na previdência complementar",
+   "url": "https://www.camara.leg.br/noticias/1031352-lei-muda-a-regra-para-escolha-da-tributacao-em-plano-de-previdencia-complementar"
+  },
+  {
+   "t": "Receita Federal: opção pelo regime de tributação da previdência complementar",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2024/agosto/receita-federal-regulamenta-a-opcao-pelo-regime-de-tributacao-de-beneficio-de-previdencia-complementar"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "PGBL e o Imposto de Renda antes do fim do ano",
+  "ref": "30/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 30/11 19:15)",
+ "source_topic": "PGBL antes de 31/12/2026: dedução de até 12%, condições (modelo completo e INSS/regime próprio), diferença para VGBL, tabelas progressiva e regressiva, exemplo em reais",
+ "image": "assets/covers/pgbl-como-funciona-a-deducao-de-ate-12-no-imposto-de-renda.jpg",
+ "image_alt": "Casal sentado à mesa planejando as finanças, com notebook, papéis e um cofrinho, com luzes de fim de ano ao fundo",
+ "canva_media_id": "MAHcbsXGxBA",
+ "body": [
+  {
+   "type": "p",
+   "text": "Com dezembro chegando, o **PGBL** é assunto em alta. O motivo é o calendário: contribuições pagas **dentro de 2026** podem entrar como dedução na declaração do Imposto de Renda de 2027. Antes de correr, vale entender para quem a regra faz sentido."
+  },
+  {
+   "type": "h2",
+   "text": "PGBL e VGBL não são iguais"
+  },
+  {
+   "type": "p",
+   "text": "Os dois são planos de previdência complementar abertos. A diferença principal está no imposto."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ponto",
+    "PGBL",
+    "VGBL"
+   ],
+   "rows": [
+    [
+     "Deduz as contribuições?",
+     "Sim, até o limite",
+     "Não"
+    ],
+    [
+     "Imposto no resgate ou na renda",
+     "Sobre o valor total",
+     "Só sobre os rendimentos"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "As condições para deduzir"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Declarar pelo **modelo completo**, o que usa as deduções legais.",
+    "Respeitar o limite de **12% dos rendimentos tributáveis** considerados na declaração.",
+    "Contribuir também para o **INSS** ou para um regime próprio de servidor. A lei dispensa dessa condição aposentados e pensionistas desses regimes.",
+    "Fazer o pagamento **em 2026**. Seguradoras e entidades costumam ter data e horário-limite próprios, às vezes antes do dia 31: confirme com a sua."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100 mil",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 100.000 de rendimentos tributáveis em 2026, declaração completa e toda a dedução na faixa de 27,5%. O aporte máximo seria de **R$ 12.000** e o imposto calculado poderia ficar até **R$ 3.300 menor**."
+    },
+    {
+     "type": "p",
+     "text": "Esse imposto é **adiado**. No resgate, a cobrança alcança o valor aplicado e os rendimentos. Veja só sobre os R$ 12.000, sem contar rendimento, na tabela regressiva:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Quando resgatar",
+      "Alíquota",
+      "IR sobre R$ 12.000"
+     ],
+     "rows": [
+      [
+       "Até 2 anos",
+       "35%",
+       "R$ 4.200"
+      ],
+      [
+       "10 anos ou mais",
+       "10%",
+       "R$ 1.200"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No resgate rápido, o imposto do exemplo supera a economia de R$ 3.300. O prazo muda bastante o resultado."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Progressiva ou regressiva"
+  },
+  {
+   "type": "p",
+   "text": "Na tabela **regressiva**, a alíquota cai com o tempo de cada depósito: começa em **35%** e chega a **10%** a partir de dez anos. Na **progressiva**, vale a tabela do Imposto de Renda, de isento a **27,5%**. Pela Lei 14.803/2024, a escolha pode ser feita até o momento de receber o benefício ou fazer o primeiro resgate."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Aplicar acima de 12% esperando deduzir tudo: o excedente não reduz a base.",
+    "Usar o modelo simplificado e perder a dedução. Simule os dois modelos.",
+    "Contratar sem ter imposto a pagar: nesse caso, não há o que reduzir.",
+    "Ignorar taxas de administração e de carregamento, carência e a carteira do fundo.",
+    "Aplicar dinheiro que pode fazer falta em pouco tempo, no lugar da [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Onde entram ações, FIIs e Tesouro"
+  },
+  {
+   "type": "p",
+   "text": "Comprar diretamente ações como BBAS3 e TAEE4, cotas de FIIs como MXRF11 e GARE11 ou títulos do Tesouro **não gera essa dedução**. Em compensação, cada alternativa tem liquidez, risco, custo e tributação diferentes. O PGBL é uma ferramenta de longo prazo, que pode complementar a [aposentadoria pelo INSS](#materia-aposentadoria-em-2027-o-que-muda-nas-regras-do-inss-e-por-que-planejar-a-renda-futura)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de contratação. Regras tributárias podem mudar: confirme na Receita Federal ou com um profissional. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: PGBL",
+   "center": "PGBL",
+   "branches": [
+    {
+     "label": "Dedução",
+     "items": [
+      "Até 12%",
+      "Modelo completo",
+      "INSS ou regime próprio"
+     ]
+    },
+    {
+     "label": "Prazo",
+     "items": [
+      "Pagar em 2026",
+      "Data-limite da instituição"
+     ]
+    },
+    {
+     "label": "Resgate",
+     "items": [
+      "IR sobre o total",
+      "Regressiva: 35% a 10%",
+      "Progressiva: até 27,5%"
+     ]
+    },
+    {
+     "label": "Conferir",
+     "items": [
+      "Taxas",
+      "Carência",
+      "Carteira do fundo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre PGBL",
+   "items": [
+    {
+     "q": "Quem usa a declaração simplificada pode deduzir PGBL?",
+     "a": "Não. A dedução das contribuições vale no modelo completo."
+    },
+    {
+     "q": "VGBL reduz o Imposto de Renda?",
+     "a": "As contribuições ao VGBL não são dedutíveis. Em compensação, no resgate o imposto incide só sobre os rendimentos."
+    },
+    {
+     "q": "PGBL é isento de imposto?",
+     "a": "Não. A dedução adia o imposto, que é cobrado no resgate ou no recebimento da renda."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Está começando? Veja o [passo a passo para investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e organize o básico primeiro."
+  }
+ ],
+ "resumo": [
+  "A dedução do PGBL vale até 12% dos rendimentos tributáveis, no modelo completo.",
+  "O aporte precisa ser pago em 2026 para entrar na declaração de 2027.",
+  "O imposto é adiado: no resgate, incide sobre o valor total."
+ ]
+}

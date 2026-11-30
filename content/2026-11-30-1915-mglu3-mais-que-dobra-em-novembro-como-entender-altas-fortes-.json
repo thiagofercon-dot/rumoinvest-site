@@ -1,0 +1,214 @@
+{
+ "slug": "mglu3-mais-que-dobra-em-novembro-como-entender-altas-fortes-na-bolsa",
+ "title": "MGLU3 mais que dobra em novembro: como entender uma alta forte na Bolsa",
+ "subtitle": "A ação do Magazine Luiza subiu perto de 15% no último pregão do mês. Veja a matemática das porcentagens, o que a imprensa apontou e o que conferir antes de agir pelo impulso.",
+ "category": "educacao",
+ "date": "2026-11-30",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "MGLU3 mais que dobrou em novembro: entenda altas fortes na Bolsa, faça a conta em reais e veja o que conferir antes de decidir pelo impulso.",
+ "focus_kw": "MGLU3",
+ "tags": [
+  "MGLU3",
+  "Magazine Luiza",
+  "Ações que mais subiram",
+  "Volatilidade",
+  "Ações abaixo de R$ 10",
+  "Como investir em ações"
+ ],
+ "sources": [
+  {
+   "t": "Portal do Investidor (CVM): Guia CVM do Investidor, Como Funciona a Bolsa de Valores",
+   "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/guias/guia-cvm-como-funciona-a-bolsa.pdf/@@download/file"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "MGLU3 mais que dobra em novembro",
+  "ref": "30/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 30/11 19:15)",
+ "source_topic": "Alta de MGLU3 em 30/11 (perto de 15% no dia, mais que dobrou no mês): matemática das altas e quedas, motivos apontados, preço x valor e cuidados do iniciante",
+ "image": "assets/covers/mglu3-mais-que-dobra-em-novembro-como-entender-altas-fortes-na-bolsa.jpg",
+ "image_alt": "Pessoa de costas segurando um celular dentro de uma loja de eletrodomésticos e televisores",
+ "canva_media_id": "MAHcbou3j5A",
+ "body": [
+  {
+   "type": "p",
+   "text": "**MGLU3**, ação do Magazine Luiza, é assunto em alta. No pregão desta segunda (30/11), subiu **perto de 15%** e encerrou novembro com preço **mais de duas vezes** o do fim de outubro. No mesmo dia, o Ibovespa avançou 1,01%, aos 178.348 pontos."
+  },
+  {
+   "type": "h2",
+   "text": "O que foi apontado como motivo"
+  },
+  {
+   "type": "p",
+   "text": "A cobertura do mercado ligou o movimento a uma combinação de fatores. Não há como medir quanto cada um pesou:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Queda dos juros futuros** nos últimos pregões, em meio à reação à indicação para o Ministério da Fazenda. Juros menores tendem a aliviar varejistas, que dependem de crédito.",
+    "**Resultado do 3º trimestre**, divulgado no início do mês, com sinais de reação nas vendas de outubro, mas ainda com receita menor e lucro pequeno.",
+    "**Expectativa com a Black Friday**, embora o comércio eletrônico como um todo tenha crescido menos do que o projetado."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Em altas muito rápidas, outro mecanismo possível é a recompra de ações por quem apostava na queda. Não reunimos dado que confirme isso neste caso."
+  },
+  {
+   "type": "h2",
+   "text": "A matemática que pouca gente faz"
+  },
+  {
+   "type": "p",
+   "text": "Quanto maior a alta, maior é o estrago que uma queda de porcentagem menor consegue fazer, porque ela incide sobre um valor mais alto."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 que sobem e descem",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem taxas nem impostos. Não representa o ganho de nenhum investidor."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Se subir",
+      "R$ 100 viram",
+      "Queda que apaga a alta"
+     ],
+     "rows": [
+      [
+       "10%",
+       "R$ 110",
+       "9,1%"
+      ],
+      [
+       "50%",
+       "R$ 150",
+       "33,3%"
+      ],
+      [
+       "100%",
+       "R$ 200",
+       "50,0%"
+      ],
+      [
+       "125%",
+       "R$ 225",
+       "55,6%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O mesmo vale para um único dia: R$ 100 que sobem 15% viram R$ 115. Se caírem 15% em seguida, ficam em **R$ 97,75**, abaixo do ponto de partida."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preço da cota não é o mesmo que valor"
+  },
+  {
+   "type": "p",
+   "text": "No começo de novembro, MGLU3 era negociada abaixo de R$ 10; no fim do mês, estava acima. Isso, sozinho, não diz se a empresa ficou cara ou barata. O que ajuda a avaliar é o negócio: lucro, dívida, geração de caixa, vendas e quantidade de ações. Veja por que [ação abaixo de R$ 10 não é sinônimo de empresa barata](#materia-acoes-abaixo-de-r-10-preco-da-cotacao-nao-e-sinonimo-de-empresa-barata)."
+  },
+  {
+   "type": "p",
+   "text": "Ações associadas a dividendos, como BBAS3 e TAEE4, e FIIs como MXRF11 e GARE11 têm outras características, mas **também oscilam** e podem gerar perda."
+  },
+  {
+   "type": "h2",
+   "text": "O que conferir antes de agir"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Leia os comunicados e o balanço da empresa, no site de relações com investidores ou na CVM.",
+    "Compare o movimento com o do Ibovespa e do próprio setor.",
+    "Pergunte quanto do seu dinheiro suportaria uma queda de 30% ou 50% sem atrapalhar seus planos.",
+    "Desconfie da pressa: comprar só porque já subiu é um erro comum.",
+    "Evite usar dinheiro da reserva de emergência ou emprestado."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Antes da renda variável, organize a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Quem quer entender o efeito de comprar aos poucos pode ler sobre [fundo de mercado e preço médio](#materia-bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio), lembrando que dividir compras não elimina o risco."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: alta forte de uma ação",
+   "center": "Ação disparou",
+   "branches": [
+    {
+     "label": "Possíveis motivos",
+     "items": [
+      "Juros",
+      "Resultado da empresa",
+      "Expectativas"
+     ]
+    },
+    {
+     "label": "Conta",
+     "items": [
+      "Alta sobre a base",
+      "Queda sobre o topo",
+      "Sobe 15% e cai 15% não zera"
+     ]
+    },
+    {
+     "label": "Análise",
+     "items": [
+      "Lucro e dívida",
+      "Caixa e vendas",
+      "Setor e índice"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Sem pressa",
+      "Limite de risco",
+      "Reserva separada"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre altas fortes",
+   "items": [
+    {
+     "q": "Uma ação que dobrou ainda pode subir?",
+     "a": "Pode subir, cair ou ficar parada. A alta passada não indica o próximo movimento."
+    },
+    {
+     "q": "Ação abaixo de R$ 10 é mais fácil de multiplicar?",
+     "a": "Não há essa relação. O preço de uma ação depende também de quantas ações a empresa tem; o que importa é o valor do negócio como um todo."
+    },
+    {
+     "q": "Por que ações de varejo reagem aos juros?",
+     "a": "Juros afetam o crédito do consumidor e as despesas financeiras das empresas, o que muda as expectativas sobre vendas e lucro."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Está começando? Veja o [passo a passo para investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) antes de escolher qualquer ativo."
+  }
+ ],
+ "resumo": [
+  "MGLU3 subiu perto de 15% em 30/11 e mais que dobrou em novembro.",
+  "Depois de subir 125%, uma queda de 55,6% apaga toda a alta.",
+  "Preço da ação não mostra sozinho se a empresa está cara ou barata."
+ ]
+}

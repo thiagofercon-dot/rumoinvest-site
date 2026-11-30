@@ -1,0 +1,209 @@
+{
+ "slug": "divida-publica-o-que-e-a-divida-bruta-e-por-que-83-7-do-pib-importa",
+ "title": "Dívida pública: o que é a dívida bruta e por que 83,7% do PIB chama atenção",
+ "subtitle": "Dado do Banco Central divulgado nesta segunda (30/11) mostra o maior nível desde 2021. Entenda a conta, o peso dos juros e o que isso tem a ver com o seu dinheiro.",
+ "category": "educacao",
+ "date": "2026-11-30",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "Dívida pública em 83,7% do PIB: entenda o que é a dívida bruta, por que ela subiu em outubro, o papel dos juros e o efeito nos investimentos.",
+ "focus_kw": "dívida pública",
+ "tags": [
+  "Dívida pública",
+  "O que é dívida bruta",
+  "Dívida/PIB",
+  "Banco Central",
+  "Juros",
+  "Tesouro Direto"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Manual de Estatísticas Fiscais",
+   "url": "https://www.bcb.gov.br/content/estatisticas/Documents/notas_metodologicas/estatisticas-fiscais/estatisticasfiscais.pdf"
+  },
+  {
+   "t": "Banco Central (Dados Abertos): Dívida Bruta do Governo Geral em % do PIB",
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Dívida pública em 83,7% do PIB",
+  "ref": "30/11"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 30/11 19:15)",
+ "source_topic": "Dívida Bruta do Governo Geral de outubro (BC, 30/11): conceito, dívida sobre PIB, juros e câmbio, resultado primário x nominal, dívida líquida e efeito nos investimentos",
+ "image": "assets/covers/divida-publica-o-que-e-a-divida-bruta-e-por-que-83-7-do-pib-importa.jpg",
+ "image_alt": "Esplanada dos Ministérios ao entardecer, com calculadora, moedas e uma cédula sobre uma mesa de vidro",
+ "canva_media_id": "MAHcbnK1GWY",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **dívida pública** voltou a ser assunto em alta nesta segunda (30/11). O Banco Central informou que a **Dívida Bruta do Governo Geral (DBGG)** chegou a **83,7% do PIB em outubro**, cerca de **R$ 11,3 trilhões**. Em setembro, estava em 82,9%. É o maior nível desde 2021."
+  },
+  {
+   "type": "h2",
+   "text": "O que entra na dívida bruta"
+  },
+  {
+   "type": "p",
+   "text": "A DBGG soma o que devem o governo federal (incluindo o INSS), os estados e os municípios. O Banco Central e as empresas estatais ficam fora dessa conta. Uma parte importante dessa dívida está nos **títulos públicos**: quem compra um título no Tesouro Direto está emprestando dinheiro ao governo."
+  },
+  {
+   "type": "h2",
+   "text": "Por que comparar com o PIB"
+  },
+  {
+   "type": "p",
+   "text": "O **PIB** é o valor de tudo o que o país produz em um período. Dividir a dívida por ele mostra o tamanho do compromisso em relação à economia que sustenta a arrecadação. Por isso, o valor em reais sozinho diz pouco: a dívida pode crescer em reais e ficar estável na proporção, se a economia crescer no mesmo ritmo."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine que a economia produzisse **R$ 100** em um ano. Uma dívida bruta de 83,7% do PIB equivaleria a **R$ 83,70**. Em setembro seriam R$ 82,90: cerca de R$ 0,80 a mais para cada R$ 100."
+    },
+    {
+     "type": "p",
+     "text": "Agora, um exemplo **ilustrativo** sobre juros: uma dívida de R$ 1.000 corrigida a 13,75% ao ano (a Selic atual), sem nenhum pagamento, viraria **R$ 1.137,50** em 12 meses. A dívida do governo tem vários tipos de correção, então o exemplo serve só para mostrar o mecanismo."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que fez o número subir"
+  },
+  {
+   "type": "p",
+   "text": "Segundo a divulgação, pesaram principalmente a **incorporação dos juros** à dívida e o efeito da **desvalorização do real**. Isso aconteceu mesmo em um mês em que o setor público arrecadou mais do que gastou antes dos juros, o chamado **superávit primário**."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Contas de outubro",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Resultado primário (sem juros)",
+     "sobra de R$ 49,1 bilhões"
+    ],
+    [
+     "Juros nominais do mês",
+     "R$ 125 bilhões"
+    ],
+    [
+     "Resultado nominal (com juros)",
+     "falta de R$ 75,9 bilhões"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Em outras palavras: a sobra do mês cobriu só uma parte da conta de juros. Entenda a diferença no artigo sobre [superávit primário](#materia-superavit-primario-o-que-e-e-por-que-mexe-com-juros-e-dolar)."
+  },
+  {
+   "type": "h2",
+   "text": "Dívida bruta não é dívida líquida"
+  },
+  {
+   "type": "p",
+   "text": "A **Dívida Líquida do Setor Público** desconta valores que o setor público tem guardados ou a receber, como as reservas internacionais. Por isso é menor e pode andar em outra direção: em outubro, **caiu de 70,0% para 69,7% do PIB**. Um dólar mais caro, por exemplo, aumenta o valor das reservas em reais."
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega ao seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "Quando o mercado teme que a dívida continue subindo, pode pedir **juros maiores** para financiar o governo. Isso mexe com as taxas do Tesouro Direto, com o preço dos títulos antes do vencimento e com o custo do crédito. Ações pagadoras de dividendos, como BBAS3 e TAEE4, e FIIs como MXRF11 e GARE11 passam a disputar espaço com a renda fixa. Não é um efeito automático: depende das expectativas. Veja um caso em que [as taxas do Tesouro se moveram com a Selic parada](#materia-juros-do-tesouro-em-queda-por-que-a-taxa-cai-com-a-selic-parada)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar a dívida de um país como a de uma família, sem considerar que o governo arrecada impostos e renova títulos.",
+    "Tirar conclusões de um único mês: olhe a tendência ao longo do ano.",
+    "Misturar dívida bruta, líquida e a medida de organismos internacionais, que usam critérios diferentes.",
+    "Acompanhar as próximas divulgações do Banco Central, o orçamento, as medidas fiscais e as decisões sobre a Selic."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Preços e taxas podem mudar a qualquer momento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dívida pública",
+   "center": "Dívida bruta",
+   "branches": [
+    {
+     "label": "Quem entra",
+     "items": [
+      "Governo federal e INSS",
+      "Estados",
+      "Municípios"
+     ]
+    },
+    {
+     "label": "Medida",
+     "items": [
+      "% do PIB",
+      "83,7% em outubro",
+      "Maior desde 2021"
+     ]
+    },
+    {
+     "label": "O que move",
+     "items": [
+      "Juros",
+      "Câmbio",
+      "Resultado primário",
+      "Crescimento"
+     ]
+    },
+    {
+     "label": "No bolso",
+     "items": [
+      "Taxas do Tesouro",
+      "Crédito",
+      "Bolsa e FIIs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre dívida pública",
+   "items": [
+    {
+     "q": "Dívida de 83,7% do PIB significa calote?",
+     "a": "Não. O indicador mostra o tamanho da dívida em relação à economia. O que o mercado avalia é a trajetória, o custo dos juros e a capacidade de ajustar as contas."
+    },
+    {
+     "q": "Superávit primário reduz a dívida na hora?",
+     "a": "Não necessariamente. Se os juros do período forem maiores que a sobra, a dívida ainda pode subir, como ocorreu em outubro."
+    },
+    {
+     "q": "Quem empresta dinheiro ao governo?",
+     "a": "Quem compra títulos públicos, como bancos, fundos e também pessoas físicas pelo Tesouro Direto."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e compare [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "resumo": [
+  "A dívida bruta chegou a 83,7% do PIB em outubro, cerca de R$ 11,3 trilhões.",
+  "Juros e câmbio pesaram, apesar do superávit primário de R$ 49,1 bilhões.",
+  "A dívida líquida usa outro critério e caiu para 69,7% do PIB."
+ ]
+}
