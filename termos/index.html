@@ -381,7 +381,7 @@ function cookieBar(){const o=document.getElementById('cookiebar');if(o)o.remove(
 function search(term){nav('');app.innerHTML='';const l=ARTICLES.filter(a=>(a.tags||[]).some(x=>slugify(x)===term));let nm=term;if(l[0])nm=l[0].tags.find(x=>slugify(x)===term);app.append(h('div',{class:'sec-title first'},'Assunto: '+nm));if(!l.length)app.append(h('div',{class:'empty'},'Nenhuma matéria encontrada.'));else app.append(h('div',{},l.map(rowItem)));}
 function block(b){if(b.type==='p')return h('p',{html:fmt(b.text)});if(b.type==='h2')return h('h2',{},b.text);if(b.type==='ul')return h('ul',{},b.items.map(i=>h('li',{html:fmt(i)})));if(b.type==='callout')return h('div',{class:'callout',html:fmt(b.text)});
 if(b.type==='table'){return h('table',{class:'t'},h('thead',{},h('tr',{},b.head.map(c=>h('th',{},c)))),h('tbody',{},b.rows.map(r=>h('tr',{},r.map(c=>h('td',{html:fmt(c)}))))));}
-if(b.type==='image')return h('figure',{class:'fig'},h('img',{src:b.src+'?v=nat1',alt:b.alt||''}),b.caption?h('figcaption',{},b.caption):null);
+if(b.type==='image')return h('figure',{class:'fig'},h('img',{src:b.src+'?v=nat1',alt:b.alt||''}));
 if(b.type==='mindmap'){return h('div',{class:'mm'},h('div',{class:'mt'},b.title||'Mapa mental'),h('div',{class:'center'},b.center),h('div',{class:'br'},(b.branches||[]).map(x=>h('div',{class:'node'},h('h4',{},x.label),h('ul',{},(x.items||[]).map(i=>h('li',{html:fmt(i)})))))));}
 if(b.type==='faq'){return h('div',{class:'faq'},h('h2',{},b.title||'Perguntas frequentes'),(b.items||[]).map(x=>h('details',{},h('summary',{},x.q),h('p',{html:fmt(x.a)}))));}
 if(b.type==='cta'){return h('div',{class:'ctab'},h('b',{},b.title||'Continue aprendendo'),h('div',{html:fmt(b.text)}));}
@@ -405,7 +405,7 @@ const el=h('article',{class:'full'},
 h('div',{class:'crumb'},h('a',{href:'#inicio'},'Home'),' › ',h('a',{href:'#secao-'+key},MENU[key]),' › '+curto),
 chip(a),h('h1',{},a.title),h('p',{class:'sub'},a.subtitle),
 h('div',{class:'byline'},h('span',{class:'meta'},h('b',{},'Por Redação RumoInvest'),' • Publicado em '+dmy(a)+(a.time?' às '+a.time.replace(':','h'):'')+(a.updated?' • Atualizado às '+a.updated.replace(':','h'):'')+' · '+mins(a)+' min de leitura'),a.sentiment?h('span',{class:'sent '+a.sentiment},'Termômetro: '+a.sentiment):null),a.trend?h('div',{style:'margin:8px 0'},h('span',{class:'rank'},'Assunto em alta'),h('span',{class:'term'},a.trend.term)):null,
-cover(a,a.giga_cover!==false&&a.category==='educacao'),h('p',{class:'capt'},(a.image_alt?a.image_alt.replace(/^Ilustração:\s*/i,'')+' · ':'')+'Imagem ilustrativa.'),
+cover(a,a.giga_cover!==false&&a.category==='educacao'),
 rs.length?h('div',{class:'gres'},h('img',{src:'assets/giga.jpg',alt:'Giga'}),h('div',{},h('b',{},'Resumo do Giga'),h('ul',{},rs.map(x=>h('li',{},x))))):null,
 tocFor(a),h('div',{class:'body'},a.body.map(block)),
 rel.length?h('div',{class:'leia'},h('div',{class:'sec-title'},'Leia também'),rel.slice(0,3).map(x=>h('a',{class:'lk',href:link(x)},h('span',{class:'chip cat-'+x.category},CATS[x.category]),' '+x.title))):null,
