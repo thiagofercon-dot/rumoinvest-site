@@ -1,0 +1,201 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-30-11-ibovespa-178-mil-dolar-5-568-novembro",
+ "title": "Ibovespa fecha novembro com alta de 6,21% e dólar sobe a R$ 5,568",
+ "subtitle": "Bolsa avança 1,01% e chega a 178.348 pontos no último pregão do mês, apesar da dívida pública maior e da geração fraca de empregos em outubro.",
+ "category": "mercado",
+ "date": "2026-11-30",
+ "time": "19:00",
+ "sentiment": "Otimista",
+ "meta": "Fechamento 30/11: Ibovespa sobe 1,01%, aos 178.348 pontos, dólar vai a R$ 5,568. Veja Caged, dívida pública, FIIs e a agenda de terça.",
+ "focus_kw": "fechamento Ibovespa 30 de novembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Caged outubro",
+  "Dívida pública",
+  "MXRF11",
+  "Fechamento de mercado"
+ ],
+ "sources": [
+  {
+   "t": "Ministério do Trabalho e Emprego: Novo Caged de outubro de 2026",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026"
+  },
+  {
+   "t": "Banco Central: estatísticas fiscais",
+   "url": "https://bcb.gov.br/en/statistics/fiscalstatistics"
+  },
+  {
+   "t": "Banco Central: relatório Focus",
+   "url": "https://www.bcb.gov.br/en/publications/focusmarketreadout"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 30/11 - 18h (Drive id 1XOBvCpuLxXCBwWUqA5DFvbFyQscRdTwCqyUYqEbyyPQ)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa sobe 1,01%, aos 178.348 pontos, e fecha novembro com alta de 6,21%",
+  "Dólar comercial avança 0,97%, para R$ 5,568",
+  "Caged abre 3.271 vagas em outubro e dívida bruta chega a 83,7% do PIB"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "A Bolsa brasileira terminou **novembro** no azul. Nesta segunda-feira (30/11), o **Ibovespa**, principal índice da B3, subiu **1,01%**, aos **178.348 pontos**, e acumulou alta de **6,21%** no mês. O **dólar comercial** avançou **0,97%**, para **R$ 5,568**. O termômetro é **Otimista**, com cautela sobre as contas públicas."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-30-11-ibovespa-178-mil-dolar-5-568-novembro-1.jpg",
+   "alt": "Centro financeiro à beira-mar e porto de contêineres ao pôr do sol"
+  },
+  {
+   "type": "h2",
+   "text": "O que mexeu com o pregão"
+  },
+  {
+   "type": "p",
+   "text": "O avanço das bolsas de Nova York e a expectativa com Luiz Carlos Trabuco no Ministério da Fazenda ajudaram o índice. As notícias domésticas foram menos favoráveis:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dívida pública:** a dívida bruta do governo chegou a **83,7% do PIB** em outubro (82,95% em setembro), segundo dados do Banco Central.",
+    "**Emprego:** o Novo Caged registrou saldo de **3.271 vagas** com carteira assinada em outubro, ante 92.054 um ano antes. Foi o menor outubro da série iniciada em 2020. De janeiro a outubro, o saldo soma 1,26 milhão.",
+    "**Focus:** a projeção para o IPCA de 2026 subiu a **5,17%** e a do dólar no fim do ano ficou em R$ 5,60. A **Selic** está em 13,75% ao ano."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No câmbio, remessas de lucros e dividendos de empresas ao exterior, comuns no fim do ano, pesaram. Em novembro, o dólar subiu cerca de 2,3%."
+  },
+  {
+   "type": "h2",
+   "text": "Quem subiu e quem caiu"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ação",
+    "Preço",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "MGLU3",
+     "R$ 12,16",
+     "+14,83%"
+    ],
+    [
+     "USIM5",
+     "R$ 5,21",
+     "+5,04%"
+    ],
+    [
+     "EMBJ3",
+     "R$ 107,02",
+     "+4,99%"
+    ],
+    [
+     "ITUB4",
+     "R$ 43,82",
+     "+2,55%"
+    ],
+    [
+     "VALE3",
+     "R$ 57,60",
+     "+0,72%"
+    ],
+    [
+     "PETR4",
+     "R$ 41,83",
+     "-0,74%"
+    ],
+    [
+     "BBAS3",
+     "R$ 16,68",
+     "-1,30%"
+    ],
+    [
+     "BRAV3",
+     "R$ 13,10",
+     "-2,67%"
+    ],
+    [
+     "NATU3",
+     "R$ 4,72",
+     "-2,88%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A Petrobras recuou depois que o JPMorgan deixou de recomendar a compra de suas ações. Já o **minério de ferro**, importante para a Vale e as siderúrgicas, subiu 1,53% na bolsa de Dalian (China), a 665,5 iuanes por tonelada, mas caminhava para a terceira queda mensal."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: um dia não é o mês",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: R$ 100 que acompanhassem exatamente o Ibovespa durante novembro virariam cerca de **R$ 106,21**. Só o pregão de hoje respondeu por uma alta de 1,01%. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o **S&P 500** subiu 0,65% (7.344,73 pontos), o **Nasdaq**, 1,45% (24.479,21) e o **Dow Jones**, 0,10% (50.823,73). Mesmo com a recuperação, novembro foi negativo para os três índices."
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-30-11-ibovespa-178-mil-dolar-5-568-novembro-2.jpg",
+   "alt": "Prédios de escritórios iluminados e galpões logísticos ao anoitecer, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, avançou **0,74%**, aos 3.691,10 pontos. Dois fundos anunciaram rendimentos, com pagamento em **14/12** para quem tinha cotas no fechamento de hoje:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**MXRF11:** R$ 0,095 por cota, cerca de 1,06% sobre a cotação de R$ 8,99.",
+    "**XPLG11:** R$ 0,82 por cota, cerca de 0,89% sobre R$ 91,82."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Exemplo **ilustrativo**, sem custos: 11 cotas de MXRF11 a R$ 8,99 somam R$ 98,89. Quem já as tinha no fechamento recebe cerca de **R$ 1,05**. A partir de amanhã, novas compras não dão direito a esse pagamento. Entenda a [data-com e o cálculo dos dividendos](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda desta terça (1/12)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Brasil:** IPC-S, índice de preços da FGV, e almoço anual da Febraban, com participação prevista de Trabuco, Dario Durigan e Gabriel Galípolo.",
+    "**Empresas:** Vale Day, encontro da Vale com investidores em Nova York.",
+    "**Exterior:** PMI da indústria na zona do euro (6h), ISM industrial dos EUA (12h) e relatório JOLTS de vagas abertas.",
+    "**Mais adiante:** PIB do 3º trimestre na quarta (2/12) e payroll, o relatório de emprego dos EUA, na sexta (4/12)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ],
+ "image": "assets/covers/fechamento-30-11-ibovespa-178-mil-dolar-5-568-novembro.jpg",
+ "image_alt": "Escultura de touro em bronze e moedas sobre uma mesa, com luzes de um centro financeiro ao fundo",
+ "canva_media_id": "MAHcbks-m5E"
+}
