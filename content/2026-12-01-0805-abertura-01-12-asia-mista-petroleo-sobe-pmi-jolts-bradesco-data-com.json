@@ -1,0 +1,255 @@
+{
+ "capa": "dia",
+ "slug": "abertura-01-12-asia-mista-petroleo-sobe-pmi-jolts-bradesco-data-com",
+ "title": "Abertura 1/12: Ásia fecha mista, petróleo sobe e agenda traz EUA",
+ "subtitle": "Dezembro começa com o Ibovespa vindo de alta de 6,21% em novembro. No radar: indústria e emprego nos EUA, almoço da Febraban e data-com do Bradesco.",
+ "category": "mercado",
+ "date": "2026-12-01",
+ "time": "08:05",
+ "sentiment": "Otimista",
+ "meta": "Abertura 1/12: Ásia fecha mista, petróleo sobe e dia tem PMI, ISM e JOLTS. Veja Ibovespa, dólar, data-com do Bradesco e FIIs.",
+ "focus_kw": "abertura de mercado 01/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Bolsas da Ásia",
+  "Petróleo Brent",
+  "Data-com BBDC4",
+  "Dividendos de FIIs"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  },
+  {
+   "t": "Governo da China (SCIO): PMI oficial da indústria de novembro",
+   "url": "http://english.scio.gov.cn/pressroom/2026-11/30/content_118794606.html"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 01/12 - 07h (Drive id 1Fmf4EwBWOEZ0So_-cF4TFlhLXYUqLjann6ypSnnwcZA)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Bolsas da Ásia fecham mistas: Tóquio e Seul sobem, Hong Kong e Xangai caem",
+  "Ibovespa parte de 178.348 pontos e dólar comercial de R$ 5,568",
+  "Dia tem PMI, ISM e JOLTS nos EUA, Febraban e data-com de BBDC4 e BEES3"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "O primeiro pregão de **dezembro**, nesta terça-feira (1º/12), começa com sinais moderadamente positivos: o **petróleo** sobe, os futuros dos **Estados Unidos** operavam em leve alta cedo e as bolsas da **Ásia** fecharam sem direção única. Termômetro: **Otimista**, com atenção ao risco fiscal e aos dados americanos."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-01-12-asia-mista-petroleo-sobe-pmi-jolts-bradesco-data-com-1.jpg",
+   "alt": "Porto de contêineres e prédios de um centro financeiro sob a névoa do amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: Ásia mista e inflação menor na Europa"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bolsa (1º/12)",
+    "Fechamento",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "Kospi (Coreia do Sul)",
+     "5.284,58",
+     "+1,21%"
+    ],
+    [
+     "Nikkei 225 (Japão)",
+     "60.355,85",
+     "+0,47%"
+    ],
+    [
+     "Hang Seng (Hong Kong)",
+     "22.800,89",
+     "-0,44%"
+    ],
+    [
+     "Xangai Composto (China)",
+     "3.653,22",
+     "-0,58%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Na China, o **PMI** industrial privado (RatingDog), termômetro de atividade das fábricas, passou de 52,0 para **51,6** em novembro. Acima de 50 indica expansão. A pesquisa oficial, divulgada na véspera, marcou 49,4, ainda em contração."
+  },
+  {
+   "type": "p",
+   "text": "Na **zona do euro**, a prévia da inflação anual caiu de 4,0% em outubro para **3,7%** em novembro. Nos Estados Unidos, o contrato **US 500**, referência para o futuro do S&P 500, subia cerca de **0,14%** por volta das 7h. Na segunda, o S&P 500 havia avançado 0,65% e o Nasdaq, 1,45%."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo e minério"
+  },
+  {
+   "type": "p",
+   "text": "No início da manhã, o **Brent** era negociado pouco acima de **US$ 91** o barril, em alta, e o **WTI**, referência americana, perto de **US$ 83**. O movimento ocorre após fortes perdas em novembro: o mercado pesa as tensões no Oriente Médio contra o receio de excesso de oferta. Na B3, o tema interessa a **PETR4** e **BRAV3**."
+  },
+  {
+   "type": "p",
+   "text": "O **minério de ferro**, ligado a **VALE3**, **CSNA3** e **USIM5**, vem de alta de 1,53% na bolsa de Dalian (China) na segunda. Hoje a Vale também reúne investidores em Nova York, no **Vale Day**."
+  },
+  {
+   "type": "h2",
+   "text": "De onde a Bolsa parte"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador (30/11)",
+    "Fechamento",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "Ibovespa",
+     "178.348 pontos",
+     "+1,01%"
+    ],
+    [
+     "Dólar comercial",
+     "R$ 5,568",
+     "+0,97%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O índice acumulou **6,21%** em novembro. A **Selic** está em **13,75% ao ano**. O câmbio abre às 9h; o mercado à vista de ações, às 10h. No mercado cripto, o **Bitcoin** aparecia perto de **US$ 59 mil** por volta das 7h, em queda de cerca de 1% em 24 horas. Preços variam entre plataformas."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é a data-com de hoje",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Data-com** é o último dia para ter a ação e garantir o provento anunciado. Hoje é a data-com do próximo **JCP** (juros sobre capital próprio, uma forma de a empresa remunerar o acionista) do **Bradesco**, pago em 4/1/2027."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: com R$ 100 e a BBDC4 a R$ 16,05 (fechamento de 30/11), dá para comprar **6 ações** (R$ 96,30). A R$ 0,018975 por ação, elas renderiam cerca de **R$ 0,11** brutos, antes do Imposto de Renda. O preço pode oscilar muito mais que isso, e provento não é garantia de ganho."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos: quem tem data-com e quem paga"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ação (data-com 1º/12)",
+    "Valor bruto por ação",
+    "Pagamento"
+   ],
+   "rows": [
+    [
+     "BBDC3",
+     "R$ 0,01725",
+     "4/1/2027"
+    ],
+    [
+     "BBDC4",
+     "R$ 0,018975",
+     "4/1/2027"
+    ],
+    [
+     "BEES3 e BEES4",
+     "R$ 0,0288",
+     "4/1/2027"
+    ],
+    [
+     "SMFT3",
+     "R$ 0,89",
+     "14/1/2027"
+    ]
+   ]
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pagam hoje**, a quem já tinha direito: **ITUB3/ITUB4**, **BBDC3/BBDC4**, **BEES3/BEES4** e **RADL3**.",
+    "**2/12:** **ALOS3** paga cerca de R$ 0,29 por ação. **4/12:** **BMGB4** paga R$ 0,10.",
+    "**7/12:** data-com de **PETR3/PETR4** para R$ 1,21 por ação, com pagamento em 23/12."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários: pagamentos de dezembro"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-01-12-asia-mista-petroleo-sobe-pmi-jolts-bradesco-data-com-2.jpg",
+   "alt": "Prédios de escritórios ao lado de um galpão logístico com caminhões, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fundo",
+    "Rendimento por cota",
+    "Pagamento"
+   ],
+   "rows": [
+    [
+     "GARE11",
+     "R$ 0,083",
+     "7/12"
+    ],
+    [
+     "MXRF11",
+     "R$ 0,095",
+     "14/12"
+    ],
+    [
+     "HGLG11",
+     "R$ 1,17",
+     "14/12"
+    ],
+    [
+     "XPLG11",
+     "R$ 0,82",
+     "14/12"
+    ],
+    [
+     "VISC11",
+     "R$ 0,84",
+     "14/12"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A data-com desses pagamentos foi **30/11**: quem comprar cotas a partir de hoje não recebe esses valores. Veja como [ler o anúncio e calcular quanto rende](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda desta terça (horário de Brasília)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**8h:** IPC-S, índice de preços ao consumidor da FGV.",
+    "**10h:** PMI da indústria do Brasil (S&P Global).",
+    "**11h45 e 12h:** PMI e ISM da indústria nos EUA; às 12h sai também o **JOLTS**, que mede as vagas de emprego abertas.",
+    "**Ao longo do dia:** almoço anual da Febraban, no radar pela presença prevista de Luiz Carlos Trabuco, indicado para a Fazenda, Dario Durigan e Gabriel Galípolo.",
+    "**Na semana:** [PIB do 3º trimestre](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro) na quarta (2/12), produção industrial na quinta (3/12) e payroll, o relatório de emprego dos EUA, na sexta (4/12)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ],
+ "image": "assets/covers/abertura-01-12-asia-mista-petroleo-sobe-pmi-jolts-bradesco-data-com.jpg",
+ "image_alt": "Pessoa com pasta caminha em passarela entre prédios de vidro ao amanhecer",
+ "canva_media_id": "MAHcezdftgQ"
+}
