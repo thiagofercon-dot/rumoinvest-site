@@ -1,0 +1,216 @@
+{
+ "slug": "tesouro-direto-prefixado-2032-volta-a-subir-e-vai-a-14-10-01-12",
+ "capa": "dia",
+ "title": "Tesouro Direto: prefixado 2032 volta a subir e vai a 14,10% ao ano",
+ "subtitle": "Taxa interrompe seis sessões de queda na véspera do PIB. Entenda por que uma taxa maior derruba o preço do título e veja a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-01",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Prefixado 2032 sobe a 14,10% ao ano após seis quedas. Veja as taxas de 01/12, o efeito no preço do título e o exemplo com R$ 100.",
+ "focus_kw": "Tesouro Prefixado",
+ "tags": [
+  "Tesouro Prefixado",
+  "Tesouro Direto hoje",
+  "Tesouro IPCA+",
+  "Marcação a mercado",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  },
+  {
+   "t": "IBGE: Sistema de Contas Nacionais Trimestrais",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/industria/9300-contas-nacionais-trimestrais.html"
+  },
+  {
+   "t": "Portal do Investidor: títulos públicos",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos"
+  },
+  {
+   "t": "Tesouro Nacional: taxa de custódia do Tesouro Direto",
+   "url": "https://www.gov.br/tesouronacional/pt-br/noticias/taxa-de-custodia-do-tesouro-direto-cai-para-0-20"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude para renda fixa; apoio: 1QVtWR5SOv1DB7SdsFYtvh3rK3ZH4m95e1rZT5_tSMf4 (Relatório de Mercado 01/12 12h, sem seção de renda fixa; imagem do Gemini de macro usada no corpo)",
+ "source_topic": "Tesouro Direto 01/12: fim de seis sessões de queda, Prefixado 2032 a 14,10% e efeito da taxa no preço do título",
+ "image": "assets/covers/tesouro-direto-prefixado-2032-volta-a-subir-e-vai-a-14-10-01-12.jpg",
+ "body": [
+  {
+   "type": "p",
+   "text": "Depois de **seis sessões seguidas de queda**, a taxa do **Tesouro Prefixado** 2032 voltou a subir. Na abertura desta terça-feira (1º/12), o título oferecia **14,10% ao ano**, ante 14,03% no fechamento de segunda. O movimento não foi igual em todos os papéis: o Prefixado 2029 recuou 0,03 ponto, para 13,60%."
+  },
+  {
+   "type": "p",
+   "text": "O mercado começou o dia à espera da primeira fala pública de Luiz Carlos Trabuco como futuro ministro da Fazenda. A Selic segue em **13,75% ao ano**, e o Copom volta a se reunir nos dias 8 e 9 de dezembro."
+  },
+  {
+   "type": "h2",
+   "text": "As taxas na abertura de 01/12"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título",
+    "Taxa ao ano"
+   ],
+   "rows": [
+    [
+     "Tesouro Selic 2031",
+     "Selic + 0,1161%"
+    ],
+    [
+     "Prefixado 2029",
+     "13,60%"
+    ],
+    [
+     "Prefixado 2032",
+     "14,10%"
+    ],
+    [
+     "Prefixado com juros semestrais 2037",
+     "14,23%"
+    ],
+    [
+     "IPCA+ 2032",
+     "IPCA + 7,51%"
+    ],
+    [
+     "IPCA+ 2040",
+     "IPCA + 7,21%"
+    ],
+    [
+     "IPCA+ 2050",
+     "IPCA + 7,23%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nos títulos atrelados à inflação, o IPCA+ 2032 passou de 7,47% para 7,51% acima do IPCA, e o IPCA+ 2050, de 7,19% para 7,23%. As taxas mudam ao longo do dia, então o número na hora da compra pode ser outro."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/tesouro-direto-prefixado-2032-volta-a-subir-e-vai-a-14-10-01-12-1.jpg",
+   "alt": "Vista aérea de um porto com navios de carga e contêineres diante de um centro financeiro"
+  },
+  {
+   "type": "h2",
+   "text": "Taxa sobe, preço cai"
+  },
+  {
+   "type": "p",
+   "text": "Um prefixado sem juros semestrais paga um valor definido no vencimento. Quanto maior a taxa do dia, menos custa comprar hoje o direito de receber esse valor. Para quem **já tem** o título e quer vender antes do prazo, isso é a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo): taxa em alta reduz o preço; taxa em baixa aumenta."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: um título que paga R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo** e simplificado: um papel que paga R$ 100 daqui a exatamente 5 anos, sem impostos nem taxas, comparando as três taxas no mesmo prazo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Taxa ao ano",
+      "Preço hoje"
+     ],
+     "rows": [
+      [
+       "15,22% (24/11)",
+       "R$ 49,24"
+      ],
+      [
+       "14,03% (30/11)",
+       "R$ 51,87"
+      ],
+      [
+       "14,10% (01/12)",
+       "R$ 51,71"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A alta de hoje tiraria cerca de **0,3%** do preço. Ainda assim, ele ficaria cerca de **5% acima** do calculado com a [taxa de 24/11](#materia-tesouro-direto-taxas-caem-ate-28-pontos-base-e-prefixado-2029-volta-a-pagar-menos-de-15). Quem leva até o vencimento recebe a taxa contratada na compra, sem depender dessas oscilações."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E R$ 100 aplicados por um ano?"
+  },
+  {
+   "type": "p",
+   "text": "Em outra conta **ilustrativa**, R$ 100 rendendo 14,10% por um ano virariam R$ 114,10. Com Imposto de Renda de 17,5% sobre o ganho (prazo de 361 a 720 dias), sobrariam **R$ 111,63**. A 14,03%, seriam R$ 111,57: diferença de R$ 0,06. A conta não inclui a taxa de custódia, de 0,20% ao ano nesses títulos, nem a variação do preço."
+  },
+  {
+   "type": "p",
+   "text": "Dividindo as taxas de 2032 (1,1410 por 1,0751), a **inflação implícita** fica perto de **6,13% ao ano**. Acima desse nível, o IPCA+ tende a render mais; abaixo, o prefixado. É uma aproximação, pois os dois não vencem na mesma data."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar agora"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**PIB, quarta (2/12):** o IBGE divulga o 3º trimestre, e consultorias e bancos esperam leve queda. [Saiba como ler o resultado](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro).",
+    "**Copom, 8 e 9/12:** a decisão afeta diretamente o rendimento do Tesouro Selic e do CDI. Veja o [guia da taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes).",
+    "**Seu prazo:** dinheiro que pode ser usado antes do vencimento fica exposto à oscilação do prefixado e do IPCA+."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Direto em 01/12",
+   "center": "Tesouro em 01/12",
+   "branches": [
+    {
+     "label": "Taxas",
+     "items": [
+      "Prefixado 2032: 14,10%",
+      "Prefixado 2029: 13,60%",
+      "IPCA+ 2032: IPCA + 7,51%"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Taxa sobe, preço cai",
+      "Pesa se vender antes",
+      "No vencimento, vale a contratada"
+     ]
+    },
+    {
+     "label": "R$ 100 em 1 ano",
+     "items": [
+      "Bruto: R$ 114,10",
+      "Após IR: R$ 111,63",
+      "Exemplo ilustrativo"
+     ]
+    },
+    {
+     "label": "Agenda",
+     "items": [
+      "PIB: 2/12",
+      "Copom: 8 e 9/12",
+      "Selic: 13,75%"
+     ]
+    }
+   ]
+  }
+ ],
+ "canva_media_id": "MAHcgAFtUtg",
+ "image_alt": "Cofrinho verde-azulado ao lado de pilhas de moedas em degraus, notas e uma calculadora sobre uma mesa de madeira"
+}
