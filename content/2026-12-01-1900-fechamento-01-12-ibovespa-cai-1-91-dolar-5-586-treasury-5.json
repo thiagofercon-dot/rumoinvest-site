@@ -1,0 +1,224 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-01-12-ibovespa-cai-1-91-dolar-5-586-treasury-5",
+ "title": "Ibovespa cai 1,91% e fecha em 174.933 pontos; dólar vai a R$ 5,586 com juros dos EUA acima de 5%",
+ "subtitle": "Bolsa devolve parte da alta de novembro após o primeiro discurso de Trabuco na Febraban e o salto do Treasury de 10 anos; BBAS3 sobe 2,22% na contramão dos bancos.",
+ "category": "mercado",
+ "date": "2026-12-01",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 01/12: Ibovespa cai 1,91%, aos 174.933 pontos, dólar a R$ 5,5865. Veja juros dos EUA, petróleo, RENT3, BBAS3, FIIs e a agenda do PIB.",
+ "focus_kw": "fechamento Ibovespa 1 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Fechamento de mercado",
+  "Treasury 10 anos",
+  "BBAS3",
+  "FIIs"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Bureau of Labor Statistics (EUA): pesquisa JOLTS de vagas abertas",
+   "url": "https://www.bls.gov/jlt/"
+  },
+  {
+   "t": "IBGE: Produto Interno Bruto (PIB)",
+   "url": "https://www.ibge.gov.br/explica/pib.php"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 01/12 - 18h (Drive id 1RlCUgigD-ZFzP3JYbGYfbNycNkaFgVzuywqP25vZ-Wk)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa recua 1,91%, aos 174.933,50 pontos, após alta de 6,21% em novembro",
+  "Dólar comercial sobe 0,33%, a R$ 5,5865",
+  "Treasury de 10 anos vai a 5,054% ao ano e Brent sobe 4,60%, a US$ 94,60"
+ ],
+ "image": "assets/covers/fechamento-01-12-ibovespa-cai-1-91-dolar-5-586-treasury-5.jpg",
+ "image_alt": "Monitor com gráfico de bolsa em queda e notas de real sobre uma mesa ao entardecer",
+ "canva_media_id": "MAHchpr8yUI",
+ "body": [
+  {
+   "type": "p",
+   "text": "A Bolsa brasileira devolveu parte do ganho de novembro. Nesta terça-feira (1º/12), o **Ibovespa**, principal índice da B3, recuou **1,91%**, aos **174.933,50 pontos**, na contramão de Wall Street. O **dólar comercial** subiu **0,33%**, a **R$ 5,5865**. O termômetro do dia é **Alerta**, com cautela fiscal no Brasil e juros altos nos Estados Unidos."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-01-12-ibovespa-cai-1-91-dolar-5-586-treasury-5-1.jpg",
+   "alt": "Centro financeiro à beira-mar e porto de contêineres ao pôr do sol"
+  },
+  {
+   "type": "h2",
+   "text": "O que mexeu com o pregão"
+  },
+  {
+   "type": "p",
+   "text": "Dois fatores pesaram. Lá fora, o relatório **JOLTS**, que mede vagas abertas nos EUA, mostrou **7,739 milhões** de postos e levou o rendimento do **Treasury** (título do governo americano) de 10 anos a **5,054% ao ano**. Juros altos lá fora tendem a fortalecer o dólar e a pressionar ativos de risco, como ações."
+  },
+  {
+   "type": "p",
+   "text": "Aqui, o primeiro discurso público de **Luiz Carlos Trabuco** na Febraban reafirmou o compromisso com as contas públicas, mas sem detalhar medidas de contenção de gastos. Com o Ibovespa em alta de **6,21%** em novembro, abriu-se espaço para realização de lucros, quando investidores vendem para garantir ganhos. Os juros futuros acompanharam o exterior: o **DI para janeiro de 2029** foi de 13,540% a 13,620% e o de janeiro de 2033, de 14,000% a 14,065%. A **Selic** segue em **13,75% ao ano**."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo dispara; bancos e varejo pesam"
+  },
+  {
+   "type": "p",
+   "text": "O **Brent** subiu **4,60%**, a **US$ 94,60** o barril, após ataques a petroleiros no Estreito de Ormuz e na Arábia Saudita. Entre as ações, os destaques foram:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ação",
+    "Preço",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "BBAS3",
+     "R$ 17,05",
+     "+2,22%"
+    ],
+    [
+     "PRIO3",
+     "R$ 63,79",
+     "+1,17%"
+    ],
+    [
+     "BRAV3",
+     "R$ 13,21",
+     "+0,84%"
+    ],
+    [
+     "PETR3",
+     "R$ 47,26",
+     "+0,60%"
+    ],
+    [
+     "PETR4",
+     "R$ 41,79",
+     "-0,10%"
+    ],
+    [
+     "VALE3",
+     "R$ 57,28",
+     "-0,56%"
+    ],
+    [
+     "ITUB4",
+     "R$ 42,34",
+     "-3,33%"
+    ],
+    [
+     "RENT3",
+     "R$ 31,71",
+     "-9,06%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **Localiza (RENT3)** foi a maior queda, com a baixa de preços de carros na tabela Fipe. O **Banco do Brasil (BBAS3)** liderou os ganhos do índice, diante de rumores sobre mudanças no comando. A **CSN** caiu 6,48%, com o minério de ferro de Dalian (China) a 665,50 iuanes por tonelada."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que uma queda de 1,91% significa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: R$ 100 que acompanhassem exatamente o Ibovespa hoje virariam cerca de **R$ 98,09**. Mesmo assim, no acumulado de novembro (+6,21%) o saldo segue positivo. Um dia ruim não diz como será o mês. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos e fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "Terminou hoje a data-com de **BBDC3/BBDC4** (R$ 0,02 em JCP), **BEES3/BEES4** (R$ 0,03) e **SMFT3** (R$ 0,89). Entre os fundos imobiliários, os rendimentos de dezembro já anunciados:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fundo",
+    "Preço",
+    "Dia",
+    "Rendimento/cota",
+    "Pagamento"
+   ],
+   "rows": [
+    [
+     "KNCR11",
+     "R$ 104,61",
+     "+0,68%",
+     "R$ 1,00",
+     "11/12"
+    ],
+    [
+     "KNIP11",
+     "R$ 89,62",
+     "+0,70%",
+     "R$ 1,00",
+     "11/12"
+    ],
+    [
+     "HGLG11",
+     "R$ 147,10",
+     "+0,55%",
+     "R$ 1,17",
+     "14/12"
+    ],
+    [
+     "XPLG11",
+     "R$ 92,00",
+     "+0,49%",
+     "R$ 0,82",
+     "14/12"
+    ],
+    [
+     "MXRF11",
+     "R$ 8,96",
+     "+0,89%",
+     "R$ 0,095",
+     "14/12"
+    ],
+    [
+     "GARE11",
+     "R$ 8,23",
+     "-0,72%",
+     "R$ 0,083",
+     "07/12"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O **KNCR11** reduziu o rendimento de R$ 1,10 para R$ 1,00, o menor em nove meses. Exemplo **ilustrativo**: 12 cotas de GARE11 a R$ 8,23 somam R$ 98,76 e, mantido o valor de R$ 0,083, renderiam cerca de **R$ 1,00** no mês, isento de IR para pessoa física. Entenda a [data-com e o cálculo dos dividendos](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora e agenda de quarta (2/12)"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o **S&P 500** subia 0,86% (7.407,66 pontos), o **Nasdaq**, 1,34% e o **Dow Jones**, 0,24%, puxados por tecnologia e inteligência artificial."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Brasil:** o IBGE divulga o **PIB do 3º trimestre**; o mercado projeta possível retração na margem, após 20 trimestres de alta.",
+    "**EUA:** relatório de empregos privados ADP de novembro (consenso de 86 mil vagas) e estoques de petróleo, às 12h30."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ]
+}
