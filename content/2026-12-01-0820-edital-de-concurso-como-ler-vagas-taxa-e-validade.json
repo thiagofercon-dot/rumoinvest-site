@@ -1,0 +1,269 @@
+{
+ "slug": "edital-de-concurso-como-ler-vagas-taxa-e-validade",
+ "title": "Edital de concurso: como ler vagas, taxa, isenção e validade antes de pagar",
+ "subtitle": "Dezembro começa com concursos públicos entre os assuntos em alta. Veja em 5 minutos o que conferir antes de se inscrever.",
+ "category": "educacao",
+ "date": "2026-12-01",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Edital de concurso: entenda vagas imediatas, cadastro de reserva, taxa, isenção e validade antes de pagar a inscrição. Veja o passo a passo.",
+ "focus_kw": "edital de concurso",
+ "tags": [
+  "Edital de concurso",
+  "Concursos abertos em dezembro",
+  "Cadastro de reserva",
+  "Isenção de taxa de concurso",
+  "Planejamento financeiro"
+ ],
+ "sources": [
+  {
+   "t": "Ministério da Saúde: Edital nº 1/2026 do processo seletivo simplificado",
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/concursos-e-selecoes/processo-seletivo-simplificado/2026/edital-no-1-2026-ministerio-da-saude-ms"
+  },
+  {
+   "t": "Planalto: Lei nº 13.656/2018, isenção de taxa em concursos federais",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13656.htm"
+  },
+  {
+   "t": "Planalto: Lei nº 14.965/2024, normas gerais de concursos públicos",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14965.htm"
+  },
+  {
+   "t": "Planalto: Constituição Federal, artigo 37",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "t": "Supremo Tribunal Federal: Tema 161 de repercussão geral",
+   "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2667158&numeroProcesso=598099&classeProcesso=RE&numeroTema=161"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Concursos abertos em dezembro",
+  "ref": "01/12"
+ },
+ "source_doc": "Relatório de Tendências - 01/12 - 07h20 (Drive id 1VvwTfJaoMwyRrJt1cB86KOJ2aGM1l9g-vZH265u19YQ)",
+ "source_topic": "Dezembro começa com 43.562 vagas em concursos públicos abertos: como ler o edital (vagas imediatas x cadastro de reserva, taxa, isenção, validade)",
+ "body": [
+  {
+   "type": "p",
+   "text": "Saber ler um **edital de concurso** evita gastar com a inscrição errada. O tema está em alta nesta terça (1º/12): um levantamento de portal especializado aponta **mais de 43 mil vagas** em concursos abertos na virada do mês, com salários de até R$ 19,5 mil. O número muda todos os dias, e cada seleção tem regras próprias."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/edital-de-concurso-como-ler-vagas-taxa-e-validade-1.jpg",
+   "alt": "Homem lê um documento sentado à mesa, ao lado de um caderno, uma caneca e um computador"
+  },
+  {
+   "type": "h2",
+   "text": "O que é o edital"
+  },
+  {
+   "type": "p",
+   "text": "É o documento que traz as regras da seleção. Antes de pagar qualquer coisa, procure estes pontos:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "O que procurar",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Cargo, atribuições e salário",
+     "Mostra o trabalho e quanto é pago no início"
+    ],
+    [
+     "Vagas imediatas e cadastro de reserva",
+     "Indica quantas vagas existem de fato"
+    ],
+    [
+     "Taxa e isenção",
+     "Define o custo e quem pode não pagar"
+    ],
+    [
+     "Etapas, conteúdo e datas",
+     "Organiza o estudo e o orçamento"
+    ],
+    [
+     "Validade",
+     "Até quando o resultado pode ser usado"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **Lei 14.965/2024** lista um conteúdo mínimo para editais de concurso, como etapas, critérios de aprovação, recursos e validade. Atenção: ela só passa a ser obrigatória no quarto ano depois da publicação, a menos que o ato que autoriza o concurso antecipe a aplicação."
+  },
+  {
+   "type": "h2",
+   "text": "Vagas imediatas não são o mesmo que cadastro de reserva"
+  },
+  {
+   "type": "p",
+   "text": "Um exemplo real: o **Ministério da Saúde** está com uma seleção para contratos **temporários**, de um ano prorrogável. Muito se fala em 759 vagas, mas o edital oferece **300 vagas imediatas**; as outras **459** formam o cadastro de reserva. A inscrição vai até **14/12**, a taxa é de **R$ 60** (pagamento até 15/12) e o prazo para pedir isenção já terminou."
+  },
+  {
+   "type": "p",
+   "text": "Nos concursos, o Supremo Tribunal Federal fixou que quem é aprovado **dentro do número de vagas do edital** tem direito à nomeação. Para quem fica no cadastro de reserva, a convocação não é garantida."
+  },
+  {
+   "type": "h2",
+   "text": "Taxa e isenção: quem pode não pagar"
+  },
+  {
+   "type": "p",
+   "text": "Nos concursos **federais** para cargo efetivo ou emprego permanente, a Lei 13.656/2018 dá isenção a:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "candidatos de família inscrita no **CadÚnico** com renda mensal por pessoa de até meio salário mínimo;",
+    "**doadores de medula óssea** em entidades reconhecidas pelo Ministério da Saúde."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Estados, municípios e seleções temporárias podem seguir regras próprias. O pedido tem prazo, em geral curto, e informação falsa pode eliminar o candidato."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o custo de se inscrever em vários",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma pessoa reserva R$ 300 para tentar concursos e imagina três inscrições. As taxas e o transporte são valores hipotéticos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Gasto",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Inscrição A",
+       "R$ 60"
+      ],
+      [
+       "Inscrição B",
+       "R$ 90"
+      ],
+      [
+       "Inscrição C",
+       "R$ 120"
+      ],
+      [
+       "Transporte no dia da prova",
+       "R$ 40"
+      ],
+      [
+       "**Total**",
+       "**R$ 310**"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A conta passa em R$ 10 do planejado, e ainda sem material de estudo. Escolher duas seleções mais ligadas ao seu preparo pode caber melhor no bolso."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Validade: até quando vale a aprovação"
+  },
+  {
+   "type": "p",
+   "text": "Pela Constituição, o concurso público vale por **até dois anos**, prorrogável **uma vez**, por igual período. O prazo exato está no edital. Contratação temporária tem regras próprias de duração."
+  },
+  {
+   "type": "h2",
+   "text": "Passo a passo e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Baixe o edital** no site oficial do órgão ou da banca e confira se houve retificação.",
+    "**Anote** os prazos de isenção, inscrição, pagamento e prova.",
+    "**Erro comum:** olhar só o maior salário e o total de vagas anunciado.",
+    "**Erro comum:** pagar boleto ou Pix recebido por mensagem sem conferir no site oficial.",
+    "**Erro comum:** usar o cartão sem ter como pagar a fatura inteira."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para o orçamento, veja o guia de [finanças para quem estuda para concurso](#materia-concursos-abertos-e-dinheiro-como-planejar-as-financas-de-quem-estuda-para-concurso). O dinheiro de imprevistos deve ficar separado na [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Ações abaixo de R$ 10, papéis de dividendos como BBAS3 e TAEE4 e fundos como MXRF11 e GARE11 oscilam e não são lugar para a taxa que vence neste mês."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: edital de concurso",
+   "center": "Ler antes de pagar",
+   "branches": [
+    {
+     "label": "Vagas",
+     "items": [
+      "Imediatas",
+      "Cadastro de reserva",
+      "Temporário ou efetivo"
+     ]
+    },
+    {
+     "label": "Custo",
+     "items": [
+      "Taxa",
+      "Isenção com prazo",
+      "Transporte e material"
+     ]
+    },
+    {
+     "label": "Prazos",
+     "items": [
+      "Inscrição",
+      "Pagamento",
+      "Prova",
+      "Validade"
+     ]
+    },
+    {
+     "label": "Segurança",
+     "items": [
+      "Site oficial",
+      "Retificações",
+      "Cuidado com Pix falso"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é cadastro de reserva?",
+     "a": "É a lista de classificados além das vagas imediatas. Eles podem ser chamados, mas a convocação não é garantida."
+    },
+    {
+     "q": "Quem tem isenção em concurso federal?",
+     "a": "Família no CadÚnico com renda por pessoa de até meio salário mínimo e doadores de medula óssea, pela Lei 13.656/2018, nos concursos federais para cargo efetivo ou emprego permanente."
+    },
+    {
+     "q": "Quanto tempo vale um concurso?",
+     "a": "Até dois anos, com uma prorrogação por igual período. Confira o prazo no edital."
+    },
+    {
+     "q": "Até quando vai a inscrição do Ministério da Saúde?",
+     "a": "Até 14/12/2026, com pagamento da taxa até 15/12. Confirme no edital se houve mudança."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Organize o dinheiro do estudo",
+   "text": "Monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/edital-de-concurso-como-ler-vagas-taxa-e-validade.jpg",
+ "image_alt": "Mãos destacando um documento impresso sobre uma mesa de madeira",
+ "canva_media_id": "MAHcew53Nak"
+}

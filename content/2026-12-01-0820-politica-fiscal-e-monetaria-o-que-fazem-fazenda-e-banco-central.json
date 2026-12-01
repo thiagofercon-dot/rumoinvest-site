@@ -1,0 +1,260 @@
+{
+ "slug": "politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central",
+ "title": "Política fiscal e monetária: o que fazem a Fazenda e o Banco Central",
+ "subtitle": "O encontro anual da Febraban reúne o assunto em alta desta terça. Entenda quem cuida das contas, quem cuida dos juros e o saldo de R$ 49,1 bilhões.",
+ "category": "educacao",
+ "date": "2026-12-01",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Política fiscal e monetária: entenda o papel da Fazenda e do Banco Central, o superávit de R$ 49,1 bilhões e o efeito nos seus investimentos.",
+ "focus_kw": "política fiscal e monetária",
+ "tags": [
+  "Política fiscal e monetária",
+  "Almoço da Febraban",
+  "Superávit primário",
+  "O que faz o Banco Central",
+  "Taxa Selic"
+ ],
+ "sources": [
+  {
+   "t": "Planalto: Lei Complementar nº 179/2021, objetivos e autonomia do Banco Central",
+   "url": "https://planalto.gov.br/ccivil_03/LEIS/LCP/Lcp179.htm"
+  },
+  {
+   "t": "Banco Central do Brasil: Manual de Estatísticas Fiscais",
+   "url": "https://www.bcb.gov.br/content/estatisticas/notas_metodologicas/estatisticas-fiscais/estatisticasfiscais.pdf"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Almoço da Febraban e superávit fiscal",
+  "ref": "01/12"
+ },
+ "source_doc": "Relatório de Tendências - 01/12 - 07h20 (Drive id 1VvwTfJaoMwyRrJt1cB86KOJ2aGM1l9g-vZH265u19YQ)",
+ "source_topic": "Almoço da Febraban (Trabuco, Durigan, Galípolo) e superávit de R$ 49,1 bi do setor público em outubro: política fiscal x política monetária",
+ "body": [
+  {
+   "type": "p",
+   "text": "Entender **política fiscal e monetária** ajuda a decifrar as notícias desta terça (1º/12). A Febraban, entidade que representa os bancos, tem seu almoço anual marcado para hoje, em São Paulo. São esperados o ministro da Fazenda, **Dario Durigan**, o indicado para o cargo no próximo governo, **Luiz Carlos Trabuco**, e o presidente do Banco Central, **Gabriel Galípolo**. Este texto foi escrito antes do encontro."
+  },
+  {
+   "type": "h2",
+   "text": "Duas políticas, duas funções"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Política fiscal",
+    "Política monetária"
+   ],
+   "rows": [
+    [
+     "Cuida de",
+     "Arrecadação, gastos e dívida",
+     "Juros e inflação"
+    ],
+    [
+     "Quem conduz",
+     "Governo, com o Congresso",
+     "Banco Central"
+    ],
+    [
+     "Exemplo",
+     "Orçamento e impostos",
+     "Meta da Selic, definida pelo Copom"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Pela **Lei Complementar 179/2021**, o objetivo fundamental do Banco Central é assegurar a **estabilidade de preços**. Ele também deve zelar pela estabilidade do sistema financeiro, suavizar oscilações da atividade e fomentar o pleno emprego. As metas são definidas pelo **Conselho Monetário Nacional**; o BC tem autonomia, não é subordinado a ministério e seu presidente tem mandato de quatro anos."
+  },
+  {
+   "type": "p",
+   "text": "Já o ministro da Fazenda não tem mandato fixo. Veja mais em [o que faz o ministro da Fazenda](#materia-ministro-da-fazenda-o-que-faz-e-por-que-o-nome-de-trabuco-mexe-com-dolar-juros-e-bolsa)."
+  },
+  {
+   "type": "h2",
+   "text": "O que significam os R$ 49,1 bilhões"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o Banco Central, o **setor público** (governo federal, estados, municípios e estatais incluídas na conta) teve **superávit primário de R$ 49,1 bilhões** em outubro, ante R$ 32,4 bilhões em outubro de 2025. Superávit primário é arrecadar mais do que gastar **antes de pagar juros**."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Outubro de 2026",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Superávit primário",
+     "R$ 49,1 bilhões"
+    ],
+    [
+     "Juros do mês",
+     "R$ 125 bilhões"
+    ],
+    [
+     "Resultado nominal (com juros)",
+     "Déficit de R$ 75,9 bilhões"
+    ],
+    [
+     "Primário em 12 meses",
+     "Déficit de R$ 53,5 bilhões (0,4% do PIB)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Um mês positivo, portanto, não significa ano no azul. E o saldo do **Governo Central** pode aparecer com valores diferentes no Tesouro (R$ 52,3 bilhões) e no Banco Central (R$ 49,6 bilhões), porque os métodos de cálculo não são iguais. Leia sobre o [superávit primário](#materia-superavit-primario-o-que-e-e-por-que-mexe-com-juros-e-dolar) e a [dívida pública](#materia-divida-publica-o-que-e-a-divida-bruta-e-por-que-83-7-do-pib-importa)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta de casa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma família compara o que entra, o que gasta no mês e os juros de uma dívida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Renda",
+       "R$ 3.000"
+      ],
+      [
+       "Gastos do mês, sem juros",
+       "R$ 2.800"
+      ],
+      [
+       "Sobra antes dos juros (primário)",
+       "R$ 200"
+      ],
+      [
+       "Juros da dívida",
+       "R$ 500"
+      ],
+      [
+       "Resultado final (nominal)",
+       "Falta de R$ 300"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sobrou dinheiro antes dos juros e mesmo assim a dívida pode crescer. A comparação ajuda, mas um país é diferente de uma família: arrecada impostos e emite títulos."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como uma política afeta a outra"
+  },
+  {
+   "type": "p",
+   "text": "Quando o mercado desconfia que a dívida vai crescer, tende a pedir **juros maiores** e o dólar pode subir, o que pressiona preços e dificulta o trabalho do Banco Central. Contas mais equilibradas podem ajudar na direção contrária. Não é automático: há fatores externos e expectativas."
+  },
+  {
+   "type": "p",
+   "text": "A **Selic está em 13,75% ao ano**. Como ilustração, R$ 100 a essa taxa por um ano, supondo que ela não mudasse, dariam cerca de R$ 13,75 antes de impostos. Entenda a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Observe:** o que for dito no almoço sobre contas públicas e juros, e o que virar proposta formal.",
+    "**Observe:** Tesouro Direto, onde o preço dos títulos oscila antes do vencimento.",
+    "**Observe:** ações como BBAS3 e TAEE4, papéis abaixo de R$ 10 e FIIs como MXRF11 e GARE11, que reagem a juros e expectativas.",
+    "**Erro comum:** tratar discurso como medida aprovada.",
+    "**Erro comum:** achar que o ministro da Fazenda define a Selic."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: política fiscal e monetária",
+   "center": "Economia do país",
+   "branches": [
+    {
+     "label": "Fiscal",
+     "items": [
+      "Arrecadação",
+      "Gastos",
+      "Dívida"
+     ]
+    },
+    {
+     "label": "Monetária",
+     "items": [
+      "Selic",
+      "Inflação",
+      "Banco Central"
+     ]
+    },
+    {
+     "label": "Resultados",
+     "items": [
+      "Primário: sem juros",
+      "Nominal: com juros"
+     ]
+    },
+    {
+     "label": "No seu bolso",
+     "items": [
+      "Crédito",
+      "Renda fixa",
+      "Dólar e Bolsa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual a diferença entre política fiscal e monetária?",
+     "a": "A fiscal trata de arrecadação, gastos e dívida do governo. A monetária usa instrumentos como a Selic para controlar a inflação."
+    },
+    {
+     "q": "Quem define a taxa Selic?",
+     "a": "O Copom, comitê do Banco Central. O ministro da Fazenda não define a taxa."
+    },
+    {
+     "q": "Superávit primário quer dizer que a dívida caiu?",
+     "a": "Não necessariamente. Os juros ficam fora dessa conta e podem superar a sobra do período."
+    },
+    {
+     "q": "O que é a Febraban?",
+     "a": "É a Federação Brasileira de Bancos, entidade que representa o setor bancário. Não é um órgão do governo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e comece pela [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "image": "assets/covers/politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central.jpg",
+ "image_alt": "Balança de latão sobre uma mesa de madeira com a cidade ao fundo",
+ "canva_media_id": "MAHce9E6z6o"
+}
