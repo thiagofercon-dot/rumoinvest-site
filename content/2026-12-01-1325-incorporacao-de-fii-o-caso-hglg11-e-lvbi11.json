@@ -1,0 +1,206 @@
+{
+ "slug": "incorporacao-de-fii-o-caso-hglg11-e-lvbi11",
+ "title": "Incorporação de FII: o caso HGLG11 e LVBI11 e o aluguel do KNRI11",
+ "subtitle": "O que acontece quando um fundo imobiliário absorve outro e por que um reajuste de aluguel acima da inflação importa.",
+ "category": "educacao",
+ "date": "2026-12-01",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Incorporação de FII: entenda o processo entre HGLG11 e LVBI11, a relação de troca de cotas e o reajuste de aluguel do KNRI11 acima da inflação.",
+ "focus_kw": "incorporação de FII",
+ "tags": [
+  "Incorporação de FII",
+  "HGLG11 e LVBI11",
+  "KNRI11 aluguel",
+  "Reajuste real",
+  "Vacância em FII"
+ ],
+ "sources": [
+  {
+   "t": "CVM: Resolução CVM nº 175, regras dos fundos de investimento",
+   "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol175.pdf"
+  },
+  {
+   "t": "Planalto: Lei nº 8.668/1993, fundos de investimento imobiliário",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm"
+  },
+  {
+   "t": "Portal do Investidor (CVM): fundos de investimento imobiliário",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/fundos-de-investimentos-imobiliarios-fii"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "HGLG11 e LVBI11: incorporação; KNRI11: contrato renovado",
+  "ref": "01/12"
+ },
+ "source_doc": "Relatório de Tendências - 01/12 - 12h20 (Drive id 1qH1rp-HLCgWbbxDKSE8rkYS9c8cGHf7tMhfyh6F2dNY)",
+ "source_topic": "HGLG11 incorpora LVBI11 (assembleias em 30/12/2025, decisão da CVM em 03/11/2026) e KNRI11 renova 8.860 m² acima da inflação: incorporação, relação de troca, reajuste real e vacância",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **incorporação de FII** voltou a ser assunto em alta com o processo em que o HGLG11 deve absorver o LVBI11, ambos ligados a imóveis logísticos. O KNRI11 também chama atenção por um contrato renovado."
+  },
+  {
+   "type": "h2",
+   "text": "O que é uma incorporação de fundos"
+  },
+  {
+   "type": "p",
+   "text": "Na incorporação, um fundo absorve o patrimônio de outro. Os imóveis, as dívidas e as receitas passam para o fundo que continua, e os investidores do fundo absorvido recebem cotas dele conforme uma **relação de troca**. Pela **Resolução CVM 175**, a decisão cabe à assembleia de cotistas."
+  },
+  {
+   "type": "h2",
+   "text": "Em que pé está HGLG11 e LVBI11"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**30/12/2025:** assembleias dos dois fundos aprovaram a incorporação.",
+    "**03/11/2026:** a CVM dispensou, neste caso, o **direito de reembolso**, a possibilidade de quem discordou, se absteve ou não participou pedir o dinheiro das cotas de volta.",
+    "**Fim de novembro:** os fundos informavam condições cumpridas, mas a operação ainda não estava efetivada. A expectativa noticiada era concluir em dezembro, sem cronograma oficial, data-base ou relação de troca divulgados."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O HGLG11 também anunciou rendimento de **R$ 1,17 por cota**, com data-com em 30/11 e pagamento em 14/12. Sobre a cotação de referência de R$ 147,10, são cerca de **R$ 0,80 para cada R$ 100**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/incorporacao-de-fii-o-caso-hglg11-e-lvbi11-1.jpg",
+   "alt": "Pátio entre grandes galpões logísticos brancos com caminhões parados nas docas"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a relação de troca",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo**, com números inventados para ensinar: a cota do Fundo A é avaliada em R$ 120 e a do Fundo B, que continua, em R$ 150."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Conta",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Relação de troca (120 ÷ 150)",
+       "0,8 cota B por cota A"
+      ],
+      [
+       "Quem tinha 10 cotas A",
+       "Passa a ter 8 cotas B"
+      ],
+      [
+       "Valor antes: 10 × R$ 120",
+       "R$ 1.200"
+      ],
+      [
+       "Valor depois: 8 × R$ 150",
+       "R$ 1.200"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na vida real podem sobrar **frações de cota**, e o preço na Bolsa pode ser diferente do valor usado no cálculo."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "KNRI11: reajuste real e vacância"
+  },
+  {
+   "type": "p",
+   "text": "O KNRI11 renovou cerca de **8.860 m²** no centro logístico Global Jundiaí, com reajuste **acima da inflação** e novas condições a partir de janeiro de 2027. O percentual não foi informado. Já a **vacância física**, a fatia da área sem inquilino, foi de 1,84% em setembro para **1,93%** em outubro. O fundo anunciou ainda **R$ 1,10 por cota** para 14/12 (data-com em 30/11)."
+  },
+  {
+   "type": "p",
+   "text": "**Exemplo ilustrativo:** um aluguel de R$ 10.000 sobe 8% e vai a R$ 10.800, enquanto a inflação é de 5%. O ganho acima da inflação é de cerca de **2,86%**, e não exatamente 3%. Veja também [como o índice do aluguel é calculado](#materia-igp-m-sobe-1-24-em-novembro-como-calcular-o-reajuste-do-aluguel)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Observe:** relação de troca, datas, tratamento das frações e a nova carteira, inclusive dívidas.",
+    "**Observe:** orientações sobre custo de aquisição e imposto nos comunicados.",
+    "**Erro comum:** achar que fundo maior garante rendimento maior.",
+    "**Erro comum:** confundir um contrato renovado com melhora de toda a carteira. Vale para HGLG11, KNRI11, MXRF11 ou GARE11."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: incorporação de FII",
+   "center": "Incorporação",
+   "branches": [
+    {
+     "label": "Etapas",
+     "items": [
+      "Assembleia",
+      "Autorizações",
+      "Efetivação"
+     ]
+    },
+    {
+     "label": "Troca",
+     "items": [
+      "Relação de cotas",
+      "Data-base",
+      "Frações"
+     ]
+    },
+    {
+     "label": "Carteira",
+     "items": [
+      "Imóveis",
+      "Dívidas",
+      "Vacância"
+     ]
+    },
+    {
+     "label": "Aluguel",
+     "items": [
+      "Inflação",
+      "Reajuste real"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que muda para quem tem LVBI11?",
+     "a": "A previsão é receber cotas do HGLG11 na proporção da relação de troca, que ainda não havia sido divulgada no fim de novembro."
+    },
+    {
+     "q": "O que é reajuste real?",
+     "a": "É o aumento que supera a inflação do período."
+    },
+    {
+     "q": "Vacância de 1,93% é a mesma coisa que perder 1,93% do rendimento?",
+     "a": "Não. A vacância física mede área vazia. O efeito na receita depende do valor dos aluguéis, carências e contratos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Leia [como ler o anúncio de rendimentos de um FII](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende), entenda [os FIIs de galpões](#materia-fiis-logisticos-e-black-friday-o-que-os-galpoes-tem-a-ver-com-o-seu-dinheiro) e compare [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "image": "assets/covers/incorporacao-de-fii-o-caso-hglg11-e-lvbi11.jpg",
+ "image_alt": "Mãos aproximando duas maquetes de galpões logísticos sobre uma mesa",
+ "canva_media_id": "MAHcgFS-Jks"
+}

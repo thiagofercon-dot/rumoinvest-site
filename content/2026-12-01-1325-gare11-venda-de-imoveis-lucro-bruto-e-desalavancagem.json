@@ -1,0 +1,227 @@
+{
+ "slug": "gare11-venda-de-imoveis-lucro-bruto-e-desalavancagem",
+ "title": "GARE11 vende imóveis: o que é lucro bruto e desalavancagem em um FII",
+ "subtitle": "O fundo concluiu a primeira etapa de uma venda, de R$ 392 milhões, e quitou parte das dívidas. Entenda o que esses números dizem ao cotista.",
+ "category": "educacao",
+ "date": "2026-12-01",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "GARE11 e a venda de imóveis: entenda o lucro bruto de R$ 92 milhões, a quitação de CRIs e o que a desalavancagem significa para o cotista de FII.",
+ "focus_kw": "GARE11 venda de imóveis",
+ "tags": [
+  "GARE11 venda de imóveis",
+  "Desalavancagem em FII",
+  "O que é CRI",
+  "Fundos imobiliários",
+  "Lucro de FII"
+ ],
+ "sources": [
+  {
+   "t": "Planalto: Lei nº 8.668/1993, fundos de investimento imobiliário",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm"
+  },
+  {
+   "t": "Portal do Investidor (CVM): fundos de investimento imobiliário",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/fundos-de-investimentos-imobiliarios-fii"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "GARE11: venda de imóveis e quitação de dívidas",
+  "ref": "01/12"
+ },
+ "source_doc": "Relatório de Tendências - 01/12 - 12h20 (Drive id 1qH1rp-HLCgWbbxDKSE8rkYS9c8cGHf7tMhfyh6F2dNY)",
+ "source_topic": "GARE11 conclui 1ª etapa de venda ao Riza Master (R$ 392 mi, lucro bruto acima de R$ 92 mi, quitação de R$ 166,3 mi em CRIs): lucro, alavancagem e regra dos 95%",
+ "body": [
+  {
+   "type": "p",
+   "text": "**GARE11: venda de imóveis** é um assunto em alta nesta terça (1º/12). Em fato relevante de 30 de novembro, o fundo informou que concluiu no dia 26 a primeira etapa de um negócio com o fundo Riza Master."
+  },
+  {
+   "type": "h2",
+   "text": "Os números da primeira etapa"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Item",
+    "Valor informado"
+   ],
+   "rows": [
+    [
+     "Imóveis vendidos nesta etapa",
+     "4"
+    ],
+    [
+     "Valor de venda",
+     "R$ 392,0 milhões"
+    ],
+    [
+     "Lucro bruto",
+     "Mais de R$ 92 milhões"
+    ],
+    [
+     "Dívidas quitadas (CRIs)",
+     "R$ 166,3 milhões"
+    ],
+    [
+     "Saldo a receber",
+     "R$ 11,8 milhões"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Entraram na etapa três lojas locadas ao Mix Mateus (uma em Itabuna, na Bahia, e duas em Maceió) e um imóvel em Jandira (SP) locado à Almanara. O negócio completo envolve **nove imóveis e R$ 791,7 milhões**. A venda das outras cinco unidades, locadas ao grupo Carrefour (Atacadão), tem liquidação prevista a partir de janeiro de 2027."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/gare11-venda-de-imoveis-lucro-bruto-e-desalavancagem-1.jpg",
+   "alt": "Praça arborizada entre torres comerciais de vidro, com pessoas caminhando em um dia claro"
+  },
+  {
+   "type": "h2",
+   "text": "Lucro bruto não é dinheiro livre no bolso"
+  },
+  {
+   "type": "p",
+   "text": "**Lucro bruto** é o ganho da venda antes de descontar todos os custos e despesas. Valor de venda também não é sinônimo de caixa: no anúncio do negócio completo, no início de novembro, parte do pagamento seria em dinheiro, **R$ 250 milhões em cotas** do fundo comprador e **R$ 159,5 milhões a prazo**, recebidos conforme o comprador revender imóveis. A composição específica desta etapa não aparece nas informações que consultamos."
+  },
+  {
+   "type": "p",
+   "text": "Pela **Lei 8.668/1993**, o fundo imobiliário deve distribuir no mínimo **95% dos lucros** apurados pelo regime de caixa, com base em balanços semestrais. Valor e data de qualquer distribuição dependem dos comunicados do próprio fundo."
+  },
+  {
+   "type": "h2",
+   "text": "O que é desalavancagem"
+  },
+  {
+   "type": "p",
+   "text": "Alavancagem é o uso de dívida. Muitos FIIs se endividam por meio de **CRIs** (Certificados de Recebíveis Imobiliários) ligados à compra de imóveis. Quitar essa dívida é desalavancar: o fundo deixa de pagar os juros e as amortizações dos papéis recomprados. Em troca, também deixa de receber o aluguel dos imóveis vendidos."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: antes e depois da venda",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo**, sem relação com os números do GARE11. Um fundo vende por R$ 200 um imóvel registrado por R$ 150 e usa R$ 100 para pagar dívida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Antes",
+      "Depois"
+     ],
+     "rows": [
+      [
+       "Imóveis e caixa",
+       "R$ 1.000",
+       "R$ 950"
+      ],
+      [
+       "Dívida",
+       "R$ 300",
+       "R$ 200"
+      ],
+      [
+       "Patrimônio do fundo",
+       "R$ 700",
+       "R$ 750"
+      ],
+      [
+       "Dívida sobre ativos",
+       "30%",
+       "cerca de 21%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O patrimônio subiu R$ 50, que é o ganho da venda, e o peso da dívida caiu. Se esse imóvel rendia aluguel, essa receita sai da conta."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Observe:** quanto entrou em dinheiro, quanto ficou a receber e o que será feito com os recursos. A gestora citou expansão em logística.",
+    "**Observe:** a conta entre juros que deixam de ser pagos e aluguéis que deixam de entrar.",
+    "**Erro comum:** achar que todo o lucro vira rendimento no mês seguinte.",
+    "**Erro comum:** olhar só o preço da cota. Um FII barato como GARE11 ou MXRF11 não é automaticamente uma pechincha, assim como uma ação abaixo de R$ 10."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: venda de imóveis em FII",
+   "center": "Venda de imóveis",
+   "branches": [
+    {
+     "label": "Resultado",
+     "items": [
+      "Valor de venda",
+      "Lucro bruto",
+      "Saldo a receber"
+     ]
+    },
+    {
+     "label": "Dívida",
+     "items": [
+      "CRIs",
+      "Juros menores",
+      "Desalavancagem"
+     ]
+    },
+    {
+     "label": "Carteira",
+     "items": [
+      "Menos aluguéis",
+      "Novas aquisições"
+     ]
+    },
+    {
+     "label": "Cotista",
+     "items": [
+      "Regra dos 95%",
+      "Ler comunicados"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que o GARE11 vendeu?",
+     "a": "Na primeira etapa, quatro imóveis por R$ 392 milhões. O negócio completo envolve nove imóveis."
+    },
+    {
+     "q": "O que é um CRI?",
+     "a": "É um título de renda fixa lastreado em créditos do setor imobiliário, usado também para financiar a compra de imóveis."
+    },
+    {
+     "q": "O lucro da venda aumenta o rendimento?",
+     "a": "Não há garantia sobre valor ou data. A distribuição segue a lei, o resultado em caixa e os comunicados do fundo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como ler o anúncio de rendimentos de um FII](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende) e [o que os galpões têm a ver com o seu dinheiro](#materia-fiis-logisticos-e-black-friday-o-que-os-galpoes-tem-a-ver-com-o-seu-dinheiro). Antes de investir, monte a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "image": "assets/covers/gare11-venda-de-imoveis-lucro-bruto-e-desalavancagem.jpg",
+ "image_alt": "Chaves sendo entregues sobre uma mesa ao lado da maquete de um galpão",
+ "canva_media_id": "MAHcgIwIqto"
+}

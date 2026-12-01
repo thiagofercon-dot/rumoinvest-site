@@ -1,0 +1,244 @@
+{
+ "slug": "dividendos-em-dezembro-data-com-jcp-e-imposto",
+ "title": "Dividendos em dezembro: data-com, JCP a 17,5% e quanto sobra",
+ "subtitle": "Ao menos 62 empresas da Bolsa têm pagamentos no mês, segundo levantamento. Veja quem tem direito e como fica o imposto.",
+ "category": "educacao",
+ "date": "2026-12-01",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Dividendos em dezembro: entenda a data-com, a diferença para o JCP, o imposto de 17,5% e como calcular em reais o valor que pode cair na conta.",
+ "focus_kw": "dividendos em dezembro",
+ "tags": [
+  "Dividendos em dezembro",
+  "JCP imposto 17,5%",
+  "O que é data-com",
+  "Dividendos Petrobras",
+  "Como receber dividendos"
+ ],
+ "sources": [
+  {
+   "t": "Planalto: Lei Complementar nº 224/2025, alíquota do JCP",
+   "url": "https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp224.htm"
+  },
+  {
+   "t": "Planalto: Lei nº 9.249/1995, juros sobre o capital próprio",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm"
+  },
+  {
+   "t": "Planalto: Lei nº 15.270/2025, tributação de dividendos",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm"
+  },
+  {
+   "t": "Planalto: Lei nº 6.404/1976, Lei das Sociedades por Ações",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Dividendos e JCP em dezembro",
+  "ref": "01/12"
+ },
+ "source_doc": "Relatório de Tendências - 01/12 - 12h20 (Drive id 1qH1rp-HLCgWbbxDKSE8rkYS9c8cGHf7tMhfyh6F2dNY)",
+ "source_topic": "Mais de 62 empresas pagam dividendos e JCP em dezembro (17 em novembro): data-com x pagamento, JCP a 17,5%, dividendos acima de R$ 50 mil, exemplos Petrobras, Gerdau, Ultrapar",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **dividendos em dezembro** são assunto em alta. Um levantamento da Quantum Finance aponta ao menos **62 empresas** da Bolsa com dividendos ou JCP a pagar no mês, ante 17 em novembro. Receber depende de uma data que muitas vezes já passou."
+  },
+  {
+   "type": "h2",
+   "text": "Data-com e data de pagamento"
+  },
+  {
+   "type": "p",
+   "text": "**Data-com** é o último dia em que é preciso ter a ação para ter direito ao provento anunciado. A **data de pagamento** é quando o dinheiro cai na conta. Entre as duas podem passar semanas ou meses. Veja exemplos:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Empresa e provento",
+    "Valor por ação",
+    "Data-com",
+    "Pagamento"
+   ],
+   "rows": [
+    [
+     "Ultrapar (UGPA3), dividendo",
+     "R$ 1,00",
+     "23/11",
+     "03/12"
+    ],
+    [
+     "Gerdau (GGBR4), dividendo",
+     "R$ 0,34",
+     "10/11",
+     "15/12"
+    ],
+    [
+     "Petrobras (PETR4), dividendo",
+     "R$ 0,4716",
+     "21/08",
+     "21/12"
+    ],
+    [
+     "Petrobras (PETR4), JCP",
+     "R$ 0,2025",
+     "21/08",
+     "21/12"
+    ],
+    [
+     "Petrobras (PETR4), dividendo",
+     "cerca de R$ 1,21",
+     "07/12",
+     "23/12"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nas datas-com já encerradas, quem compra agora **não recebe** aquele valor. E o preço da ação costuma se ajustar quando ela passa a ser negociada sem o direito. Confirme datas e valores nos comunicados da empresa."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/dividendos-em-dezembro-data-com-jcp-e-imposto-1.jpg",
+   "alt": "Pedestres e carros em uma avenida de centro financeiro com prédios altos ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Dividendo ou JCP: o que muda no imposto"
+  },
+  {
+   "type": "p",
+   "text": "O **dividendo** é uma parte do lucro entregue ao acionista. O **JCP** (juros sobre capital próprio) é outra forma de remunerar o sócio: para a empresa que apura o lucro real, ele pode ser deduzido no cálculo do imposto. Para o investidor, há desconto na fonte."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**JCP:** imposto na fonte de **17,5%** desde 1º de janeiro de 2026 (antes eram 15%). Para pessoa física, a tributação é definitiva.",
+    "**Dividendos:** há retenção de **10%** quando uma mesma empresa paga mais de **R$ 50 mil no mesmo mês** à mesma pessoa física. O desconto incide sobre o total.",
+    "**Transição:** lucros apurados até 2025 podem ficar fora dessa retenção, se cumpridas as condições da lei, como aprovação até 31/12/2025."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 100 ações na conta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** alguém tinha 100 ações PETR4 em 21/08, e os valores da parcela de 21/12 são brutos, sem ajustes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Parcela",
+      "Bruto",
+      "Líquido"
+     ],
+     "rows": [
+      [
+       "Dividendo",
+       "R$ 47,16",
+       "R$ 47,16"
+      ],
+      [
+       "JCP (menos 17,5%)",
+       "R$ 20,25",
+       "R$ 16,71"
+      ],
+      [
+       "Total",
+       "R$ 67,41",
+       "R$ 63,87"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "De cada **R$ 100 em JCP**, sobram R$ 82,50."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar e erros comuns"
+  },
+  {
+   "type": "p",
+   "text": "O Banco do Brasil e a TAEE4, assim como ações abaixo de R$ 10, seguem a mesma lógica: cada anúncio tem valor, data-com e pagamento próprios. Um papel barato pode distribuir poucos centavos, por isso compare o provento com o preço."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Erro comum:** comprar só para pegar o provento e ignorar a queda possível no preço.",
+    "**Erro comum:** somar um mês forte e tratar como renda de todo mês.",
+    "**Observe:** lucro, dívida e histórico da empresa, não apenas o calendário."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: proventos de dezembro",
+   "center": "Proventos",
+   "branches": [
+    {
+     "label": "Datas",
+     "items": [
+      "Anúncio",
+      "Data-com",
+      "Pagamento"
+     ]
+    },
+    {
+     "label": "Tipos",
+     "items": [
+      "Dividendo",
+      "JCP"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "JCP: 17,5%",
+      "Dividendos: regra dos R$ 50 mil"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preço se ajusta",
+      "Não é renda garantida"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem compra hoje recebe os dividendos de dezembro?",
+     "a": "Apenas os proventos com data-com hoje ou ainda por vir. Se ela já passou, o direito é de quem tinha a ação naquela data."
+    },
+    {
+     "q": "Quanto é o imposto sobre JCP?",
+     "a": "17,5% retidos na fonte desde 1º de janeiro de 2026."
+    },
+    {
+     "q": "Todo dividendo paga imposto?",
+     "a": "A retenção de 10% vale para valores acima de R$ 50 mil no mês, de uma mesma empresa para a mesma pessoa, com as exceções previstas em lei."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Aprofunde com [o que é JCP, no caso da Petrobras](#materia-petrobras-jcp-e-plano-de-negocios-2027-2031-o-que-e-juros-sobre-capital-proprio) e veja [como funciona a data-com nos FIIs](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende). Está começando? Leia o [passo a passo para investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/dividendos-em-dezembro-data-com-jcp-e-imposto.jpg",
+ "image_alt": "Cofrinho verde cercado de pilhas de moedas com luzes de fim de ano ao fundo",
+ "canva_media_id": "MAHcgE3es6E"
+}
