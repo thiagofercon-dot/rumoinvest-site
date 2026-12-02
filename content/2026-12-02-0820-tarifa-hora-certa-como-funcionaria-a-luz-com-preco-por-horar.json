@@ -1,0 +1,192 @@
+{
+ "slug": "tarifa-hora-certa-como-funcionaria-a-luz-com-preco-por-horario",
+ "title": "Tarifa Hora Certa: como funcionaria a luz com preço por horário",
+ "subtitle": "Proposta em análise na Aneel mira quem consome a partir de 500 kWh por mês, com implantação em etapas a partir de 2028. Nada mudou por enquanto.",
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Tarifa Hora Certa: veja quem seria afetado, os horários, o cronograma a partir de 2028 e um exemplo em reais da proposta em análise na Aneel.",
+ "focus_kw": "Tarifa Hora Certa",
+ "tags": [
+  "Tarifa Hora Certa",
+  "Aneel 2026",
+  "Luz por horário",
+  "Tarifa branca",
+  "Conta de luz 500 kWh"
+ ],
+ "sources": [
+  {
+   "t": "Aneel: proposta da Tarifa Hora Certa",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/tarifa-hora-certa-proposta-preve-enquadramento-automatico-de-consumidores-que-usam-mais-de-500-kwh-mes"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Tarifa Hora Certa na conta de luz",
+  "ref": "02/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 02/12 08:20)",
+ "source_topic": "Tarifa Hora Certa na conta de luz",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **Tarifa Hora Certa** é assunto em alta: a proposta faria o preço da energia mudar conforme o horário para parte dos consumidores. Ela **ainda não foi aprovada**. A votação prevista para 1º/12 foi adiada, e a conta de hoje segue igual."
+  },
+  {
+   "type": "h2",
+   "text": "Quem seria afetado"
+  },
+  {
+   "type": "p",
+   "text": "O enquadramento automático alcançaria consumidores de baixa tensão (residências, imóveis rurais, comércios e pequenas indústrias) com consumo médio a partir de **500 kWh por mês**, cerca de **5,7 milhões** de unidades. Abaixo disso, a adesão seria voluntária."
+  },
+  {
+   "type": "p",
+   "text": "Pela proposta, famílias de baixa renda e do desconto social ficam fora, assim como iluminação pública e pré-pagamento. Quem tem painéis solares ou carregador comercial de carro elétrico tem regras específicas."
+  },
+  {
+   "type": "h2",
+   "text": "Como seriam os horários"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ponta:** tarifa mais alta, em três horas seguidas, em geral no começo da noite.",
+    "**Intermediário:** normalmente a hora antes e a hora depois da ponta.",
+    "**Fora de ponta:** as demais horas, com tarifa menor.",
+    "**Sábados, domingos e feriados nacionais:** só o valor fora de ponta."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Horários e preços exatos mudariam de uma distribuidora para outra."
+  },
+  {
+   "type": "h2",
+   "text": "Cronograma proposto"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Início",
+    "Consumo médio mensal"
+   ],
+   "rows": [
+    [
+     "Abril de 2028",
+     "a partir de 1.800 kWh"
+    ],
+    [
+     "Abril de 2029",
+     "a partir de 1.000 kWh"
+    ],
+    [
+     "Abril de 2031",
+     "a partir de 500 kWh"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Antes da mudança, o consumidor receberia pelo menos três contas informativas, sem cobrança, comparando os dois modelos. Quem não quisesse poderia pedir uma **tarifa plana temporária**, de preço único e mais alto que o da convencional, disponível por tempo limitado e extinta em 2033."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: mudar o horário do consumo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com preços inventados para a conta:** ponta a R$ 1,70 por kWh e fora de ponta a R$ 0,75. Usar 10 kWh na ponta custaria **R$ 17,00**; os mesmos 10 kWh fora dela, **R$ 7,50**."
+    },
+    {
+     "type": "p",
+     "text": "A diferença de R$ 9,50 mostra a lógica. O resultado real depende da distribuidora, dos impostos e dos seus hábitos."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Erro comum:** achar que a regra já vale ou que atinge todas as casas.",
+    "**Erro comum:** confundir com a [bandeira tarifária](#materia-bandeira-tarifaria-verde-em-dezembro-quanto-custa-cada-cor-na-conta-de-luz), que trata do custo de geração no mês.",
+    "**Observe:** o consumo em kWh na conta e a decisão final da Aneel, que pode alterar limites e prazos."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Cortar desperdício pode abrir espaço no orçamento para a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Para o investidor, a proposta é sobre a tarifa cobrada pela distribuidora; empresas de transmissão como a TAEE4 têm outra fonte de receita."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tarifa Hora Certa",
+   "center": "Hora Certa",
+   "branches": [
+    {
+     "label": "Quem",
+     "items": [
+      "A partir de 500 kWh",
+      "Baixa renda fora"
+     ]
+    },
+    {
+     "label": "Horários",
+     "items": [
+      "Ponta",
+      "Intermediário",
+      "Fora de ponta"
+     ]
+    },
+    {
+     "label": "Prazos",
+     "items": [
+      "2028",
+      "2029",
+      "2031"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Ainda é proposta",
+      "Olhar o consumo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A Tarifa Hora Certa já está valendo?",
+     "a": "Não. É uma proposta em análise na Aneel."
+    },
+    {
+     "q": "Quem consome menos de 500 kWh será obrigado a mudar?",
+     "a": "Pela proposta, não: a adesão é voluntária, salvo regras específicas para novos casos de geração própria e recarga comercial."
+    },
+    {
+     "q": "Fim de semana teria preço de ponta?",
+     "a": "Não. Sábados, domingos e feriados nacionais usariam o valor fora de ponta."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda também as [bandeiras tarifárias](#materia-bandeira-tarifaria-verde-em-dezembro-quanto-custa-cada-cor-na-conta-de-luz) e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/tarifa-hora-certa-como-funcionaria-a-luz-com-preco-por-horario.jpg",
+ "image_alt": "Casa com janelas iluminadas ao anoitecer e linhas de transmissão ao fundo",
+ "canva_media_id": "MAHck_S2ccM"
+}

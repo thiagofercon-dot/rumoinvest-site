@@ -1,0 +1,206 @@
+{
+ "slug": "saque-aniversario-do-fgts-de-dezembro-quanto-da-para-sacar",
+ "title": "Saque-aniversário do FGTS de dezembro: quanto dá para sacar",
+ "subtitle": "Nascidos em dezembro que optaram pela modalidade podem sacar desde 1º/12. Veja a conta, o prazo e o que se perde em caso de demissão.",
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Saque-aniversário do FGTS de dezembro: tabela de alíquotas, exemplo em reais, prazo até 26/02/2027 e o que muda se houver demissão.",
+ "focus_kw": "saque-aniversário do FGTS",
+ "tags": [
+  "Saque-aniversário FGTS",
+  "FGTS dezembro 2026",
+  "Quanto posso sacar do FGTS",
+  "Saque-rescisão",
+  "Tabela FGTS"
+ ],
+ "sources": [
+  {
+   "t": "Planalto: Lei nº 8.036/1990, regras do FGTS",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Saque-aniversário do FGTS de dezembro",
+  "ref": "02/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 02/12 08:20)",
+ "source_topic": "Saque-aniversário do FGTS de dezembro",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **saque-aniversário do FGTS** de quem nasceu em dezembro está liberado desde 1º/12 para quem optou pela modalidade, e o prazo vai até **26 de fevereiro de 2027**. É um assunto em alta, e a decisão pede uma conta além do valor que cai agora."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o saque-aniversário"
+  },
+  {
+   "type": "p",
+   "text": "O FGTS é um depósito que o empregador faz em uma conta no nome do trabalhador. A lei permite escolher entre duas sistemáticas. No **saque-rescisão**, que é o padrão, a demissão sem justa causa libera o saldo da conta daquele emprego. No **saque-aniversário**, o trabalhador retira uma parte do saldo todo ano, mas abre mão desse saque integral na demissão."
+  },
+  {
+   "type": "h2",
+   "text": "Quanto dá para sacar"
+  },
+  {
+   "type": "p",
+   "text": "A conta usa a soma dos saldos de todas as contas do FGTS: aplica-se uma alíquota e soma-se uma parcela adicional."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Saldo total",
+    "Alíquota",
+    "Parcela adicional"
+   ],
+   "rows": [
+    [
+     "Até R$ 500",
+     "50%",
+     "não há"
+    ],
+    [
+     "R$ 500,01 a R$ 1 mil",
+     "40%",
+     "R$ 50"
+    ],
+    [
+     "R$ 1.000,01 a R$ 5 mil",
+     "30%",
+     "R$ 150"
+    ],
+    [
+     "R$ 5.000,01 a R$ 10 mil",
+     "20%",
+     "R$ 650"
+    ],
+    [
+     "R$ 10.000,01 a R$ 15 mil",
+     "15%",
+     "R$ 1.150"
+    ],
+    [
+     "R$ 15.000,01 a R$ 20 mil",
+     "10%",
+     "R$ 1.900"
+    ],
+    [
+     "Acima de R$ 20 mil",
+     "5%",
+     "R$ 2.900"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: um saldo de R$ 3 mil",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** com R$ 3.000 somados no FGTS, a faixa é de 30% mais R$ 150. São R$ 900 + R$ 150 = **R$ 1.050**. Restam R$ 1.950 no fundo."
+    },
+    {
+     "type": "p",
+     "text": "Quem já comprometeu saques futuros em um empréstimo pode ter parte do saldo bloqueada e receber menos, ou nada."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que se perde na demissão"
+  },
+  {
+   "type": "p",
+   "text": "Quem está no saque-aniversário e é demitido sem justa causa **não retira o saldo da conta** por esse motivo. A **multa de 40%** sobre os depósitos continua podendo ser sacada, mas o restante fica no fundo."
+  },
+  {
+   "type": "p",
+   "text": "Para voltar ao saque-rescisão, é preciso pedir a mudança, que só vale no **primeiro dia do 25º mês** após o pedido. E ela não é possível enquanto os saques futuros estiverem dados em garantia."
+  },
+  {
+   "type": "h2",
+   "text": "Antes de decidir e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Erro comum:** olhar só o dinheiro de agora e esquecer a proteção em caso de demissão.",
+    "**Erro comum:** antecipar vários anos em empréstimo sem comparar juros e custo total.",
+    "**Observe:** a modalidade ativa e o saldo no aplicativo FGTS, e o prazo de saque."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem tem dívida cara pode comparar o custo dela antes de gastar: veja [como cresce a dívida do rotativo](#materia-juros-compostos-no-cartao-por-que-a-divida-do-rotativo-cresce-tao-rapido). Para quem não tem, o dinheiro pode ajudar a formar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Só depois faz sentido estudar investimentos como ações abaixo de R$ 10, BBAS3, TAEE4, MXRF11 ou GARE11, que oscilam e podem gerar perdas."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: saque-aniversário",
+   "center": "FGTS",
+   "branches": [
+    {
+     "label": "Opção",
+     "items": [
+      "Saque-rescisão (padrão)",
+      "Saque-aniversário"
+     ]
+    },
+    {
+     "label": "Conta",
+     "items": [
+      "Soma dos saldos",
+      "Alíquota",
+      "Parcela adicional"
+     ]
+    },
+    {
+     "label": "Demissão",
+     "items": [
+      "Saldo fica retido",
+      "Multa de 40% sacável"
+     ]
+    },
+    {
+     "label": "Prazos",
+     "items": [
+      "Até 26/02/2027",
+      "Volta no 25º mês"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Até quando dá para sacar quem nasceu em dezembro?",
+     "a": "Até 26 de fevereiro de 2027. O valor não retirado permanece na conta do FGTS."
+    },
+    {
+     "q": "Quem é demitido perde o dinheiro do FGTS?",
+     "a": "Não perde: o saldo continua no fundo, mas não pode ser sacado por causa da demissão. A multa rescisória pode ser retirada."
+    },
+    {
+     "q": "A volta ao saque-rescisão é imediata?",
+     "a": "Não. A mudança vale no primeiro dia do 25º mês depois do pedido."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Siga com o [guia da reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e o [passo a passo para investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/saque-aniversario-do-fgts-de-dezembro-quanto-da-para-sacar.jpg",
+ "image_alt": "Trabalhador segura o celular ao lado de notas de real e um capacete de obra",
+ "canva_media_id": "MAHckxNmVwE"
+}

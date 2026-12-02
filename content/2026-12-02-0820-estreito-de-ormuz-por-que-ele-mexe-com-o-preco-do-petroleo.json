@@ -1,0 +1,191 @@
+{
+ "slug": "estreito-de-ormuz-por-que-ele-mexe-com-o-preco-do-petroleo",
+ "title": "Estreito de Ormuz: por que ele mexe com o preço do petróleo",
+ "subtitle": "Cerca de um quinto do petróleo consumido no mundo passou pela rota em 2024. Entenda como a tensão pode chegar ao seu bolso.",
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Estreito de Ormuz: entenda por que a rota mexe com o preço do petróleo, a inflação, o dólar e ações como as de petroleiras na B3.",
+ "focus_kw": "Estreito de Ormuz",
+ "tags": [
+  "Estreito de Ormuz",
+  "Preço do petróleo hoje",
+  "O que é Brent",
+  "Petróleo e inflação",
+  "Petrobras PETR4"
+ ],
+ "sources": [
+  {
+   "t": "EIA (agência de energia dos EUA): Estreito de Ormuz, ponto crítico do petróleo",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Estreito de Ormuz e petróleo",
+  "ref": "02/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 02/12 08:20)",
+ "source_topic": "Estreito de Ormuz e petróleo",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Estreito de Ormuz** voltou a ser assunto em alta: com novos incidentes envolvendo navios, o petróleo **Brent**, referência internacional, chegou a cerca de **US$ 95** o barril na manhã desta quarta (2/12). O preço muda ao longo do dia."
+  },
+  {
+   "type": "h2",
+   "text": "O que é e onde fica"
+  },
+  {
+   "type": "p",
+   "text": "É uma passagem estreita de mar entre o Irã e Omã que liga o Golfo Pérsico ao oceano. Grandes produtores da região dependem dela para embarcar petróleo e gás."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Dado de 2024",
+    "Número"
+   ],
+   "rows": [
+    [
+     "Petróleo que passou por dia",
+     "cerca de 20 milhões de barris"
+    ],
+    [
+     "Fatia do consumo mundial",
+     "cerca de 20%"
+    ],
+    [
+     "Comércio de petróleo por mar",
+     "mais de um quarto"
+    ],
+    [
+     "Destino do petróleo bruto",
+     "84% para a Ásia"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Há oleodutos que contornam a rota, mas a agência de energia dos EUA estimou em cerca de **2,6 milhões de barris por dia** a capacidade disponível dos dutos saudita e dos Emirados. É pouco diante do total."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o preço sobe antes de faltar"
+  },
+  {
+   "type": "p",
+   "text": "O mercado negocia expectativas. Se cresce o **risco** de atraso ou interrupção, compradores aceitam pagar mais para garantir o produto, e fretes e seguros de navios podem encarecer. Isso pode acontecer sem que o estreito seja fechado. Se a tensão diminui, o preço também pode recuar rápido."
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega ao Brasil"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Combustíveis:** o preço externo e o [dólar](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos) influenciam o custo, mas o repasse não é automático.",
+    "**Inflação e juros:** combustível mais caro encarece o transporte e pode pesar nas decisões sobre a [Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes).",
+    "**Bolsa:** petroleiras podem se beneficiar do barril alto, enquanto empresas que gastam muito com combustível tendem a sofrer. Outros fatores também mexem com as ações.",
+    "**Tese do portal:** BBAS3, TAEE4, MXRF11, GARE11 e ações abaixo de R$ 10 não são todas afetadas do mesmo jeito; juros costumam ser o principal canal indireto."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 de combustível",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** se um combustível subisse 5% na bomba, quem gasta R$ 100 passaria a pagar **R$ 105** pela mesma quantidade. Com R$ 400 por mês, seriam R$ 20 a mais."
+    },
+    {
+     "type": "p",
+     "text": "Uma alta de 5% no barril **não** significa 5% na bomba: há refino, impostos, mistura de biocombustíveis, margens e política de preços."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Erro comum:** comprar ação de petroleira por causa de uma manchete de um dia.",
+    "**Erro comum:** achar que o preço só sobe em momentos de conflito.",
+    "**Observe:** se o fluxo de navios foi de fato afetado, a duração da tensão, o câmbio e as decisões de países produtores."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para entender a oferta, leia [por que o Brent tem dois preços e o que fez a Opep+](#materia-opep-adia-cotas-para-junho-e-por-que-o-brent-tem-dois-precos)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Estreito de Ormuz",
+   "center": "Ormuz",
+   "branches": [
+    {
+     "label": "Rota",
+     "items": [
+      "Irã e Omã",
+      "Saída do Golfo Pérsico"
+     ]
+    },
+    {
+     "label": "Peso",
+     "items": [
+      "Cerca de 20% do consumo",
+      "Ásia é o principal destino"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Risco",
+      "Frete e seguro"
+     ]
+    },
+    {
+     "label": "No Brasil",
+     "items": [
+      "Combustíveis",
+      "Inflação",
+      "Bolsa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O Estreito de Ormuz precisa fechar para o petróleo subir?",
+     "a": "Não. A simples percepção de risco já pode elevar o preço."
+    },
+    {
+     "q": "O que é o petróleo Brent?",
+     "a": "É um tipo de petróleo cujo preço serve de referência internacional."
+    },
+    {
+     "q": "A gasolina sobe junto com o Brent?",
+     "a": "Não necessariamente. O preço na bomba depende de vários fatores."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também [como o dólar alto afeta preços e investimentos](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos) e o [guia da taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/estreito-de-ormuz-por-que-ele-mexe-com-o-preco-do-petroleo.jpg",
+ "image_alt": "Navio petroleiro atravessa um estreito de mar com montanhas ao fundo",
+ "canva_media_id": "MAHck92Gxl4"
+}
