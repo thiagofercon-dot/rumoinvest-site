@@ -1,0 +1,181 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-02-12-ibovespa-cai-1-15-pib-recua-magalu-bancos",
+ "title": "Ibovespa cai 1,15% com PIB negativo; Magalu perde 11% e dólar fica em R$ 5,587",
+ "subtitle": "Economia encolheu 0,4% no 3º trimestre, mais do que o esperado, e a Bolsa fechou aos 172.625 pontos, com varejo e bancos entre as quedas.",
+ "category": "mercado",
+ "date": "2026-12-02",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 02/12: Ibovespa cai 1,15%, aos 172.625 pontos, após PIB recuar 0,4%. Dólar fica em R$ 5,587. Veja ações, FIIs e agenda.",
+ "focus_kw": "fechamento Ibovespa 2 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "PIB 3º trimestre",
+  "MGLU3",
+  "BBAS3",
+  "Fechamento de mercado"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 02/12 - 18h (Drive id 1wEv1rux798voi-lX9VfZdPPVdmQRRweOZO1dmGD3CxA)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa recua 1,15%, aos 172.625 pontos",
+  "PIB cai 0,4% no 3º trimestre ante o 2º",
+  "Dólar comercial fica praticamente estável, a R$ 5,587"
+ ],
+ "image": "assets/covers/fechamento-02-12-ibovespa-cai-1-15-pib-recua-magalu-bancos.jpg",
+ "image_alt": "Centro financeiro ao anoitecer sob céu nublado",
+ "body": [
+  {
+   "type": "p",
+   "text": "A Bolsa brasileira teve o segundo dia seguido de queda. Nesta quarta-feira (2/12), o **Ibovespa**, principal índice da B3, recuou **1,15%**, aos **172.625 pontos**. O **dólar comercial** ficou praticamente estável, a **R$ 5,587** (+0,01%). O termômetro do dia é **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-02-12-ibovespa-cai-1-15-pib-recua-magalu-bancos-1.jpg",
+   "alt": "Prédios de um distrito financeiro e porto de contêineres ao anoitecer"
+  },
+  {
+   "type": "h2",
+   "text": "PIB negativo pesa no pregão"
+  },
+  {
+   "type": "p",
+   "text": "O IBGE informou que o **PIB** (a soma de tudo o que o país produz) caiu **0,4%** no 3º trimestre em relação ao 2º. É a primeira queda nessa comparação desde o 2º trimestre de 2021, e veio pior que o esperado. Serviços recuaram 0,4%, o consumo das famílias, 0,1%, e os investimentos, 0,7%. Frente ao mesmo trimestre de 2025, houve alta de 1,1%."
+  },
+  {
+   "type": "p",
+   "text": "Também ficaram no radar o alerta do Comitê de Estabilidade Financeira do Banco Central sobre o recorde no [comprometimento de renda das famílias](#materia-comprometimento-de-renda-o-que-e-e-como-calcular-o-seu) e a espera por medidas concretas para as contas públicas, com Luiz Carlos Trabuco, futuro ministro da Fazenda. Os juros futuros fecharam sem direção única: o **DI para janeiro de 2029** subiu para 13,655% ao ano, e o de janeiro de 2035 recuou para 14,100%. A **Selic** está em **13,75% ao ano**."
+  },
+  {
+   "type": "h2",
+   "text": "Varejo e bancos entre as quedas"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ação",
+    "Preço",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "EMBJ3",
+     "R$ 110,39",
+     "+3,47%"
+    ],
+    [
+     "HAPV3",
+     "R$ 7,31",
+     "+2,24%"
+    ],
+    [
+     "VIVT3",
+     "R$ 35,19",
+     "+2,03%"
+    ],
+    [
+     "VAMO3",
+     "R$ 3,03",
+     "-6,77%"
+    ],
+    [
+     "RENT3",
+     "R$ 29,41",
+     "-6,93%"
+    ],
+    [
+     "TEND3",
+     "R$ 16,05",
+     "-7,39%"
+    ],
+    [
+     "CSNA3",
+     "R$ 3,50",
+     "-8,14%"
+    ],
+    [
+     "MGLU3",
+     "R$ 10,70",
+     "-11,13%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Entre os bancos, **BBAS3** caiu **4,84%**, **BBDC4**, 3,14%, e **ITUB4**, 2,36%. As gigantes de commodities seguraram o índice: **VALE3** subiu 0,28% e **PETR4**, 0,05%. **TAEE4** encerrou a R$ 13,39 (-0,15%)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: preço baixo não é sinônimo de pouco risco",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: R$ 100 em **CSNA3** antes do pregão, acompanhando a queda de 8,14%, terminariam o dia valendo cerca de **R$ 91,86**. A ação custa menos de R$ 10, mas oscilou muito mais que o Ibovespa, em que os mesmos R$ 100 virariam cerca de **R$ 98,85**. O preço unitário não mede risco. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: Nvidia, petróleo e emprego"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o dia foi misto: o **Dow Jones** subiu cerca de 0,6%, o **Nasdaq** caiu cerca de 0,4% e o **S&P 500** ficou perto da estabilidade, com a queda da Nvidia pesando. O petróleo **Brent** era negociado perto de **US$ 95,30** o barril no meio da tarde, em meio às tensões no Estreito de Ormuz. O relatório **ADP** mostrou 76 mil vagas privadas criadas em novembro, abaixo das 80 mil esperadas. Entenda [por que esse número importa](#materia-relatorio-adp-o-que-e-e-por-que-o-emprego-nos-eua-mexe-com-o-dolar)."
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários e proventos"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-02-12-ibovespa-cai-1-15-pib-recua-magalu-bancos-2.jpg",
+   "alt": "Galeria comercial e galpão logístico iluminados ao entardecer, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, fechou quase estável: **+0,05%**, aos **3.617,73 pontos**. O RZTR11 subiu 4,43%, a R$ 69,99, e o BLMG11 caiu 4,72%, a R$ 26,67. Pagamentos já anunciados:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**3/12:** BPAR3 (R$ 2,3787) e UGPA3 (R$ 1,00).",
+    "**7/12:** GARE11 (R$ 0,083 por cota) e ISAE4 (R$ 0,1890). É também a **data-com** da PETR4 para R$ 1,2104, com pagamento em 23/12.",
+    "**11/12:** KNCR11 e KNIP11 (R$ 1,00 por cota).",
+    "**14/12:** MXRF11 (R$ 0,095) e HGLG11 (R$ 1,17)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Data-com** é o último dia para ter o papel e garantir o provento. Veja [como ler o anúncio e calcular quanto rende](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda de quinta (3/12)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**9h:** produção industrial (IBGE).",
+    "**10h30:** pedidos semanais de seguro-desemprego nos EUA.",
+    "**Ao longo do dia:** índices PMI, que medem a atividade, na Europa, no Brasil e nos EUA.",
+    "**Sexta (4/12):** payroll, o principal relatório de emprego dos EUA."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ]
+}
