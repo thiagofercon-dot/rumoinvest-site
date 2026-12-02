@@ -1,5 +1,5 @@
 {
- "updated": "01/12/2026 07:32",
+ "updated": "02/12/2026 07:29",
  "itens": [
   {
    "t": "GARE11",
@@ -457,11 +457,11 @@
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 1.1,
+   "v": 1.0,
    "com": "2026-11-30",
-   "pg": "2026-12-14",
-   "st": "projecao",
-   "f": "padrao"
+   "pg": "2026-12-11",
+   "st": "anunciado",
+   "f": "fiis"
   },
   {
    "t": "GGBR3",
@@ -743,7 +743,7 @@
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 1.1,
+   "v": 1.0,
    "com": "2026-12-30",
    "pg": "2027-01-13",
    "st": "projecao",
@@ -1298,6 +1298,138 @@
    "pg": "2026-12-30",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "KNCR11",
+   "n": "Kinea Rendimentos Imobiliários",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2027-01-29",
+   "pg": "2027-02-12",
+   "st": "projecao",
+   "f": "padrao"
+  },
+  {
+   "t": "FLRY3",
+   "n": "Fleury",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.320507,
+   "com": "2026-12-03",
+   "pg": "2027-03-31",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "EQTL3",
+   "n": "Equatorial",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.23,
+   "com": "2026-12-03",
+   "pg": "2027-12-29",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "EQTL3",
+   "n": "Equatorial",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1333,
+   "com": "2025-12-29",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "xp"
+  },
+  {
+   "t": "VBBR3",
+   "n": "Vibra Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.465536,
+   "com": "2026-12-30",
+   "pg": "2027-12-15",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "VIVT3",
+   "n": "Telefônica Brasil (Vivo)",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.062586,
+   "com": "2026-03-25",
+   "pg": "2026-12-15",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "VIVT3",
+   "n": "Telefônica Brasil (Vivo)",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1017,
+   "com": "2026-02-23",
+   "pg": "2026-12-15",
+   "st": "anunciado",
+   "f": "xp"
+  },
+  {
+   "t": "VLID3",
+   "n": "Valid",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.3765,
+   "com": "2025-11-28",
+   "pg": "2026-12-18",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "TEND3",
+   "n": "Tenda",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.6363,
+   "com": "2026-08-13",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.0478,
+   "com": "2026-01-02",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0302,
+   "com": "2026-01-02",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.1415,
+   "com": "2026-04-16",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "infomoney"
   }
  ],
  "fontes": {}
