@@ -1,0 +1,222 @@
+{
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "13:25",
+ "source_doc": "1XLMH5vnWTKxRAWNwJzGGffKKSY64MwwhvCy_r2xJ3vw",
+ "slug": "relatorio-adp-o-que-e-e-por-que-o-emprego-nos-eua-mexe-com-o-dolar",
+ "title": "Relatório ADP: o que é e por que o emprego nos EUA mexe com o seu dinheiro",
+ "subtitle": "Empresas privadas americanas criaram 76 mil vagas em novembro. Entenda o indicador, a diferença para o payroll e o caminho até o dólar no Brasil.",
+ "sentiment": "Neutro",
+ "meta": "Relatório ADP: o que é, o resultado de novembro (76 mil vagas), a diferença para o payroll e por que o emprego nos EUA mexe com juros e dólar.",
+ "focus_kw": "relatório ADP",
+ "tags": [
+  "Relatório ADP",
+  "O que é payroll",
+  "Emprego nos EUA",
+  "Juros do Fed",
+  "Dólar hoje"
+ ],
+ "sources": [
+  {
+   "t": "Bureau of Labor Statistics (EUA) - Calendário do Employment Situation",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+  },
+  {
+   "t": "Federal Reserve - Calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Relatório ADP de emprego nos EUA",
+  "ref": "02/12"
+ },
+ "source_topic": "ADP de novembro (76 mil vagas): o que é, diferença para o payroll e efeito em juros do Fed e dólar",
+ "image": "assets/covers/2026-12-02-1325-relatorio-adp.jpg",
+ "image_alt": "Profissionais chegando ao saguão de um prédio de escritórios pela manhã",
+ "canva_media_id": "MAHcmL9rzdg",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **relatório ADP** é uma estimativa mensal de quantas vagas o setor privado dos Estados Unidos abriu ou fechou. Ele é feito pela ADP, empresa que processa folhas de pagamento, e o número divulgado nesta quarta-feira (2) mostrou **76 mil vagas** criadas em novembro."
+  },
+  {
+   "type": "p",
+   "text": "O resultado ficou um pouco abaixo da expectativa de 80 mil apontada por economistas. O dado de outubro foi revisado de 86 mil para 67 mil."
+  },
+  {
+   "type": "h2",
+   "text": "O que veio dentro do número"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Recorte de novembro",
+    "Vagas"
+   ],
+   "rows": [
+    [
+     "Serviços",
+     "+73 mil"
+    ],
+    [
+     "Produção de bens",
+     "+3 mil"
+    ],
+    [
+     "Educação e saúde (parte de serviços)",
+     "+40 mil"
+    ],
+    [
+     "Indústria de transformação (parte de bens)",
+     "-5 mil"
+    ],
+    [
+     "Total",
+     "+76 mil"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O relatório também acompanha salários: a mediana do salário-base subiu **3,3%** em 12 meses. Salário importa porque, se cresce muito rápido, pode alimentar a inflação."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/2026-12-02-1325-relatorio-adp-1.jpg",
+   "alt": "Amplo saguão institucional com colunas claras e luz da tarde"
+  },
+  {
+   "type": "h2",
+   "text": "ADP e payroll não são a mesma coisa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**ADP:** pesquisa privada, baseada em dados de folha, só com o setor privado.",
+    "**Payroll:** relatório oficial do Bureau of Labor Statistics (BLS), que inclui o setor público e traz a taxa de desemprego.",
+    "O payroll de novembro está previsto para sexta-feira (4). Os dois podem apontar números bem diferentes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Do emprego americano até o seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "O caminho costuma ser este: emprego e salários ajudam o Fed, o banco central dos EUA, a decidir os juros. Juros americanos maiores tendem a atrair dinheiro para os títulos de lá, o que pode pressionar o dólar em países como o Brasil. A próxima reunião do Fed é na semana que vem. Nada disso é automático: petróleo, contas públicas e política também pesam."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o efeito do dólar",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma compra lá fora de US$ 100, sem contar impostos e tarifas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cotação hipotética",
+      "Custo em reais"
+     ],
+     "rows": [
+      [
+       "R$ 5,50",
+       "R$ 550"
+      ],
+      [
+       "R$ 5,60",
+       "R$ 560"
+      ],
+      [
+       "R$ 5,70",
+       "R$ 570"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Cada R$ 0,10 de variação muda R$ 10 nessa compra. O mesmo raciocínio vale para insumos importados que chegam aos preços aqui."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao ler o dado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar o ADP como prévia exata do payroll.",
+    "Olhar só o total e ignorar a revisão do mês anterior.",
+    "Achar que um dado fraco garante queda de juros.",
+    "Comprar ou vender no impulso por causa de uma única manchete."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o payroll de sexta-feira, a taxa de desemprego dos EUA e o comunicado do Fed. Quem tem foco no longo prazo, seja em FIIs como MXRF11 e GARE11 ou em ações como BBAS3 e TAEE4, usa esses dados como contexto, não como sinal de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: relatório ADP",
+   "center": "Relatório ADP",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Pesquisa privada",
+      "Folha de pagamento",
+      "Mensal"
+     ]
+    },
+    {
+     "label": "Novembro",
+     "items": [
+      "+76 mil vagas",
+      "Outubro revisado"
+     ]
+    },
+    {
+     "label": "Payroll",
+     "items": [
+      "Dado oficial",
+      "Sai na sexta (4)"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros do Fed",
+      "Dólar",
+      "Preços no Brasil"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que significa ADP no mercado financeiro?",
+     "a": "É o relatório mensal de emprego privado dos EUA produzido pela empresa ADP."
+    },
+    {
+     "q": "Poucas vagas são boa ou má notícia?",
+     "a": "Depende do contexto. Pode aliviar a pressão sobre juros, mas também indicar economia mais fraca."
+    },
+    {
+     "q": "Como isso afeta a renda fixa no Brasil?",
+     "a": "De forma indireta: juros globais e dólar influenciam as taxas que o mercado negocia para prazos longos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [como funciona o Caged](#materia-caged-o-que-e-e-como-ler-o-saldo-de-empregos-com-carteira), o termômetro do emprego formal no Brasil. Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "13:25",
+ "source_doc": "1XLMH5vnWTKxRAWNwJzGGffKKSY64MwwhvCy_r2xJ3vw",
+ "slug": "2a-parcela-do-13o-salario-por-que-vem-menor-e-como-calcular",
+ "title": "2ª parcela do 13º salário: por que ela vem menor e como calcular o valor",
+ "subtitle": "O depósito deve sair até 18 de dezembro, já com os descontos de INSS e, quando houver, Imposto de Renda sobre o valor total.",
+ "sentiment": "Neutro",
+ "meta": "2ª parcela do 13º salário: prazo até 18/12, descontos de INSS e IR, nova redução do imposto e cálculo passo a passo com exemplos em reais.",
+ "focus_kw": "2ª parcela do 13º salário",
+ "tags": [
+  "2ª parcela do 13º salário",
+  "Desconto no 13º",
+  "INSS no 13º",
+  "Imposto de Renda no 13º",
+  "Quando cai o 13º"
+ ],
+ "sources": [
+  {
+   "t": "Receita Federal - Tributação de 2026 (tabelas do Imposto de Renda)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "2ª parcela do 13º salário",
+  "ref": "02/12"
+ },
+ "source_topic": "2ª parcela do 13º (até 18/12): descontos de INSS e IR sobre o total e cálculo passo a passo",
+ "image": "assets/covers/2026-12-02-1325-segunda-parcela-13o.jpg",
+ "image_alt": "Mãos guardando uma moeda em um cofrinho verde, com decoração de fim de ano",
+ "canva_media_id": "MAHcmAZF044",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **2ª parcela do 13º salário** quase sempre é menor que a primeira, e isso é esperado. O adiantamento sai sem descontos; INSS e Imposto de Renda são calculados sobre o 13º inteiro e cobrados de uma vez no segundo pagamento."
+  },
+  {
+   "type": "p",
+   "text": "O limite legal é 20 de dezembro. Em 2026 a data cai num domingo, por isso o depósito deve ser feito até **sexta-feira, 18/12**. Se a primeira parte não caiu, veja o [guia da 1ª parcela](#materia-13o-salario-2026-prazo-da-1a-parcela-ate-30-11-como-calcular-e-o-que-fazer-com-o-dinheiro)."
+  },
+  {
+   "type": "h2",
+   "text": "Os 4 passos do cálculo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Descubra o 13º bruto (proporcional aos meses trabalhados, se for o caso).",
+    "Calcule o INSS sobre o total, por faixas.",
+    "Calcule o Imposto de Renda, em separado do salário do mês.",
+    "Subtraia do total o adiantamento, o INSS e o IR."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "INSS: cada faixa tem sua alíquota"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Faixa do 13º (2026)",
+    "Alíquota"
+   ],
+   "rows": [
+    [
+     "Até R$ 1.621,00",
+     "7,5%"
+    ],
+    [
+     "De R$ 1.621,01 a R$ 2.902,84",
+     "9%"
+    ],
+    [
+     "De R$ 2.902,85 a R$ 4.354,27",
+     "12%"
+    ],
+    [
+     "De R$ 4.354,28 a R$ 8.475,55",
+     "14%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As alíquotas valem apenas para a parte do valor que está em cada faixa, e a contribuição para no teto de R$ 8.475,55."
+  },
+  {
+   "type": "h2",
+   "text": "Imposto de Renda: a novidade de 2026"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Até R$ 5.000:** a redução criada pela Lei 15.270/2025 zera o imposto.",
+    "**De R$ 5.000,01 a R$ 7.350:** há desconto parcial, pela fórmula R$ 978,62 menos 0,133145 vezes o 13º bruto.",
+    "**Acima de R$ 7.350:** vale a tabela progressiva, sem essa redução."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: dois exemplos",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplos **ilustrativos**: ano completo, sem dependentes, pensão ou outros descontos, com adiantamento igual à metade do valor."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "13º de R$ 3.000",
+      "13º de R$ 6.000"
+     ],
+     "rows": [
+      [
+       "1ª parcela",
+       "R$ 1.500,00",
+       "R$ 3.000,00"
+      ],
+      [
+       "INSS",
+       "R$ 248,60",
+       "R$ 641,51"
+      ],
+      [
+       "IR",
+       "R$ 0,00",
+       "R$ 385,10"
+      ],
+      [
+       "2ª parcela líquida",
+       "R$ 1.251,40",
+       "R$ 1.973,39"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No caso de R$ 6.000, o IR pela tabela seria de R$ 564,85; a redução de R$ 179,75 leva o valor para R$ 385,10. Seu holerite pode mudar conforme variáveis como horas extras e comissões."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Esperar uma 2ª parcela igual à 1ª.",
+    "Somar o 13º ao salário de dezembro para calcular o IR: a conta é separada.",
+    "Assumir compromissos contando com o valor bruto.",
+    "Não conferir o demonstrativo de pagamento."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que fazer com o dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "Uma ordem que costuma ser usada para organizar: quitar dívidas caras, cobrir as contas de janeiro e fortalecer a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Só depois faz sentido estudar investimentos, comparando [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Lembre que rentabilidade passada não garante resultado futuro."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: 2ª parcela do 13º",
+   "center": "2ª parcela do 13º",
+   "branches": [
+    {
+     "label": "Prazo",
+     "items": [
+      "Até 18/12",
+      "20/12 é domingo"
+     ]
+    },
+    {
+     "label": "Descontos",
+     "items": [
+      "INSS por faixas",
+      "IR em separado",
+      "Adiantamento"
+     ]
+    },
+    {
+     "label": "IR 2026",
+     "items": [
+      "Zero até R$ 5 mil",
+      "Parcial até R$ 7.350"
+     ]
+    },
+    {
+     "label": "Uso",
+     "items": [
+      "Dívidas",
+      "Contas de janeiro",
+      "Reserva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando cai a 2ª parcela do 13º em 2026?",
+     "a": "Até sexta-feira, 18 de dezembro, porque o dia 20 cai num domingo."
+    },
+    {
+     "q": "Por que a 2ª parcela é menor?",
+     "a": "Porque os descontos sobre o 13º inteiro são feitos nela, além do abatimento do que já foi adiantado."
+    },
+    {
+     "q": "O IR do 13º entra no ajuste anual?",
+     "a": "O 13º tem tributação exclusiva na fonte: é informado na declaração, mas não se soma aos demais rendimentos no ajuste."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Planeje antes de receber",
+   "text": "Faça a conta do seu líquido e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}

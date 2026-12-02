@@ -1,0 +1,206 @@
+{
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "13:25",
+ "source_doc": "1XLMH5vnWTKxRAWNwJzGGffKKSY64MwwhvCy_r2xJ3vw",
+ "slug": "comprometimento-de-renda-o-que-e-e-como-calcular-o-seu",
+ "title": "Comprometimento de renda: o que é e como calcular o seu em 4 passos",
+ "subtitle": "O Banco Central apontou o maior nível em 21 anos de série, no mesmo dia em que o PIB mostrou queda de 0,4%. Veja o que isso significa no seu orçamento.",
+ "sentiment": "Alerta",
+ "meta": "Comprometimento de renda: o que é, como calcular em 4 passos, exemplo em reais e por que o recorde apontado pelo Banco Central importa para você.",
+ "focus_kw": "comprometimento de renda",
+ "tags": [
+  "Comprometimento de renda",
+  "Endividamento das famílias",
+  "O que é PIB",
+  "PIB 3º trimestre 2026",
+  "Como sair das dívidas"
+ ],
+ "sources": [
+  {
+   "t": "IBGE - PIB varia -0,4% no terceiro trimestre de 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  },
+  {
+   "t": "Banco Central - Comprometimento de renda das famílias com o serviço da dívida (dados abertos)",
+   "url": "https://dadosabertos.bcb.gov.br/dataset/29034-comprometimento-de-renda-das-familias-com-o-servico-da-divida-com-o-sistema-financeiro-nacion"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "PIB em queda e endividamento das famílias",
+  "ref": "02/12"
+ },
+ "source_topic": "PIB do 3º tri (-0,4%) e ata do Comef: comprometimento de renda das famílias em máxima de 21 anos, como calcular o seu",
+ "image": "assets/covers/2026-12-02-1325-comprometimento-de-renda.jpg",
+ "image_alt": "Casal organizando as contas do mês à mesa da cozinha",
+ "canva_media_id": "MAHcmDuGDrw",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Comprometimento de renda** é a fatia do que você ganha que já tem destino certo: pagar dívidas. O assunto está em alta nesta quarta-feira (2) porque o Comitê de Estabilidade Financeira do Banco Central (Comef) informou, em ata, que esse indicador das famílias chegou a uma nova máxima na série histórica de 21 anos."
+  },
+  {
+   "type": "p",
+   "text": "No mesmo dia, o IBGE divulgou que o PIB caiu **0,4%** no 3º trimestre em relação ao 2º. Os serviços recuaram 0,4% e o consumo das famílias, 0,1%. Na comparação com o 3º trimestre de 2025, a economia ainda cresceu 1,1%, e em quatro trimestres a alta é de 2,0%. Se o conceito ainda é novo, veja [como ler o PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/2026-12-02-1325-comprometimento-de-renda-1.jpg",
+   "alt": "Pessoas caminhando por uma avenida comercial com prédios de vidro"
+  },
+  {
+   "type": "h2",
+   "text": "Comprometimento de renda e endividamento: qual a diferença"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Comprometimento de renda:** quanto da renda do mês vai para parcelas e juros das dívidas.",
+    "**Endividamento:** o tamanho total da dívida em comparação com a renda acumulada em um ano.",
+    "Um financiamento longo pode gerar endividamento alto com parcela que cabe no bolso. Já o cartão em atraso costuma pesar nos dois."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como calcular o seu em 4 passos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Some a renda líquida do mês (o que cai na conta).",
+    "Some todas as parcelas de dívidas: cartão parcelado, empréstimos, consignado e financiamentos.",
+    "Divida o total das parcelas pela renda.",
+    "Multiplique por 100."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: renda líquida de R$ 3.000 e três compromissos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Dívida",
+      "Parcela mensal"
+     ],
+     "rows": [
+      [
+       "Financiamento",
+       "R$ 600"
+      ],
+      [
+       "Empréstimo pessoal",
+       "R$ 300"
+      ],
+      [
+       "Cartão parcelado",
+       "R$ 150"
+      ],
+      [
+       "Total",
+       "R$ 1.050"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "R$ 1.050 ÷ R$ 3.000 × 100 = **35%**. De cada R$ 100 recebidos, R$ 35 já saem para dívidas, antes de comida, aluguel e transporte."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso mexe com a economia e com a bolsa"
+  },
+  {
+   "type": "p",
+   "text": "Quando mais renda vai para parcelas, sobra menos para consumo. Isso pode afetar as vendas do varejo e o risco de calote nos bancos. Segundo o Comef, a pressão sobre as famílias aumentou, com peso dos juros de modalidades caras, sobretudo o cartão de crédito, e o cenário pede cautela adicional na concessão de crédito."
+  },
+  {
+   "type": "p",
+   "text": "Para quem acompanha a B3, isso ajuda a entender o noticiário sobre bancos, como o BBAS3, e sobre varejistas de ações abaixo de R$ 10. Preço baixo por ação não significa empresa barata, e um único indicador não diz para onde um papel vai. Entenda também [como o rotativo do cartão cresce](#materia-juros-compostos-no-cartao-por-que-a-divida-do-rotativo-cresce-tao-rapido)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Olhar só se a parcela cabe, sem somar todas.",
+    "Pagar o mínimo do cartão e cair no rotativo.",
+    "Pegar crédito novo para cobrir o antigo sem comparar o Custo Efetivo Total (CET).",
+    "Investir em ativos de risco enquanto carrega dívida cara."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o seu percentual mês a mês, os juros de cada dívida (comece pelas mais caras) e se existe uma [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) para não depender do crédito."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: comprometimento de renda",
+   "center": "Comprometimento de renda",
+   "branches": [
+    {
+     "label": "Conceito",
+     "items": [
+      "Parcelas e juros",
+      "Sobre a renda do mês"
+     ]
+    },
+    {
+     "label": "Cálculo",
+     "items": [
+      "Somar parcelas",
+      "Dividir pela renda",
+      "Multiplicar por 100"
+     ]
+    },
+    {
+     "label": "Cenário",
+     "items": [
+      "Máxima em 21 anos",
+      "PIB -0,4% no tri"
+     ]
+    },
+    {
+     "label": "Ação",
+     "items": [
+      "Atacar juros altos",
+      "Montar reserva",
+      "Comparar o CET"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Existe um percentual ideal de comprometimento de renda?",
+     "a": "Não há um número que sirva para todos. Quanto menor, mais folga para imprevistos e objetivos."
+    },
+    {
+     "q": "Aluguel entra na conta?",
+     "a": "No indicador de dívidas, não: aluguel é despesa, não dívida. Mas ele pesa no orçamento e vale anotar à parte."
+    },
+    {
+     "q": "PIB em queda significa recessão?",
+     "a": "Um trimestre de queda, sozinho, não define recessão. É preciso acompanhar os próximos resultados."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Calcule seu percentual hoje e depois veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
