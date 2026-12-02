@@ -1,0 +1,227 @@
+{
+ "slug": "tesouro-direto-hoje-taxas-recuam-apos-queda-do-pib",
+ "capa": "dia",
+ "title": "Tesouro Direto hoje: taxas recuam após o PIB cair 0,4%",
+ "subtitle": "Prefixado 2032 vai de 14,18% para 14,12% e o IPCA+ 2050 paga IPCA + 7,10%. Entenda o que um PIB fraco tem a ver com os juros, com exemplo em R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-02",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Tesouro Direto em 02/12: taxas recuam após o PIB cair 0,4% no 3º trimestre. Veja Prefixado, IPCA+ e Tesouro Selic, com exemplo de R$ 100.",
+ "focus_kw": "Tesouro Direto hoje",
+ "tags": [
+  "Tesouro Direto hoje",
+  "Tesouro IPCA+",
+  "Tesouro Prefixado",
+  "PIB 3º trimestre",
+  "Selic"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: PIB do 3º trimestre de 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  },
+  {
+   "t": "Banco Central: ata da 282ª reunião do Copom",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+  },
+  {
+   "t": "Portal do Investidor: títulos públicos",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude para renda fixa; apoio: 16fYpbwl2aZgdpYqjrJXiSMCKB89iTp87dwfSBPiVQbM (Relatório de Mercado 02/12 12h, sem seção de renda fixa; imagem do Gemini de macro usada no corpo)",
+ "source_topic": "Tesouro Direto 02/12: taxas recuam no dia do PIB do 3º trimestre (-0,4%) e efeito no IPCA+ 2050",
+ "image": "assets/covers/tesouro-direto-hoje-taxas-recuam-apos-queda-do-pib.jpg",
+ "image_alt": "Cofrinho azul-marinho ao lado de pilhas de moedas e uma pequena planta sobre mesa de madeira",
+ "body": [
+  {
+   "type": "p",
+   "text": "No **Tesouro Direto hoje**, quarta-feira (2/12), as taxas recuaram na maior parte dos títulos pela manhã, em comparação com o fim da tarde de terça. O Prefixado 2032 passou de **14,18% para 14,12% ao ano**. A maior queda destacada foi a do IPCA+ 2050, de **IPCA + 7,22% para IPCA + 7,10%**."
+  },
+  {
+   "type": "p",
+   "text": "O dia teve a divulgação do **PIB do 3º trimestre**, que caiu 0,4% em relação ao trimestre anterior. O mercado também ainda repercutia a fala de terça-feira de Luiz Carlos Trabuco, indicado para o Ministério da Fazenda."
+  },
+  {
+   "type": "h2",
+   "text": "As taxas na manhã de 02/12"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título",
+    "Taxa ao ano"
+   ],
+   "rows": [
+    [
+     "Tesouro Selic 2031",
+     "Selic + 0,1181%"
+    ],
+    [
+     "Prefixado 2029",
+     "13,65%"
+    ],
+    [
+     "Prefixado 2032",
+     "14,12%"
+    ],
+    [
+     "Prefixado com juros semestrais 2037",
+     "14,24%"
+    ],
+    [
+     "IPCA+ 2032",
+     "IPCA + 7,44%"
+    ],
+    [
+     "IPCA+ 2040",
+     "IPCA + 7,13%"
+    ],
+    [
+     "IPCA+ 2050",
+     "IPCA + 7,10%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As taxas mudam ao longo do dia. O número que vale é o que aparece na tela no momento da compra ou da venda."
+  },
+  {
+   "type": "h2",
+   "text": "O que o PIB tem a ver com os juros"
+  },
+  {
+   "type": "p",
+   "text": "O PIB soma o que o país produz. Segundo o IBGE, os **serviços** recuaram 0,4% no trimestre, enquanto a indústria cresceu 1,0% e a agropecuária, 0,6%. O consumo das famílias caiu 0,1% e o investimento, 0,7%. Na comparação com o 3º trimestre de 2025, a economia ainda avançou 1,1%."
+  },
+  {
+   "type": "p",
+   "text": "Com a economia mais fraca, parte do mercado passa a ver menos pressão sobre os preços e mais espaço para juros menores no futuro. Isso não é garantido. Na ata de novembro, o Copom manteve a Selic em **13,75% ao ano**, apontou inflação acima do teto da meta e defendeu juros em nível restritivo, com cautela. A próxima reunião é nos dias **8 e 9 de dezembro**. Entenda mais no [guia da taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/tesouro-direto-hoje-taxas-recuam-apos-queda-do-pib-1.jpg",
+   "alt": "Vista aérea de um porto com navios de carga e contêineres ao lado de um distrito financeiro"
+  },
+  {
+   "type": "h2",
+   "text": "Taxa cai, preço sobe"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no IPCA+ 2050",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O preço de referência do **IPCA+ 2050** passou de R$ 925,68, em 1º/12, para R$ 950,79 nesta manhã: alta de cerca de **2,7%**."
+    },
+    {
+     "type": "p",
+     "text": "Em uma conta **ilustrativa**, uma fração de R$ 100 desse título passaria a equivaler a cerca de **R$ 102,71**. Na prática, o preço de venda é diferente do preço de compra, e há impostos. O movimento contrário também acontece: se a taxa sobe, o preço cai."
+    },
+    {
+     "type": "p",
+     "text": "Quem leva o título até o vencimento recebe o que foi contratado na compra. A oscilação pesa para quem vende antes. Veja como funciona a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E R$ 100 aplicados por um ano?"
+  },
+  {
+   "type": "p",
+   "text": "Outra conta **ilustrativa**, com Imposto de Renda de 17,5% sobre o ganho (prazo de 361 a 720 dias), sem taxas nem venda antecipada:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Taxa em um ano",
+    "Bruto",
+    "Após IR"
+   ],
+   "rows": [
+    [
+     "14,12% (prefixado hoje)",
+     "R$ 114,12",
+     "R$ 111,65"
+    ],
+    [
+     "14,18% (prefixado em 1º/12)",
+     "R$ 114,18",
+     "R$ 111,70"
+    ],
+    [
+     "13,75% (Selic, se não mudasse)",
+     "R$ 113,75",
+     "R$ 111,34"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A tabela não prevê o resultado de nenhum título: o prefixado de 2032 vence em mais de um ano, e a Selic pode mudar no caminho."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar agora"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Copom, 8 e 9/12:** a decisão afeta o rendimento do Tesouro Selic e dos CDBs, LCIs e LCAs ligados ao CDI.",
+    "**Inflação:** no IPCA+, o ganho é a inflação do período mais a taxa contratada.",
+    "**Seu prazo:** dinheiro de emergência não combina com títulos que oscilam muito. Veja o guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Atividade:** saiba [como ler o resultado do PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Direto em 02/12",
+   "center": "Tesouro em 02/12",
+   "branches": [
+    {
+     "label": "Taxas",
+     "items": [
+      "Prefixado 2032: 14,12%",
+      "IPCA+ 2032: IPCA + 7,44%",
+      "IPCA+ 2050: IPCA + 7,10%"
+     ]
+    },
+    {
+     "label": "Economia",
+     "items": [
+      "PIB: -0,4% no trimestre",
+      "Serviços: -0,4%",
+      "Indústria: +1,0%"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Taxa cai, preço sobe",
+      "Pesa se vender antes"
+     ]
+    },
+    {
+     "label": "Agenda",
+     "items": [
+      "Selic: 13,75%",
+      "Copom: 8 e 9/12"
+     ]
+    }
+   ]
+  }
+ ],
+ "canva_media_id": "MAHcmJ69qnE"
+}
