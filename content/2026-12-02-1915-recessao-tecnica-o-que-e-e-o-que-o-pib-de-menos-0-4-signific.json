@@ -1,0 +1,216 @@
+{
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 02/12 19:15)",
+ "slug": "recessao-tecnica-o-que-e-e-o-que-o-pib-de-menos-0-4-significa",
+ "title": "Recessão técnica: o que é e por que a queda de 0,4% do PIB ainda não é uma",
+ "subtitle": "O PIB recuou no 3º trimestre, depois de alta revisada de 0,3% no 2º. Entenda a diferença entre um trimestre negativo, recessão técnica e recessão.",
+ "sentiment": "Alerta",
+ "meta": "Recessão técnica: o que é, por que o PIB de -0,4% no 3º trimestre ainda não se enquadra e como se preparar sem pânico, com exemplos.",
+ "focus_kw": "recessão técnica",
+ "tags": [
+  "Recessão técnica",
+  "O que é recessão",
+  "PIB 3º trimestre",
+  "Economia brasileira",
+  "Reserva de emergência"
+ ],
+ "sources": [
+  {
+   "t": "IBGE - PIB varia -0,4% no terceiro trimestre de 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Recessão técnica",
+  "ref": "02/12"
+ },
+ "source_topic": "Recessão técnica: PIB do 3º tri (-0,4%) após 2º tri revisado para +0,3%, diferença entre trimestre negativo, recessão técnica e recessão",
+ "image_alt": "Avenida comercial com pouco movimento sob céu nublado no fim de tarde",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Recessão técnica** é o nome popular para dois trimestres seguidos de queda do PIB, na comparação com o trimestre anterior. A expressão voltou à pauta porque o IBGE informou nesta quarta-feira (2) que a economia recuou **0,4%** no 3º trimestre, a primeira queda desde o 2º trimestre de 2021."
+  },
+  {
+   "type": "h2",
+   "text": "Então o Brasil está em recessão técnica?"
+  },
+  {
+   "type": "p",
+   "text": "Por esse critério, **não**. O 2º trimestre foi revisado, mas continuou positivo: passou de alta de 0,5% para alta de 0,3%. Há, até aqui, um trimestre negativo."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Comparação",
+    "Resultado do PIB"
+   ],
+   "rows": [
+    [
+     "2º tri x 1º tri",
+     "+0,3% (revisado)"
+    ],
+    [
+     "3º tri x 2º tri",
+     "-0,4%"
+    ],
+    [
+     "3º tri 2026 x 3º tri 2025",
+     "+1,1%"
+    ],
+    [
+     "Acumulado em 4 trimestres",
+     "+2,0%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recessão técnica x recessão"
+  },
+  {
+   "type": "p",
+   "text": "A regra dos dois trimestres é um atalho. Uma análise mais ampla de **recessão** olha também a duração e o espalhamento da fraqueza: emprego, renda, consumo, produção e investimento. Por isso economistas podem discordar sobre o momento da economia."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com o número 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que a economia valia 100 pontos no 1º trimestre."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Momento",
+      "Conta",
+      "Pontos"
+     ],
+     "rows": [
+      [
+       "1º tri",
+       "base",
+       "100,0"
+      ],
+      [
+       "2º tri",
+       "+0,3%",
+       "100,3"
+      ],
+      [
+       "3º tri",
+       "-0,4%",
+       "99,9"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A queda do 3º trimestre devolveu um pouco mais do que o avanço anterior. Um novo recuo no 4º trimestre, se viesse, completaria os dois seguidos. Ninguém sabe isso hoje."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega ao seu bolso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Emprego e renda:** empresas podem adiar contratações quando vendem menos.",
+    "**Crédito:** bancos tendem a ficar mais cautelosos.",
+    "**Juros:** atividade fraca pode pesar nas decisões sobre a Selic, mas inflação também conta.",
+    "**Bolsa:** empresas que dependem do consumo costumam oscilar mais."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que fazer sem entrar em pânico"
+  },
+  {
+   "type": "p",
+   "text": "Se as suas despesas essenciais são de R$ 2.000 por mês, em um exemplo ilustrativo, uma reserva de 6 meses seria de **R$ 12.000**. Guardar R$ 200 por mês já é um começo. Rever dívidas caras também ajuda."
+  },
+  {
+   "type": "p",
+   "text": "**Erros comuns** nessa hora, que vale evitar:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Vender tudo por causa de uma manchete.",
+    "Assumir parcelas longas contando com renda incerta.",
+    "Achar que preço de ação abaixo de R$ 10 é sinônimo de oportunidade."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o PIB do 4º trimestre, os dados de emprego, a produção industrial e as próximas decisões do Copom. Para quem acompanha BBAS3, TAEE4, MXRF11 ou GARE11, são contexto, não sinal de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: recessão técnica",
+   "center": "Recessão técnica",
+   "branches": [
+    {
+     "label": "Critério",
+     "items": [
+      "2 quedas seguidas",
+      "Contra o trimestre anterior"
+     ]
+    },
+    {
+     "label": "Agora",
+     "items": [
+      "2º tri +0,3%",
+      "3º tri -0,4%"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Emprego",
+      "Crédito",
+      "Bolsa"
+     ]
+    },
+    {
+     "label": "Preparo",
+     "items": [
+      "Reserva",
+      "Menos dívida cara"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Um trimestre de queda já é recessão?",
+     "a": "Pelo critério popular, não. São necessários dois trimestres seguidos."
+    },
+    {
+     "q": "Por que o PIB cai no trimestre e sobe em um ano?",
+     "a": "São comparações diferentes: uma usa o trimestre anterior, outra o mesmo período do ano passado."
+    },
+    {
+     "q": "O PIB pode ser revisado?",
+     "a": "Sim. O IBGE revisa os números, como fez com o 2º trimestre."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Relembre [o que é o PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro), veja [como montar a reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entenda [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-02-1915-recessao-tecnica.jpg",
+ "canva_media_id": "MAHcnp7ggWI"
+}

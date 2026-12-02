@@ -1,0 +1,188 @@
+{
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 02/12 19:15)",
+ "slug": "warren-buffett-licoes-de-longo-prazo-e-juros-compostos",
+ "title": "Warren Buffett: 5 lições de longo prazo para quem está começando a investir",
+ "subtitle": "O investidor americano morreu aos 96 anos, na terça-feira (1º). Entenda os juros compostos e o que a trajetória dele ensina, sem fórmulas mágicas.",
+ "sentiment": "Neutro",
+ "meta": "Warren Buffett: quem foi o investidor, como funcionam os juros compostos e 5 lições de longo prazo para iniciantes, com exemplo em reais.",
+ "focus_kw": "Warren Buffett",
+ "tags": [
+  "Warren Buffett",
+  "Juros compostos",
+  "Investimento de longo prazo",
+  "Como começar a investir",
+  "Berkshire Hathaway"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 1,
+  "term": "Warren Buffett",
+  "ref": "02/12"
+ },
+ "source_topic": "Morte de Warren Buffett (01/12/2026): trajetória, juros compostos e lições de longo prazo para iniciantes",
+ "image_alt": "Mesa de madeira com óculos de leitura e relatórios em um escritório ao entardecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Warren Buffett** morreu na terça-feira (1º), aos 96 anos, segundo comunicado da Berkshire Hathaway, empresa que ele comandou por décadas. Para quem está começando, a história dele é um bom ponto de partida para entender o que o tempo faz com o dinheiro."
+  },
+  {
+   "type": "h2",
+   "text": "Quem foi Warren Buffett"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comprou as primeiras ações aos **11 anos**.",
+    "Assumiu o controle da Berkshire Hathaway, então uma empresa têxtil, em **1965**.",
+    "Transformou a companhia em um conglomerado avaliado em cerca de US$ 1,2 trilhão.",
+    "Deixou o cargo de presidente-executivo no fim de 2025, sucedido por Greg Abel."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Segundo a imprensa especializada, o retorno médio ficou perto de **20% ao ano** ao longo de seis décadas, cerca do dobro do índice americano S&P 500. É um resultado excepcional, que não serve de expectativa para ninguém. Rentabilidade passada não garante resultado futuro."
+  },
+  {
+   "type": "h2",
+   "text": "Juros compostos: o motor do longo prazo"
+  },
+  {
+   "type": "p",
+   "text": "Nos **juros compostos**, o rendimento de um período passa a render no período seguinte. No começo a diferença parece pequena; depois de muitos anos, ela pesa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 1.000 no tempo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com uma taxa hipotética de 10% ao ano, sem impostos, taxas ou inflação:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Prazo",
+      "Valor aproximado"
+     ],
+     "rows": [
+      [
+       "Hoje",
+       "R$ 1.000"
+      ],
+      [
+       "10 anos",
+       "R$ 2.594"
+      ],
+      [
+       "20 anos",
+       "R$ 6.727"
+      ],
+      [
+       "30 anos",
+       "R$ 17.449"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os últimos 10 anos acrescentam mais de R$ 10 mil, bem mais que os primeiros 10. Nenhum investimento garante essa taxa."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "5 lições para quem está começando"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tempo conta:** começar cedo, mesmo com pouco, dá mais períodos para o dinheiro render.",
+    "**Entenda o que compra:** uma ação é um pedaço de empresa; vale olhar lucro, dívida e o negócio.",
+    "**Preço não é valor:** uma ação abaixo de R$ 10 não é barata só por causa da cotação.",
+    "**Paciência:** oscilação de um dia não resume a qualidade de um investimento.",
+    "**Reputação e cautela:** desconfie de promessa de ganho rápido ou garantido."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao copiar grandes investidores"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comprar um ativo só porque alguém famoso comprou.",
+    "Esperar repetir um retorno que foi exceção.",
+    "Investir em ações sem ter reserva para imprevistos.",
+    "Confundir longo prazo com nunca revisar a carteira."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Na prática:** quem acompanha ações como BBAS3 e TAEE4 ou fundos como MXRF11 e GARE11 pode usar essas lições como perguntas: eu entendo de onde vem o resultado? Aguento ver o preço cair? Isso não é indicação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: lições de longo prazo",
+   "center": "Longo prazo",
+   "branches": [
+    {
+     "label": "Tempo",
+     "items": [
+      "Começar cedo",
+      "Juros compostos"
+     ]
+    },
+    {
+     "label": "Análise",
+     "items": [
+      "Entender o negócio",
+      "Preço x valor"
+     ]
+    },
+    {
+     "label": "Comportamento",
+     "items": [
+      "Paciência",
+      "Sem pressa"
+     ]
+    },
+    {
+     "label": "Proteção",
+     "items": [
+      "Reserva",
+      "Desconfiar de promessas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que são juros compostos?",
+     "a": "É o rendimento calculado sobre o valor inicial mais os rendimentos já acumulados."
+    },
+    {
+     "q": "Preciso de muito dinheiro para começar?",
+     "a": "Não. Há opções com valores baixos, mas antes vale organizar dívidas e reserva."
+    },
+    {
+     "q": "Dá para ter o mesmo retorno de Buffett?",
+     "a": "Não há como garantir. O histórico dele é fora da curva, e rentabilidade passada não se repete por obrigação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Dê o primeiro passo com calma",
+   "text": "Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e [como montar a reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-02-1915-warren-buffett.jpg",
+ "canva_media_id": "MAHcnukY9rM"
+}

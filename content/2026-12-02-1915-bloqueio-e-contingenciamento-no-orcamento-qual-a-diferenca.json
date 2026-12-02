@@ -1,0 +1,210 @@
+{
+ "category": "educacao",
+ "date": "2026-12-02",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 02/12 19:15)",
+ "slug": "bloqueio-e-contingenciamento-no-orcamento-qual-a-diferenca",
+ "title": "Bloqueio e contingenciamento: qual a diferença no Orçamento de 2026",
+ "subtitle": "O governo reduziu em R$ 3,43 bilhões o valor retido nas despesas. Entenda os dois tipos de trava e por que isso mexe com juros e dólar.",
+ "sentiment": "Neutro",
+ "meta": "Bloqueio e contingenciamento: entenda a diferença, os números do Orçamento de 2026 e por que as contas públicas mexem com juros e dólar.",
+ "focus_kw": "bloqueio e contingenciamento",
+ "tags": [
+  "Bloqueio e contingenciamento",
+  "Orçamento 2026",
+  "Arcabouço fiscal",
+  "Meta fiscal",
+  "Contas públicas"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República - Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal), art. 9º",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Bloqueio e contingenciamento do Orçamento",
+  "ref": "02/12"
+ },
+ "source_topic": "Decreto 13.177 (30/11): contenção do Orçamento 2026 cai R$ 3,43 bi para R$ 12,63 bi; diferença entre bloqueio e contingenciamento e meta fiscal",
+ "image_alt": "Notas de real organizadas sobre uma mesa, parte delas guardada em uma caixa transparente",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Bloqueio e contingenciamento** são duas formas de o governo segurar gastos previstos no Orçamento. O tema está em alta porque um decreto publicado em 30 de novembro reduziu a contenção de 2026 em **R$ 3,43 bilhões**."
+  },
+  {
+   "type": "h2",
+   "text": "Os números atuais"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tipo",
+    "Antes",
+    "Agora"
+   ],
+   "rows": [
+    [
+     "Bloqueio",
+     "R$ 2,41 bi",
+     "R$ 304,3 milhões"
+    ],
+    [
+     "Contingenciamento",
+     "R$ 13,65 bi",
+     "R$ 12,32 bi"
+    ],
+    [
+     "Total retido",
+     "R$ 16,06 bi",
+     "R$ 12,63 bi"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Ou seja: parte do dinheiro foi liberada, mas uma parcela segue travada."
+  },
+  {
+   "type": "h2",
+   "text": "Qual é a diferença"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Bloqueio:** acontece quando as despesas projetadas passam do limite de gastos do arcabouço fiscal. Se um gasto obrigatório cresce, o governo corta espaço dos gastos não obrigatórios.",
+    "**Contingenciamento:** usado quando a meta de resultado das contas está em risco, em geral porque a arrecadação veio abaixo do previsto. É previsto na Lei de Responsabilidade Fiscal."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o orçamento de casa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma família ganha R$ 3.000 e decidiu gastar no máximo R$ 2.800."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "O que ela faz",
+      "Nome parecido"
+     ],
+     "rows": [
+      [
+       "O aluguel sobe R$ 100 e estoura o teto",
+       "Corta R$ 100 do lazer",
+       "Bloqueio"
+      ],
+      [
+       "A renda cai para R$ 2.900 e a sobra planejada fica em risco",
+       "Segura R$ 100 até a renda voltar",
+       "Contingenciamento"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No primeiro caso, o problema é o limite de gastos. No segundo, é a meta de sobrar dinheiro."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Onde entra a meta fiscal"
+  },
+  {
+   "type": "p",
+   "text": "A meta de 2026 é um superávit primário de **0,25% do PIB**, cerca de R$ 34,3 bilhões, com margem de 0,25 ponto percentual. Na prática, resultado zero ainda fica dentro da faixa. Algumas despesas são excluídas dessa conta por lei, por isso o resultado efetivo projetado pode ser de déficit mesmo com a meta considerada cumprida."
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para quem investe"
+  },
+  {
+   "type": "p",
+   "text": "O mercado acompanha as contas públicas para avaliar a trajetória da dívida. Mais desconfiança pode elevar juros de prazos longos e o dólar; isso mexe com o preço de títulos prefixados e IPCA+, de FIIs como MXRF11 e GARE11 e de ações como BBAS3 e TAEE4. Não é uma relação automática."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que liberar verba significa que sobrou dinheiro nas contas.",
+    "Confundir contenção temporária com corte definitivo.",
+    "Olhar só o valor liberado e ignorar o que continua retido.",
+    "Mudar investimentos no impulso por um único decreto."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o resultado das contas no fechamento do ano, a arrecadação, o crescimento das despesas obrigatórias e o Orçamento de 2027."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: travas no Orçamento",
+   "center": "Contenção",
+   "branches": [
+    {
+     "label": "Bloqueio",
+     "items": [
+      "Limite de gastos",
+      "Despesa obrigatória sobe"
+     ]
+    },
+    {
+     "label": "Contingenciamento",
+     "items": [
+      "Meta em risco",
+      "Receita menor"
+     ]
+    },
+    {
+     "label": "Números",
+     "items": [
+      "R$ 3,43 bi liberados",
+      "R$ 12,63 bi retidos"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros",
+      "Dólar",
+      "Investimentos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O dinheiro contingenciado está perdido?",
+     "a": "Não necessariamente. Pode ser liberado se as projeções melhorarem."
+    },
+    {
+     "q": "Os dois podem ocorrer juntos?",
+     "a": "Sim, como mostram os números de 2026."
+    },
+    {
+     "q": "O que é superávit primário?",
+     "a": "É quando a receita supera a despesa, sem contar os juros da dívida."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [o que é superávit primário](#materia-superavit-primario-o-que-e-e-por-que-mexe-com-juros-e-dolar) e [política fiscal x política monetária](#materia-politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central). Para os investimentos, compare [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-02-1915-bloqueio-contingenciamento.jpg",
+ "canva_media_id": "MAHcnin5XGA"
+}
