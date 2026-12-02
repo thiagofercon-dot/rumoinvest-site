@@ -1,0 +1,166 @@
+{
+ "capa": "dia",
+ "slug": "abertura-02-12-pib-3-trimestre-petroleo-95-adp-jcp-vibra",
+ "title": "Abertura 2/12: PIB testa o Ibovespa e petróleo passa de US$ 95",
+ "subtitle": "Depois de cair 2,08%, a Bolsa espera o PIB do 3º trimestre às 9h e o emprego privado dos EUA. Vibra anuncia JCP de R$ 557 milhões.",
+ "category": "mercado",
+ "date": "2026-12-02",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 2/12: Ibovespa espera o PIB do 3º tri e o ADP dos EUA, petróleo passa de US$ 95 e Vibra aprova JCP de R$ 557 milhões.",
+ "focus_kw": "abertura de mercado 02/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "PIB 3º trimestre",
+  "Petróleo Brent",
+  "JCP Vibra",
+  "Dividendos PETR4"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: calendário de divulgações",
+   "url": "https://www.ibge.gov.br/calendario/conjunturais.html"
+  },
+  {
+   "t": "Banco Central: decisão do Copom sobre a Selic",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21309/nota"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 02/12 - 07h (Drive id 1i4QRTlO4ylk694F0XlJaI-5D-xTT5csJrRKUo0WJ7xE)",
+ "source_topic": "abertura",
+ "resumo": [
+  "PIB do 3º trimestre sai às 9h e o mercado espera queda",
+  "Brent passa de US$ 95 com tensão no Estreito de Ormuz",
+  "Vibra aprova R$ 557 milhões em JCP; ALOS3 paga hoje"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "A quarta-feira (2/12) começa com a Bolsa à espera do **PIB**, a soma de tudo o que o país produz. O Ibovespa vem de queda de **2,08%**, aos **174.631 pontos**, e o dólar comercial fechou terça a **R$ 5,5865** (+0,33%). Termômetro: **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-02-12-pib-3-trimestre-petroleo-95-adp-jcp-vibra-1.jpg",
+   "alt": "Porto com contêineres e navios diante de um distrito financeiro sob névoa ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "PIB às 9h: por que a Bolsa presta atenção"
+  },
+  {
+   "type": "p",
+   "text": "O IBGE divulga às **9h** o resultado do **3º trimestre**. As medianas de projeções de mercado apontam queda entre **0,2% e 0,3%** sobre o 2º trimestre, que havia crescido 0,5%. Se confirmada, seria a primeira retração trimestral desde 2021. O número oficial pode vir diferente."
+  },
+  {
+   "type": "p",
+   "text": "Uma economia mais fraca pode afetar o lucro das empresas e, ao mesmo tempo, mexer com as apostas para os juros. A **Selic** está em **13,75% ao ano**. Para entender o indicador, veja [o que é o PIB e como ler o resultado](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro)."
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: petróleo em alta e emprego nos EUA"
+  },
+  {
+   "type": "p",
+   "text": "O petróleo **Brent**, referência internacional, era negociado entre **US$ 95 e US$ 96** o barril nesta manhã, com novos ataques a embarcações no **Estreito de Ormuz**. Na B3, o tema interessa a **PETR4**, **PRIO3** e **BRAV3**."
+  },
+  {
+   "type": "p",
+   "text": "Nos Estados Unidos, os índices fecharam em alta na terça e os futuros subiam levemente cedo. Na Europa, as bolsas operavam em sua maioria no positivo. Na Ásia, o dia terminou sem direção única:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bolsa (2/12)",
+    "Fechamento",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "Kospi (Coreia do Sul)",
+     "5.348,86",
+     "+1,22%"
+    ],
+    [
+     "Nikkei 225 (Japão)",
+     "60.632,73",
+     "+0,46%"
+    ],
+    [
+     "Xangai Composto (China)",
+     "3.667,76",
+     "+0,40%"
+    ],
+    [
+     "Hang Seng (Hong Kong)",
+     "22.663,35",
+     "-0,60%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Agenda do dia (horário de Brasília)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**9h:** PIB do 3º trimestre (IBGE).",
+    "**10h15:** relatório ADP, que mede a criação de vagas no setor privado dos EUA.",
+    "**12h30:** estoques semanais de petróleo nos EUA.",
+    "**Ao longo do dia:** leilões de linha do Banco Central, de até US$ 2 bilhões. É uma venda de dólares com compromisso de recompra.",
+    "**Sexta (4/12):** payroll, o principal relatório de emprego dos EUA."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Empresas: JCP da Vibra e pagamentos"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-02-12-pib-3-trimestre-petroleo-95-adp-jcp-vibra-2.jpg",
+   "alt": "Prédios de escritórios ao lado de um galpão logístico, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "p",
+   "text": "A **Vibra (VBBR3)** aprovou **R$ 557 milhões** em **JCP** (juros sobre capital próprio). O valor bruto estimado é de cerca de **R$ 0,4655 por ação**, com **data-com em 30/12** e pagamento previsto só para 2027."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hoje:** **ALOS3** paga cerca de R$ 0,29 por ação a quem tinha direito.",
+    "**3/12:** **UGPA3** paga R$ 1,00. **4/12:** **BMGB4** paga R$ 0,10.",
+    "**7/12:** data-com de **PETR3/PETR4** para cerca de R$ 1,21 por ação, com pagamento em 23/12."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 e a data-com",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Data-com** é o último dia para ter a ação e garantir o provento anunciado. Exemplo **ilustrativo**, sem custos: com R$ 100 e a PETR4 a R$ 41,79 (preço de referência de 1º/12), daria para comprar **2 ações** (R$ 83,58) no mercado fracionário. A R$ 1,21 por ação, seriam cerca de **R$ 2,42**."
+    },
+    {
+     "type": "p",
+     "text": "No primeiro dia sem o direito, o preço da ação costuma ser ajustado para baixo, e a cotação pode oscilar muito mais que o provento. Não é ganho garantido."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários no radar"
+  },
+  {
+   "type": "p",
+   "text": "A alta dos juros futuros pressionou cotas de FIIs na terça, entre elas **KNCR11**, **HGLG11** e **KNIP11**. Quando os juros sobem, a renda fixa passa a competir mais com os fundos. Entre os pagamentos já anunciados estão **GARE11** (R$ 0,083, em 7/12), **MXRF11** (R$ 0,095, em 14/12) e **HGLG11** (R$ 1,17, em 14/12). Veja [como ler o anúncio de um FII](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda.  Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ],
+ "image": "assets/covers/abertura-02-12-pib-3-trimestre-petroleo-95-adp-jcp-vibra.jpg",
+ "image_alt": "Pessoas caminham entre prédios de um centro financeiro ao amanhecer",
+ "canva_media_id": "MAHck57ZN_Q"
+}
