@@ -1,5 +1,5 @@
 {
- "updated": "02/12/2026 07:29",
+ "updated": "03/12/2026 07:25",
  "itens": [
   {
    "t": "GARE11",
@@ -402,11 +402,11 @@
    "n": "Camil",
    "k": "acao",
    "tipo": "Dividendo",
-   "v": 0.19,
+   "v": 0.1906,
    "com": "2026-11-30",
    "pg": "2026-12-08",
    "st": "anunciado",
-   "f": "inv10"
+   "f": "xp"
   },
   {
    "t": "GARE11",
@@ -415,9 +415,9 @@
    "tipo": "Rendimento",
    "v": 0.083,
    "com": "2026-11-30",
-   "pg": "2026-12-08",
-   "st": "projecao",
-   "f": "padrao"
+   "pg": "2026-12-07",
+   "st": "anunciado",
+   "f": "fiis"
   },
   {
    "t": "GRND3",
@@ -1353,6 +1353,28 @@
    "pg": "2027-12-15",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "VBBR3",
+   "n": "Vibra Energia",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.438753,
+   "com": "2026-12-30",
+   "pg": "2027-06-15",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "VBBR3",
+   "n": "Vibra Energia",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.438753,
+   "com": "2026-12-30",
+   "pg": "2027-03-15",
+   "st": "anunciado",
+   "f": "infomoney"
   },
   {
    "t": "VIVT3",
