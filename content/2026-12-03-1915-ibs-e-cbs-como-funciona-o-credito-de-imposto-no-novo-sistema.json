@@ -1,0 +1,208 @@
+{
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "19:15",
+ "slug": "ibs-e-cbs-como-funciona-o-credito-de-imposto-no-novo-sistema",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 03/12 19:15)",
+ "source_topic": "Novo regulamento do IBS e da CBS",
+ "trend": {
+  "rank": 3,
+  "term": "Novo regulamento do IBS e da CBS",
+  "ref": "03/12"
+ },
+ "title": "IBS e CBS: como funciona o crédito de imposto e o que o novo regulamento ajusta",
+ "subtitle": "Fazenda e Comitê Gestor atualizaram as regras dos novos tributos sobre consumo. Entenda a lógica do crédito com uma conta simples.",
+ "sentiment": "Neutro",
+ "focus_kw": "IBS e CBS",
+ "meta": "IBS e CBS: o que são, como funciona o crédito de imposto, o que o regulamento atualizado em dezembro ajusta e o que observar até 2027.",
+ "tags": [
+  "IBS e CBS",
+  "O que é IBS",
+  "O que é CBS",
+  "Reforma tributária",
+  "Crédito de imposto"
+ ],
+ "sources": [
+  {
+   "t": "Receita Federal - MF e CGIBS aperfeiçoam regulamento da CBS e do IBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+  },
+  {
+   "t": "Comitê Gestor do IBS - Resolução CGIBS nº 23/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "**IBS e CBS** são os novos tributos sobre o consumo criados pela reforma tributária. O tema está em alta porque o Ministério da Fazenda e o Comitê Gestor do IBS publicaram, na quarta (2), uma atualização do regulamento. Segundo o anúncio oficial, o objetivo é dar mais segurança jurídica, **sem criar tributo nem aumentar a carga**."
+  },
+  {
+   "type": "h2",
+   "text": "O que são os dois tributos"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tributo",
+    "De quem é",
+    "Substitui"
+   ],
+   "rows": [
+    [
+     "CBS",
+     "União",
+     "PIS e Cofins"
+    ],
+    [
+     "IBS",
+     "Estados e municípios",
+     "ICMS e ISS"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A mudança é gradual: a CBS passa a ser cobrada de fato em **2027**, e o IBS substitui o ICMS e o ISS aos poucos, até o sistema completo em **2033**."
+  },
+  {
+   "type": "h2",
+   "text": "Como funciona o crédito de imposto"
+  },
+  {
+   "type": "p",
+   "text": "A ideia central é a **não cumulatividade**: a empresa desconta o imposto já pago nas compras do imposto devido nas vendas. Assim, a cobrança recai sobre o valor acrescentado em cada etapa, sem imposto empilhado sobre imposto."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta da lojinha",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com uma alíquota **fictícia de 10%** só para facilitar. Não é a alíquota real."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor sem imposto",
+      "Imposto"
+     ],
+     "rows": [
+      [
+       "Loja compra a mercadoria",
+       "R$ 100",
+       "R$ 10 (vira crédito)"
+      ],
+      [
+       "Loja vende",
+       "R$ 150",
+       "R$ 15 (devido na venda)"
+      ],
+      [
+       "Loja recolhe",
+       "",
+       "R$ 15 - R$ 10 = R$ 5"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A loja recolhe R$ 5, o equivalente a 10% dos R$ 50 que acrescentou. Somando as etapas, o total é de R$ 15, ou 10% do preço final sem imposto."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que o regulamento atualizado ajusta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Correção de **notas fiscais** emitidas com erro e regras de emissão ou dispensa de documentos.",
+    "Tratamento de **brindes, doações** e **pagamentos antecipados**.",
+    "Pontos do **setor financeiro**, como securitização, meios de pagamento e programas de fidelidade.",
+    "Operações **imobiliárias**, como permuta, incorporação e parcelamento de terrenos.",
+    "Ajustes para **produtores rurais**, cooperativas, Zona Franca de Manaus e setor automotivo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que o investidor deve acompanhar"
+  },
+  {
+   "type": "p",
+   "text": "Empresas precisam adaptar sistemas, preços e contratos. O efeito sobre cada setor depende de alíquotas, créditos e regimes específicos, e **não dá para concluir hoje** quem ganha ou perde. Vale ler o que cada companhia informa nos resultados."
+  },
+  {
+   "type": "p",
+   "text": "**Erros comuns:** confundir alíquota de exemplo com a real, achar que tudo muda de uma vez e acreditar em boatos sobre preços. Quem tem MEI ou pequena empresa deve conversar com o contador."
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** a definição da alíquota da CBS para 2027, novos atos da Receita e do Comitê Gestor e os prazos para empresas. Para quem acompanha BBAS3, TAEE4, MXRF11, GARE11 ou ações abaixo de R$ 10, é contexto, não sinal de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IBS e CBS",
+   "center": "Novos tributos",
+   "branches": [
+    {
+     "label": "CBS",
+     "items": [
+      "Federal",
+      "Começa em 2027"
+     ]
+    },
+    {
+     "label": "IBS",
+     "items": [
+      "Estados e municípios",
+      "Transição até 2033"
+     ]
+    },
+    {
+     "label": "Crédito",
+     "items": [
+      "Desconta a compra",
+      "Taxa o valor acrescentado"
+     ]
+    },
+    {
+     "label": "Ajustes",
+     "items": [
+      "Notas fiscais",
+      "Imóveis",
+      "Finanças"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "IBS e CBS são a mesma coisa?",
+     "a": "Não. A CBS é federal; o IBS é de estados e municípios. Os dois seguem uma lógica semelhante."
+    },
+    {
+     "q": "O novo regulamento criou imposto?",
+     "a": "Segundo a Receita Federal e o Comitê Gestor, não há criação de tributo nem aumento de carga nessa atualização."
+    },
+    {
+     "q": "O exemplo de 10% é a alíquota real?",
+     "a": "Não. É um número fictício, usado só para mostrar como o crédito funciona."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Leia sobre a [alíquota de referência da CBS](#materia-reforma-tributaria-e-cbs-o-que-e-a-aliquota-de-11-3-e-por-que-o-senado-pediu-explicacoes) e veja [como começar a investir com pouco](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-03-1915-ibs-cbs-credito.jpg",
+ "image_alt": "Mãos conferindo caixas de mercadorias com leitor de código de barras em um depósito",
+ "canva_media_id": "MAHctkuEAXU"
+}

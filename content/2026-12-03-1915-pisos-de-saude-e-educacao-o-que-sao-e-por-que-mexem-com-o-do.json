@@ -1,0 +1,222 @@
+{
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "19:15",
+ "slug": "pisos-de-saude-e-educacao-o-que-sao-e-por-que-mexem-com-o-dolar",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 03/12 19:15)",
+ "source_topic": "Pisos de saúde e educação",
+ "trend": {
+  "rank": 1,
+  "term": "Pisos de saúde e educação",
+  "ref": "03/12"
+ },
+ "title": "Pisos de saúde e educação: o que são e por que o tema mexeu com o dólar",
+ "subtitle": "A Constituição fixa um gasto mínimo nas duas áreas. O governo disse que a regra não vai mudar, e o mercado passou o dia de olho no tamanho do ajuste fiscal.",
+ "sentiment": "Alerta",
+ "focus_kw": "pisos de saúde e educação",
+ "meta": "Pisos de saúde e educação: o que são, os percentuais da Constituição, a relação com o arcabouço fiscal e por que o tema mexe com juros e dólar.",
+ "tags": [
+  "Pisos de saúde e educação",
+  "O que é piso constitucional",
+  "Arcabouço fiscal",
+  "Ajuste fiscal",
+  "Dólar hoje"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República - Constituição Federal (arts. 198 e 212)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "t": "Câmara dos Deputados - Nota Técnica 36/2024 sobre os gastos mínimos da União",
+   "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2024/nt-36-de-2024-simulacoes-gastos-minimos-da-uniao-saude-educacao-e-beneficios-rgps"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **pisos de saúde e educação** são valores mínimos que o poder público é obrigado a aplicar nessas áreas todos os anos. O assunto ficou em alta nesta quinta (3): em meio à discussão do pacote fiscal, o governo afirmou em nota que **não haverá mudança** nos dois pisos. No mesmo dia, o dólar fechou perto de **R$ 5,68** e o Ibovespa caiu cerca de 1,1%."
+  },
+  {
+   "type": "h2",
+   "text": "O que diz a Constituição"
+  },
+  {
+   "type": "p",
+   "text": "Um **piso** é o contrário de um teto: define o mínimo, não o máximo. Na prática, quando a arrecadação usada na conta cresce, o valor obrigatório cresce junto."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Área",
+    "Mínimo",
+    "Calculado sobre"
+   ],
+   "rows": [
+    [
+     "Saúde (União)",
+     "15%",
+     "Receita corrente líquida"
+    ],
+    [
+     "Educação (União)",
+     "18%",
+     "Receita de impostos"
+    ],
+    [
+     "Educação (estados e municípios)",
+     "25%",
+     "Receita de impostos, com transferências"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Estados e municípios também têm um mínimo próprio para a saúde. Em 2025, segundo dados do Tesouro Nacional, a União aplicou **R$ 234,5 bilhões** em saúde (o mínimo era R$ 227,7 bilhões) e **R$ 129,9 bilhões** em ensino (mínimo de R$ 122,1 bilhões)."
+  },
+  {
+   "type": "h2",
+   "text": "Onde entra o arcabouço fiscal"
+  },
+  {
+   "type": "p",
+   "text": "O **arcabouço fiscal** é a regra que limita o crescimento das despesas federais: em termos reais, acima da inflação, entre 0,6% e 2,5% ao ano. Os pisos seguem outra lógica, atrelada à receita. Se um gasto obrigatório cresce mais rápido que o limite total, sobra menos espaço para as demais despesas, como obras e custeio."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo e simplificado**: o orçamento tem um limite de R$ 100, dos quais R$ 20 vão para um gasto atrelado à receita."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Ano 1",
+      "Ano 2"
+     ],
+     "rows": [
+      [
+       "Limite total (+2%)",
+       "R$ 100,00",
+       "R$ 102,00"
+      ],
+      [
+       "Gasto atrelado (+6%)",
+       "R$ 20,00",
+       "R$ 21,20"
+      ],
+      [
+       "Sobra para o resto",
+       "R$ 80,00",
+       "R$ 80,80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O limite subiu 2%, mas o restante cresceu só 1%. Esse aperto é o centro do debate."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que dólar e juros reagem"
+  },
+  {
+   "type": "p",
+   "text": "Investidores acompanham se as contas públicas vão fechar nos próximos anos. Quando entendem que o ajuste pode ser menor que o esperado, costumam pedir **juros mais altos** para emprestar ao governo, e o real pode perder valor. Entenda a diferença entre [política fiscal e monetária](#materia-politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central)."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dólar:** pode encarecer importados, viagens e insumos.",
+    "**Juros longos:** afetam o preço de títulos prefixados e atrelados à inflação.",
+    "**Bolsa e FIIs:** juros esperados mais altos costumam pressionar preços."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nenhum movimento de um único dia tem uma só causa, e ele pode se reverter."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confundir piso (mínimo) com teto (máximo).",
+    "Achar que manter o piso significa que não haverá nenhuma medida de ajuste.",
+    "Comprar ou vender no susto, por causa de uma manchete."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o texto do pacote fiscal quando for apresentado, o tamanho da economia prevista e a tramitação no Congresso. Para quem acompanha BBAS3, TAEE4, MXRF11, GARE11 ou ações abaixo de R$ 10, é contexto, não sinal de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: pisos de saúde e educação",
+   "center": "Pisos",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Gasto mínimo",
+      "Previsto na Constituição"
+     ]
+    },
+    {
+     "label": "Percentuais",
+     "items": [
+      "Saúde: 15% (União)",
+      "Educação: 18% (União)"
+     ]
+    },
+    {
+     "label": "Debate",
+     "items": [
+      "Limite de despesas",
+      "Espaço no orçamento"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Dólar",
+      "Juros longos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O piso da saúde e da educação vai mudar?",
+     "a": "Segundo nota do governo desta quinta (3), não. Vale conferir o texto oficial do pacote quando for apresentado."
+    },
+    {
+     "q": "Qual a diferença entre piso e teto?",
+     "a": "Piso é o mínimo que deve ser aplicado. Teto é o limite máximo de crescimento das despesas."
+    },
+    {
+     "q": "Mudar um piso é simples?",
+     "a": "Os percentuais citados estão na Constituição, e alterá-los exige uma emenda aprovada pelo Congresso."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como uma PEC é aprovada](#materia-pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso) e a diferença entre [bloqueio e contingenciamento](#materia-bloqueio-e-contingenciamento-no-orcamento-qual-a-diferenca). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-03-1915-pisos-saude-educacao.jpg",
+ "image_alt": "Mesa com livros, cadernos e estetoscópio em sala de aula, com um posto de saúde ao fundo",
+ "canva_media_id": "MAHcti4Lj-s"
+}

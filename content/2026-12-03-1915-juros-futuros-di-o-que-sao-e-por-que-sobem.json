@@ -1,0 +1,183 @@
+{
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "19:15",
+ "slug": "juros-futuros-di-o-que-sao-e-por-que-sobem",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 03/12 19:15)",
+ "source_topic": "Juros futuros (DI)",
+ "trend": {
+  "rank": 2,
+  "term": "Juros futuros (DI)",
+  "ref": "03/12"
+ },
+ "title": "Juros futuros: o que é o DI e por que as taxas sobem mesmo com a Selic parada",
+ "subtitle": "As taxas longas subiram forte nesta quinta, em meio à incerteza fiscal. Entenda o que elas dizem e como chegam ao Tesouro Direto, ao crédito e aos FIIs.",
+ "sentiment": "Alerta",
+ "focus_kw": "juros futuros",
+ "meta": "Juros futuros: o que é o contrato de DI, por que as taxas sobem com a Selic parada e como isso afeta Tesouro Direto, crédito, bolsa e FIIs.",
+ "tags": [
+  "Juros futuros",
+  "O que é DI futuro",
+  "Curva de juros",
+  "Tesouro Direto",
+  "Selic"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Juros futuros** são as taxas que o mercado negocia hoje para períodos que ainda vão acontecer. Eles ficaram em alta nesta quinta (3): com a incerteza sobre o pacote fiscal, as taxas de prazo longo chegaram a subir mais de 0,20 ponto percentual durante o dia. A **Selic**, enquanto isso, segue em **13,75% ao ano**."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o DI futuro"
+  },
+  {
+   "type": "p",
+   "text": "O **DI** é a taxa dos empréstimos de um dia entre instituições financeiras, que costuma andar muito perto da Selic. Na B3, existe o contrato de **DI futuro**: nele se negocia qual será a média dessa taxa até uma data de vencimento. As taxas de vários prazos, lado a lado, formam a **curva de juros**."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prazo curto:** reflete principalmente o que se espera das próximas reuniões do Copom.",
+    "**Prazo longo:** soma expectativa de inflação, contas públicas, cenário externo e um **prêmio de risco**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que sobe se a Selic não mudou"
+  },
+  {
+   "type": "p",
+   "text": "A Selic é decidida pelo Banco Central e vale agora. A taxa longa é o preço de emprestar por anos. Se cresce a dúvida sobre o futuro, quem empresta pede mais. A próxima reunião do Copom está marcada para **8 e 9 de dezembro**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 com duas taxas",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, antes de impostos e custos, para R$ 100 aplicados em uma taxa prefixada por 2 anos até o vencimento:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Taxa ao ano",
+      "Valor ao final"
+     ],
+     "rows": [
+      [
+       "13%",
+       "R$ 127,69"
+      ],
+      [
+       "14%",
+       "R$ 129,96"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Agora o outro lado: se você **já tinha** o título a 13% e a taxa do mercado vai a 14%, o preço dele cai, porque os novos pagam mais. A perda só se realiza se você vender antes do vencimento."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega ao seu bolso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro Direto:** prefixados e IPCA+ oscilam de preço; veja a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo).",
+    "**Crédito:** financiamentos longos podem ficar mais caros.",
+    "**Empresas:** dívida mais cara pode pesar no lucro, sobretudo em companhias endividadas.",
+    "**FIIs:** com a renda fixa pagando mais, as cotas tendem a sofrer pressão."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que juro futuro é promessa de Selic: é um preço, e muda o tempo todo.",
+    "Colocar a reserva de emergência em um título longo que oscila.",
+    "Olhar só a taxa e esquecer o prazo em que vai precisar do dinheiro.",
+    "Tratar rentabilidade passada como garantia de resultado futuro."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o texto do pacote fiscal, o comunicado do Copom e a inflação. Para quem acompanha BBAS3, TAEE4, MXRF11, GARE11 ou ações abaixo de R$ 10, juros são parte do contexto, não sinal de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juros futuros",
+   "center": "DI futuro",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Taxa esperada",
+      "Negociada na B3"
+     ]
+    },
+    {
+     "label": "Curva",
+     "items": [
+      "Curto: Copom",
+      "Longo: risco"
+     ]
+    },
+    {
+     "label": "Sobe com",
+     "items": [
+      "Incerteza fiscal",
+      "Inflação esperada"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Tesouro",
+      "Crédito",
+      "FIIs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Juro futuro e Selic são a mesma coisa?",
+     "a": "Não. A Selic é a taxa básica definida pelo Copom. O juro futuro é a expectativa do mercado para um período à frente."
+    },
+    {
+     "q": "Taxa subindo é ruim para quem tem Tesouro?",
+     "a": "O preço de prefixados e IPCA+ cai no caminho. Levando até o vencimento, vale a regra contratada na compra."
+    },
+    {
+     "q": "Preciso operar DI futuro?",
+     "a": "Não. Para o iniciante, ele serve como termômetro. Contratos futuros têm ajustes diários e risco elevado."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e a [diferença entre renda fixa e variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-03-1915-juros-futuros-di.jpg",
+ "image_alt": "Ampulheta, cédulas de real e moedas sobre mesa, com prédios ao entardecer ao fundo",
+ "canva_media_id": "MAHctr17YB8"
+}
