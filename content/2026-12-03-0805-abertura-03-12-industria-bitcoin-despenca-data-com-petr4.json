@@ -1,0 +1,170 @@
+{
+ "capa": "dia",
+ "slug": "abertura-03-12-industria-bitcoin-despenca-data-com-petr4",
+ "title": "Abertura 3/12: Bitcoin despenca e Ibovespa espera a produção industrial",
+ "subtitle": "Depois de cair 1,15% com o PIB negativo, a Bolsa acompanha a indústria às 9h. Criptomoedas têm forte queda e a data-com da PETR4 se aproxima.",
+ "category": "mercado",
+ "date": "2026-12-03",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 3/12: Ibovespa espera a produção industrial, Bitcoin cai mais de 6%, Brent recua e PETR4 se aproxima da data-com de 7/12.",
+ "focus_kw": "abertura de mercado 03/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Produção industrial",
+  "Bitcoin hoje",
+  "Data-com PETR4",
+  "Dividendos"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: calendário de divulgações",
+   "url": "https://www.ibge.gov.br/calendario/conjunturais.html"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 03/12 - 07h (Drive id 1MWKBCx_6h69kcgX_MEZa-0wBwtvsXmGstko4hZtTkLc)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Produção industrial de outubro sai às 9h",
+  "Bitcoin cai mais de 6% no início da manhã",
+  "PETR4 tem data-com na segunda-feira, 7/12"
+ ],
+ "image": "assets/covers/abertura-03-12-industria-bitcoin-despenca-data-com-petr4.jpg",
+ "image_alt": "Operários e braços robóticos em linha de produção de uma fábrica ao amanhecer",
+ "canva_media_id": "MAHcq-0yRTA",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quinta-feira (3/12) começa com o mercado na defensiva. O **Ibovespa**, principal índice da B3, fechou a véspera em queda de **1,15%**, aos **172.625 pontos**, na mínima do dia, depois de o **PIB** do 3º trimestre encolher **0,4%**. O **dólar comercial** terminou a **R$ 5,587**, praticamente estável. Analistas de gráficos apontam a região dos **170 mil pontos** como o próximo teste. Termômetro: **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-03-12-industria-bitcoin-despenca-data-com-petr4-1.jpg",
+   "alt": "Porto com contêineres e prédios de um distrito financeiro ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Indústria é o primeiro número do dia"
+  },
+  {
+   "type": "p",
+   "text": "Às **9h**, o IBGE divulga a **produção industrial de outubro**, que mede quanto as fábricas e a indústria extrativa produziram. Em setembro, houve queda de **0,8%**. Depois do PIB negativo, o dado ajuda a mostrar se a economia começou o 4º trimestre ainda fraca."
+  },
+  {
+   "type": "p",
+   "text": "Os juros também seguem no radar: a **Selic** está em **13,75% ao ano** e o **Copom** volta a se reunir em **8 e 9 de dezembro**."
+  },
+  {
+   "type": "h2",
+   "text": "Bitcoin tem forte queda"
+  },
+  {
+   "type": "p",
+   "text": "O **Bitcoin** caía cerca de **6%** por volta das 7h46, para **R$ 309 mil** (cerca de **US$ 55,4 mil**). Cotações internacionais mostravam perdas ainda maiores no começo da manhã. Entre os motivos apontados está um alerta do governo dos EUA sobre a segurança de parte da **criptografia** em uso, além da liquidação de apostas feitas com dinheiro emprestado e do receio de juros mais altos por lá. Os preços mudam o dia todo."
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: Ásia sem direção única e petróleo em baixa"
+  },
+  {
+   "type": "p",
+   "text": "Na quarta-feira, Nova York fechou mista (**Dow Jones** +0,63%, **S&P 500** -0,04% e **Nasdaq** -0,45%). Nesta manhã, o petróleo **Brent** recuava perto de **1,6%**, a cerca de **US$ 93,80** o barril, após a alta recente ligada às tensões no Estreito de Ormuz. Na Ásia, o dia terminou assim:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bolsa (3/12)",
+    "Fechamento",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "Kospi (Coreia do Sul)",
+     "5.518,27",
+     "+3,17%"
+    ],
+    [
+     "Nikkei 225 (Japão)",
+     "61.609,90",
+     "+1,61%"
+    ],
+    [
+     "Xangai Composto (China)",
+     "3.664,02",
+     "-0,10%"
+    ],
+    [
+     "Hang Seng (Hong Kong)",
+     "22.536,62",
+     "-0,56%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Agenda do dia (horário de Brasília)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**9h:** produção industrial de outubro (IBGE).",
+    "**10h:** PMI de serviços e composto do Brasil, índice que mede o ritmo da atividade.",
+    "**10h30:** pedidos semanais de seguro-desemprego nos EUA.",
+    "**11h45 e 12h:** PMIs e índice de serviços ISM nos EUA.",
+    "**Sexta (4/12), 10h30:** payroll, o principal relatório de emprego dos EUA."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos: pagamentos de hoje e data-com da PETR4"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-03-12-industria-bitcoin-despenca-data-com-petr4-2.jpg",
+   "alt": "Galpão logístico e prédio de escritórios ao amanhecer, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hoje:** **BPAR3** paga R$ 2,3787 por ação em JCP (juros sobre capital próprio) e **UGPA3**, R$ 1,00 em dividendos, a quem tinha direito.",
+    "**7/12 (segunda):** **data-com** da **PETR4** para R$ 1,2104 por ação, com pagamento em 23/12.",
+    "**TAEE4** fechou a véspera a R$ 13,39 (-0,15%). **BBAS3** caiu 4,84% na quarta, em um dia ruim para os bancos."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Entre as ações abaixo de R$ 10, a **CSNA3** terminou a quarta a **R$ 3,50**, com queda de **8,14%**. Preço baixo não significa risco baixo."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 e a data-com",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Data-com** é o último dia para ter a ação e garantir o provento anunciado. Exemplo **ilustrativo**, sem custos: com R$ 100 e a PETR4 a R$ 41,81, daria para comprar **2 ações** (R$ 83,62) no mercado fracionário. A R$ 1,2104 por ação, seriam cerca de **R$ 2,42**."
+    },
+    {
+     "type": "p",
+     "text": "No primeiro dia sem o direito, o preço da ação costuma ser ajustado para baixo, e a cotação pode oscilar muito mais que o valor recebido. Não é ganho garantido."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, fechou quarta quase estável, **+0,05%**, aos **3.617,73 pontos**. O **MXRF11** liderou o volume negociado. Entre os rendimentos anunciados: **GARE11**, R$ 0,083 por cota em **7/12**; **KNCR11**, R$ 1,00 em **11/12**; **MXRF11**, R$ 0,095, e **HGLG11**, R$ 1,17, em **14/12**. Veja [como ler o anúncio e calcular quanto rende](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ]
+}
