@@ -1,0 +1,212 @@
+{
+ "slug": "sobrevenda-e-ifr-o-que-significam-na-queda-do-bitcoin",
+ "title": "Sobrevenda e IFR: o que significam quando o Bitcoin despenca",
+ "subtitle": "A criptomoeda caiu cerca de 6% na manhã desta quinta e foi abaixo de US$ 56 mil. Entenda o indicador usado para medir quedas fortes e por que ele não prevê o fundo.",
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Sobrevenda e IFR: entenda o que o índice de força relativa mede na queda do Bitcoin, com exemplo em reais e os erros que o iniciante deve evitar.",
+ "focus_kw": "sobrevenda",
+ "tags": [
+  "Sobrevenda",
+  "O que é IFR",
+  "Bitcoin hoje",
+  "Queda do Bitcoin",
+  "Análise gráfica"
+ ],
+ "sources": [
+  {
+   "t": "CVM / Portal do Investidor - Alerta sobre criptoativos",
+   "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_criptoativos_10052018.pdf"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Queda do Bitcoin",
+  "ref": "03/12"
+ },
+ "source_doc": "Relatório de Tendências - 03/12 - 07h20 (Drive id 1wz6781cBN9qkLSowGnr5fG9V6gfTMVMmLIqFZwN8gEs)",
+ "source_topic": "Bitcoin cai 6% em 03/12: IFR e sobrevenda",
+ "image": "assets/covers/sobrevenda-e-ifr-o-que-significam-na-queda-do-bitcoin.jpg",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Sobrevenda** é o nome dado a uma situação em que um ativo caiu muito e muito depressa em relação ao seu próprio histórico recente. O termo ganha espaço nesta quinta (3/12): por volta das 7h46, o **Bitcoin** caía cerca de **6%**, a **R$ 309 mil** (perto de US$ 55,4 mil). Os preços mudam o dia todo."
+  },
+  {
+   "type": "h2",
+   "text": "O que está por trás da queda"
+  },
+  {
+   "type": "p",
+   "text": "Entre os motivos apontados pelo mercado estão um comunicado da agência de segurança dos EUA sobre riscos futuros à **criptografia**, a liquidação de apostas feitas com dinheiro emprestado, a saída de recursos de fundos de Bitcoin (ETFs) e a expectativa de juros mais altos nos EUA. Não há como separar o peso de cada um."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/sobrevenda-e-ifr-o-que-significam-na-queda-do-bitcoin-1.jpg",
+   "alt": "Sala de servidores com luzes azuis e âmbar e blocos de metal sobre uma mesa"
+  },
+  {
+   "type": "h2",
+   "text": "O que é o IFR"
+  },
+  {
+   "type": "p",
+   "text": "O **IFR (índice de força relativa)**, também chamado de RSI, vai de **0 a 100** e compara o tamanho médio das altas com o das quedas, em geral nos últimos 14 períodos (dias ou horas, por exemplo)."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Leitura",
+    "Nome usual",
+    "O que indica"
+   ],
+   "rows": [
+    [
+     "Acima de 70",
+     "Sobrecompra",
+     "Altas dominaram o período"
+    ],
+    [
+     "Entre 30 e 70",
+     "Faixa intermediária",
+     "Sem extremo"
+    ],
+    [
+     "Abaixo de 30",
+     "Sobrevenda",
+     "Quedas dominaram o período"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do IFR",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: nos últimos 14 dias, a média das altas foi de R$ 1 e a média das quedas, de R$ 3."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Conta",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Força relativa",
+       "1 ÷ 3",
+       "0,33"
+      ],
+      [
+       "IFR",
+       "100 − 100 ÷ (1 + 0,33)",
+       "25"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Um IFR de 25 diz que o ativo está na zona de sobrevenda. Ele **não** diz que o preço vai subir: pode continuar caindo e o indicador seguir baixo por bastante tempo."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A matemática das quedas"
+  },
+  {
+   "type": "p",
+   "text": "Se R$ 100 caem 6%, viram R$ 94, e é preciso subir cerca de **6,4%** para voltar. Em quedas grandes a diferença cresce: depois de perder 55%, R$ 100 viram R$ 45 e precisam subir cerca de **122%**. Segundo análises de mercado, o Bitcoin está mais de 55% abaixo do recorde de outubro de 2025."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comprar só porque o IFR ficou abaixo de 30.",
+    "Usar empréstimo ou alavancagem para tentar acertar o fundo.",
+    "Colocar em cripto o dinheiro da reserva ou das contas do mês.",
+    "Seguir promessas de grupos que garantem a recuperação."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Vale reler por que [ninguém sabe onde fica o fundo](#materia-bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio) e os riscos da [alavancagem e da liquidação](#materia-token-wlfi-cai-50-o-que-e-token-de-governanca-e-os-riscos)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Os dados de emprego dos EUA e a próxima reunião do Fed podem mexer com o humor do mercado. O IFR também aparece em gráficos de ações e FIIs, como BBAS3, TAEE4, MXRF11, GARE11 ou papéis abaixo de R$ 10, mas sozinho não mostra lucro, dívida nem qualidade de nenhum deles."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IFR e sobrevenda",
+   "center": "Sobrevenda",
+   "branches": [
+    {
+     "label": "IFR",
+     "items": [
+      "Vai de 0 a 100",
+      "Altas x quedas",
+      "14 períodos"
+     ]
+    },
+    {
+     "label": "Faixas",
+     "items": [
+      "Acima de 70",
+      "Abaixo de 30"
+     ]
+    },
+    {
+     "label": "Limites",
+     "items": [
+      "Não prevê o fundo",
+      "Pode seguir baixo"
+     ]
+    },
+    {
+     "label": "Proteção",
+     "items": [
+      "Sem alavancagem",
+      "Reserva separada"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Sobrevenda é sinal de compra?",
+     "a": "Não. Indica que as quedas dominaram o período, não o que virá depois."
+    },
+    {
+     "q": "O IFR serve só para criptomoedas?",
+     "a": "Não. É usado também em ações, FIIs e outros ativos negociados."
+    },
+    {
+     "q": "Qual a diferença entre IFR e RSI?",
+     "a": "É o mesmo indicador; RSI é a sigla em inglês."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Construa a base primeiro",
+   "text": "Entenda [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Rentabilidade passada não garante resultados futuros. Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image_alt": "Moeda dourada equilibrada na borda de um degrau escuro",
+ "canva_media_id": "MAHcq0TQha8"
+}

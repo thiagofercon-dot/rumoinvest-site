@@ -1,0 +1,223 @@
+{
+ "slug": "novo-app-caixa-e-valores-a-receber-como-consultar-dinheiro-esquecido",
+ "title": "Dinheiro esquecido: como conferir saldos no Novo App Caixa e no Valores a Receber",
+ "subtitle": "São duas consultas diferentes: uma mostra saldos de contas na Caixa; a outra, valores em bancos e outras instituições. Veja o passo a passo e fuja de golpes.",
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Dinheiro esquecido: veja como conferir saldos no Novo App Caixa, consultar o Valores a Receber do Banco Central de graça e como evitar golpes.",
+ "focus_kw": "dinheiro esquecido",
+ "tags": [
+  "Dinheiro esquecido",
+  "Valores a Receber",
+  "Novo App Caixa",
+  "Como consultar CPF",
+  "SVR Banco Central"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Valores a Receber",
+   "url": "https://www.bcb.gov.br/meubc/valores-a-receber"
+  },
+  {
+   "t": "Banco Central do Brasil - Sistema de Valores a Receber",
+   "url": "https://valoresareceber.bcb.gov.br"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Dinheiro esquecido no app da Caixa",
+  "ref": "03/12"
+ },
+ "source_doc": "Relatório de Tendências - 03/12 - 07h20 (Drive id 1wz6781cBN9qkLSowGnr5fG9V6gfTMVMmLIqFZwN8gEs)",
+ "source_topic": "Novo app da Caixa e dinheiro esquecido (SVR do Banco Central)",
+ "image": "assets/covers/novo-app-caixa-e-valores-a-receber-como-consultar-dinheiro-esquecido.jpg",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Dinheiro esquecido** voltou a ser assunto em alta porque clientes que instalaram o **Novo App Caixa** passaram a ver saldos de contas antigas. Segundo a Caixa informou à imprensa, são recursos dos próprios clientes, e não um resgate especial. Ou seja: instalar o aplicativo não garante que haverá dinheiro."
+  },
+  {
+   "type": "h2",
+   "text": "Duas consultas diferentes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Onde",
+    "O que mostra"
+   ],
+   "rows": [
+    [
+     "Novo App Caixa",
+     "Contas e saldos ligados ao seu perfil na Caixa"
+    ],
+    [
+     "Valores a Receber (Banco Central)",
+     "Dinheiro a devolver em bancos e outras instituições"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Parte das surpresas pode vir de contas que a pessoa nem lembrava, como a poupança social digital, aberta pela Caixa para pagar benefícios."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/novo-app-caixa-e-valores-a-receber-como-consultar-dinheiro-esquecido-1.jpg",
+   "alt": "Corredor com paredes metálicas e portas com controle de acesso"
+  },
+  {
+   "type": "h2",
+   "text": "Como consultar no aplicativo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Baixe só pela loja oficial do celular e confira se o desenvolvedor é a **Caixa Econômica Federal**.",
+    "Entre com o CPF e siga a confirmação de identidade, que inclui biometria facial.",
+    "Veja as contas e os saldos exibidos. Os aplicativos antigos continuam funcionando."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como consultar o Valores a Receber"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Acesse **valoresareceber.bcb.gov.br**. A primeira consulta pede CPF e data de nascimento, sem login.",
+    "Se houver valor, entre com a conta gov.br nível **prata ou ouro**, com verificação em duas etapas.",
+    "Quando aparecer a opção de pedir pelo sistema, informe uma chave Pix. A devolução leva até **12 dias úteis**.",
+    "Se a opção não aparecer, fale direto com a instituição indicada."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nos dados divulgados em novembro, havia **R$ 6,03 bilhões** ainda disponíveis. Mas atenção ao tamanho de cada quantia: cerca de **7 em cada 10** casos são de até R$ 10."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: achei um dinheiro, e agora?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: suas despesas essenciais são de R$ 2.000 por mês e a meta é guardar 3 meses, ou R$ 6.000. Você encontra R$ 300."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Meta da reserva",
+       "R$ 6.000"
+      ],
+      [
+       "Valor encontrado",
+       "R$ 300"
+      ],
+      [
+       "Parte da meta já cumprida",
+       "5%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Se houver dívida cara, como cartão em atraso, vale olhar para ela primeiro. Depois, o valor pode ser o começo da reserva."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Golpes: o que desconfiar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A consulta ao Valores a Receber é **gratuita**. Ninguém precisa pagar para liberar dinheiro.",
+    "O Banco Central não envia links nem pede senha ou dados pessoais por mensagem.",
+    "Não aceite ajuda de intermediários que prometem sacar por você."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para reforçar a proteção, leia [como evitar fraudes financeiras](#materia-como-evitar-fraudes-financeiras-o-que-e-scp-e-o-que-conferir-antes-de-investir)."
+  },
+  {
+   "type": "h2",
+   "text": "Antes de pensar em investir"
+  },
+  {
+   "type": "p",
+   "text": "Dinheiro que reaparece não é renda fixa mensal. Primeiro organize dívidas e emergências. Só depois estude investimentos como Tesouro Selic, fundos imobiliários (MXRF11, GARE11) ou ações (BBAS3, TAEE4, papéis abaixo de R$ 10), cada um com riscos próprios. Isso não é recomendação de compra."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dinheiro esquecido",
+   "center": "Dinheiro esquecido",
+   "branches": [
+    {
+     "label": "App Caixa",
+     "items": [
+      "Contas na Caixa",
+      "Loja oficial",
+      "Biometria"
+     ]
+    },
+    {
+     "label": "Valores a Receber",
+     "items": [
+      "Banco Central",
+      "gov.br prata ou ouro",
+      "Chave Pix"
+     ]
+    },
+    {
+     "label": "Segurança",
+     "items": [
+      "Sem taxa",
+      "Sem link",
+      "Sem senha"
+     ]
+    },
+    {
+     "label": "Destino",
+     "items": [
+      "Dívida cara",
+      "Reserva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O Novo App Caixa libera um dinheiro novo?",
+     "a": "Não. Ele mostra saldos que já pertencem ao cliente."
+    },
+    {
+     "q": "Preciso pagar para consultar o Valores a Receber?",
+     "a": "Não. A consulta e o pedido são gratuitos."
+    },
+    {
+     "q": "Sou obrigado a trocar de aplicativo?",
+     "a": "Não. Os aplicativos antigos da Caixa continuam funcionando."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Dê um destino ao valor",
+   "text": "Veja [quanto guardar na reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e [como começar a investir com pouco](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image_alt": "Cofrinho azul ao lado de um celular dentro de uma gaveta de madeira",
+ "canva_media_id": "MAHcq2RFixI"
+}
