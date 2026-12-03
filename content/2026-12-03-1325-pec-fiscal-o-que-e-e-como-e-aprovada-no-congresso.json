@@ -1,0 +1,205 @@
+{
+ "slug": "pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso",
+ "title": "PEC fiscal: o que é e como uma mudança na Constituição é aprovada",
+ "subtitle": "Um novo ajuste das contas públicas está em discussão em Brasília. Entenda o caminho de uma PEC no Congresso e por que ele mexe com dólar, juros e bolsa.",
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "PEC fiscal: entenda o que é, quantos votos precisa na Câmara, o caminho no Congresso e por que o ajuste das contas mexe com dólar, juros e bolsa.",
+ "focus_kw": "PEC fiscal",
+ "tags": [
+  "PEC fiscal",
+  "O que é PEC",
+  "Pacote fiscal",
+  "Ajuste fiscal",
+  "Contas públicas"
+ ],
+ "sources": [
+  {
+   "t": "Câmara dos Deputados - Entenda o processo legislativo",
+   "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "PEC do ajuste fiscal",
+  "ref": "03/12"
+ },
+ "source_doc": "Relatório de Tendências - 03/12 - 12h20 (Drive id 1hSo23QXz7kO7M1VQzza1OO8Cl44C-9sXXt3FFnZhuOc)",
+ "source_topic": "PEC do ajuste fiscal",
+ "image": "assets/covers/pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso.jpg",
+ "image_alt": "Congresso Nacional em Brasília ao entardecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **PEC fiscal** é assunto em alta nesta quinta (3/12): o presidente Lula tinha reunião marcada com os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, para discutir um novo ajuste das contas públicas. Até o começo da tarde, o tamanho do pacote e o texto final **não estavam fechados**. O futuro ministro da Fazenda, Luiz Carlos Trabuco, também está no centro das atenções durante a transição."
+  },
+  {
+   "type": "h2",
+   "text": "O que é uma PEC"
+  },
+  {
+   "type": "p",
+   "text": "**PEC** é a sigla de Proposta de Emenda à Constituição. É usada quando o que se quer mudar está escrito na própria Constituição. Por isso, exige mais apoio do que uma lei comum. Entre os pontos citados pela imprensa para a nova proposta estão regras para emendas parlamentares, precatórios (dívidas do governo reconhecidas pela Justiça) e despesas. Tudo ainda pode mudar."
+  },
+  {
+   "type": "h2",
+   "text": "O caminho na Câmara"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Apresentação:** pelo presidente da República, por pelo menos 171 deputados ou 27 senadores, ou por mais da metade das assembleias estaduais.",
+    "**Admissibilidade:** a Comissão de Constituição e Justiça avalia se a proposta pode tramitar.",
+    "**Mérito:** uma comissão especial discute o conteúdo.",
+    "**Plenário:** dois turnos de votação, com pelo menos **308 deputados** a favor em cada um (3/5 da Casa)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O Senado também precisa aprovar a proposta. Já um projeto de lei comum passa na Câmara por maioria simples, em turno único."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tipo",
+    "Votação na Câmara"
+   ],
+   "rows": [
+    [
+     "Lei ordinária",
+     "Maioria simples, um turno"
+    ],
+    [
+     "PEC",
+     "308 votos, dois turnos"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Uma proposta em discussão **não é regra em vigor**. Prazos, medidas e valores podem mudar até a promulgação."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o mercado acompanha"
+  },
+  {
+   "type": "p",
+   "text": "Se investidores acreditam que as contas vão se equilibrar, tendem a cobrar juros menores para emprestar ao governo. Se há dúvida, podem cobrar mais, e isso pode pesar no dólar, nos títulos prefixados, nas ações e nos fundos imobiliários. Outros fatores, como os juros nos EUA, também influenciam."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 3/5 e juros na prática",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A Câmara tem 513 deputados. Três quintos disso são 307,8, ou seja, **308 votos**. Agora um exemplo **ilustrativo** sobre juros, antes de impostos:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Taxa ao ano",
+      "R$ 1.000 viram em 1 ano"
+     ],
+     "rows": [
+      [
+       "13%",
+       "R$ 1.130"
+      ],
+      [
+       "14%",
+       "R$ 1.140"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Um ponto parece pouco, mas em uma dívida do tamanho da do país ou em prazos longos faz grande diferença."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar anúncio como se já fosse lei.",
+    "Mudar toda a carteira por causa de uma manchete.",
+    "Esquecer que o Tesouro Prefixado e o IPCA+ oscilam de preço antes do vencimento."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Acompanhe o texto oficial, a estimativa de impacto, o apoio no Congresso e o calendário antes do recesso. Quem acompanha ações como BBAS3 e TAEE4, papéis abaixo de R$ 10 ou FIIs como MXRF11 e GARE11 pode ver oscilação, mas cada um tem seus próprios riscos. Veja também o que fazem a [política fiscal e a monetária](#materia-politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central) e o [papel do ministro da Fazenda](#materia-ministro-da-fazenda-o-que-faz-e-por-que-o-nome-de-trabuco-mexe-com-dolar-juros-e-bolsa)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: PEC fiscal",
+   "center": "PEC fiscal",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Muda a Constituição",
+      "Exige mais votos"
+     ]
+    },
+    {
+     "label": "Caminho",
+     "items": [
+      "Comissões",
+      "Dois turnos",
+      "Senado"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros",
+      "Dólar",
+      "Bolsa"
+     ]
+    },
+    {
+     "label": "Atenção",
+     "items": [
+      "Texto pode mudar",
+      "Não é lei ainda"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quantos votos uma PEC precisa na Câmara?",
+     "a": "Pelo menos 308, em cada um dos dois turnos."
+    },
+    {
+     "q": "A nova proposta já vale?",
+     "a": "Não. Até o começo da tarde de 3/12 o texto ainda estava em discussão."
+    },
+    {
+     "q": "Qual a diferença entre PEC e projeto de lei?",
+     "a": "A PEC altera a Constituição e exige quórum maior; o projeto de lei ordinária cria ou muda leis comuns."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Entenda a base",
+   "text": "Leia o guia da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e compare [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHcsADouqI"
+}

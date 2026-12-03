@@ -1,0 +1,195 @@
+{
+ "slug": "producao-industrial-o-que-e-e-por-que-a-queda-mexe-com-a-bolsa",
+ "title": "Produção industrial: o que é e por que a queda de outubro mexe com a bolsa",
+ "subtitle": "O IBGE mostrou recuo de 0,2% frente a setembro. Aprenda a ler o indicador e a separar o que ele diz da economia do que ele diz de cada empresa.",
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Produção industrial caiu 0,2% em outubro. Entenda a pesquisa do IBGE, como ler as comparações e por que o dado pode mexer com bancos e a bolsa.",
+ "focus_kw": "produção industrial",
+ "tags": [
+  "Produção industrial",
+  "Produção industrial IBGE",
+  "Indústria 2026",
+  "PIM IBGE",
+  "Como ler indicadores"
+ ],
+ "sources": [
+  {
+   "t": "IBGE - Pesquisa Industrial Mensal: Produção Física",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/industria/9294-pesquisa-industrial-mensal-producao-fisica-brasil.html"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Produção industrial de outubro",
+  "ref": "03/12"
+ },
+ "source_doc": "Relatório de Tendências - 03/12 - 12h20 (Drive id 1hSo23QXz7kO7M1VQzza1OO8Cl44C-9sXXt3FFnZhuOc)",
+ "source_topic": "Produção industrial de outubro",
+ "image": "assets/covers/producao-industrial-o-que-e-e-por-que-a-queda-mexe-com-a-bolsa.jpg",
+ "image_alt": "Linha de produção em uma indústria metalúrgica",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **produção industrial** brasileira caiu **0,2%** em outubro em relação a setembro, segundo o IBGE, em dado divulgado nesta quinta (3/12). O número saiu um dia depois de o PIB do 3º trimestre mostrar retração, e o assunto ganhou destaque."
+  },
+  {
+   "type": "h2",
+   "text": "O que o indicador mede"
+  },
+  {
+   "type": "p",
+   "text": "A **Pesquisa Industrial Mensal (PIM)** acompanha o volume que as fábricas e as indústrias extrativas produzem. Ela mede quantidade, não o faturamento nem o lucro das empresas."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/producao-industrial-o-que-e-e-por-que-a-queda-mexe-com-a-bolsa-1.jpg",
+   "alt": "Avenida cercada por prédios corporativos espelhados e trânsito em dia nublado"
+  },
+  {
+   "type": "h2",
+   "text": "Os números de outubro"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Comparação",
+    "Resultado"
+   ],
+   "rows": [
+    [
+     "Contra setembro",
+     "-0,2%"
+    ],
+    [
+     "Contra outubro de 2025",
+     "-2,8%"
+    ],
+    [
+     "Acumulado em 2026",
+     "-0,1%"
+    ],
+    [
+     "Perda acumulada desde maio",
+     "-4,5%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Entre as grandes categorias, os bens de consumo duráveis recuaram **2,6%**, os bens de capital (máquinas e equipamentos para produzir), **0,8%**, e os intermediários, **0,2%**. Os semiduráveis e não duráveis subiram **0,4%**. Dos 25 ramos pesquisados, 15 caíram."
+  },
+  {
+   "type": "h2",
+   "text": "Por que a indústria sente os juros"
+  },
+  {
+   "type": "p",
+   "text": "Com crédito caro, famílias adiam a compra de carros e eletrodomésticos e empresas adiam investimentos. Vender menos leva a produzir menos. O IBGE relaciona o resultado aos efeitos dos juros altos, como crédito caro, endividamento e inadimplência."
+  },
+  {
+   "type": "h2",
+   "text": "E os bancos e a bolsa?"
+  },
+  {
+   "type": "p",
+   "text": "Atividade fraca pode significar menos empréstimos novos e mais atraso nos pagamentos, o que preocupa quem avalia bancos, como o Banco do Brasil (BBAS3). Exportadoras dependem mais de preços e demanda lá fora e do câmbio, por isso podem reagir de outro jeito. Nada disso é regra: no dia, muitos fatores atuam juntos."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como calcular uma variação",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma fábrica produzia 1.000 peças e passou a produzir 998. A conta é (998 ÷ 1.000) − 1 = **-0,2%**."
+    },
+    {
+     "type": "p",
+     "text": "Já uma queda de 4,5% levaria um índice de 100 para 95,5. Para voltar a 100, seria preciso subir cerca de **4,7%**."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Misturar a comparação mensal com a anual.",
+    "Achar que a queda da indústria vale igual para todas as empresas.",
+    "Concluir que a Selic vai cair só por causa de um dado."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Acompanhe os próximos dados de varejo, serviços, emprego e inflação, além das decisões do Copom. Em empresas, veja receita, dívida e lucro. Em ações abaixo de R$ 10, preço baixo não quer dizer desconto. TAEE4, de transmissão de energia, e FIIs como MXRF11 e GARE11 têm motores de resultado próprios. Entenda também o que é [recessão técnica](#materia-recessao-tecnica-o-que-e-e-o-que-o-pib-de-menos-0-4-significa) e [como ler o PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Indústria",
+   "center": "Indústria",
+   "branches": [
+    {
+     "label": "Mede",
+     "items": [
+      "Volume produzido",
+      "Mês e ano"
+     ]
+    },
+    {
+     "label": "Outubro",
+     "items": [
+      "-0,2% no mês",
+      "-2,8% no ano contra ano"
+     ]
+    },
+    {
+     "label": "Pressões",
+     "items": [
+      "Crédito caro",
+      "Inadimplência"
+     ]
+    },
+    {
+     "label": "Olhar",
+     "items": [
+      "Varejo",
+      "Emprego",
+      "Copom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Produção industrial é o mesmo que PIB?",
+     "a": "Não. O PIB soma toda a economia; a pesquisa industrial acompanha só a indústria."
+    },
+    {
+     "q": "Quem divulga o dado?",
+     "a": "O IBGE, todo mês."
+    },
+    {
+     "q": "Queda da indústria derruba a bolsa?",
+     "a": "Pode pesar no humor, mas não há relação automática."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Antes de investir",
+   "text": "Monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja [como começar a investir com pouco](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Rentabilidade passada não garante resultados futuros. Conteúdo educativo, sem recomendação."
+  }
+ ],
+ "canva_media_id": "MAHcsBi3yeY"
+}

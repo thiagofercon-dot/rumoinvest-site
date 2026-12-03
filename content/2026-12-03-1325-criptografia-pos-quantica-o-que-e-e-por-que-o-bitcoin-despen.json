@@ -1,0 +1,195 @@
+{
+ "slug": "criptografia-pos-quantica-o-que-e-e-por-que-o-bitcoin-despencou",
+ "title": "Criptografia pós-quântica: o que é e o que tem a ver com a queda do Bitcoin",
+ "subtitle": "Um alerta de agências dos EUA para acelerar a proteção de sistemas coincidiu com um tombo da criptomoeda. Entenda o que foi dito, sem alarmismo.",
+ "category": "educacao",
+ "date": "2026-12-03",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Criptografia pós-quântica: entenda o alerta dos EUA, o que muda para o Bitcoin, o que ainda não aconteceu e como proteger o seu dinheiro.",
+ "focus_kw": "criptografia pós-quântica",
+ "tags": [
+  "Criptografia pós-quântica",
+  "Bitcoin hoje",
+  "Computador quântico",
+  "Segurança digital",
+  "Riscos de cripto"
+ ],
+ "sources": [
+  {
+   "t": "Casa Branca (ONCD), NSA e CISA - Declaração conjunta sobre criptografia, 2/12/2026 (em inglês)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+  },
+  {
+   "t": "NIST - Post-Quantum Cryptography (em inglês)",
+   "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Criptografia pós-quântica e Bitcoin",
+  "ref": "03/12"
+ },
+ "source_doc": "Relatório de Tendências - 03/12 - 12h20 (Drive id 1hSo23QXz7kO7M1VQzza1OO8Cl44C-9sXXt3FFnZhuOc)",
+ "source_topic": "Criptografia pós-quântica e Bitcoin",
+ "image": "assets/covers/criptografia-pos-quantica-o-que-e-e-por-que-o-bitcoin-despencou.jpg",
+ "image_alt": "Cadeado metálico sobre placa de circuito eletrônico",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **criptografia pós-quântica** virou assunto em alta depois de um alerta nos Estados Unidos e de um forte recuo do **Bitcoin**, que chegou a cair cerca de **11%** nesta quinta (3/12), segundo a imprensa especializada. Preços de criptomoedas mudam o dia todo."
+  },
+  {
+   "type": "h2",
+   "text": "O que foi dito"
+  },
+  {
+   "type": "p",
+   "text": "Em 2/12, o escritório de cibersegurança da Casa Branca e as agências NSA e CISA afirmaram que avanços em inteligência artificial têm implicações para parte da criptografia em uso e pediram que governo e empresas atualizem seus sistemas com rapidez. O mesmo texto diz que, na avaliação atual, **não há ameaça imediata e generalizada**. A declaração não cita criptomoedas. Grandes empresas de tecnologia apoiaram a orientação."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/criptografia-pos-quantica-o-que-e-e-por-que-o-bitcoin-despencou-1.jpg",
+   "alt": "Corredor de servidores com luzes azuis e âmbar e um técnico trabalhando"
+  },
+  {
+   "type": "h2",
+   "text": "O que é criptografia"
+  },
+  {
+   "type": "p",
+   "text": "É a matemática que protege senhas, mensagens e transações. No Bitcoin, uma **chave privada** permite autorizar o envio das moedas, e a rede confere a assinatura sem precisar conhecer essa chave."
+  },
+  {
+   "type": "h2",
+   "text": "O que significa pós-quântica"
+  },
+  {
+   "type": "p",
+   "text": "São métodos pensados para resistir também a **computadores quânticos**, máquinas que, em teoria, poderiam quebrar muitos sistemas atuais. O NIST, instituto de padrões dos EUA, publicou os principais padrões em agosto de 2024. Pelo cronograma do órgão, algoritmos vulneráveis devem sair de seus padrões até 2035, com sistemas de alto risco migrando antes."
+  },
+  {
+   "type": "callout",
+   "text": "Até a tarde de 3/12 **não havia evidência pública de que a rede do Bitcoin tivesse sido quebrada**. O risco é uma preocupação sobre o futuro, e outros fatores também podem ter pesado na queda, como vendas de grandes investidores."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o preço reage antes"
+  },
+  {
+   "type": "p",
+   "text": "O mercado negocia expectativas. Uma dúvida sobre a segurança de um ativo pode provocar vendas mesmo sem nenhum dano concreto. Mudar a tecnologia de uma rede como a do Bitcoin exige acordo entre muitos participantes, o que adiciona incerteza."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o tamanho do tombo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 1.000 em um ativo que cai 11% viram **R$ 890**. Para voltar a R$ 1.000, não basta subir 11%: é preciso subir cerca de **12,4%**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Queda",
+      "Alta para recuperar"
+     ],
+     "rows": [
+      [
+       "11%",
+       "12,4%"
+      ],
+      [
+       "30%",
+       "42,9%"
+      ],
+      [
+       "50%",
+       "100%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cuidados práticos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Nunca informe senha, chave privada ou frase de recuperação a ninguém.",
+    "Desconfie de mensagens pedindo para “migrar” suas moedas com urgência.",
+    "Use autenticação em dois fatores.",
+    "Não deixe em cripto a reserva ou o dinheiro das contas."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Acompanhe comunicados oficiais e as propostas de atualização da rede. Ações como BBAS3 e TAEE4, FIIs como MXRF11 e GARE11 e papéis abaixo de R$ 10 seguem lógicas diferentes da cripto, mas também têm risco. Veja o que é [sobrevenda e IFR](#materia-sobrevenda-e-ifr-o-que-significam-na-queda-do-bitcoin) e por que [ninguém sabe onde fica o fundo](#materia-bitcoin-atingiu-o-fundo-por-que-ninguem-sabe-e-como-funciona-o-preco-medio)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Pós-quântica",
+   "center": "Pós-quântica",
+   "branches": [
+    {
+     "label": "Conceito",
+     "items": [
+      "Protege dados",
+      "Resiste a quânticos"
+     ]
+    },
+    {
+     "label": "Alerta",
+     "items": [
+      "Atualizar sistemas",
+      "Sem ameaça imediata"
+     ]
+    },
+    {
+     "label": "Bitcoin",
+     "items": [
+      "Chave privada",
+      "Preço volátil"
+     ]
+    },
+    {
+     "label": "Proteção",
+     "items": [
+      "Cuidado com golpes",
+      "Reserva fora de cripto"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O Bitcoin foi hackeado?",
+     "a": "Não havia evidência pública disso até a tarde de 3/12."
+    },
+    {
+     "q": "Computador quântico já quebra o Bitcoin?",
+     "a": "Não há demonstração pública disso. A preocupação é com a capacidade futura."
+    },
+    {
+     "q": "Preciso mover minhas moedas agora?",
+     "a": "Desconfie de pedidos urgentes. Confira apenas os canais oficiais da sua carteira ou corretora."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Proteja a base",
+   "text": "Antes de arriscar, monte a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entenda [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Rentabilidade passada não garante resultados futuros. Conteúdo educativo, sem recomendação."
+  }
+ ],
+ "canva_media_id": "MAHcsKvaKNY"
+}
