@@ -1,0 +1,224 @@
+{
+ "slug": "tesouro-prefixado-2029-paga-13-75-igual-a-selic-qual-a-diferenca",
+ "capa": "dia",
+ "title": "Tesouro Prefixado 2029 paga 13,75%, o mesmo número da Selic. Qual a diferença?",
+ "subtitle": "Os prefixados subiram nesta quinta (3/12). Um trava a taxa na compra; o Tesouro Selic muda junto com os juros. Veja a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-03",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Tesouro Prefixado 2029 a 13,75%, igual à Selic: entenda a diferença para o Tesouro Selic, o risco de vender antes e a conta com R$ 100.",
+ "focus_kw": "Tesouro Prefixado 2029",
+ "tags": [
+  "Tesouro Prefixado 2029",
+  "Tesouro Selic",
+  "Tesouro Direto hoje",
+  "Selic",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: ata da 282ª reunião do Copom",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+  },
+  {
+   "t": "IBGE: produção industrial de outubro de 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026"
+  },
+  {
+   "t": "Portal do Investidor: títulos públicos",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  },
+  {
+   "t": "Tesouro Nacional: taxa de custódia do Tesouro Direto",
+   "url": "https://www.gov.br/tesouronacional/pt-br/noticias/taxa-de-custodia-do-tesouro-direto-cai-para-0-20"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude para renda fixa; apoio: 1rFgCBnLxJrUN_ikTgNOHnh2RA2OQB-InzNNmaQXTdAc (Relatório de Mercado 03/12 12h, sem seção de renda fixa; imagem de macro usada no corpo)",
+ "source_topic": "Tesouro Prefixado 2029 a 13,75% x Selic a 13,75%: diferença entre taxa travada e taxa que acompanha os juros (03/12)",
+ "image": "assets/covers/tesouro-prefixado-2029-paga-13-75-igual-a-selic-qual-a-diferenca.jpg",
+ "image_alt": "Balança de dois pratos com moedas sobre uma mesa de madeira",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro Prefixado 2029** pagava **13,75% ao ano** na manhã desta quinta-feira (3/12), acima dos 13,68% do fim da tarde de quarta. É o mesmo número da meta da **Taxa Selic**. Mas os dois não são a mesma coisa."
+  },
+  {
+   "type": "h2",
+   "text": "As taxas na manhã de 03/12"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título",
+    "Taxa ao ano",
+    "Na quarta (02/12)"
+   ],
+   "rows": [
+    [
+     "Prefixado 2029",
+     "13,75%",
+     "13,68%"
+    ],
+    [
+     "Prefixado 2032",
+     "14,18%",
+     "14,12%"
+    ],
+    [
+     "Prefixado com juros semestrais 2037",
+     "14,27%",
+     "14,21%"
+    ],
+    [
+     "IPCA+ 2050",
+     "IPCA + 7,10%",
+     "IPCA + 7,15%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O Tesouro Selic 2031 aparecia a **Selic + 0,1203%**. As taxas mudam ao longo do dia: vale a que está na tela na hora da operação."
+  },
+  {
+   "type": "p",
+   "text": "O IBGE informou que a produção industrial caiu 0,2% em outubro, e o mercado também acompanha as discussões sobre o pacote fiscal em Brasília. Não é possível atribuir a alta dos prefixados a um único motivo."
+  },
+  {
+   "type": "h2",
+   "text": "Mesmo número, regras diferentes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prefixado:** a taxa é definida na compra. Quem leva até o vencimento sabe quanto vai receber, antes de impostos e custos.",
+    "**Tesouro Selic:** o rendimento acompanha a Selic diária. Se os juros sobem, rende mais; se caem, rende menos.",
+    "**Venda antes do prazo:** o preço do prefixado pode oscilar bastante. O do Tesouro Selic costuma variar bem menos."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A Selic de 13,75% foi mantida pelo Copom em 4 de novembro, e a próxima reunião é em **8 e 9 de dezembro**. Entenda no [guia da taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/tesouro-prefixado-2029-paga-13-75-igual-a-selic-qual-a-diferenca-1.jpg",
+   "alt": "Porto com navio graneleiro, guindastes e contêineres sob céu nublado"
+  },
+  {
+   "type": "h2",
+   "text": "Um ano em três cenários"
+  },
+  {
+   "type": "p",
+   "text": "Conta **ilustrativa** com R$ 100, supondo um ano rendendo cada taxa média e Imposto de Renda de 17,5% sobre o ganho. Ignora custódia, pequenos ágios, a diferença entre a meta e a Selic diária e venda antecipada."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Selic média no ano",
+    "Tesouro Selic, após IR",
+    "Prefixado a 13,75%, após IR"
+   ],
+   "rows": [
+    [
+     "12% (juros caem)",
+     "R$ 109,90",
+     "R$ 111,34"
+    ],
+    [
+     "13,75% (ficam iguais)",
+     "R$ 111,34",
+     "R$ 111,34"
+    ],
+    [
+     "15% (juros sobem)",
+     "R$ 112,38",
+     "R$ 111,34"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os 12% e 15% são hipóteses, não previsões. O prefixado leva vantagem se a Selic média ficar abaixo da taxa contratada e perde se ficar acima."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 até o vencimento",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O Prefixado 2029 vence em 1º de janeiro de 2029 e paga R$ 1.000 por título inteiro. Nesta manhã, o preço de referência era R$ 767,34, e dava para comprar uma fração a partir de R$ 7,67."
+    },
+    {
+     "type": "p",
+     "text": "Em uma conta **ilustrativa**, R$ 100 virariam cerca de **R$ 130,32** brutos no vencimento. Com Imposto de Renda de 15% sobre o ganho (prazo acima de 720 dias), ficariam perto de **R$ 125,77**, ainda sem descontar a custódia de 0,20% ao ano."
+    },
+    {
+     "type": "p",
+     "text": "Se vender antes, o valor é o de mercado no dia. Se a taxa tiver subido, o preço pode estar abaixo do esperado. É a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar antes de comparar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prazo do dinheiro:** reserva de emergência pede acesso rápido e pouca oscilação. Veja [onde deixar a reserva](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Inflação:** o prefixado não se ajusta se os preços acelerarem. O IPCA+ acompanha o índice.",
+    "**Custos:** a custódia da B3 é de 0,20% ao ano; no Tesouro Selic há isenção para saldos de até R$ 10 mil.",
+    "**CDB e LCI/LCA:** também podem ser prefixados ou atrelados ao CDI. Veja a [comparação com o CDB](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Prefixado x Tesouro Selic",
+   "center": "13,75%",
+   "branches": [
+    {
+     "label": "Prefixado 2029",
+     "items": [
+      "Taxa travada na compra",
+      "Vence em 2029",
+      "Preço oscila mais"
+     ]
+    },
+    {
+     "label": "Tesouro Selic",
+     "items": [
+      "Acompanha os juros",
+      "Selic + 0,1203%",
+      "Oscila menos"
+     ]
+    },
+    {
+     "label": "Cenários",
+     "items": [
+      "Selic cai: prefixado vence",
+      "Selic sobe: pós-fixado vence"
+     ]
+    },
+    {
+     "label": "Agenda",
+     "items": [
+      "Selic: 13,75%",
+      "Copom: 8 e 9/12"
+     ]
+    }
+   ]
+  }
+ ],
+ "canva_media_id": "MAHcsE-17ss"
+}
