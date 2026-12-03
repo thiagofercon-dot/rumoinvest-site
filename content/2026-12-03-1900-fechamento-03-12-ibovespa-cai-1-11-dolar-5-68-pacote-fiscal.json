@@ -1,0 +1,189 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-03-12-ibovespa-cai-1-11-dolar-5-68-pacote-fiscal",
+ "title": "Ibovespa cai 1,11% e dólar vai a R$ 5,68 com dúvidas sobre o pacote fiscal",
+ "subtitle": "Bolsa teve a terceira queda seguida, aos 170.703 pontos. Juros longos subiram em meio a notícias sobre gastos com saúde e educação, que o Planalto contestou.",
+ "category": "mercado",
+ "date": "2026-12-03",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 03/12: Ibovespa cai 1,11%, aos 170.703 pontos, e dólar vai a R$ 5,68 com incerteza sobre o pacote fiscal. Veja ações e FIIs.",
+ "focus_kw": "fechamento Ibovespa 3 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Pacote fiscal",
+  "Juros futuros",
+  "IFIX hoje",
+  "Fechamento de mercado"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: indústria nacional tem variação negativa de 0,2% em outubro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 03/12 - 18h (Drive id 14WYAy39GOVXiU6jC-ScIMxKMM985TLrSRfBesUrIn4k)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa recua 1,11%, aos 170.703 pontos",
+  "Dólar sobe mais de 1,5% e fecha perto de R$ 5,68",
+  "IFIX cai 0,95% e perde os 3.600 pontos"
+ ],
+ "image": "assets/covers/fechamento-03-12-ibovespa-cai-1-11-dolar-5-68-pacote-fiscal.jpg",
+ "image_alt": "Congresso Nacional em Brasília ao entardecer sob céu nublado",
+ "body": [
+  {
+   "type": "p",
+   "text": "A Bolsa brasileira teve a terceira queda seguida. Nesta quinta-feira (3/12), o **Ibovespa**, principal índice da B3, recuou **1,11%**, aos **170.703 pontos**. O **dólar** à vista subiu mais de 1,5% e fechou perto de **R$ 5,68**. O termômetro do dia é **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-03-12-ibovespa-cai-1-11-dolar-5-68-pacote-fiscal-1.jpg",
+   "alt": "Avenida com prédios comerciais iluminados ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Pacote fiscal domina o dia"
+  },
+  {
+   "type": "p",
+   "text": "O foco foi o **pacote fiscal**, o conjunto de medidas para controlar as contas públicas, estimado entre R$ 70 bilhões e R$ 80 bilhões. A imprensa noticiou que o presidente Lula teria recuado de mudanças que conteriam o crescimento dos gastos com **saúde e educação**. O Palácio do Planalto contestou: em nota, afirmou que o presidente em nenhum momento defendeu ou cogitou submeter esses gastos aos limites do arcabouço fiscal."
+  },
+  {
+   "type": "p",
+   "text": "Até o fechamento, as medidas não tinham sido anunciadas. Na dúvida sobre o tamanho do ajuste, investidores cobraram mais para emprestar por prazos longos. O **DI para janeiro de 2035**, taxa negociada no mercado futuro de juros, foi a **14,31% ao ano**, alta de 0,22 ponto percentual. O de janeiro de 2028 subiu a 13,69%. A **Selic**, taxa básica definida pelo Banco Central, está em 13,75% ao ano. Entenda [como uma PEC é aprovada](#materia-pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso)."
+  },
+  {
+   "type": "p",
+   "text": "Pela manhã, o IBGE já havia informado que a **produção industrial** caiu 0,2% em outubro. Veja [por que esse dado importa para a Bolsa](#materia-producao-industrial-o-que-e-e-por-que-a-queda-mexe-com-a-bolsa)."
+  },
+  {
+   "type": "h2",
+   "text": "Bancos e varejo caem; Suzano e Vale sobem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ação",
+    "Preço",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "SUZB3",
+     "R$ 52,07",
+     "+1,80%"
+    ],
+    [
+     "VAMO3",
+     "R$ 3,07",
+     "+1,32%"
+    ],
+    [
+     "EMBJ3",
+     "R$ 111,57",
+     "+1,07%"
+    ],
+    [
+     "VALE3",
+     "R$ 57,75",
+     "+0,87%"
+    ],
+    [
+     "DIRR3",
+     "R$ 9,06",
+     "-5,62%"
+    ],
+    [
+     "BRAV3",
+     "R$ 12,27",
+     "-6,05%"
+    ],
+    [
+     "MGLU3",
+     "R$ 9,92",
+     "-7,29%"
+    ],
+    [
+     "AZZA3",
+     "R$ 13,87",
+     "-7,53%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os grandes bancos pesaram no índice: **BBAS3** caiu **4,23%**, **BBDC4**, 2,48%, e **ITUB4**, 1,67%. A **PETR4** recuou 1,00%, em dia de queda do petróleo no exterior."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que o dólar a R$ 5,68 muda",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, pela cotação comercial e sem IOF nem taxas de câmbio: **US$ 100** custavam cerca de **R$ 559** na véspera e passaram a custar cerca de **R$ 568**. São R$ 9 a mais em um único dia. Para quem compra importados ou planeja viajar, essa oscilação pesa no orçamento. Ninguém sabe para onde o câmbio vai amanhã."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários perdem os 3.600 pontos"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-03-12-ibovespa-cai-1-11-dolar-5-68-pacote-fiscal-2.jpg",
+   "alt": "Torre de escritórios e galpões logísticos ao entardecer, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, caiu **0,95%**, aos **3.583,26 pontos**. Juros longos mais altos costumam pressionar os FIIs, porque aumentam o retorno exigido pelo investidor. Entre as maiores quedas ficaram **PCIP11** (-5,34%) e **HSAF11** (-4,54%). Na outra ponta, **BCRI11** subiu 2,80%. **MXRF11** fechou a R$ 8,79 (-0,11%), **HGLG11**, a R$ 143,02 (-0,34%), e **GARE11**, a R$ 7,93 (-0,75%)."
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: Nova York mista"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o **Dow Jones** caiu 0,20%, o **Nasdaq** subiu 0,34% e o **S&P 500** ficou perto da estabilidade, com destaque para a alta de empresas de cibersegurança. O petróleo caiu: o **Brent**, referência internacional, recuou mais de 2%."
+  },
+  {
+   "type": "h2",
+   "text": "Proventos no radar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**4/12:** BMGB4 paga JCP de R$ 0,10 por ação.",
+    "**7/12:** GARE11 paga R$ 0,083 por cota. É também a **data-com** da PETR4 para R$ 1,2104, com pagamento em 23/12.",
+    "**11/12:** KNCR11 paga R$ 1,00 por cota.",
+    "**14/12:** MXRF11 (R$ 0,095) e HGLG11 (R$ 1,17)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Data-com** é o último dia para ter o papel e garantir o provento. Veja [como ler o anúncio e calcular quanto rende](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Sexta (4/12):** payroll de novembro, o principal relatório de emprego dos EUA.",
+    "**Próximos dias:** expectativa pelo anúncio do pacote fiscal e pelo envio das propostas ao Congresso.",
+    "**8 e 9/12:** reunião do Federal Reserve, o banco central americano."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ],
+ "canva_media_id": "MAHctrtJ2PQ"
+}
