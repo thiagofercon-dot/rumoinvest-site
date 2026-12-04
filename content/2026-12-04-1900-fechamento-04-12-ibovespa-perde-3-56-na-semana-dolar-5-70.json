@@ -1,0 +1,182 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-04-12-ibovespa-perde-3-56-na-semana-dolar-5-70",
+ "title": "Ibovespa perde 3,56% na semana e dólar fecha a R$ 5,70 à espera do pacote fiscal",
+ "subtitle": "Bolsa teve a quarta queda seguida, aos 170.284 pontos. Governo deixou o envio das medidas ao Congresso para a próxima semana.",
+ "category": "mercado",
+ "date": "2026-12-04",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 04/12: Ibovespa cai 0,25% no dia e 3,56% na semana; dólar vai a R$ 5,708 com o pacote fiscal adiado. Veja ações e FIIs.",
+ "focus_kw": "fechamento Ibovespa 4 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Pacote fiscal",
+  "Payroll",
+  "IFIX hoje",
+  "Data-com PETR4"
+ ],
+ "sources": [
+  {
+   "t": "BLS (EUA): relatório mensal de emprego",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 04/12 - 18h (Drive id 1ploenwDogqmtnU_wDk0wwfTVHj4QNrGvVu0YgQU54cM)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa cai 0,25% no dia e 3,56% na semana",
+  "Dólar fecha a R$ 5,708, alta de 3,50% na semana",
+  "Pacote fiscal fica para a próxima semana"
+ ],
+ "image": "assets/covers/fechamento-04-12-ibovespa-perde-3-56-na-semana-dolar-5-70.jpg",
+ "image_alt": "Congresso Nacional em Brasília ao entardecer, refletido no espelho d'água",
+ "canva_media_id": "MAHcztZBrJ0",
+ "body": [
+  {
+   "type": "p",
+   "text": "A semana terminou no vermelho. Nesta sexta-feira (4/12), o **Ibovespa**, principal índice da B3, recuou **0,25%**, aos **170.284 pontos**, na quarta queda seguida. Na semana, a perda foi de **3,56%**. O **dólar** subiu **0,40%**, para **R$ 5,708**, e acumulou alta de **3,50%** em cinco dias. O termômetro é **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-04-12-ibovespa-perde-3-56-na-semana-dolar-5-70-1.jpg",
+   "alt": "Avenida Paulista movimentada ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Pacote fiscal fica para a próxima semana"
+  },
+  {
+   "type": "p",
+   "text": "O governo adiou o envio ao Congresso das novas medidas do **pacote fiscal**, o conjunto de ações para controlar as contas públicas, com impacto estimado em até R$ 80 bilhões. A dúvida sobre o que entrará no texto pesou no câmbio e nos juros."
+  },
+  {
+   "type": "p",
+   "text": "O **DI para janeiro de 2028**, taxa negociada no mercado futuro de juros, fechou a **13,76% ao ano**. O de janeiro de 2035 foi a **14,465%**. A **Selic**, taxa básica definida pelo Banco Central, está em 13,75% ao ano. Entenda [o que são os juros futuros](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem)."
+  },
+  {
+   "type": "h2",
+   "text": "Emprego nos EUA surpreende"
+  },
+  {
+   "type": "p",
+   "text": "O **payroll**, relatório mensal de emprego americano, mostrou **fechamento de 6 mil vagas** em novembro, quando se esperava a criação de cerca de 90 mil. A Bolsa chegou a subir pela manhã, mas perdeu força. Em Nova York, o **S&P 500** caiu 1,47% e o **Nasdaq**, 2,37%, em meio a preocupações com empresas de tecnologia e inteligência artificial. Veja [como ler o payroll](#materia-payroll-o-que-e-e-como-ler-o-relatorio-de-emprego-dos-eua)."
+  },
+  {
+   "type": "p",
+   "text": "O petróleo **Brent** recuou 1,41%, a US$ 91,63 o barril. No Brasil, a balança comercial de novembro teve superávit de US$ 7,66 bilhões, abaixo do esperado."
+  },
+  {
+   "type": "h2",
+   "text": "Ações: destaques do dia"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ação",
+    "Preço",
+    "Dia"
+   ],
+   "rows": [
+    [
+     "AZZA3",
+     "R$ 14,45",
+     "+4,18%"
+    ],
+    [
+     "HAPV3",
+     "R$ 7,36",
+     "+2,94%"
+    ],
+    [
+     "CSAN3",
+     "R$ 3,72",
+     "+2,76%"
+    ],
+    [
+     "GGBR4",
+     "R$ 25,68",
+     "+2,11%"
+    ],
+    [
+     "AURE3",
+     "R$ 11,88",
+     "-3,41%"
+    ],
+    [
+     "NATU3",
+     "R$ 4,01",
+     "-4,07%"
+    ],
+    [
+     "BRAV3",
+     "R$ 11,76",
+     "-4,16%"
+    ],
+    [
+     "VAMO3",
+     "R$ 2,94",
+     "-4,23%"
+    ],
+    [
+     "POMO4",
+     "R$ 3,16",
+     "-7,33%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Entre as gigantes, **VALE3** subiu 1,13% (R$ 58,40), **PETR4**, 0,94% (R$ 41,78), e **ITUB4**, 0,39% (R$ 40,81). Na outra ponta, **BBAS3** caiu 1,92% e **BBDC4**, 1,44%."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o dólar na semana",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma alta de **3,50%** significa que algo cotado em dólar que custava **R$ 100** no começo da semana passaria a custar cerca de **R$ 103,50**, considerando só o câmbio, sem IOF nem taxas. Ninguém sabe para onde a moeda vai na próxima semana."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-04-12-ibovespa-perde-3-56-na-semana-dolar-5-70-2.jpg",
+   "alt": "Centro comercial e torre de escritórios iluminados ao anoitecer, imagem que não representa um fundo específico"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, fechou em alta moderada. **MXRF11** terminou a R$ 8,82 e **HGLG11**, a R$ 142,99. Exemplo ilustrativo: **10 cotas de MXRF11** custariam R$ 88,20, sem taxas, e o rendimento anunciado de R$ 0,095 por cota somaria **R$ 0,95**. Proventos passados ou anunciados não garantem os próximos."
+  },
+  {
+   "type": "h2",
+   "text": "Próxima semana"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Segunda (7/12):** Boletim Focus, IGP-DI e data-com da **PETR4** para R$ 1,2104 por ação, com pagamento em 23/12. GARE11 paga R$ 0,083 por cota.",
+    "**Quarta (9/12):** decisões de juros do Copom, no Brasil, e do Federal Reserve, nos EUA.",
+    "**Sexta (11/12):** KNCR11 paga R$ 1,00 por cota.",
+    "**14/12:** pagamentos de MXRF11 (R$ 0,095) e HGLG11 (R$ 1,17)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Data-com** é o último dia para ter o papel e garantir o provento. Entenda [como a decisão da Selic afeta R$ 100 investidos](#materia-copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ]
+}
