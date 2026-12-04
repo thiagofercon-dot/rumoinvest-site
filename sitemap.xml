@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority></url>
-<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
+<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/acoes/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/fiis/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/renda-fixa/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
@@ -196,4 +196,5 @@
 <url><loc>https://rumoinvest.com/materia/ibs-e-cbs-como-funciona-o-credito-de-imposto-no-novo-sistema/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/juros-futuros-di-o-que-sao-e-por-que-sobem/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/pisos-de-saude-e-educacao-o-que-sao-e-por-que-mexem-com-o-dolar/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+<url><loc>https://rumoinvest.com/materia/abertura-04-12-payroll-pacote-fiscal-bitcoin/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 </urlset>
