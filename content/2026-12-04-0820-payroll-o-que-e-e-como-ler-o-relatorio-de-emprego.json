@@ -1,0 +1,232 @@
+{
+ "slug": "payroll-o-que-e-e-como-ler-o-relatorio-de-emprego-dos-eua",
+ "title": "Payroll: o que é e como ler o relatório de emprego dos EUA em 5 minutos",
+ "subtitle": "O dado de novembro sai nesta sexta (4), às 10h30. Veja os três números principais e por que eles chegam ao dólar e aos juros no Brasil.",
+ "category": "educacao",
+ "date": "2026-12-04",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Payroll: o que é o relatório de emprego dos EUA, como ler vagas, desemprego e salários, e por que o dado pode mexer com o dólar e os juros no Brasil.",
+ "focus_kw": "payroll o que é",
+ "tags": [
+  "O que é payroll",
+  "Payroll EUA",
+  "Emprego nos EUA",
+  "Juros do Fed",
+  "Dólar hoje"
+ ],
+ "sources": [
+  {
+   "t": "Bureau of Labor Statistics (EUA) - Relatório de emprego (Employment Situation)",
+   "url": "https://www.bls.gov/news.release/empsit.htm"
+  },
+  {
+   "t": "Federal Reserve - Comunicado de política monetária de 28 de outubro de 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Payroll dos EUA (novembro)",
+  "ref": "04/12"
+ },
+ "source_doc": "1B3IMIQh1w6jTOumAo86RPuORfXSSpbW7rzF-HEJF8CE",
+ "source_topic": "Payroll dos EUA de novembro: o que é, como ler vagas, desemprego, salários e revisões, e efeito em juros e dólar",
+ "image": "assets/covers/2026-12-04-0820-payroll-eua.jpg",
+ "image_alt": "Profissionais com crachás e capacetes caminhando diante de um prédio de escritórios ao amanhecer",
+ "canva_media_id": "MAHcw9Ap6Cc",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **payroll** é o relatório mensal que mostra quantas vagas os Estados Unidos abriram ou fecharam fora do setor agrícola. Ele é publicado pelo Bureau of Labor Statistics (BLS), órgão oficial de estatísticas do trabalho. Os dados de novembro saem nesta sexta-feira (4), às **10h30** de Brasília, e a projeção citada pelo mercado é de cerca de 90 mil vagas. Este texto foi escrito antes da divulgação."
+  },
+  {
+   "type": "h2",
+   "text": "Os três números que valem a leitura"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Vagas criadas:** o saldo de empregos no mês.",
+    "**Taxa de desemprego:** a parcela das pessoas na força de trabalho que procura emprego e não encontra.",
+    "**Salário médio por hora:** mostra se a renda está subindo depressa, o que pode alimentar a inflação."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Veja o último retrato disponível, referente a outubro:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador (outubro)",
+    "Resultado"
+   ],
+   "rows": [
+    [
+     "Vagas criadas",
+     "+165 mil"
+    ],
+    [
+     "Taxa de desemprego",
+     "4,1%"
+    ],
+    [
+     "Salário médio por hora no mês",
+     "+0,4%"
+    ],
+    [
+     "Salário médio por hora em 12 meses",
+     "+3,1%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O saldo de outubro ficou bem acima da média de 48 mil vagas por mês dos 12 meses anteriores."
+  },
+  {
+   "type": "h2",
+   "text": "Duas pesquisas e muitas revisões"
+  },
+  {
+   "type": "p",
+   "text": "O relatório junta duas pesquisas. A de **domicílios** ouve cerca de 60 mil famílias e calcula o desemprego. A de **estabelecimentos** consulta cerca de 119 mil empresas e órgãos públicos e mede vagas e salários. Por isso, os números podem apontar direções diferentes no mesmo mês."
+  },
+  {
+   "type": "p",
+   "text": "Os dados também mudam depois. Em novembro, o BLS revisou agosto de 133 mil para **186 mil** vagas e setembro de 29 mil para **60 mil**. E há margem de erro: o saldo mensal pode variar em torno de 120 mil vagas para mais ou para menos, considerando o nível de confiança usado pelo órgão."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/2026-12-04-0820-payroll-eua-1.jpg",
+   "alt": "Relógio de bolso aberto ao lado de barras douradas sobre uma mesa de madeira"
+  },
+  {
+   "type": "h2",
+   "text": "Do emprego americano ao seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "O Federal Reserve (Fed), banco central dos EUA, olha emprego e inflação para decidir os juros. Em outubro, manteve a taxa entre **3,75% e 4% ao ano**, e volta a decidir nos dias 8 e 9 de dezembro."
+  },
+  {
+   "type": "p",
+   "text": "A lógica mais comum é esta: emprego muito forte pode sustentar juros altos por mais tempo, o que tende a favorecer o dólar. Emprego muito fraco pode aliviar os juros, mas também acender o alerta sobre a economia. O que costuma mexer com os preços é a **surpresa**, ou seja, a distância entre o esperado e o divulgado. No Brasil, o câmbio e os [juros futuros](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem) também reagem às contas públicas, ao petróleo e à política."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o dólar em R$",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: você tem uma despesa de US$ 100, sem contar impostos e tarifas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cotação hipotética",
+      "Custo em reais"
+     ],
+     "rows": [
+      [
+       "R$ 5,60",
+       "R$ 560"
+      ],
+      [
+       "R$ 5,70",
+       "R$ 570"
+      ],
+      [
+       "R$ 5,80",
+       "R$ 580"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Cada R$ 0,10 de variação muda R$ 10 na conta. Ninguém sabe de antemão para que lado o dólar vai após o dado."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns de quem está começando"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Olhar só o total de vagas e ignorar desemprego, salários e revisões.",
+    "Confundir o payroll com o [relatório ADP](#materia-relatorio-adp-o-que-e-e-por-que-o-emprego-nos-eua-mexe-com-o-dolar), que é uma estimativa privada.",
+    "Achar que um dado define sozinho a decisão do Fed.",
+    "Comprar ou vender no impulso nos primeiros minutos após a divulgação."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o resultado contra o esperado, as revisões de setembro e outubro e a reunião do Fed. Para quem acompanha ações como BBAS3 e TAEE4 ou FIIs como MXRF11 e GARE11 com foco no longo prazo, o payroll é contexto, não sinal de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: payroll",
+   "center": "Payroll",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Relatório oficial do BLS",
+      "Mensal",
+      "Exclui agro"
+     ]
+    },
+    {
+     "label": "O que ler",
+     "items": [
+      "Vagas",
+      "Desemprego",
+      "Salários",
+      "Revisões"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros do Fed",
+      "Dólar",
+      "Bolsas"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Margem de erro",
+      "Sem impulso"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando o payroll é divulgado?",
+     "a": "Em geral, no começo do mês, em uma sexta-feira. O de novembro sai em 4/12, às 10h30 de Brasília."
+    },
+    {
+     "q": "Payroll forte é boa notícia?",
+     "a": "Depende. Indica economia aquecida, mas pode reforçar a expectativa de juros altos."
+    },
+    {
+     "q": "Qual é o equivalente no Brasil?",
+     "a": "Não há um igual. O Caged mede o emprego com carteira e a PNAD Contínua calcula a taxa de desemprego."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como ler o Caged](#materia-caged-o-que-e-e-como-ler-o-saldo-de-empregos-com-carteira) e [como o IBGE calcula o desemprego](#materia-taxa-de-desemprego-em-5-1-como-o-ibge-calcula-e-por-que-mexe-com-os-juros). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
