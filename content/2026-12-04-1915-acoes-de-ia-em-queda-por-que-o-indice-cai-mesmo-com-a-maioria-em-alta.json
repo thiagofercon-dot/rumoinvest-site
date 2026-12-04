@@ -1,0 +1,189 @@
+{
+ "category": "educacao",
+ "date": "2026-12-04",
+ "time": "19:15",
+ "slug": "acoes-de-ia-em-queda-por-que-o-indice-cai-mesmo-com-a-maioria-em-alta",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 04/12 19:15)",
+ "source_topic": "Queda das ações de inteligência artificial",
+ "trend": {
+  "rank": 1,
+  "term": "Queda das ações de inteligência artificial",
+  "ref": "04/12"
+ },
+ "title": "Ações de IA em queda: por que um índice cai mesmo quando a maioria das empresas sobe",
+ "subtitle": "Nesta sexta, o S&P 500 recuou 1,47% puxado por tecnologia. Entenda o peso de cada ação em um índice e o que isso ensina sobre concentração.",
+ "sentiment": "Alerta",
+ "focus_kw": "ações de IA",
+ "meta": "Ações de IA em queda: veja por que o S&P 500 pode cair com a maioria das empresas em alta, o que é peso no índice e o risco de concentração.",
+ "tags": [
+  "Ações de IA",
+  "O que é S&P 500",
+  "Concentração de carteira",
+  "Nvidia",
+  "Diversificação"
+ ],
+ "sources": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "As **ações de IA** (empresas ligadas à inteligência artificial) foram assunto em alta nesta sexta-feira (4/12). Em Nova York, o **S&P 500**, índice com cerca de 500 grandes empresas dos EUA, caiu **1,47%**, e a Nvidia, fabricante de chips, teve queda forte. Segundo a imprensa internacional, isso aconteceu mesmo com a maioria das ações em alta. Como é possível?"
+  },
+  {
+   "type": "h2",
+   "text": "Índice não é média simples"
+  },
+  {
+   "type": "p",
+   "text": "Um **índice** é uma cesta teórica de ações usada como termômetro. No S&P 500, o peso de cada empresa depende do **valor de mercado** das ações em circulação, ou seja, quanto vale na Bolsa a parte negociável da companhia. Empresas gigantes pesam muito mais que as menores."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Empresa grande caindo:** puxa o índice com força.",
+    "**Várias pequenas subindo:** podem não compensar.",
+    "**Resultado:** o índice mostra o conjunto ponderado, não quantas ações subiram."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: um índice de brincadeira",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com números inventados só para ensinar: um índice tem 10 empresas. Uma gigante pesa 30% e cai 8%. As outras nove, juntas, pesam 70% e sobem 1% cada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Parte",
+      "Peso x variação",
+      "Efeito no índice"
+     ],
+     "rows": [
+      [
+       "Gigante",
+       "30% x -8%",
+       "-2,4%"
+      ],
+      [
+       "Nove menores",
+       "70% x +1%",
+       "+0,7%"
+      ],
+      [
+       "Índice",
+       "soma",
+       "-1,7%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Nove de dez empresas subiram, e mesmo assim R$ 100 que acompanhassem esse índice virariam R$ 98,30, sem contar custos e câmbio."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que é risco de concentração"
+  },
+  {
+   "type": "p",
+   "text": "**Concentração** é depender demais de poucas empresas ou de um único tema. Quem compra um fundo que segue um índice leva junto essa divisão de pesos, mesmo achando que está espalhado por centenas de nomes. Quando o mercado passa a duvidar se os grandes gastos com IA vão dar retorno, as empresas mais ligadas ao tema podem oscilar juntas."
+  },
+  {
+   "type": "p",
+   "text": "No Brasil acontece algo parecido: poucas companhias grandes têm peso relevante no Ibovespa. Por isso vale olhar a composição antes de concluir que um índice é diversificado o bastante para você."
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega ao investidor brasileiro"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**BDRs e ETFs:** recibos e fundos negociados na B3 que podem dar exposição a ações americanas, e também ao dólar.",
+    "**Humor global:** queda forte lá fora costuma afetar a disposição para risco aqui.",
+    "**Ações locais:** BBAS3, TAEE4 e ações abaixo de R$ 10 têm riscos próprios; preço baixo não significa risco baixo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que índice em queda significa que tudo caiu.",
+    "Ter vários fundos que, no fundo, carregam as mesmas empresas.",
+    "Comprar um tema só porque está em evidência.",
+    "Tratar rentabilidade passada como garantia de resultado futuro."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o peso das maiores empresas no índice ou fundo, quanto do seu dinheiro depende do mesmo setor e se você aguenta oscilações. Nada aqui é recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: índice e concentração",
+   "center": "Índice de ações",
+   "branches": [
+    {
+     "label": "Peso",
+     "items": [
+      "Valor de mercado",
+      "Gigantes pesam mais"
+     ]
+    },
+    {
+     "label": "Concentração",
+     "items": [
+      "Poucas empresas",
+      "Mesmo setor"
+     ]
+    },
+    {
+     "label": "No Brasil",
+     "items": [
+      "Ibovespa",
+      "BDRs e ETFs"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Ver composição",
+      "Pensar no prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Se a maioria subiu, por que o índice caiu?",
+     "a": "Porque as ações que caíram tinham peso maior na conta do que as que subiram."
+    },
+    {
+     "q": "Fundo de índice é sempre diversificado?",
+     "a": "Ele reúne várias empresas, mas pode ter fatia grande em poucas. A composição é divulgada pelo gestor."
+    },
+    {
+     "q": "Queda de um dia é sinal para vender?",
+     "a": "Um dia isolado não define tendência. Decisões dependem de objetivo, prazo e tolerância a risco."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Relembre [o que é volatilidade na guerra da IA](#materia-guerra-da-ia-e-queda-da-nvidia-o-que-e-volatilidade-e-por-que-dividendos-dao-previsibilidade) e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-04-1915-acoes-de-ia-em-queda-por-que-o-indice-cai-mesmo-com-a-maioria-em-alta.jpg",
+ "image_alt": "Chip de computador sobre placa de circuito em tons de azul",
+ "canva_media_id": "MAHcznhbxpc"
+}

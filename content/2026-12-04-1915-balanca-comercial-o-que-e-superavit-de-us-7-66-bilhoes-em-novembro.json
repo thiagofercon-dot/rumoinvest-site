@@ -1,0 +1,196 @@
+{
+ "category": "educacao",
+ "date": "2026-12-04",
+ "time": "19:15",
+ "slug": "balanca-comercial-o-que-e-superavit-de-us-7-66-bilhoes-em-novembro",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 04/12 19:15)",
+ "source_topic": "Balança comercial de novembro",
+ "trend": {
+  "rank": 2,
+  "term": "Balança comercial de novembro",
+  "ref": "04/12"
+ },
+ "title": "Balança comercial: o que significa o superávit de US$ 7,66 bilhões em novembro",
+ "subtitle": "O Brasil vendeu ao exterior mais do que comprou. Entenda como a conta é feita e por que ela importa para o dólar e para as empresas da Bolsa.",
+ "sentiment": "Neutro",
+ "focus_kw": "balança comercial",
+ "meta": "Balança comercial: entenda o superávit de US$ 7,66 bilhões em novembro, o que são exportação e importação e a ligação com dólar e Bolsa.",
+ "tags": [
+  "Balança comercial",
+  "O que é superávit",
+  "Exportação e importação",
+  "Dólar",
+  "Economia para iniciantes"
+ ],
+ "sources": [
+  {
+   "t": "MDIC - Superávit da balança comercial em novembro de 2026",
+   "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/superavit-brasileiro-ultrapassa-os-us-7-bilhoes-no-mes-de-novembro"
+  },
+  {
+   "t": "MDIC - Balança comercial: principais resultados",
+   "url": "https://balanca.economia.gov.br/balanca/pg_principal_bc/principais_resultados.html"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "A **balança comercial** de novembro, divulgada nesta sexta-feira (4/12), fechou com **superávit de US$ 7,66 bilhões**. Em palavras simples: o Brasil vendeu para outros países mais do que comprou deles."
+  },
+  {
+   "type": "h2",
+   "text": "Como a conta é feita"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Exportação:** o que o país vende lá fora.",
+    "**Importação:** o que compra de fora.",
+    "**Saldo:** exportações menos importações. Positivo é **superávit**; negativo é **déficit**.",
+    "**Corrente de comércio:** exportações mais importações, uma medida do volume de trocas."
+   ]
+  },
+  {
+   "type": "table",
+   "head": [
+    "Novembro de 2026",
+    "US$",
+    "Contra nov/2025"
+   ],
+   "rows": [
+    [
+     "Exportações",
+     "35,04 bilhões",
+     "+24,4%"
+    ],
+    [
+     "Importações",
+     "27,37 bilhões",
+     "+22,2%"
+    ],
+    [
+     "Corrente de comércio",
+     "62,41 bilhões",
+     "+23,4%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "De janeiro a novembro, as exportações somaram **US$ 356,75 bilhões** e as importações, **US$ 278,27 bilhões**, com saldo positivo de cerca de **US$ 78,5 bilhões**. Em novembro, a indústria extrativa, que inclui atividades como petróleo e minério, teve alta de **55,9%** nas exportações."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta em escala pequena",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo** da proporção de novembro: para cada **US$ 100** que o Brasil exportou, importou cerca de **US$ 78**. Sobraram cerca de **US$ 22**."
+    },
+    {
+     "type": "p",
+     "text": "É como uma barraca que vende R$ 100 e gasta R$ 78 em compras de fora. Mas atenção: isso olha só mercadorias, não todas as contas do país."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que importa para o seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "Quem exporta recebe em moeda estrangeira, o que ajuda a trazer dólares ao país. Mas o câmbio também depende de juros, contas públicas e cenário externo. Por isso um superávit **não garante** queda do dólar: nesta mesma semana, a moeda americana subiu com a espera pelo pacote fiscal."
+  },
+  {
+   "type": "h2",
+   "text": "E para a Bolsa?"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Exportadoras:** mineradoras, petroleiras e produtoras de alimentos sentem preços internacionais e câmbio.",
+    "**Importadoras:** dólar caro pode elevar custos.",
+    "**Tese do portal:** BBAS3, TAEE4, MXRF11 e GARE11 não são exportadoras típicas, mas sentem o efeito indireto de juros e inflação. Em ações abaixo de R$ 10, é preciso olhar cada empresa."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que superávit é lucro do governo.",
+    "Concluir que importar é sempre ruim: máquinas e insumos importados também ajudam a produzir.",
+    "Olhar um mês isolado sem comparar com o ano.",
+    "Usar o saldo para adivinhar o dólar de amanhã."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** o acumulado do ano, os preços das principais mercadorias vendidas e o ritmo das importações."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: balança comercial",
+   "center": "Balança comercial",
+   "branches": [
+    {
+     "label": "Conta",
+     "items": [
+      "Exportações",
+      "Importações"
+     ]
+    },
+    {
+     "label": "Resultado",
+     "items": [
+      "Superávit",
+      "Déficit"
+     ]
+    },
+    {
+     "label": "Influências",
+     "items": [
+      "Preços lá fora",
+      "Câmbio",
+      "Demanda"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Dólares no país",
+      "Exportadoras"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Superávit alto é sempre bom?",
+     "a": "Em geral ajuda a trazer dólares, mas pode vir de importações fracas. É preciso olhar os dois lados."
+    },
+    {
+     "q": "Quem divulga o número?",
+     "a": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), por meio da Secretaria de Comércio Exterior."
+    },
+    {
+     "q": "Isso muda a Selic?",
+     "a": "Não diretamente. O Copom olha principalmente inflação e suas expectativas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como o dólar alto afeta preços e investimentos](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos) e [o que é a Ptax](#materia-ptax-o-que-e-a-taxa-do-dolar-e-por-que-o-fim-do-mes-mexe-com-ela). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-04-1915-balanca-comercial-o-que-e-superavit-de-us-7-66-bilhoes-em-novembro.jpg",
+ "image_alt": "Navio com contêineres atracado em um porto ao amanhecer",
+ "canva_media_id": "MAHczhevPIA"
+}

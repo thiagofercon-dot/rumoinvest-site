@@ -1,0 +1,208 @@
+{
+ "category": "educacao",
+ "date": "2026-12-04",
+ "time": "19:15",
+ "slug": "pix-automatico-em-conta-salario-como-vai-funcionar-em-2027",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 04/12 19:15)",
+ "source_topic": "Pix Automático em conta-salário",
+ "trend": {
+  "rank": 3,
+  "term": "Pix Automático em conta-salário",
+  "ref": "04/12"
+ },
+ "title": "Pix Automático em conta-salário: como vai funcionar a partir de julho de 2027",
+ "subtitle": "Quem recebe em conta-salário poderá autorizar pagamentos que se repetem sem transferir o dinheiro antes. Veja o passo a passo e os cuidados.",
+ "sentiment": "Neutro",
+ "focus_kw": "Pix Automático em conta-salário",
+ "meta": "Pix Automático em conta-salário começa em 1º de julho de 2027: entenda o que muda, o que segue bloqueado e como organizar as contas do mês.",
+ "tags": [
+  "Pix Automático",
+  "Conta-salário",
+  "O que é conta-salário",
+  "Pix 2027",
+  "Organização financeira"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - novas funcionalidades e regras de segurança do Pix",
+   "url": "https://www.bcb.gov.br/en/pressdetail/2693/nota"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Pix Automático em conta-salário** é assunto em alta. A mudança já foi definida pelo Banco Central em setembro e passa a valer em **1º de julho de 2027**. Até lá, nada muda na sua conta."
+  },
+  {
+   "type": "h2",
+   "text": "O que são os dois nomes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Conta-salário:** conta aberta pelo empregador para depositar o pagamento, com uso limitado.",
+    "**Pix Automático:** você autoriza uma única vez um pagamento que se repete, como uma mensalidade."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que muda na prática"
+  },
+  {
+   "type": "p",
+   "text": "Hoje, quem recebe em conta-salário precisa primeiro transferir o dinheiro para outra conta própria para pagar cobranças recorrentes por Pix. Com a nova regra, **mensalidades e contas de consumo** autorizadas poderão sair direto da conta-salário."
+  },
+  {
+   "type": "p",
+   "text": "Atenção: isso **não** transforma a conta-salário em conta comum. Receber outros tipos de Pix nela segue proibido, com exceções como pagamentos do Tesouro Nacional e devoluções de dinheiro."
+  },
+  {
+   "type": "h2",
+   "text": "Passo a passo para se preparar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Liste as contas que se repetem todo mês.",
+    "Anote a data de vencimento e compare com o dia do salário.",
+    "Autorize apenas empresas que você reconhece, conferindo nome e valor.",
+    "Revise as autorizações de tempos em tempos e cancele o que não usa."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o salário já comprometido",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: salário de R$ 2.000 e três cobranças automáticas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cobrança",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Curso",
+       "R$ 250"
+      ],
+      [
+       "Internet",
+       "R$ 100"
+      ],
+      [
+       "Conta de luz (estimada)",
+       "R$ 150"
+      ],
+      [
+       "Total",
+       "R$ 500"
+      ],
+      [
+       "Livre para o restante do mês",
+       "R$ 1.500"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Neste caso, 25% do salário já sai com destino certo. Saber esse número evita contar duas vezes com o mesmo dinheiro."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cuidado com o saldo e com golpes"
+  },
+  {
+   "type": "p",
+   "text": "Débito programado depende de saldo. Acompanhe os avisos do banco e não informe senhas por mensagem ou ligação. Se quiser medir o peso das parcelas no orçamento, veja [como calcular o comprometimento de renda](#materia-comprometimento-de-renda-o-que-e-e-como-calcular-o-seu)."
+  },
+  {
+   "type": "h2",
+   "text": "Outra novidade no caminho"
+  },
+  {
+   "type": "p",
+   "text": "A partir de fevereiro de 2027 passam a valer regras para a **cobrança híbrida**: um boleto com código de barras e QR Code do Pix no mesmo documento. Quando um for pago, o outro deve ser cancelado."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que a mudança já está valendo.",
+    "Autorizar uma cobrança sem ler valor e periodicidade.",
+    "Esquecer assinaturas que continuam debitando.",
+    "Gastar o salário todo e deixar de guardar: mesmo um valor pequeno ajuda a formar reserva."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** os comunicados do seu banco até julho de 2027 sobre como autorizar e cancelar cobranças."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Pix Automático",
+   "center": "Pix Automático",
+   "branches": [
+    {
+     "label": "Quando",
+     "items": [
+      "1º de julho de 2027"
+     ]
+    },
+    {
+     "label": "Serve para",
+     "items": [
+      "Mensalidades",
+      "Contas de consumo"
+     ]
+    },
+    {
+     "label": "Segue bloqueado",
+     "items": [
+      "Receber Pix comum"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Ter saldo",
+      "Revisar autorizações"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Já posso usar na conta-salário?",
+     "a": "Ainda não. A regra vale a partir de 1º de julho de 2027."
+    },
+    {
+     "q": "Vou poder receber qualquer Pix nessa conta?",
+     "a": "Não. O recebimento de outras transferências Pix continua proibido, salvo as exceções previstas."
+    },
+    {
+     "q": "É a mesma coisa que Pix agendado?",
+     "a": "Não exatamente. No agendado você programa o envio; no automático, você autoriza a empresa a cobrar de forma recorrente."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja [as novas regras do Pix contra fraudes](#materia-pix-em-2027-novas-regras-contra-fraudes-e-devolucao-por-engano). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/2026-12-04-1915-pix-automatico-em-conta-salario-como-vai-funcionar-em-2027.jpg",
+ "image_alt": "Homem olhando o celular à mesa, ao lado de contas e uma caneca",
+ "canva_media_id": "MAHczjkxP4U"
+}
