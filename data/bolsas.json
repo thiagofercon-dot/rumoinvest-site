@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "03/12/2026 19:36",
+ "updated": "04/12/2026 06:08",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -54,33 +54,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "61.609,90",
-     "v": 1.61
+     "p": "59.944,73",
+     "v": -2.7
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.536,62",
-     "v": -0.56
+     "p": "22.272,52",
+     "v": -1.17
     },
     {
      "t": "Xangai Composto",
-     "p": "3.664,02",
-     "v": -0.1
+     "p": "3.618,69",
+     "v": -1.24
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.518,27",
-     "v": 3.17
+     "p": "5.241,55",
+     "v": -5.01
     }
    ],
-   "fechamento": "03/12/2026"
+   "fechamento": "04/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "O Povo (Agência Estado): Bolsas da Ásia fecham sem direção única, com ganhos em Tóquio e Seul",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/03/bolsas-da-asia-fecham-sem-direcao-unica-com-ganhos-em-toquio-e-seul.html",
-   "data": "03/12/2026"
+   "title": "Tribuna de Petrópolis (Estadão): Bolsas da Ásia fecham em queda após derrocada das criptomoedas e temores sobre IA",
+   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-queda-apos-derrocada-das-criptomoedas-e-temores-sobre-ia/",
+   "data": "04/12/2026"
   }
  ]
 }
