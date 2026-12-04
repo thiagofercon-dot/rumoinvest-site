@@ -1,5 +1,5 @@
 {
- "updated": "03/12/2026 07:25",
+ "updated": "04/12/2026 07:25",
  "itens": [
   {
    "t": "GARE11",
@@ -1452,6 +1452,39 @@
    "pg": "2026-12-31",
    "st": "anunciado",
    "f": "infomoney"
+  },
+  {
+   "t": "SUZB3",
+   "n": "Suzano",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.894083,
+   "com": "2026-12-11",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "ROMI3",
+   "n": "Indústrias Romi",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.18,
+   "com": "2026-12-30",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "xp"
+  },
+  {
+   "t": "GARE11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.083,
+   "com": "2027-01-29",
+   "pg": "2027-02-08",
+   "st": "projecao",
+   "f": "padrao"
   }
  ],
  "fontes": {}
