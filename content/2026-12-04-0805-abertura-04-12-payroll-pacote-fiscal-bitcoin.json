@@ -1,0 +1,125 @@
+{
+ "capa": "dia",
+ "slug": "abertura-04-12-payroll-pacote-fiscal-bitcoin",
+ "title": "Abertura 4/12: payroll e pacote fiscal deixam o mercado em alerta",
+ "subtitle": "Depois de três quedas seguidas, o Ibovespa espera o relatório de emprego dos EUA, às 10h30, e as medidas do governo para as contas públicas.",
+ "category": "mercado",
+ "date": "2026-12-04",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 4/12: Ibovespa espera o payroll dos EUA e o pacote fiscal. Bitcoin cai, Ásia fecha no vermelho e PETR4 tem data-com na segunda.",
+ "focus_kw": "abertura de mercado 04/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Payroll",
+  "Pacote fiscal",
+  "Bitcoin hoje",
+  "Data-com PETR4"
+ ],
+ "sources": [
+  {
+   "t": "BLS (EUA): calendário do relatório de emprego",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 04/12 - 07h (Drive id 1ig0NBFriVehR7DqYzqrNdPwsWWOheR0pTHfgl4QmFxs)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Payroll dos EUA sai às 10h30",
+  "Pacote fiscal é esperado, ainda sem horário confirmado",
+  "PETR4 tem data-com na segunda-feira, 7/12"
+ ],
+ "image": "assets/covers/abertura-04-12-payroll-pacote-fiscal-bitcoin.jpg",
+ "image_alt": "Operador diante de telas com gráficos, com a cidade ao amanhecer na janela",
+ "canva_media_id": "MAHcw4Q-r0U",
+ "body": [
+  {
+   "type": "p",
+   "text": "A sexta-feira (4/12) começa com cautela. O **Ibovespa**, principal índice da B3, caiu **1,11%** na véspera, aos **170.703 pontos**, na terceira queda seguida. O **dólar** subiu **1,77%**, para **R$ 5,6864**. Hoje, dois assuntos concentram a atenção: o emprego nos Estados Unidos e as contas públicas no Brasil. Termômetro: **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-04-12-payroll-pacote-fiscal-bitcoin-1.jpg",
+   "alt": "Avenida com edifícios espelhados de um centro financeiro ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Payroll sai às 10h30"
+  },
+  {
+   "type": "p",
+   "text": "O **payroll** é o relatório mensal de emprego dos EUA. Os dados de novembro saem às **10h30** (de Brasília), e a projeção citada pelo mercado é de cerca de **90 mil vagas** criadas. O número ajuda a calibrar as apostas sobre os juros americanos, que o Federal Reserve decide nos dias 8 e 9. Um resultado muito diferente do esperado pode mexer com o dólar e com as bolsas, inclusive a brasileira."
+  },
+  {
+   "type": "p",
+   "text": "A agenda tem ainda a confiança do consumidor da Universidade de Michigan, às 12h, e a **balança comercial** brasileira de novembro, às 15h."
+  },
+  {
+   "type": "h2",
+   "text": "Pacote fiscal: o que se sabe"
+  },
+  {
+   "type": "p",
+   "text": "O governo prepara um **pacote fiscal**, conjunto de medidas para controlar as contas públicas. Até o começo desta manhã, o anúncio era esperado para hoje, mas havia a possibilidade de ficar para segunda-feira (7/12), sem horário confirmado."
+  },
+  {
+   "type": "p",
+   "text": "Na véspera, notícias sobre os gastos com **saúde e educação** pressionaram o dólar e os juros longos. Em nota, o governo afirmou que o presidente Lula nunca defendeu nem cogitou limitar o crescimento desses recursos pelas regras do arcabouço fiscal, e que não haverá cortes nos benefícios previdenciários e no BPC. Entenda [o que são os pisos de saúde e educação](#materia-pisos-de-saude-e-educacao-o-que-sao-e-por-que-mexem-com-o-dolar) e [como funcionam os juros futuros](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem)."
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora: Ásia em queda e Bitcoin pressionado"
+  },
+  {
+   "type": "p",
+   "text": "As principais bolsas da Ásia fecharam em baixa: o **Kospi**, da Coreia do Sul, caiu **5,01%**, e o **Nikkei**, do Japão, **2,70%**. Na véspera, em Nova York, o S&P 500 ficou quase estável (+0,06%). No começo da manhã, o petróleo **Brent** era negociado perto de **US$ 91** o barril, em queda."
+  },
+  {
+   "type": "p",
+   "text": "O **Bitcoin** recuava cerca de **4,6%** em 24 horas, a **US$ 50,3 mil** (cotação das 07h15). Pesam as saídas de dinheiro dos ETFs, fundos negociados em bolsa, e a aversão ao risco antes do payroll. Veja também [o que é criptografia pós-quântica](#materia-criptografia-pos-quantica-o-que-e-e-por-que-o-bitcoin-despencou), tema que entrou no radar nesta semana."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos no radar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hoje (4/12):** o calendário do **BBAS3** prevê pagamento complementar a quem tinha o direito. **BMGB4** paga JCP de R$ 0,10 por ação.",
+    "**7/12:** **data-com** da **PETR4** e da PETR3 para R$ 1,2104 por ação, com pagamento em 23/12. No mesmo dia, GARE11 paga R$ 0,083 por cota.",
+    "**14/12:** **MXRF11** paga R$ 0,095 por cota e **HGLG11**, R$ 1,17."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Data-com** é o último dia para ter o papel e garantir o provento. Na quinta, a PETR4 fechou a R$ 41,39 (-1,00%) e o BBAS3, a R$ 15,63 (-4,23%)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um fundo imobiliário",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: ao preço de fechamento de quinta, **R$ 8,79**, dez cotas do **MXRF11** custariam **R$ 87,90**, sem contar taxas. Com o rendimento anunciado de R$ 0,095 por cota, dez cotas correspondem a **R$ 0,95** em um mês. Quem compra hoje não recebe esse pagamento, porque a data-com foi em 30/11. O preço da cota e os próximos rendimentos podem variar."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Três pontos para o dia: o número do payroll, o conteúdo do pacote fiscal (se for anunciado) e a reação do dólar e dos juros longos. Oscilações de um dia não mudam a lógica da reserva de emergência: dinheiro com liquidez. A **Selic** está em **13,75% ao ano**. Veja [como montar sua reserva](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada e proventos históricos não garantem resultados futuros."
+  }
+ ]
+}
