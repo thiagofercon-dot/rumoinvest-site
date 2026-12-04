@@ -1,0 +1,228 @@
+{
+ "slug": "copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100",
+ "capa": "dia",
+ "title": "Copom decide na quarta: quanto 0,25 ponto na Selic muda em R$ 100?",
+ "subtitle": "A reunião é nos dias 8 e 9 de dezembro. Veja a conta para a renda fixa atrelada aos juros e por que as taxas do Tesouro Direto subiram nesta sexta (4/12).",
+ "category": "renda-fixa",
+ "date": "2026-12-04",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Copom decide a Selic em 8 e 9/12: veja quanto 0,25 ponto muda em R$ 100 na renda fixa e as taxas do Tesouro Direto desta sexta (4/12).",
+ "focus_kw": "Copom dezembro Selic",
+ "tags": [
+  "Copom",
+  "Selic hoje",
+  "Tesouro Direto hoje",
+  "CDB e LCI",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: Comitê de Política Monetária (Copom)",
+   "url": "https://www.bcb.gov.br/en/monetarypolicy/committee"
+  },
+  {
+   "t": "Banco Central: ata da 282ª reunião do Copom",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+  },
+  {
+   "t": "Portal do Investidor: títulos públicos",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude para renda fixa; apoio: 1hFLYmm2UQFU32FUNnngtYXgEZaZOxfgTYvgRRgnFaPI (Relatório de Mercado 04/12 12h, sem seção de renda fixa; imagem de macro usada no corpo)",
+ "source_topic": "Prévia do Copom de 8 e 9/12: efeito de 0,25 ponto na Selic em R$ 100 e alta das taxas do Tesouro Direto (04/12)",
+ "image": "assets/covers/copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100.jpg",
+ "image_alt": "Pilhas crescentes de moedas ao lado de uma ampulheta, com prédios ao fundo",
+ "canva_media_id": "MAHcyFSvikk",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Copom** (Comitê de Política Monetária do Banco Central) se reúne na terça e quarta-feira, **8 e 9 de dezembro**, para decidir a **Selic**, a taxa básica de juros. Hoje ela está em **13,75% ao ano**, patamar mantido em 4 de novembro."
+  },
+  {
+   "type": "p",
+   "text": "No Boletim Focus de 30 de novembro, pesquisa do Banco Central com o mercado, a projeção mediana para a Selic no fim de 2026 era de 13,75%. Como esta é a última reunião do ano, o número indica expectativa de manutenção. Expectativa não é decisão e pode mudar."
+  },
+  {
+   "type": "h2",
+   "text": "R$ 100 em três cenários de Selic"
+  },
+  {
+   "type": "p",
+   "text": "A conta abaixo é **ilustrativa**: supõe um investimento que renda exatamente a taxa indicada por um ano inteiro, com Imposto de Renda de 17,5% sobre o ganho. Ignora custos e a diferença entre a meta da Selic e as taxas diárias (Selic efetiva e CDI)."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Selic no ano",
+    "Antes do IR",
+    "Depois do IR"
+   ],
+   "rows": [
+    [
+     "13,50% (0,25 ponto a menos)",
+     "R$ 113,50",
+     "R$ 111,14"
+    ],
+    [
+     "13,75% (atual)",
+     "R$ 113,75",
+     "R$ 111,34"
+    ],
+    [
+     "14,00% (0,25 ponto a mais)",
+     "R$ 114,00",
+     "R$ 111,55"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Ou seja, 0,25 ponto muda cerca de **R$ 0,20 por ano em cada R$ 100**, depois do imposto. Em R$ 10 mil, seriam cerca de R$ 20. Quem sente a mudança são os pós-fixados, como Tesouro Selic e CDB atrelado ao CDI. Quem já comprou um prefixado e leva até o vencimento mantém a taxa contratada."
+  },
+  {
+   "type": "h2",
+   "text": "Tesouro Direto: taxas sobem nesta sexta"
+  },
+  {
+   "type": "p",
+   "text": "Na manhã de 4/12, os prefixados e os títulos atrelados à inflação pagavam mais que no fechamento de quinta:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título",
+    "Manhã de 4/12",
+    "Fechamento de 3/12"
+   ],
+   "rows": [
+    [
+     "Prefixado 2029",
+     "14,03%",
+     "13,82%"
+    ],
+    [
+     "Prefixado 2032",
+     "14,52%",
+     "14,30%"
+    ],
+    [
+     "Prefixado com juros semestrais 2037",
+     "14,61%",
+     "14,38%"
+    ],
+    [
+     "IPCA+ 2032",
+     "IPCA + 7,55%",
+     "IPCA + 7,45%"
+    ],
+    [
+     "IPCA+ 2050",
+     "IPCA + 7,24%",
+     "IPCA + 7,09%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O Tesouro Selic 2031 aparecia a **Selic + 0,1207%**. As taxas mudam ao longo do dia: vale a que está na tela na hora da operação."
+  },
+  {
+   "type": "p",
+   "text": "O mercado aguarda o pacote fiscal, cujo envio ao Congresso ficou para a próxima semana, segundo o noticiário. Não é possível atribuir a alta das taxas a um único motivo."
+  },
+  {
+   "type": "p",
+   "text": "Atenção: taxa maior para quem compra agora significa, em geral, preço menor para quem já tinha o título e quer vender antes do prazo. É a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100-1.jpg",
+   "alt": "Avenida com prédios espelhados, ônibus, carros e pedestres em dia de sol"
+  },
+  {
+   "type": "h2",
+   "text": "CDB, LCI, LCA e inflação"
+  },
+  {
+   "type": "p",
+   "text": "A LCI e a LCA são isentas de IR para pessoa física pela regra atual. Em um prazo de um ano, uma letra de **11,34% ao ano** entregaria o mesmo que um CDB de 13,75% depois do imposto de 17,5%. É uma conta ilustrativa, não uma oferta: compare também prazo, liquidez e o emissor."
+  },
+  {
+   "type": "p",
+   "text": "Sobre a inflação: o Focus de 30/11 projetava IPCA de **5,17%** em 2026. Se os preços subissem isso em um ano, os R$ 111,34 líquidos representariam um ganho real de cerca de **5,87%**. Também é uma hipótese: o IPCA dos próximos 12 meses ainda não é conhecido."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que olhar na quarta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine R$ 100 em um investimento que acompanha os juros. Se a Selic ficar parada, o ritmo de ganho continua parecido. Se cair, ele rende um pouco menos dali em diante; se subir, um pouco mais. O que já rendeu não volta atrás."
+    },
+    {
+     "type": "p",
+     "text": "Além do número, vale ler o comunicado do Banco Central, que costuma explicar os motivos da decisão. Entenda no [guia da taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Antes de comparar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Reserva de emergência:** pede acesso rápido e pouca oscilação. Veja [onde deixar a reserva](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Prazo:** prefixado e IPCA+ podem oscilar bastante antes do vencimento.",
+    "**Custos e impostos:** compare sempre o valor líquido. Veja [Tesouro Selic x CDB](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Copom e renda fixa",
+   "center": "Selic 13,75%",
+   "branches": [
+    {
+     "label": "Agenda",
+     "items": [
+      "Copom: 8 e 9/12",
+      "Focus indica manutenção"
+     ]
+    },
+    {
+     "label": "Pós-fixados",
+     "items": [
+      "Tesouro Selic",
+      "CDB atrelado ao CDI",
+      "Acompanham os juros"
+     ]
+    },
+    {
+     "label": "Prefixado e IPCA+",
+     "items": [
+      "Taxas subiram em 4/12",
+      "Preço oscila antes do prazo"
+     ]
+    },
+    {
+     "label": "Comparar",
+     "items": [
+      "Valor após IR",
+      "Inflação",
+      "Prazo e liquidez"
+     ]
+    }
+   ]
+  }
+ ]
+}
