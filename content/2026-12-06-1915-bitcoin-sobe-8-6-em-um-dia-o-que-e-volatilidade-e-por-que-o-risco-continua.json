@@ -1,0 +1,174 @@
+{
+ "slug": "bitcoin-sobe-8-6-em-um-dia-o-que-e-volatilidade-e-por-que-o-risco-continua",
+ "title": "Bitcoin sobe 8,6% em um dia: o que é volatilidade e por que o risco continua",
+ "subtitle": "Depois de uma semana de queda, o Bitcoin reagiu neste domingo. Entenda por que altas e quedas fortes são normais nesse ativo e o que isso muda para quem está começando.",
+ "category": "educacao",
+ "date": "2026-12-06",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "focus_kw": "Bitcoin volatilidade",
+ "meta": "Bitcoin sobe 8,6% em um dia: entenda o que é volatilidade, por que o risco continua alto e veja um exemplo em reais de como altas e quedas se compensam mal.",
+ "tags": [
+  "Bitcoin hoje",
+  "Volatilidade",
+  "Risco de criptomoedas",
+  "Bitcoin 8,6%",
+  "Como equilibrar risco"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 3,
+  "term": "Repique do Bitcoin (+8,6%)",
+  "ref": "06/12"
+ },
+ "source_doc": "1mwX-_jxhDcdwU3ltIgnVlGfhWGe1Gc_qCzEmn0K4N_M",
+ "source_topic": "Repique do Bitcoin (+8,6%)",
+ "image": "assets/covers/bitcoin-sobe-8-6-em-um-dia-o-que-e-volatilidade-e-por-que-o-risco-continua.jpg",
+ "image_alt": "Moeda dourada genérica de criptomoeda ao lado de uma balança de latão e notas de real",
+ "canva_media_id": "MAHc_kr8nfE",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Bitcoin** subiu cerca de 8,6% neste domingo, 06/12, segundo cotações do dia, devolvendo parte da queda da semana. Esse tipo de movimento tem nome: **volatilidade**. Entender o conceito ajuda a não confundir um repique com o fim do risco."
+  },
+  {
+   "type": "h2",
+   "text": "O que é volatilidade"
+  },
+  {
+   "type": "p",
+   "text": "Volatilidade mede o quanto o preço de um ativo sobe e desce em pouco tempo. Quanto maior, mais imprevisível é o caminho do preço. Criptomoedas costumam ter volatilidade bem maior do que a renda fixa. Uma alta forte não elimina esse risco: o preço pode voltar a cair com a mesma rapidez."
+  },
+  {
+   "type": "h2",
+   "text": "Por que sobe e desce tanto"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Mercado aberto todos os dias, inclusive fins de semana.",
+    "Notícias e humor dos investidores pesam muito.",
+    "Não há renda ou lucro de empresa para ancorar o preço, como nas ações.",
+    "Movimentos de venda forçada e de recompra ampliam os saltos. Veja um exemplo em [sobrevenda e IFR](#materia-sobrevenda-e-ifr-o-que-significam-na-queda-do-bitcoin)."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que +8,6% não desfaz -8,6%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo** (números hipotéticos): você tem R$ 100 em um ativo que sobe 8,6% e depois cai 8,6%."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Início",
+       "R$ 100,00"
+      ],
+      [
+       "Sobe 8,6%",
+       "R$ 108,60"
+      ],
+      [
+       "Cai 8,6%",
+       "R$ 99,26"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Você termina com menos do que começou. Por isso, em ativos muito voláteis, as quedas pesam mais do que parecem."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que isso muda para quem está começando"
+  },
+  {
+   "type": "p",
+   "text": "Antes de qualquer ativo de risco, a ordem costuma ser: dívidas caras, reserva de emergência e só depois, com dinheiro que você não vai precisar no curto prazo, considerar renda variável em pequena proporção. Compare as classes em [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e leia [o risco das criptomoedas](#materia-bitcoin-abaixo-de-us-65-mil-o-que-e-volatilidade-e-como-entender-o-risco-das-criptomoedas). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Entrar por medo de ficar de fora depois de uma alta.",
+    "Usar dinheiro de contas ou da reserva.",
+    "Olhar só o ganho do dia, sem pensar na perda possível.",
+    "Achar que repique é tendência garantida."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** quanto você aceitaria perder sem comprometer suas contas. Se a resposta for \"nada\", o ativo não combina com esse dinheiro."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: volatilidade",
+   "center": "Volatilidade",
+   "branches": [
+    {
+     "label": "Conceito",
+     "items": [
+      "Variação rápida de preço",
+      "Risco alto"
+     ]
+    },
+    {
+     "label": "Causas",
+     "items": [
+      "Mercado 24 horas",
+      "Notícias e humor"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Altas e quedas fortes",
+      "Perda pesa mais"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Reserva primeiro",
+      "Dinheiro de longo prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Alta de 8,6% significa que o pior passou?",
+     "a": "Não. Alta forte em um dia não indica tendência; a volatilidade continua."
+    },
+    {
+     "q": "Quanto da carteira pode ir para cripto?",
+     "a": "Não há número certo para todos. Depende do seu perfil e dos seus objetivos; muitos educadores sugerem proporção pequena e só com dinheiro que não fará falta."
+    },
+    {
+     "q": "O Bitcoin tem garantia como a renda fixa?",
+     "a": "Não. Produtos como CDB têm cobertura do FGC dentro dos limites; criptoativos não têm essa proteção."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Monte antes sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entenda [o que é ETF de Bitcoin](#materia-bitcoin-em-queda-o-que-e-etf-de-bitcoin-e-como-equilibrar-risco-na-carteira). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ]
+}
