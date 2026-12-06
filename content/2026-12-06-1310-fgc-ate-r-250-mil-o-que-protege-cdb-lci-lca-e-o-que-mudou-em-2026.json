@@ -1,0 +1,179 @@
+{
+ "slug": "fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026",
+ "capa": "dia",
+ "title": "FGC protege até R$ 250 mil: o que cobre em CDB, LCI e LCA e o que mudou em 2026",
+ "subtitle": "Entenda o limite por CPF e por instituição, o que fica de fora e o que a resolução do CMN de abril alterou.",
+ "category": "renda-fixa",
+ "date": "2026-12-06",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "FGC: cobre até R$ 250 mil por CPF e instituição em CDB, LCI e LCA. Veja o que não cobre, exemplo em R$ e o que mudou com a Resolução CMN 5.295 em 2026.",
+ "focus_kw": "FGC CDB LCI LCA",
+ "tags": [
+  "FGC",
+  "CDB",
+  "LCI e LCA",
+  "Renda Fixa",
+  "Garantia FGC"
+ ],
+ "sources": [
+  {
+   "t": "Portal do Investidor (gov.br): títulos bancários",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-bancarios"
+  },
+  {
+   "t": "Banco Central: normativos do CMN (Resolução CMN nº 5.295)",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa no Drive em 06/12 13:10)",
+ "source_topic": "FGC: limite de R$ 250 mil, o que cobre em CDB, LCI e LCA e Resolução CMN 5.295 (06/12)",
+ "image": "assets/covers/fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026.jpg",
+ "image_alt": "Cofre aberto com pilhas de notas de real ao lado de um escudo de vidro",
+ "canva_media_id": "MAHc-HKH1fM",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **FGC** (Fundo Garantidor de Créditos) é a proteção que costuma aparecer ao lado de CDB, LCI e LCA. Ele cobre até **R$ 250 mil por CPF e por instituição financeira**, com limite global de **R$ 1 milhão a cada quatro anos**. Entender esse limite ajuda a comparar investimentos de renda fixa com mais calma."
+  },
+  {
+   "type": "h2",
+   "text": "O que o FGC é e o que ele cobre"
+  },
+  {
+   "type": "p",
+   "text": "O FGC é uma entidade privada, sem fins lucrativos, mantida por contribuições das próprias instituições financeiras associadas. Se uma delas for liquidada, o fundo paga ao investidor, até o limite, o valor aplicado em produtos como depósitos à vista, poupança, CDB, LCI, LCA e letras de câmbio. A regra vale por pessoa e por instituição: o mesmo CPF pode ter até R$ 250 mil protegidos em cada banco diferente, respeitado o teto global."
+  },
+  {
+   "type": "p",
+   "text": "O **Tesouro Direto não passa pelo FGC**: os títulos públicos são emitidos pela União e têm outro tipo de risco. Ações, FIIs e fundos de investimento também não são cobertos pelo FGC."
+  },
+  {
+   "type": "h2",
+   "text": "O que mudou em 2026"
+  },
+  {
+   "type": "p",
+   "text": "Em 23 de abril de 2026, o Conselho Monetário Nacional (CMN) editou a **Resolução nº 5.295**, que endurece as regras de contribuição das instituições ao FGC. Segundo a imprensa especializada, as instituições com captação mais concentrada passam a reter parte dos recursos em títulos públicos federais, de forma gradual a partir de meados de 2026. O limite de R$ 250 mil para o investidor **não mudou**."
+  },
+  {
+   "type": "p",
+   "text": "Na prática, o recado é para o emissor, não para o investidor: bancos pequenos ficam com menos espaço para captar muito dinheiro com taxas muito altas. Isso é uma leitura de mercado, não uma regra que fixe teto de rentabilidade. Vale consultar o texto oficial da norma no site do Banco Central."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o limite de R$ 250 mil em um exemplo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que alguém tenha R$ 300 mil em CDBs de um mesmo banco. Só R$ 250 mil ficariam dentro do limite do FGC naquela instituição; os outros R$ 50 mil dependeriam da saúde do banco."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação ilustrativa",
+      "Valor no mesmo banco",
+      "Dentro do limite"
+     ],
+     "rows": [
+      [
+       "Pequena reserva",
+       "R$ 100",
+       "R$ 100 (100%)"
+      ],
+      [
+       "Reserva média",
+       "R$ 100.000",
+       "R$ 100.000 (100%)"
+      ],
+      [
+       "Acima do limite",
+       "R$ 300.000",
+       "R$ 250.000 (83%)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: FGC",
+   "center": "FGC",
+   "branches": [
+    {
+     "label": "O que cobre",
+     "items": [
+      "CDB",
+      "LCI e LCA",
+      "Poupança",
+      "Depósitos à vista"
+     ]
+    },
+    {
+     "label": "Limites",
+     "items": [
+      "R$ 250 mil por CPF",
+      "Por instituição",
+      "R$ 1 milhão a cada 4 anos"
+     ]
+    },
+    {
+     "label": "O que não cobre",
+     "items": [
+      "Tesouro Direto",
+      "Ações e FIIs",
+      "Fundos de investimento"
+     ]
+    },
+    {
+     "label": "Em 2026",
+     "items": [
+      "Resolução CMN 5.295",
+      "Regra mais rígida para bancos",
+      "Limite do investidor igual"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como olhar o FGC na hora de comparar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Some tudo o que você tem em cada instituição, não só em um título.",
+    "Taxa muito acima da média costuma vir com risco maior: o FGC é uma rede de proteção, não garantia de rentabilidade.",
+    "Lembre que o dinheiro do FGC só chega depois de um processo de liquidação.",
+    "Reserva de emergência pede liquidez e segurança antes de rentabilidade."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o FGC",
+   "items": [
+    {
+     "q": "O FGC cobre o Tesouro Direto?",
+     "a": "Não. Os títulos do Tesouro são emitidos pela União e não passam pelo FGC."
+    },
+    {
+     "q": "O limite é por banco ou por CPF?",
+     "a": "Os dois: até R$ 250 mil por CPF e por instituição, com teto global de R$ 1 milhão a cada quatro anos."
+    },
+    {
+     "q": "As regras de 2026 reduziram a proteção do investidor?",
+     "a": "Segundo a imprensa especializada, o limite de R$ 250 mil não mudou; as mudanças atingem as contribuições das instituições."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também [CDB, LCI e LCA: como comparar rendimento, imposto e a garantia do FGC](#materia-cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc) e o guia sobre [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
