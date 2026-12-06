@@ -1,0 +1,122 @@
+{
+ "capa": "noite",
+ "slug": "segunda-07-12-focus-petr4-data-com-gare11-paga-super-quarta",
+ "title": "Segunda tem Focus, data-com da PETR4 e GARE11 pagando; Super Quarta vem aí",
+ "subtitle": "Mercado fechou a semana no vermelho, com Ibovespa em 170.284 pontos. A nova semana traz boletim Focus, proventos e decisões de Fed e Copom na quarta.",
+ "category": "mercado",
+ "date": "2026-12-06",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento da semana: Ibovespa -3,56%, dólar a R$ 5,708. Segunda tem Focus, data-com da PETR4 e GARE11 paga; quarta, Fed e Copom.",
+ "focus_kw": "agenda da semana Super Quarta Focus data-com PETR4",
+ "tags": [
+  "Super Quarta",
+  "Boletim Focus",
+  "Data-com PETR4",
+  "GARE11",
+  "Agenda da semana",
+  "Ibovespa hoje"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 06/12 - 18h (Drive id 1zH0pql9msTWYjFyYLRWggsm4FBhj7Gil7UVO8AHY388)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa fechou a semana em queda de 3,56%, aos 170.284 pontos",
+  "Segunda: Focus às 8h25, data-com da PETR4 e pagamento do GARE11",
+  "Quarta: Fed às 16h e Copom às 18h30"
+ ],
+ "image": "assets/covers/segunda-07-12-focus-petr4-data-com-gare11-paga-super-quarta.jpg",
+ "image_alt": "Mesa de trabalho com caderno, óculos e café diante do horizonte de uma cidade ao entardecer",
+ "canva_media_id": "MAHc_l3i4z8",
+ "body": [
+  {
+   "type": "p",
+   "text": "Domingo é dia sem pregão, então os números da B3 seguem os da sexta-feira (4/12): o **Ibovespa** fechou a **170.284 pontos**, queda de **0,25%** no dia e de **3,56%** na semana, e o **dólar** subiu a **R$ 5,708**, alta de 3,50% em cinco dias. O termômetro continua em **Alerta**, com a atenção voltada ao pacote fiscal e às decisões de juros de quarta-feira."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/segunda-07-12-focus-petr4-data-com-gare11-paga-super-quarta-1.jpg",
+   "alt": "Horizonte de São Paulo ao entardecer, com prédios iluminados"
+  },
+  {
+   "type": "h2",
+   "text": "Segunda-feira: Focus e dados da Europa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**7h:** terceira estimativa do PIB da Zona do Euro no 3º trimestre (Eurostat).",
+    "**8h:** IGP-DI e IVAR de novembro, indicadores da FGV.",
+    "**8h25:** **Boletim Focus**, pesquisa semanal do Banco Central com a previsão de analistas para inflação, juros e câmbio."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O Focus ajuda a entender o que o mercado espera para a **Selic**, hoje em **13,75% ao ano**. Instituições financeiras, como o Itaú, citam a expectativa de manutenção dos juros no Copom desta semana. Veja [quanto 0,25 ponto na Selic muda em R$ 100](#materia-copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100)."
+  },
+  {
+   "type": "h2",
+   "text": "Super Quarta e inflação"
+  },
+  {
+   "type": "p",
+   "text": "Na **quarta-feira (9/12)**, o Fed, banco central dos Estados Unidos, decide os juros às **16h**, e o **Copom**, do Brasil, às **18h30**. Na **sexta (11/12)**, às 9h, saem o **IPCA de novembro** e o **IBC-Br**, que funciona como uma prévia do PIB. Juros e inflação mexem com o dólar, com a Bolsa e com as taxas futuras: entenda [o que são os juros futuros](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem)."
+  },
+  {
+   "type": "h2",
+   "text": "Segunda de proventos"
+  },
+  {
+   "type": "p",
+   "text": "**PETR4:** segunda (7/12) é o último dia com direito (data-com) aos dividendos extraordinários de **R$ 1,21 por ação**, com pagamento em 23/12. **BBAS3** paga proventos em **10/12**."
+  },
+  {
+   "type": "p",
+   "text": "**FIIs:** o **GARE11** paga **R$ 0,083 por cota** nesta segunda. Já o **KNCR11** paga R$ 1,00 em 11/12, e **HGLG11** (R$ 1,17), **XPLG11** (R$ 0,82) e **VISC11** (R$ 0,84) pagam em 14/12. Os valores valem para quem tinha cotas na data-com de 30/11."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/segunda-07-12-focus-petr4-data-com-gare11-paga-super-quarta-2.jpg",
+   "alt": "Torres corporativas iluminadas ao anoitecer em avenida arborizada"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que muda no preço depois da data-com",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: quem tem 2 ações da PETR4, a R$ 41,78 cada (cerca de R$ 83,56), recebe R$ 2,42 em proventos. Na abertura de 8/12 (data-ex), a B3 ajusta o preço de referência da ação em R$ 1,21, para cerca de R$ 40,57 antes das oscilações do dia."
+    },
+    {
+     "type": "p",
+     "text": "Ou seja, o dividendo não é dinheiro extra: parte do valor da empresa passa para o seu bolso. Em fundos, o raciocínio é parecido. Com R$ 100, dá para ter 12 cotas do GARE11 a R$ 8,00 (R$ 96), que renderiam cerca de R$ 1,00 no mês, se o rendimento fosse igual ao atual. Rendimento passado não garante resultado futuro."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E as criptomoedas?"
+  },
+  {
+   "type": "p",
+   "text": "Como o mercado de cripto funciona todos os dias, o **Bitcoin** subiu **8,43%** em 24 horas e era negociado a **US$ 46.670** (cerca de R$ 266 mil) às 18h32. A alta ocorre depois de saídas líquidas de US$ 1,25 bilhão em fundos de Bitcoin nos EUA em 3 e 4/12. É um ativo muito volátil: a oscilação pode ser grande nos dois sentidos."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Datas e valores podem ser alterados pelas empresas e pelos órgãos oficiais."
+  }
+ ]
+}
