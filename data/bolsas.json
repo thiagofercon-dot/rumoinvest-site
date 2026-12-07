@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "07/12/2026 14:45",
+ "updated": "07/12/2026 19:36",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.297,07",
-     "v": -1.47
+     "p": "7.222,54",
+     "v": -1.02
     },
     {
      "t": "Dow Jones",
-     "p": "50.760,79",
-     "v": -0.77
+     "p": "50.420,61",
+     "v": -0.67
     },
     {
      "t": "Nasdaq",
-     "p": "24.186,78",
-     "v": -2.37
+     "p": "23.826,04",
+     "v": -1.49
     }
    ],
-   "fechamento": "04/12/2026"
+   "fechamento": "07/12/2026"
   },
   {
    "nome": "Europa",
@@ -80,6 +80,16 @@
   {
    "title": "O Povo (Agência Estado): Bolsas da Europa fecham sem direção única com incerteza sobre IA e possível aperto pelo BCE",
    "url": "https://www.opovo.com.br/noticias/economia/2026/12/07/bolsas-da-europa-fecham-sem-direcao-unica-com-incerteza-sobre-ia-e-possivel-aperto-pelo-bce.html",
+   "data": "07/12/2026"
+  },
+  {
+   "title": "KRMG (Associated Press): How major US stock indexes fared Monday 12/7/2026",
+   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
+   "data": "07/12/2026"
+  },
+  {
+   "title": "Jornal do Comércio: Bolsas de NY fecham em queda com noticiário corporativo e pressão de tecnos",
+   "url": "https://www.jornaldocomercio.com/economia/2026/12/1273163-bolsas-de-ny-fecham-em-queda-com-noticiario-corporativo-e-pressao-de-tecnos.html",
    "data": "07/12/2026"
   }
  ]
