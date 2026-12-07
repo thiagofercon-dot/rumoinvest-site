@@ -1,0 +1,182 @@
+{
+ "slug": "iof-em-lci-e-lca-o-que-muda-nas-novas-aplicacoes",
+ "title": "IOF em LCI e LCA: o que muda nas novas aplicações, em 5 minutos",
+ "subtitle": "O governo anunciou que vai preparar um decreto para cobrar IOF sobre títulos hoje isentos. Entenda o que foi dito, o que ainda falta definir e como comparar.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "IOF em LCI e LCA: veja o que o governo anunciou, quem seria afetado, o que acontece com aplicações antigas e um exemplo em R$ 100 para entender a conta.",
+ "focus_kw": "IOF em LCI e LCA",
+ "tags": [
+  "IOF LCI LCA",
+  "LCI e LCA",
+  "Renda fixa isenta",
+  "Pacote fiscal",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Senado Notícias - Senado vai analisar PEC com novas medidas de ajuste fiscal",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "IOF em LCI e LCA",
+  "ref": "07/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 07/12 19:15)",
+ "source_topic": "IOF em LCI e LCA",
+ "image": "assets/covers/iof-em-lci-e-lca-o-que-muda-nas-novas-aplicacoes.jpg",
+ "image_alt": "Cofrinho, moedas e notas de real sobre mesa com calculadora",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IOF em LCI e LCA** virou assunto em alta nesta segunda (7/12), com o novo pacote fiscal. A equipe econômica anunciou que pretende cobrar o imposto sobre títulos que hoje são conhecidos pela isenção. Ainda **não há decreto publicado**, então é hora de entender a ideia, não de agir com pressa."
+  },
+  {
+   "type": "h2",
+   "text": "O que são LCI, LCA e IOF"
+  },
+  {
+   "type": "p",
+   "text": "**LCI** (Letra de Crédito Imobiliário) e **LCA** (Letra de Crédito do Agronegócio) são títulos de renda fixa emitidos por bancos: você empresta o dinheiro e recebe juros. Para a pessoa física, o rendimento é isento de Imposto de Renda. O **IOF** é o Imposto sobre Operações Financeiras, que o governo pode alterar por decreto."
+  },
+  {
+   "type": "h2",
+   "text": "O que foi anunciado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Um IOF **equivalente a 5% do Imposto de Renda** sobre os títulos isentos, segundo o ministro Dario Durigan. A forma exata de cálculo depende do decreto.",
+    "A cobrança valeria só para **novas aplicações**; o que já está investido ficaria de fora.",
+    "Além de LCI e LCA, a imprensa cita CRI, CRA e debêntures incentivadas.",
+    "A medida viria por **decreto do Executivo**, separada da PEC e do projeto de lei do pacote. A data de início ainda não foi informada nas notícias que consultamos."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: suponha um título que renda R$ 10 em um ano e uma cobrança com peso igual a 5% desse rendimento. A regra real pode ser diferente. Para comparar, um CDB com o mesmo rendimento bruto, por mais de 360 e até 720 dias, paga 17,5% de IR."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aplicação de R$ 100",
+      "Imposto",
+      "Sobra do rendimento"
+     ],
+     "rows": [
+      [
+       "LCI hoje",
+       "R$ 0",
+       "R$ 10,00"
+      ],
+      [
+       "Nova LCI (hipótese)",
+       "R$ 0,50",
+       "R$ 9,50"
+      ],
+      [
+       "CDB (IR de 17,5%)",
+       "R$ 1,75",
+       "R$ 8,25"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na prática, cada banco paga uma taxa diferente. Compare sempre o **rendimento líquido**, no mesmo prazo. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns agora"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Achar que o dinheiro já aplicado será taxado:** o anúncio fala em novas aplicações.",
+    "**Correr para aplicar sem olhar o prazo:** LCI e LCA costumam ter carência e o dinheiro pode ficar preso. Por isso não servem para tudo na [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Concluir que outro produto ficou melhor:** FIIs como MXRF11 e GARE11 são renda variável, a cota oscila e não há FGC. As notícias que consultamos não citam FIIs na medida, mas o texto do decreto é que vale."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Acompanhe a publicação do decreto: quais títulos entram, a data de início e como o imposto é calculado. Para a base da comparação, veja [CDB, LCI e LCA lado a lado](#materia-cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IOF em LCI e LCA",
+   "center": "IOF nos isentos",
+   "branches": [
+    {
+     "label": "Títulos",
+     "items": [
+      "LCI e LCA",
+      "CRI, CRA, debêntures"
+     ]
+    },
+    {
+     "label": "Alcance",
+     "items": [
+      "Novas aplicações",
+      "Estoque fora"
+     ]
+    },
+    {
+     "label": "Falta definir",
+     "items": [
+      "Decreto",
+      "Data e cálculo"
+     ]
+    },
+    {
+     "label": "Como comparar",
+     "items": [
+      "Rendimento líquido",
+      "Prazo e FGC"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A LCI que já tenho vai pagar IOF?",
+     "a": "Pelo anúncio, não: a cobrança seria apenas sobre novas aplicações."
+    },
+    {
+     "q": "A cobrança já vale?",
+     "a": "Não há decreto publicado até o fechamento deste texto."
+    },
+    {
+     "q": "A isenção de IR acaba?",
+     "a": "O anúncio trata de IOF, não de acabar com a isenção de IR."
+    },
+    {
+     "q": "LCI e LCA têm FGC?",
+     "a": "Sim, dentro dos limites. Veja [o que o FGC cobre](#materia-fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda também [por que CDBs e LCIs pagam um percentual do CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdFvNWIsw"
+}

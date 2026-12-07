@@ -1,0 +1,173 @@
+{
+ "slug": "gatilho-de-gastos-o-que-e-o-limite-de-1-8-proposto-na-pec",
+ "title": "Gatilho de gastos: o que é o limite de 1,8% proposto na nova PEC",
+ "subtitle": "A proposta trava o crescimento real das despesas em 1,8% quando a dívida sobe em relação ao PIB. Entenda a regra e por que ela mexe com juros e dólar.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "Gatilho de gastos: entenda o limite de 1,8% acima da inflação proposto na PEC, quando seria acionado e por que o tema mexe com juros, dólar e investimentos.",
+ "focus_kw": "gatilho de gastos",
+ "tags": [
+  "Gatilho de gastos",
+  "PEC fiscal",
+  "Arcabouço fiscal",
+  "Dívida pública",
+  "Juros e dólar"
+ ],
+ "sources": [
+  {
+   "t": "Senado Notícias - Senado vai analisar PEC com novas medidas de ajuste fiscal",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+  },
+  {
+   "t": "Planalto - Lei Complementar 200/2023 (arcabouço fiscal)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Gatilho de gastos da PEC (limite de 1,8%)",
+  "ref": "07/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 07/12 19:15)",
+ "source_topic": "Gatilho de gastos da PEC (limite de 1,8%)",
+ "image": "assets/covers/gatilho-de-gastos-o-que-e-o-limite-de-1-8-proposto-na-pec.jpg",
+ "image_alt": "Torneira pingando moedas em um pote de vidro com o Congresso ao fundo",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **gatilho de gastos** é a peça central da nova etapa do pacote fiscal, anunciada nesta segunda (7/12) e que está entre os assuntos em alta. A ideia: se a **dívida pública cresceu em relação ao PIB** no ano anterior, as despesas passam a poder crescer no máximo **1,8% acima da inflação**."
+  },
+  {
+   "type": "h2",
+   "text": "O que é um gatilho fiscal"
+  },
+  {
+   "type": "p",
+   "text": "É uma regra automática: quando uma condição acontece, uma trava entra em ação sem nova negociação. Hoje o arcabouço fiscal já permite que a despesa cresça, acima da inflação, entre **0,6% e 2,5%** ao ano. A proposta cria um teto mais apertado quando a dívida está subindo."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 de despesa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um orçamento de R$ 100 de despesas, já corrigido pela inflação. Estes são os máximos de cada regra, não o gasto que de fato ocorrerá."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Regra",
+      "Máximo no ano seguinte"
+     ],
+     "rows": [
+      [
+       "Teto de 2,5% do arcabouço",
+       "R$ 102,50"
+      ],
+      [
+       "Gatilho de 1,8%",
+       "R$ 101,80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença é de R$ 0,70 a cada R$ 100. Em um orçamento de grande porte, e acumulando ano após ano, isso pesa."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que mais está na proposta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Corte de 30% em emendas parlamentares, nos fundos Partidário e Eleitoral e em despesas de custeio definidas na lei orçamentária, preservando saúde e educação no custeio.",
+    "Proibição de novos pisos de despesa e vinculações de receita até 2030.",
+    "Segundo o Executivo, as novas medidas somam cerca de R$ 100 bilhões por ano. É uma **estimativa do governo**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso mexe com o seu dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "Quando o mercado desconfia que a dívida vai crescer sem controle, costuma pedir juros maiores para emprestar ao governo, e o dólar pode subir. Uma regra considerada crível pode ter efeito contrário. Nada disso é garantido: o preço depende também da aprovação, do texto final e do cenário externo. Isso afeta [Tesouro Prefixado](#materia-tesouro-prefixado-2029-paga-13-75-igual-a-selic-qual-a-diferenca), a cotação de FIIs como GARE11 e MXRF11 e ações como TAEE4."
+  },
+  {
+   "type": "h2",
+   "text": "O que ainda falta"
+  },
+  {
+   "type": "p",
+   "text": "Por ser uma **PEC**, o texto precisa ser aprovado no Senado e na Câmara, em dois turnos e com três quintos dos votos em cada Casa. Ele pode ser alterado. Veja [como uma PEC fiscal é aprovada](#materia-pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: gatilho de gastos",
+   "center": "Gatilho de 1,8%",
+   "branches": [
+    {
+     "label": "Condição",
+     "items": [
+      "Dívida/PIB subiu",
+      "No ano anterior"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Teto de 1,8% real",
+      "Corte de 30% em itens"
+     ]
+    },
+    {
+     "label": "Tramitação",
+     "items": [
+      "PEC no Senado",
+      "Depois Câmara"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Juros",
+      "Dólar"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O limite de 1,8% já vale?",
+     "a": "Não. Depende da aprovação da PEC."
+    },
+    {
+     "q": "O que significa crescimento real?",
+     "a": "É o aumento acima da inflação."
+    },
+    {
+     "q": "O gatilho corta o salário de alguém?",
+     "a": "O gatilho limita o crescimento total das despesas; os efeitos em cada área dependem do texto aprovado."
+    },
+    {
+     "q": "Preciso mudar meus investimentos?",
+     "a": "Isso depende do seu prazo e objetivo. Este texto não recomenda nenhuma operação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a base: [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdFuDKX9Y"
+}

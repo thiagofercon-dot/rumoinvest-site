@@ -1,0 +1,181 @@
+{
+ "slug": "csll-dos-bancos-o-que-e-e-o-que-muda-com-aliquota-de-25",
+ "title": "CSLL dos bancos: o que é e o que muda com a alíquota de 25% proposta",
+ "subtitle": "O pacote fiscal propõe subir de 20% para 25% um tributo sobre o lucro das instituições financeiras. Veja como isso se liga a lucro, ações e dividendos.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "CSLL dos bancos: entenda o que é, a proposta de subir de 20% para 25%, quando poderia valer e por que isso importa para quem acompanha ações como BBAS3.",
+ "focus_kw": "CSLL dos bancos",
+ "tags": [
+  "CSLL bancos",
+  "O que é CSLL",
+  "Ações de bancos",
+  "BBAS3 dividendos",
+  "Pacote fiscal"
+ ],
+ "sources": [
+  {
+   "t": "Senado Notícias - Senado vai analisar PEC com novas medidas de ajuste fiscal",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+  },
+  {
+   "t": "Planalto - Constituição Federal (art. 195, § 6º)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "CSLL dos bancos",
+  "ref": "07/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 07/12 19:15)",
+ "source_topic": "CSLL dos bancos",
+ "image": "assets/covers/csll-dos-bancos-o-que-e-e-o-que-muda-com-aliquota-de-25.jpg",
+ "image_alt": "Fachada de vidro de banco com moedas sobre uma balança",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **CSLL dos bancos** entrou entre os assuntos em alta depois que o pacote fiscal desta segunda (7/12) propôs elevar a alíquota das instituições financeiras de **20% para 25%**. É uma proposta: ela vai em um projeto de lei e ainda precisa passar pelo Congresso."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a CSLL"
+  },
+  {
+   "type": "p",
+   "text": "CSLL é a **Contribuição Social sobre o Lucro Líquido**. Empresas pagam sobre o lucro, ajustado pelas regras fiscais, além do Imposto de Renda. O dinheiro é destinado à seguridade social. A alíquota muda conforme o tipo de empresa, e a dos bancos é maior que a da maioria."
+  },
+  {
+   "type": "h2",
+   "text": "Como funciona a mudança proposta"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 5 pontos a mais sobre R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo e simplificado**: um banco com R$ 100 de base de cálculo da CSLL. Não é o lucro de nenhuma empresa real."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Alíquota",
+      "CSLL",
+      "Resta antes dos demais tributos"
+     ],
+     "rows": [
+      [
+       "20% (hoje)",
+       "R$ 20",
+       "R$ 80"
+      ],
+      [
+       "25% (proposta)",
+       "R$ 25",
+       "R$ 75"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "São R$ 5 a mais a cada R$ 100 de base. O efeito real depende de créditos fiscais, preços, custos e da gestão de cada banco."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quando valeria"
+  },
+  {
+   "type": "p",
+   "text": "Mesmo se aprovada, a Constituição manda que contribuições como a CSLL só sejam cobradas **90 dias depois** da publicação da lei que as aumenta. O governo diz querer aprovar o pacote ainda este ano, e o texto pode mudar no caminho."
+  },
+  {
+   "type": "h2",
+   "text": "Por que importa para o investidor iniciante"
+  },
+  {
+   "type": "p",
+   "text": "Dividendos saem do lucro. Se o imposto sobe e nada mais muda, sobra menos lucro para distribuir ou reinvestir. Quem acompanha o **BBAS3**, um dos papéis da tese do portal, pode observar os próximos resultados e comunicados do banco. Isso não permite prever o preço da ação nem o valor dos proventos."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Erro 1:** vender ou comprar só pela manchete do dia.",
+    "**Erro 2:** tratar proposta como lei aprovada.",
+    "**Erro 3:** achar que todo lucro cai na mesma proporção em todos os bancos.",
+    "**Erro 4:** concentrar tudo em um setor. Ações baratas, de menos de R$ 10, e FIIs como MXRF11 têm riscos próprios e não são proteção automática."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para ligar os pontos, leia sobre [dividendos, data-com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: CSLL dos bancos",
+   "center": "CSLL 20% para 25%",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Tributo sobre lucro",
+      "Seguridade social"
+     ]
+    },
+    {
+     "label": "Tramitação",
+     "items": [
+      "Projeto de lei",
+      "Congresso"
+     ]
+    },
+    {
+     "label": "Prazo",
+     "items": [
+      "90 dias após a lei",
+      "Pode mudar"
+     ]
+    },
+    {
+     "label": "Investidor",
+     "items": [
+      "Olhar resultados",
+      "Dividendos incertos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A alíquota já subiu?",
+     "a": "Não. É uma proposta que depende de aprovação."
+    },
+    {
+     "q": "Vale para todas as empresas?",
+     "a": "A proposta noticiada trata das instituições financeiras."
+    },
+    {
+     "q": "Meu CDB paga mais imposto?",
+     "a": "A CSLL é paga pela instituição sobre o lucro dela; o IR do investidor em CDB segue regra própria."
+    },
+    {
+     "q": "O dividendo do banco vai cair?",
+     "a": "Não há como saber. Depende do lucro e da política de distribuição de cada um."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdFrBJyCM"
+}
