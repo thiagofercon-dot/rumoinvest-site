@@ -1,0 +1,207 @@
+{
+ "slug": "focus-ipca-2027-sobe-a-5-32-quanto-sobra-dos-seus-r-100-depois-da-inflacao",
+ "capa": "dia",
+ "title": "Focus eleva IPCA de 2027 a 5,32%: quanto sobra dos seus R$ 100 depois da inflação?",
+ "subtitle": "Com a Selic em 13,75% e a inflação projetada em alta pela 8ª semana, entenda o que é juro real e como ele muda o que fica no bolso.",
+ "category": "renda-fixa",
+ "date": "2026-12-07",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Focus de 07/12 eleva IPCA 2027 a 5,32% e mantém Selic em 13,75%. Entenda juro real e veja, em R$ 100, quanto sobra da renda fixa após a inflação.",
+ "focus_kw": "juro real Focus IPCA 2027",
+ "tags": [
+  "Boletim Focus",
+  "Juro real",
+  "IPCA 2027",
+  "Selic",
+  "Renda Fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: Boletim Focus (relatório de mercado de 07/12/2026)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central: Copom e meta da taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa no Drive em 07/12 13:10)",
+ "source_topic": "Focus 07/12: IPCA 2027 a 5,32%, Selic 13,75% e juro real em R$ 100 (07/12)",
+ "body": [
+  {
+   "type": "p",
+   "text": "O Boletim Focus desta segunda-feira (07/12) trouxe duas informações que importam para quem investe em renda fixa: a mediana do mercado para o **IPCA de 2027** subiu de 5,19% para **5,32%** (oitava alta seguida) e a Selic projetada para o fim de 2026 segue em **13,75% ao ano**. Juntas, elas ajudam a medir o **juro real**: o que sobra do rendimento depois que a inflação corrói o poder de compra."
+  },
+  {
+   "type": "h2",
+   "text": "O que o Focus mostrou hoje"
+  },
+  {
+   "type": "p",
+   "text": "O Focus reúne as projeções de economistas de bancos e consultorias e é divulgado toda segunda pelo Banco Central. Na edição de hoje, a mediana para o IPCA de 2026 passou de 5,17% para **5,18%**, acima do teto da meta de inflação. Para 2027, subiu para 5,32%. A Selic projetada para o fim de 2027 ficou em **13,00%**, e o PIB de 2027 foi revisado de 0,90% para 0,71%. É a última edição antes da reunião do Copom de quarta-feira (09/12)."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Projeção (mediana)",
+    "Semana anterior",
+    "Focus de 07/12"
+   ],
+   "rows": [
+    [
+     "IPCA 2026",
+     "5,17%",
+     "5,18%"
+    ],
+    [
+     "IPCA 2027",
+     "5,19%",
+     "5,32%"
+    ],
+    [
+     "Selic fim de 2026",
+     "13,75%",
+     "13,75%"
+    ],
+    [
+     "Selic fim de 2027",
+     "13,00%",
+     "13,00%"
+    ],
+    [
+     "PIB 2027",
+     "0,90%",
+     "0,71%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Juro nominal e juro real: qual a diferença?"
+  },
+  {
+   "type": "p",
+   "text": "O **juro nominal** é o número que aparece no extrato: 13,75% ao ano, por exemplo. O **juro real** é o que sobra depois de descontar a inflação do período. Se os preços sobem 5,18% e o dinheiro rende 13,75%, o ganho de poder de compra é menor do que os 13,75% sugerem. Por isso, comparar taxas de CDB, Tesouro Selic ou títulos atrelados ao IPCA sem olhar a inflação dá uma visão incompleta."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 e a inflação",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, em 12 meses, sem considerar Imposto de Renda, taxas nem diferenças entre produtos. A Selic não é o rendimento exato de nenhum investimento: serve aqui só como referência de taxa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário ilustrativo",
+      "R$ 100 viram (nominal)",
+      "Poder de compra de hoje"
+     ],
+     "rows": [
+      [
+       "Rende 13,75% e inflação de 5,18%",
+       "R$ 113,75",
+       "cerca de R$ 108,15"
+      ],
+      [
+       "Rende 13,00% e inflação de 5,32%",
+       "R$ 113,00",
+       "cerca de R$ 107,29"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ou seja: nos dois casos o dinheiro cresce acima da inflação, mas o ganho real é bem menor que o número do extrato. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juro real",
+   "center": "Juro real",
+   "branches": [
+    {
+     "label": "Ingredientes",
+     "items": [
+      "Juro nominal (Selic, CDB)",
+      "Inflação (IPCA)"
+     ]
+    },
+    {
+     "label": "Focus 07/12",
+     "items": [
+      "IPCA 2026: 5,18%",
+      "IPCA 2027: 5,32%",
+      "Selic 2026: 13,75%"
+     ]
+    },
+    {
+     "label": "Produtos",
+     "items": [
+      "Tesouro Selic",
+      "Tesouro IPCA+",
+      "CDB, LCI e LCA"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "IR reduz o ganho",
+      "Projeção não é garantia",
+      "Liquidez e prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como isso aparece nos títulos de renda fixa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro Selic** e **CDB atrelado ao CDI** acompanham os juros básicos: se a Selic cai, o rendimento nominal cai junto.",
+    "**Tesouro IPCA+** paga a inflação medida pelo IPCA mais uma taxa fixa: a parte fixa é o juro real contratado.",
+    "**Prefixados** travam a taxa nominal: se a inflação ficar acima do esperado, o ganho real encolhe.",
+    "Com Imposto de Renda regressivo sobre CDB e Tesouro, o ganho líquido depende do prazo do investimento."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Esta matéria é educativa e não indica qual título é melhor. Para entender o papel da taxa básica, leia o guia sobre [a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e a comparação entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Projeções do Focus são medianas de opiniões e podem mudar; rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre juro real e Focus",
+   "items": [
+    {
+     "q": "O que é o Boletim Focus?",
+     "a": "É uma pesquisa semanal do Banco Central com projeções de economistas para inflação, Selic, PIB e câmbio. Mostra a expectativa do mercado, não uma garantia."
+    },
+    {
+     "q": "Como calcular o juro real?",
+     "a": "De forma simples, divide-se (1 + juro nominal) por (1 + inflação) e subtrai 1. Com 13,75% e 5,18%, o resultado é de cerca de 8,15% ao ano, antes de impostos."
+    },
+    {
+     "q": "Inflação em alta é ruim para a renda fixa?",
+     "a": "Depende do título. Prefixados perdem ganho real; os atrelados ao IPCA acompanham a inflação; os pós-fixados seguem a Selic."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Monte primeiro a base: veja o guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e o passo a passo para [começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/focus-ipca-2027-sobe-a-5-32-quanto-sobra-dos-seus-r-100-depois-da-inflacao.jpg",
+ "image_alt": "Notas de real e moedas ao lado de um carrinho de supermercado em miniatura",
+ "canva_media_id": "MAHdEI5mVJw"
+}
