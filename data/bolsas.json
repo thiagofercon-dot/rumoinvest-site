@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "04/12/2026 19:36",
+ "updated": "07/12/2026 06:10",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -49,33 +49,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "59.944,73",
-     "v": -2.7
+     "p": "59.623,36",
+     "v": -0.54
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.272,52",
-     "v": -1.17
+     "p": "22.351,86",
+     "v": 0.36
     },
     {
      "t": "Xangai Composto",
-     "p": "3.618,69",
-     "v": -1.24
+     "p": "3.600,62",
+     "v": -0.5
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.241,55",
-     "v": -5.01
+     "p": "5.223,94",
+     "v": -0.34
     }
    ],
-   "fechamento": "04/12/2026"
+   "fechamento": "07/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Tribuna de Petrópolis (Estadão): Bolsas da Ásia fecham em queda após derrocada das criptomoedas e temores sobre IA",
-   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-queda-apos-derrocada-das-criptomoedas-e-temores-sobre-ia/",
-   "data": "04/12/2026"
+   "title": "O Povo (Agência Estado): Bolsas da Ásia fecham majoritariamente em baixa em meio à cautela sobre IA",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/07/bolsas-da-asia-fecham-majoritariamente-em-baixa-em-meio-a-cautela-sobre-ia.html",
+   "data": "07/12/2026"
   }
  ]
 }
