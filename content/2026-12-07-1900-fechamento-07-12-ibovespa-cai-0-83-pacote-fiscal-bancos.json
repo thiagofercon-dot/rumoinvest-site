@@ -1,0 +1,148 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-07-12-ibovespa-cai-0-83-pacote-fiscal-bancos",
+ "title": "Ibovespa cai 0,83% após pacote fiscal com imposto maior para bancos; dólar vai a R$ 5,69",
+ "subtitle": "Bolsa chegou a subir mais de 1%, virou à tarde e teve a quinta queda seguida. Pacote também prevê IOF em novas aplicações em LCI e LCA.",
+ "category": "mercado",
+ "date": "2026-12-07",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 07/12: Ibovespa cai 0,83% e dólar recua a R$ 5,69 após pacote fiscal com CSLL maior para bancos e IOF em novas LCI e LCA.",
+ "focus_kw": "fechamento Ibovespa 7 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Pacote fiscal",
+  "CSLL bancos",
+  "IOF LCI LCA",
+  "Super Quarta"
+ ],
+ "sources": [
+  {
+   "t": "Senado Federal: PEC com novas medidas de ajuste fiscal",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 07/12 - 18h (Drive id 1iy1DmLxd262gO7IngaHmHmPbundRj7PfmO91jQrmGkA)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa cai 0,83%, aos 168.867 pontos, na quinta queda seguida",
+  "Dólar recua 0,30%, para R$ 5,69",
+  "Pacote prevê CSLL de 25% para bancos e IOF em novas LCI e LCA"
+ ],
+ "image": "assets/covers/fechamento-07-12-ibovespa-cai-0-83-pacote-fiscal-bancos.jpg",
+ "image_alt": "Congresso Nacional em Brasília ao anoitecer, refletido no espelho d'água",
+ "canva_media_id": "MAHdFhDLd5U",
+ "body": [
+  {
+   "type": "p",
+   "text": "O dia começou animado e terminou no vermelho. Nesta segunda-feira (7/12), o **Ibovespa**, principal índice da B3, recuou **0,83%**, aos **168.867 pontos**, na quinta queda seguida. Durante o pregão, chegou a passar de 172 mil pontos. O **dólar** caiu **0,30%**, para **R$ 5,69**. O termômetro é **Alerta**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-07-12-ibovespa-cai-0-83-pacote-fiscal-bancos-1.jpg",
+   "alt": "Torres comerciais iluminadas no centro financeiro de São Paulo ao anoitecer"
+  },
+  {
+   "type": "h2",
+   "text": "O que o governo anunciou"
+  },
+  {
+   "type": "p",
+   "text": "A virada veio com o detalhamento da segunda etapa do **pacote fiscal**, o conjunto de medidas para controlar as contas públicas. O governo estima **R$ 78,4 bilhões** a menos em despesas em 2027 e **R$ 297,8 bilhões** até 2030. Os principais pontos:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Gatilho de gastos:** quando a dívida pública subir, a despesa só poderá crescer até 1,8% acima da inflação.",
+    "**Emendas parlamentares:** corte de 30% previsto nas medidas.",
+    "**Bancos:** a CSLL, um tributo sobre o lucro, passaria de 20% para 25%.",
+    "**LCI e LCA:** cobrança de IOF, por decreto, sobre **novas** aplicações. O que já está aplicado fica de fora."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A parte de gastos vai ao Congresso em uma PEC (proposta de emenda à Constituição), e a CSLL, em projeto de lei. Ou seja, ainda podem mudar. A alíquota e os detalhes do IOF dependem da publicação do decreto."
+  },
+  {
+   "type": "h2",
+   "text": "Bancos puxam a queda; Petrobras segura"
+  },
+  {
+   "type": "p",
+   "text": "As ações de bancos foram o principal peso do índice, e a Vale também recuou. Na outra ponta, a **Petrobras** subiu. A **PETR4** teve hoje a data-com dos proventos extraordinários de **R$ 1,21 por ação**, com pagamento em 23/12: a partir de amanhã (8/12), quem comprar o papel não leva esse valor. Entenda [o que é data-com](#materia-dividendo-extraordinario-da-petrobras-o-que-e-data-com-e-por-que-a-cota-ajusta)."
+  },
+  {
+   "type": "p",
+   "text": "Entre as ações abaixo de R$ 10, a **Natura (NATU3)** subiu **6,23%**, a R$ 4,26. O **Magazine Luiza (MGLU3)** teve queda de mais de 11%."
+  },
+  {
+   "type": "h2",
+   "text": "FIIs e exterior"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, cedeu **0,19%**, aos **3.584,52 pontos**. O **GARE11** tinha pagamento de **R$ 0,083 por cota** marcado para hoje. Em Nova York, o S&P 500 caiu 1,02% e o Nasdaq, 1,49%."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-07-12-ibovespa-cai-0-83-pacote-fiscal-bancos-2.jpg",
+   "alt": "Edifícios corporativos com jardins e espelho d'água ao anoitecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em LCI ou em CDB",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A LCI é um empréstimo que você faz ao banco para financiar imóveis; a LCA, o agronegócio. Hoje, o rendimento delas é isento de Imposto de Renda para pessoa física. Veja um exemplo **ilustrativo**, em 12 meses, supondo CDI de 13,65% ao ano:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "R$ 100 aplicados",
+      "Ganho aproximado"
+     ],
+     "rows": [
+      [
+       "LCI a 95% do CDI (regra atual)",
+       "R$ 12,97"
+      ],
+      [
+       "CDB a 106,5% do CDI, após 17,5% de IR",
+       "R$ 11,99"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Com o IOF em novas aplicações, a vantagem da LCI pode diminuir. Como a alíquota ainda não foi publicada, não dá para refazer a conta. Compare sempre o rendimento **líquido**, o que sobra depois dos impostos. Veja também [o que o FGC protege](#materia-fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar amanhã"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Terça (8/12):** vendas no varejo de outubro (IBGE) e balança comercial dos EUA e da China.",
+    "**Quarta (9/12):** decisões de juros do Federal Reserve e do **Copom**. A Selic está em **13,75% ao ano**.",
+    "**Quinta (10/12):** pagamento de proventos do **BBAS3**."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
