@@ -1,0 +1,125 @@
+{
+ "capa": "dia",
+ "slug": "abertura-07-12-super-quarta-cautela-fiscal-petroleo-pet4-data-com",
+ "title": "Abertura 7/12: cautela fiscal e Super Quarta mantêm o mercado em alerta",
+ "subtitle": "Depois de uma semana de queda de 3,56%, o Ibovespa espera o Boletim Focus, o petróleo em alta e as decisões de juros de Fed e Copom na quarta-feira.",
+ "category": "mercado",
+ "date": "2026-12-07",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 7/12: Ibovespa vem de queda de 3,56% na semana. Veja Focus, petróleo, dólar, Super Quarta e a data-com da PETR4 hoje.",
+ "focus_kw": "abertura de mercado 07/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Super Quarta",
+  "Boletim Focus",
+  "Data-com PETR4",
+  "Selic"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 07/12 - 07h (Drive id 1lZZelEfwXSDg-EyqfetsNAgIQGTGJonrDHl6ZMFwBAo)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou a sexta em 170.284 pontos, com queda de 3,56% na semana",
+  "Focus às 8h25; Fed e Copom decidem na quarta (9/12)",
+  "PETR4 tem data-com hoje para R$ 1,21 por ação"
+ ],
+ "image": "assets/covers/abertura-07-12-super-quarta-cautela-fiscal-petroleo-pet4-data-com.jpg",
+ "image_alt": "Mesa de operações com monitores de gráficos e a cidade ao amanhecer na janela",
+ "canva_media_id": "MAHdC7eyj6c",
+ "body": [
+  {
+   "type": "p",
+   "text": "A semana começa com o mercado em **Alerta**. Como a B3 ainda não abriu, os números de pregão são os de sexta-feira (4/12): o **Ibovespa** fechou em **170.284 pontos**, queda de **0,25%** no dia e de **3,56%** na semana. No pré-mercado, o **dólar** era negociado perto de **R$ 5,71**, alta de cerca de 0,07%."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-07-12-super-quarta-cautela-fiscal-petroleo-pet4-data-com-1.jpg",
+   "alt": "Prédios de vidro de São Paulo ao amanhecer, com névoa dourada"
+  },
+  {
+   "type": "h2",
+   "text": "O que pesa na abertura"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o relatório de mercado desta manhã, a cautela vem de duas frentes: a preocupação com as contas públicas, que fez os juros de longo prazo abrirem na semana passada, e a expectativa pelas decisões de política monetária de quarta-feira. Quando os investidores desconfiam do ajuste fiscal, costumam exigir juros maiores para financiar o governo, e isso tende a pressionar a Bolsa."
+  },
+  {
+   "type": "p",
+   "text": "O contrato de juros futuros com vencimento em 2029 (DI1F29) estava em **13,815% ao ano**, com a **Selic** em **13,75% ao ano**. Veja [o que são os juros futuros](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem)."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda de hoje"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**8h:** IGP-DI de novembro, índice de preços da FGV.",
+    "**8h25:** **Boletim Focus**, pesquisa semanal do Banco Central com as projeções de analistas para inflação, juros e câmbio.",
+    "**Hoje:** data-com da **PETR4** para proventos extraordinários de **R$ 1,21 por ação**, com pagamento em 23/12."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Super Quarta: Fed e Copom"
+  },
+  {
+   "type": "p",
+   "text": "Na **quarta-feira (9/12)**, o Federal Reserve (banco central dos EUA) e o **Copom**, do Brasil, anunciam suas decisões de juros. O Itaú projeta manutenção da Selic em 13,75% ao ano, expectativa que o Focus ajuda a confirmar ou não. Entenda [quanto 0,25 ponto na Selic muda em R$ 100](#materia-copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100)."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo, minério e ouro"
+  },
+  {
+   "type": "p",
+   "text": "No pré-mercado, o **petróleo Brent** subia cerca de 1,9%, a **US$ 93,37 por barril**, e o WTI avançava perto de 1,9%, a US$ 84,77. A alta costuma favorecer empresas de petróleo na B3, como a PETR4. Já o **minério de ferro** recuava 0,41%, a US$ 92,20 por tonelada, num sinal de cautela com a demanda da China, o que pode pesar sobre a VALE3. O ouro oscilava perto de US$ 3.790 por onça."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que o juro sobe quando o mercado teme o gasto público",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que você empresta R$ 100 a alguém que talvez não consiga pagar de volta. Você vai pedir um prêmio maior pelo risco. Com o governo é parecido: se o mercado duvida do equilíbrio das contas, pede juros mais altos para comprar os títulos."
+    },
+    {
+     "type": "p",
+     "text": "Com juros mais altos, a renda fixa fica mais atraente e as ações, que dependem de lucros futuros, tendem a perder valor. Por isso fiscal, juros e Bolsa andam juntos. Com a Selic em 13,75% ao ano, R$ 100 em um CDB que paga 106,5% do CDI renderiam cerca de R$ 15 brutos em 12 meses, antes do Imposto de Renda. Rendimento passado não garante resultado futuro."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bitcoin e dividendos"
+  },
+  {
+   "type": "p",
+   "text": "O **Bitcoin** subia cerca de 2,7% em 24 horas, a **US$ 47.664** (cerca de R$ 271,8 mil) às 7h52, depois de saídas líquidas de US$ 1,25 bilhão em fundos de Bitcoin dos EUA entre 3 e 4/12. O ativo é muito volátil e pode oscilar bastante nos dois sentidos."
+  },
+  {
+   "type": "p",
+   "text": "Na agenda de proventos, o **GARE11** paga **R$ 0,083 por cota** hoje, o **BBAS3** paga em **10/12** e o **KNCR11** paga R$ 1,00 por cota em **11/12**. O **TAEE4** fechou a R$ 13,15."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Os números são de pré-mercado e fechamento de 4/12, e podem mudar ao longo do dia. Datas e valores de proventos podem ser alterados pelas empresas."
+  }
+ ]
+}
