@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "07/12/2026 06:10",
+ "updated": "07/12/2026 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,21 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.976,26",
-     "v": 0.46
+     "p": "10.976,93",
+     "v": 0.01
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.907,70",
-     "v": 0.37
+     "p": "25.790,08",
+     "v": -0.49
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.347,40",
-     "v": -0.22
+     "p": "8.346,75",
+     "v": -0.01
     }
    ],
-   "fechamento": "04/12/2026"
+   "fechamento": "07/12/2026"
   },
   {
    "nome": "Ásia",
@@ -75,6 +75,11 @@
   {
    "title": "O Povo (Agência Estado): Bolsas da Ásia fecham majoritariamente em baixa em meio à cautela sobre IA",
    "url": "https://www.opovo.com.br/noticias/economia/2026/12/07/bolsas-da-asia-fecham-majoritariamente-em-baixa-em-meio-a-cautela-sobre-ia.html",
+   "data": "07/12/2026"
+  },
+  {
+   "title": "O Povo (Agência Estado): Bolsas da Europa fecham sem direção única com incerteza sobre IA e possível aperto pelo BCE",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/07/bolsas-da-europa-fecham-sem-direcao-unica-com-incerteza-sobre-ia-e-possivel-aperto-pelo-bce.html",
    "data": "07/12/2026"
   }
  ]
