@@ -1,0 +1,176 @@
+{
+ "slug": "royalties-da-mineracao-cfem-o-que-e-e-a-disputa-da-vale-vale3-com-a-anm",
+ "title": "Royalties da mineração (CFEM): o que é e a disputa da Vale (VALE3) com a ANM",
+ "subtitle": "A Vale rebateu uma cobrança de cerca de R$ 18 bilhões em royalties. Entenda, em 5 minutos, o que é a CFEM, por que há disputa e como acompanhar sem decidir pela manchete.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Royalties da mineração (CFEM): entenda o que é, por que a ANM cobra cerca de R$ 18 bi da Vale (VALE3) e como acompanhar a disputa sem decidir pela manchete.",
+ "focus_kw": "royalties da mineração CFEM",
+ "tags": [
+  "CFEM",
+  "Royalties da mineração",
+  "Vale VALE3",
+  "ANM",
+  "Ações abaixo de R$ 10",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "ANM - Agência Nacional de Mineração",
+   "url": "https://www.gov.br/anm/pt-br"
+  },
+  {
+   "t": "ANM - Ata da 82ª Reunião Ordinária Pública da Diretoria Colegiada",
+   "url": "https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/atas-da-rop/ata-da-82a-reuniao-ordinaria-publica-da-diretoria-colegiada"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Vale (VALE3) e disputa de R$ 18 bi com a ANM",
+  "ref": "07/12"
+ },
+ "source_doc": "Relatório de Tendências - 07/12 - 12h20 (Drive id 1DEMO15ChnEJn5Wrl0P4yTGyTsP5gzcJdakviJ6XIWg8)",
+ "source_topic": "Vale (VALE3) e disputa de R$ 18 bi com a ANM",
+ "image": "assets/covers/royalties-da-mineracao-cfem-o-que-e-e-a-disputa-da-vale-vale3-com-a-anm.jpg",
+ "image_alt": "Mina de minério de ferro a céu aberto em terraços com caminhões ao fim da tarde",
+ "canva_media_id": "MAHdEEZ1hPc",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **disputa dos royalties da mineração** voltou às buscas nesta segunda (7/12): a Vale (VALE3) rebateu cobranças de cerca de R$ 18 bilhões em CFEM feitas pela Agência Nacional de Mineração (ANM), dizendo que são improcedentes e que está em dia com os pagamentos. A cobrança vem sendo noticiada desde agosto e a empresa contesta. Vamos entender o assunto sem tomar partido e sem recomendar nada."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a CFEM"
+  },
+  {
+   "type": "p",
+   "text": "**CFEM** é a Compensação Financeira pela Exploração de Recursos Minerais, uma espécie de **royalty**: as mineradoras pagam uma porcentagem sobre o minério que vendem, e o dinheiro é dividido entre União, estados e municípios onde há mineração. A alíquota depende do minério; para o minério de ferro, a lei prevê 3,5%. Quem fiscaliza e cobra é a ANM."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/royalties-da-mineracao-cfem-o-que-e-e-a-disputa-da-vale-vale3-com-a-anm-1.jpg",
+   "alt": "Mina de minério de ferro a céu aberto em terraços em Minas Gerais. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Por que existe disputa"
+  },
+  {
+   "type": "p",
+   "text": "Uma cobrança pode ser contestada quando a empresa e o órgão discordam sobre **como calcular a base** do royalty (por exemplo, qual receita entra na conta). Segundo a imprensa, a discussão envolve a revenda de minério no exterior. A Vale afirma que os valores não procedem; a ANM mantém a cobrança, e o caso pode seguir por recursos administrativos e, se for o caso, pela Justiça. **Ainda não há decisão final**, então o valor de R$ 18 bilhões é o valor cobrado, não um valor devido."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto pesa 3,5% de royalty",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Conta simplificada e **ilustrativa**, com números inventados para ensinar (a base real de cálculo tem deduções). Se uma mineradora vendesse R$ 1.000 em minério de ferro:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Valor (ilustrativo)"
+     ],
+     "rows": [
+      [
+       "Venda de minério",
+       "R$ 1.000"
+      ],
+      [
+       "Royalty de 3,5%",
+       "R$ 35"
+      ],
+      [
+       "Sobra antes de outros custos e impostos",
+       "R$ 965"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Em empresas que vendem bilhões, uma diferença na base de cálculo pode virar um valor enorme. É por isso que a discussão chama atenção, mas ela não diz, sozinha, se a empresa terá prejuízo."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como acompanhar sem decidir pela manchete"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Separe cobrança de dívida:** enquanto o caso está em discussão, o valor pode mudar ou cair.",
+    "**Procure os comunicados da empresa e da ANM:** são as fontes oficiais.",
+    "**Lembre da oscilação:** no pregão de hoje, segundo o relatório do dia, VALE3 recuava cerca de 0,48%, perto de R$ 58,12; notícias jurídicas costumam mexer com o preço, mas o efeito de longo prazo é incerto.",
+    "**Mantenha a tese:** o portal fala de ações abaixo de R$ 10, dividendos e FIIs; veja por que [preço baixo não é sinônimo de empresa barata](#materia-acoes-abaixo-de-r-10-preco-da-cotacao-nao-e-sinonimo-de-empresa-barata) e como funcionam os [dividendos](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: royalties da mineração",
+   "center": "CFEM",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Royalty do minério",
+      "Dividido com estados e municípios"
+     ]
+    },
+    {
+     "label": "Quem cobra",
+     "items": [
+      "ANM",
+      "Empresa pode contestar"
+     ]
+    },
+    {
+     "label": "A disputa",
+     "items": [
+      "Base de cálculo",
+      "Sem decisão final"
+     ]
+    },
+    {
+     "label": "Para o investidor",
+     "items": [
+      "Ler comunicados",
+      "Separar cobrança de dívida"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a CFEM?",
+     "a": "É o royalty pago por mineradoras pela exploração de recursos minerais, dividido entre União, estados e municípios."
+    },
+    {
+     "q": "A Vale deve R$ 18 bilhões?",
+     "a": "Não necessariamente. É o valor cobrado pela ANM, e a empresa diz que ele é improcedente. O caso ainda pode ser decidido."
+    },
+    {
+     "q": "Isso muda o dividendo da Vale?",
+     "a": "Ninguém sabe ainda. Este conteúdo é educativo e não é recomendação; rentabilidade passada não garante resultados futuros."
+    },
+    {
+     "q": "Onde acompanhar?",
+     "a": "Nos comunicados da própria empresa e no site da ANM, listado nas fontes."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja como se proteger de manchetes: leia sobre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}

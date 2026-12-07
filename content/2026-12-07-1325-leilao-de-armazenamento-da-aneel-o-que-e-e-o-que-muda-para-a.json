@@ -1,0 +1,184 @@
+{
+ "slug": "leilao-de-armazenamento-da-aneel-o-que-e-e-o-que-muda-para-alupar-alup11",
+ "title": "Leilão de armazenamento da Aneel: o que é e o que muda para a Alupar (ALUP11)",
+ "subtitle": "A Alupar venceu o leilão de baterias de 2026. Entenda, em 5 minutos, o que é armazenar energia, como o contrato funciona e o que olhar numa empresa de energia sem cair em manchete.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Leilão de armazenamento da Aneel: entenda o que é, como funcionam as baterias de energia e o que muda para a Alupar (ALUP11). Guia para iniciantes.",
+ "focus_kw": "leilão de armazenamento Aneel",
+ "tags": [
+  "Leilão de armazenamento",
+  "Alupar ALUP11",
+  "Baterias de energia",
+  "Aneel",
+  "Ações de energia",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Aneel - Agência Nacional de Energia Elétrica",
+   "url": "https://www.gov.br/aneel/pt-br"
+  },
+  {
+   "t": "BNDES - Leilão de Reserva de Capacidade (LRCAP 2026)",
+   "url": "https://www.bndes.gov.br/wps/portal/site/home/financiamento/servicos-online/credenciamento-de-equipamentos/leilao-reserva-capacidade-forma-de-potencia-lrcap-2026"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Alupar (ALUP11) e leilão de armazenamento da Aneel",
+  "ref": "07/12"
+ },
+ "source_doc": "Relatório de Tendências - 07/12 - 12h20 (Drive id 1DEMO15ChnEJn5Wrl0P4yTGyTsP5gzcJdakviJ6XIWg8)",
+ "source_topic": "Alupar (ALUP11) e leilão de armazenamento da Aneel",
+ "image": "assets/covers/leilao-de-armazenamento-da-aneel-o-que-e-e-o-que-muda-para-alupar-alup11.jpg",
+ "image_alt": "Parque de armazenamento de energia com contêineres de baterias ao lado de painéis solares",
+ "canva_media_id": "MAHdEBeS1yw",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **leilão de armazenamento da Aneel** é assunto em alta nesta segunda (7/12): a Alupar (ALUP11) foi uma das empresas vencedoras do leilão de reserva de capacidade de 2026, o primeiro em que o Brasil contrata baterias para o sistema elétrico. Vamos entender o que isso significa, sem economês e sem recomendação de compra."
+  },
+  {
+   "type": "h2",
+   "text": "O que é armazenar energia e por que o país contrata isso"
+  },
+  {
+   "type": "p",
+   "text": "Usinas solares e eólicas geram energia quando há sol e vento, não necessariamente quando a população mais consome. **Baterias de grande porte** guardam a energia nos momentos de sobra e a devolvem ao sistema nos horários de pico. Em um leilão de reserva de capacidade, o governo, por meio da Aneel e da CCEE, escolhe quem entregará essa \"potência de reserva\" pelo menor preço, e o vencedor assina um contrato de longo prazo. Segundo a imprensa especializada, o certame contratou cerca de 2,17 mil MW em baterias, com deságio (desconto sobre o preço máximo) de 53,58%."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/leilao-de-armazenamento-da-aneel-o-que-e-e-o-que-muda-para-alupar-alup11-1.jpg",
+   "alt": "Contêineres de baterias de armazenamento de energia ao lado de painéis solares no interior do Brasil. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda para uma empresa listada como a Alupar"
+  },
+  {
+   "type": "p",
+   "text": "Para quem investe em ações, o ponto central é a **receita contratada**: quem vence o leilão passa a ter uma receita previsível por muitos anos, mas precisa **construir** o projeto, financiá-lo e entregá-lo no prazo. Ou seja, o contrato abre uma oportunidade e também cria obrigações e necessidade de investimento (e, portanto, de caixa e de dívida)."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Receita contratada:** dá previsibilidade, mas não garante lucro, porque custos e prazos pesam.",
+    "**Investimento inicial:** baterias custam caro; o dinheiro sai antes de a receita chegar.",
+    "**Dividendos:** projetos novos podem competir com o caixa que seria distribuído. Para entender como funcionam, leia [dividendos, data-com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como uma bateria \"ganha dinheiro\"",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com números inventados só para ensinar. Imagine uma bateria que guarda 1 MWh quando a energia está barata, a R$ 100, e a entrega quando o sistema precisa, a R$ 300."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor (ilustrativo)"
+     ],
+     "rows": [
+      [
+       "Energia guardada (1 MWh)",
+       "R$ 100"
+      ],
+      [
+       "Energia entregue no pico",
+       "R$ 300"
+      ],
+      [
+       "Diferença antes de custos",
+       "R$ 200"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os R$ 200 não são lucro: ainda é preciso descontar a bateria, a manutenção, os impostos e os juros do financiamento. No leilão da vida real, o ganho vem de um contrato de receita fixa pela disponibilidade da potência, não dessa conta simples."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como acompanhar uma notícia dessas sem cair em manchete"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Leia o contrato:** prazo, valor anual e data de entrada em operação importam mais que a palavra \"vencedora\".",
+    "**Veja a dívida:** projetos grandes costumam exigir financiamento.",
+    "**Compare com o seu objetivo:** o portal tem foco em ações abaixo de R$ 10, dividendos e FIIs; veja por que [preço baixo não é sinônimo de empresa barata](#materia-acoes-abaixo-de-r-10-preco-da-cotacao-nao-e-sinonimo-de-empresa-barata).",
+    "**Dividendos do dia:** a mesma lista de destaques trouxe a RD Saúde (RADL3) com JCP de R$ 0,0948 por ação e data-com em 09/12; entenda o que é JCP em [Petrobras, JCP e plano de negócios](#materia-petrobras-jcp-e-plano-de-negocios-2027-2031-o-que-e-juros-sobre-capital-proprio)."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: leilão de armazenamento",
+   "center": "Leilão de baterias",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Reserva de capacidade",
+      "Baterias de grande porte"
+     ]
+    },
+    {
+     "label": "Quem faz",
+     "items": [
+      "Aneel e CCEE",
+      "Empresas vencedoras"
+     ]
+    },
+    {
+     "label": "Para a empresa",
+     "items": [
+      "Receita contratada",
+      "Investimento e dívida"
+     ]
+    },
+    {
+     "label": "Para o investidor",
+     "items": [
+      "Ler o contrato",
+      "Olhar dívida e dividendos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é um leilão de armazenamento?",
+     "a": "É um leilão em que o governo contrata, pelo menor preço, baterias que guardam energia e a devolvem ao sistema quando ele mais precisa."
+    },
+    {
+     "q": "A Alupar vai lucrar com isso?",
+     "a": "O contrato dá receita previsível, mas o resultado depende de custos, prazos e financiamento. Este conteúdo é educativo e não é recomendação."
+    },
+    {
+     "q": "Ganhar o leilão significa que a ação vai subir?",
+     "a": "Não. O preço de uma ação depende de muitos fatores e rentabilidade passada não garante resultados futuros."
+    },
+    {
+     "q": "Onde ver os dados oficiais?",
+     "a": "No site da Aneel e nos documentos do leilão, listados nas fontes deste artigo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Antes de olhar para empresas de energia, entenda [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e como montar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
