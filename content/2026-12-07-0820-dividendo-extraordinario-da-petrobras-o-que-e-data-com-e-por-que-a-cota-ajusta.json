@@ -1,0 +1,175 @@
+{
+ "slug": "dividendo-extraordinario-da-petrobras-o-que-e-data-com-e-por-que-a-cota-ajusta",
+ "title": "Dividendo extraordinário da Petrobras: o que é data-com e por que o preço da ação ajusta",
+ "subtitle": "A Petrobras tem data-com hoje para R$ 1,21 por ação em proventos extras. Entenda a diferença entre dividendo comum e extraordinário e a regra do ajuste na cotação.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Dividendo extraordinário da Petrobras (PETR4): entenda data-com, a diferença para o dividendo comum e por que o preço da ação ajusta. Exemplo em reais.",
+ "focus_kw": "PETR4 data-com",
+ "tags": [
+  "PETR4",
+  "Dividendo extraordinário",
+  "Data-com",
+  "O que é data-com",
+  "Dividendos",
+  "Ações abaixo de R$ 10"
+ ],
+ "sources": [
+  {
+   "t": "Comissão de Valores Mobiliários - Portal do Investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "PETR4 data-com e dividendos extras",
+  "ref": "07/12"
+ },
+ "source_doc": "Relatório de Tendências - 07/12 - 07h20 (Drive id 1NwA5ZOKUDNzt6LxPVJuYUD2nJmN1Cc_fXs8wfPRmKaQ)",
+ "source_topic": "PETR4 data-com e dividendos extraordinários",
+ "image": "assets/covers/dividendo-extraordinario-da-petrobras-o-que-e-data-com-e-por-que-a-cota-ajusta.jpg",
+ "image_alt": "Moeda dourada sendo colocada sobre pilha de notas de real ao lado de gráfico em papel",
+ "canva_media_id": "MAHdCzGHF-U",
+ "body": [
+  {
+   "type": "p",
+   "text": "A Petrobras (PETR4) tem **data-com hoje, 7/12**, para o pagamento de **R$ 1,21 por ação** em proventos extraordinários, cerca de **R$ 15,6 bilhões** no total, com pagamento previsto para **23/12**. O assunto está em alta e traz uma boa chance de entender o que é a **data-com** e por que o preço da ação muda no dia seguinte."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendo comum x dividendo extraordinário"
+  },
+  {
+   "type": "p",
+   "text": "**Dividendo** é a parte do lucro que a empresa distribui aos acionistas. O pagamento comum costuma seguir a política da empresa e acontece com regularidade. O **extraordinário** é um valor adicional, pago em ocasiões específicas, e **não há garantia de que se repita**. Por isso não vale tratar o extra como renda fixa do ano seguinte."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/dividendo-extraordinario-da-petrobras-o-que-e-data-com-e-por-que-a-cota-ajusta-1.jpg",
+   "alt": "Plataforma de petróleo em alto-mar ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "O que é data-com e quem tem direito"
+  },
+  {
+   "type": "p",
+   "text": "A **data-com** é o dia-limite para ter a ação na carteira e constar como acionista com direito ao provento. Quem tem o papel ao fim do pregão dessa data entra na lista. No dia útil seguinte começa a **data-ex**, quando a ação passa a ser negociada sem o direito. Para ver o mesmo conceito aplicado a fundos imobiliários, leia sobre [data-com e como ler o anúncio de rendimentos dos FIIs](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o preço da ação ajusta"
+  },
+  {
+   "type": "p",
+   "text": "Quando a empresa separa dinheiro para pagar aos acionistas, o valor sai do caixa dela. Por isso, na data-ex, é comum a cotação abrir **ajustada** em um valor próximo ao provento, tudo mais constante. Ou seja: receber dividendo não é ganho \"extra\" sobre o preço pago, é parte do retorno que já estava embutido na empresa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 1,21 em 100 ações",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, valores brutos, sem impostos: quem tivesse 100 ações no fim da data-com receberia:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ações",
+      "Provento por ação",
+      "Total bruto"
+     ],
+     "rows": [
+      [
+       "100",
+       "R$ 1,21",
+       "R$ 121,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na data-ex, a cotação tende a ser ajustada em cerca de R$ 1,21. Em termos simples, o dinheiro muda de bolso: sai do valor da empresa e entra na sua conta. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Comprar só pelo dividendo:** o preço ajusta e a empresa pode ter oscilações maiores que o provento.",
+    "**Esquecer o imposto:** regras de tributação de dividendos mudam; veja [dividendos em dezembro, JCP e imposto](#materia-dividendos-em-dezembro-data-com-jcp-e-imposto).",
+    "**Confundir extra com recorrente:** o extraordinário pode não se repetir.",
+    "**Olhar só um ativo:** o portal acompanha ações abaixo de R$ 10, BBAS3 e TAEE4 e FIIs como MXRF11 e GARE11 como exemplos educativos, sem recomendação."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dividendo extraordinário",
+   "center": "Dividendo extra",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Valor adicional",
+      "Pode não se repetir"
+     ]
+    },
+    {
+     "label": "Datas",
+     "items": [
+      "Data-com",
+      "Data-ex",
+      "Pagamento em 23/12"
+     ]
+    },
+    {
+     "label": "Efeito no preço",
+     "items": [
+      "Cotação ajusta",
+      "Dinheiro sai do caixa"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Imposto",
+      "Não é recomendação"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é data-com?",
+     "a": "É o último dia para ter a ação e constar como acionista com direito ao provento anunciado."
+    },
+    {
+     "q": "O dividendo extraordinário se repete?",
+     "a": "Não há garantia. Ele é pago em ocasiões específicas, diferente do pagamento comum."
+    },
+    {
+     "q": "Por que a ação cai depois da data-com?",
+     "a": "Porque o valor distribuído sai do caixa da empresa, e a cotação costuma ser ajustada na data-ex."
+    },
+    {
+     "q": "Isso é recomendação de compra?",
+     "a": "Não. O texto é educativo e não indica compra ou venda de nenhum ativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda os [dividendos em dezembro, JCP e imposto](#materia-dividendos-em-dezembro-data-com-jcp-e-imposto) e o básico de [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}

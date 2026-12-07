@@ -1,0 +1,181 @@
+{
+ "slug": "orcamento-2027-ploa-o-que-e-e-como-o-congresso-vota",
+ "title": "Orçamento 2027 (PLOA): o que é e como o Congresso vota em 5 minutos",
+ "subtitle": "O governo negocia uma nova rodada de ajuste fiscal antes da votação do Orçamento. Entenda o que é o PLOA, o caminho no Congresso e por que ele mexe com juros e dólar.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Orçamento 2027 (PLOA): entenda o que é, como o Congresso vota e por que um novo ajuste fiscal mexe com juros, dólar e com o seu dinheiro. Guia para iniciantes.",
+ "focus_kw": "Orçamento 2027",
+ "tags": [
+  "Orçamento 2027",
+  "O que é PLOA",
+  "Pacote fiscal",
+  "Ajuste fiscal",
+  "Contas públicas",
+  "Como o Congresso vota o Orçamento"
+ ],
+ "sources": [
+  {
+   "t": "Câmara dos Deputados - Orçamento da União",
+   "url": "https://www2.camara.leg.br/orcamento-da-uniao"
+  },
+  {
+   "t": "Congresso Nacional - Comissão Mista de Orçamento",
+   "url": "https://www.congressonacional.leg.br/"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Novo pacote fiscal e Orçamento 2027",
+  "ref": "07/12"
+ },
+ "source_doc": "Relatório de Tendências - 07/12 - 07h20 (Drive id 1NwA5ZOKUDNzt6LxPVJuYUD2nJmN1Cc_fXs8wfPRmKaQ)",
+ "source_topic": "Novo pacote fiscal e Orçamento 2027 (PLOA)",
+ "image": "assets/covers/orcamento-2027-ploa-o-que-e-e-como-o-congresso-vota.jpg",
+ "image_alt": "Mesa com notas de real, calculadora e caderneta diante do Congresso Nacional ao amanhecer",
+ "canva_media_id": "MAHdC6u6xGw",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Orçamento 2027** é assunto em alta nesta segunda (7/12): o governo articula com os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, com participação de Luiz Carlos Trabuco, uma nova rodada de ajuste fiscal antes da votação do projeto do Orçamento, prevista para **17/12**. O desenho do novo pacote **ainda não está fechado**, então vale separar o que é fato do que é expectativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o PLOA e o que é o Orçamento"
+  },
+  {
+   "type": "p",
+   "text": "**PLOA** é a sigla de Projeto de Lei Orçamentária Anual. Ele reúne a estimativa de quanto o governo federal espera arrecadar no ano seguinte e quanto pretende gastar, em saúde, educação, benefícios, juros da dívida e muito mais. O Executivo envia o projeto ao Congresso até 31 de agosto; deputados e senadores discutem, mudam e votam; depois o texto vai à sanção presidencial e vira a **LOA**, a Lei Orçamentária Anual."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/orcamento-2027-ploa-o-que-e-e-como-o-congresso-vota-1.jpg",
+   "alt": "Barras de ouro, pedra vulcânica e prisma de vidro sobre mesa de madeira iluminada pela luz da manhã"
+  },
+  {
+   "type": "h2",
+   "text": "Por que o ajuste fiscal entra na conversa"
+  },
+  {
+   "type": "p",
+   "text": "**Fiscal** quer dizer contas públicas. Quando o governo gasta mais do que arrecada, precisa se endividar, e quem empresta costuma cobrar juros maiores se desconfia de que a conta não fecha. Um pacote de ajuste fiscal reúne medidas para cortar despesas ou aumentar receitas e aproximar o Orçamento da meta fiscal. Para entender como uma mudança na Constituição tramita, leia sobre a [PEC fiscal](#materia-pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso); para ver quem faz o quê, veja [política fiscal e monetária](#materia-politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central)."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Texto do pacote:** o que será proposto e se precisa de PEC ou só de projeto de lei.",
+    "**Prazo:** a votação do Orçamento está prevista para 17/12, e as datas podem mudar.",
+    "**Reação do mercado:** dólar, juros futuros e Bolsa costumam reagir à clareza (ou à falta dela) sobre as contas."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que um ponto de juros pesa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, antes de impostos, com a Selic atual de 13,75% ao ano. Se você deixasse R$ 1.000 rendendo exatamente a essa taxa por um ano, e depois imaginasse uma taxa 0,25 ponto maior:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Taxa ao ano",
+      "R$ 1.000 viram em 1 ano"
+     ],
+     "rows": [
+      [
+       "13,75%",
+       "R$ 1.137,50"
+      ],
+      [
+       "14,00%",
+       "R$ 1.140,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "São R$ 2,50 de diferença. Parece pouco, mas, em dívidas gigantes como a do país, esse mesmo ponto vira bilhões. Por isso o mercado olha tanto para o fiscal. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao acompanhar o Orçamento"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Achar que Orçamento aprovado é dinheiro liberado:** o governo ainda pode bloquear ou contingenciar gastos ao longo do ano (veja [bloqueio e contingenciamento](#materia-bloqueio-e-contingenciamento-no-orcamento-qual-a-diferenca)).",
+    "**Tratar rumor de pacote como lei:** até virar lei, o texto pode mudar.",
+    "**Decidir investimento só pela manchete:** o dia do anúncio costuma ser de muita oscilação. Mantenha a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) em dia e entenda [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) antes de qualquer escolha."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Orçamento 2027",
+   "center": "Orçamento 2027",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "PLOA vira LOA",
+      "Receitas e despesas"
+     ]
+    },
+    {
+     "label": "Caminho",
+     "items": [
+      "Governo envia",
+      "Congresso vota",
+      "Sanção"
+     ]
+    },
+    {
+     "label": "Ajuste fiscal",
+     "items": [
+      "Corta gastos",
+      "Aumenta receitas"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros",
+      "Dólar",
+      "Bolsa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que significa PLOA?",
+     "a": "Projeto de Lei Orçamentária Anual: a proposta do governo de receitas e despesas para o ano seguinte, que o Congresso precisa votar."
+    },
+    {
+     "q": "O novo pacote fiscal já está valendo?",
+     "a": "Não. Até esta manhã de 7/12 o governo ainda articulava o texto com os presidentes da Câmara e do Senado."
+    },
+    {
+     "q": "Quando está prevista a votação do Orçamento?",
+     "a": "A previsão é de 17/12, mas calendários do Congresso podem ser alterados."
+    },
+    {
+     "q": "O Orçamento aprovado garante que todo gasto será feito?",
+     "a": "Não. O governo pode bloquear ou contingenciar despesas durante o ano."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja como funciona a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e por que ela influencia o que você ganha na renda fixa. Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}

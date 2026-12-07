@@ -1,0 +1,183 @@
+{
+ "slug": "super-quarta-o-que-e-e-como-copom-fed-e-focus-mexem-com-o-seu-dinheiro",
+ "title": "Super Quarta: o que é e como Copom, Fed e Focus mexem com o seu dinheiro",
+ "subtitle": "A última Super Quarta do ano é nesta semana. Entenda quem decide os juros, o que é o Boletim Focus e o que observar sem cair em mito.",
+ "category": "educacao",
+ "date": "2026-12-07",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Super Quarta: entenda o que é, o que fazem o Copom e o Fed, o que é o Boletim Focus e como a Selic de 13,75% afeta Tesouro, CDB e o seu dinheiro.",
+ "focus_kw": "Super Quarta",
+ "tags": [
+  "Super Quarta",
+  "Copom e Fed",
+  "Boletim Focus",
+  "O que é Selic",
+  "Decisão de juros",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Copom",
+   "url": "https://www.bcb.gov.br/controleinflacao/copom"
+  },
+  {
+   "t": "Banco Central do Brasil - Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Super Quarta (Copom e Fed) e Boletim Focus",
+  "ref": "07/12"
+ },
+ "source_doc": "Relatório de Tendências - 07/12 - 07h20 (Drive id 1NwA5ZOKUDNzt6LxPVJuYUD2nJmN1Cc_fXs8wfPRmKaQ)",
+ "source_topic": "Super Quarta (Copom e Fed) e Boletim Focus",
+ "image": "assets/covers/super-quarta-o-que-e-e-como-copom-fed-e-focus-mexem-com-o-seu-dinheiro.jpg",
+ "image_alt": "Fachada de prédio de vidro azul com balança de latão e moedas em primeiro plano ao amanhecer",
+ "canva_media_id": "MAHdCwLYnYM",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **Super Quarta** é o nome dado ao dia em que o Copom, do Brasil, e o Fed, dos Estados Unidos, anunciam suas decisões de juros. A última do ano é na **quarta-feira, 9/12**, e a semana começa com o Boletim Focus, divulgado nesta segunda (7/12) às 08h25. Análises de mercado citam expectativa de **manutenção da Selic em 13,75% ao ano**; a decisão, porém, só é conhecida na quarta."
+  },
+  {
+   "type": "h2",
+   "text": "Copom, Fed e Focus: quem é quem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Copom:** Comitê de Política Monetária do Banco Central do Brasil. Ele define a meta da **Selic**, a taxa básica de juros do país.",
+    "**Fed:** o banco central dos Estados Unidos. Os juros de lá influenciam o dólar e o fluxo de dinheiro para países como o Brasil.",
+    "**Boletim Focus:** pesquisa semanal do Banco Central, publicada às segundas, que reúne as projeções de economistas para Selic, inflação, PIB e câmbio. Ele **não decide nada**: mostra o que o mercado espera."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que a Selic importa para o seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "A Selic é a referência para boa parte dos juros da economia. Quando ela sobe, investimentos de renda fixa tendem a render mais, mas crédito e financiamentos ficam mais caros. Quando cai, acontece o inverso. Para o passo a passo, veja o guia da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e o exemplo de [quanto 0,25 ponto na Selic muda em R$ 100](#materia-copom-na-quarta-quanto-0-25-ponto-na-selic-muda-em-r-100)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 0,25 ponto em R$ 10.000",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, antes de impostos, supondo que o valor renda exatamente a taxa indicada por um ano:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Taxa ao ano",
+      "R$ 10.000 viram em 1 ano"
+     ],
+     "rows": [
+      [
+       "13,50%",
+       "R$ 11.350"
+      ],
+      [
+       "13,75%",
+       "R$ 11.375"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença é de R$ 25 em um ano. A decisão importa, mas o efeito de uma mudança pequena no seu bolso costuma ser menor do que o barulho do dia. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar na quarta-feira"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A decisão do Copom:** se mantém ou muda a Selic, e como o comunicado descreve os próximos passos.",
+    "**A decisão do Fed:** os juros americanos mexem com o dólar.",
+    "**A reação do mercado:** dólar e Bolsa costumam oscilar mais quando o resultado foge do que se esperava.",
+    "**O contexto fiscal:** a discussão do novo pacote antes da votação do Orçamento também pesa nos juros futuros."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns em dia de Super Quarta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Achar que o Focus decide os juros:** ele só reúne apostas de economistas.",
+    "**Agir no impulso:** em dia de decisão há muita oscilação de curto prazo. Antes de qualquer escolha, mantenha a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entenda [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona).",
+    "**Ignorar o texto do comunicado:** muitas vezes o mercado reage mais ao tom do que à decisão em si."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Super Quarta",
+   "center": "Super Quarta",
+   "branches": [
+    {
+     "label": "Quem decide",
+     "items": [
+      "Copom (Brasil)",
+      "Fed (EUA)"
+     ]
+    },
+    {
+     "label": "Focus",
+     "items": [
+      "Pesquisa semanal",
+      "Só mostra expectativas"
+     ]
+    },
+    {
+     "label": "Selic",
+     "items": [
+      "Hoje 13,75% ao ano",
+      "Afeta renda fixa e crédito"
+     ]
+    },
+    {
+     "label": "Atenção",
+     "items": [
+      "Oscilação no dia",
+      "Tom do comunicado"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a Super Quarta?",
+     "a": "É o dia em que o Copom e o Fed anunciam, quase juntos, suas decisões de juros. A de dezembro é na quarta, 9/12."
+    },
+    {
+     "q": "O Boletim Focus define a Selic?",
+     "a": "Não. O Focus reúne projeções de economistas; quem define a Selic é o Copom."
+    },
+    {
+     "q": "Qual é a Selic hoje?",
+     "a": "A meta vigente é de 13,75% ao ano, segundo as referências usadas neste portal."
+    },
+    {
+     "q": "Preciso mudar meus investimentos por causa da decisão?",
+     "a": "Este conteúdo é educativo e não recomenda compra ou venda. Avalie seu objetivo, prazo e perfil."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Leia sobre [PEC fiscal](#materia-pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso) e entenda como o fiscal conversa com os juros. Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
