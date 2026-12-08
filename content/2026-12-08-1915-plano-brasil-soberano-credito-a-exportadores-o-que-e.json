@@ -1,0 +1,183 @@
+{
+ "slug": "plano-brasil-soberano-credito-a-exportadores-o-que-e",
+ "title": "Plano Brasil Soberano: o que é o crédito de R$ 13,5 bilhões a mais para exportadores",
+ "subtitle": "Nova lei publicada nesta terça amplia o dinheiro para empresas afetadas por tarifas dos EUA e por conflitos no Oriente Médio. Entenda como funciona.",
+ "category": "educacao",
+ "date": "2026-12-08",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "Plano Brasil Soberano ganha mais R$ 13,5 bilhões: veja quem pode ser atendido, o papel do BNDES e a diferença entre empréstimo e subsídio.",
+ "focus_kw": "Plano Brasil Soberano",
+ "tags": [
+  "Plano Brasil Soberano",
+  "BNDES",
+  "Exportadores",
+  "Tarifas dos EUA",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Senado Notícias: Plano Brasil Soberano terá mais R$ 13,5 bilhões para financiar exportadores",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/plano-brasil-soberano-tera-mais-r-13-5-bilhoes-para-financiar-exportadores"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Plano Brasil Soberano",
+  "ref": "08/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 08/12 19:15)",
+ "source_topic": "Plano Brasil Soberano",
+ "image": "assets/covers/plano-brasil-soberano-credito-a-exportadores-o-que-e.jpg",
+ "image_alt": "Porto de cargas com contêineres, guindastes e navio ao amanhecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Plano Brasil Soberano** é um assunto em alta nesta terça (8/12): foi publicada no Diário Oficial a **Lei 15.576/2026**, que libera mais **R$ 13,5 bilhões** para financiar exportadores. O valor se soma aos R$ 15 bilhões autorizados originalmente. A lei vem da Medida Provisória 1.379/2026."
+  },
+  {
+   "type": "h2",
+   "text": "O que é e para quem"
+  },
+  {
+   "type": "p",
+   "text": "É uma linha de **crédito** para empresas exportadoras afetadas pelas tarifas impostas pelos Estados Unidos e pelos conflitos no Oriente Médio. Tarifa é um imposto cobrado na entrada do produto em outro país: encarece a mercadoria brasileira e pode reduzir vendas."
+  },
+  {
+   "type": "h2",
+   "text": "Como o dinheiro chega"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O **BNDES**, banco público de desenvolvimento, monta o plano de aplicação dos recursos.",
+    "Um conselho com vários ministérios precisa aprovar esse plano.",
+    "Os recursos podem ser combinados com verbas próprias do BNDES.",
+    "Segundo a relatora no Senado, os financiamentos são reembolsáveis, ou seja, precisam ser pagos de volta."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A relatora informou ainda que, nas duas primeiras edições, foram aprovados mais de R$ 27 bilhões em mais de 1,7 mil operações. A notícia oficial não informa as taxas de juros desta nova etapa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: tarifa e crédito em R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um produto brasileiro custa o equivalente a R$ 100 na chegada a outro país. Com uma tarifa hipotética de 25%, passa a custar R$ 125 ao comprador, que pode procurar outro fornecedor."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Preço ao comprador"
+     ],
+     "rows": [
+      [
+       "Sem tarifa",
+       "R$ 100"
+      ],
+      [
+       "Tarifa hipotética de 25%",
+       "R$ 125"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O crédito não apaga a tarifa. Ele dá fôlego de caixa para a empresa se adaptar, e depois o empréstimo precisa ser pago."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que importa para o investidor"
+  },
+  {
+   "type": "p",
+   "text": "Empresas que exportam sentem o efeito de tarifas e do câmbio ao mesmo tempo. Um [dólar mais alto](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos) aumenta a receita em reais de quem vende fora, mas encarece insumos importados. Ter acesso a crédito não garante lucro nem alta das ações. Isso vale também para papéis abaixo de R$ 10: preço baixo não significa que a ação está barata."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confundir empréstimo com doação.",
+    "Presumir que toda exportadora da Bolsa será atendida.",
+    "Comprar ação só porque o setor apareceu em uma lei.",
+    "Esquecer que dívida nova também pesa no balanço."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Fique atento ao plano de aplicação do BNDES, às regras de acesso, às taxas e ao que cada companhia divulgar em seus comunicados."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Plano Brasil Soberano",
+   "center": "Brasil Soberano",
+   "branches": [
+    {
+     "label": "Valor",
+     "items": [
+      "R$ 13,5 bi novos",
+      "R$ 15 bi originais"
+     ]
+    },
+    {
+     "label": "Público",
+     "items": [
+      "Exportadores",
+      "Afetados por tarifas"
+     ]
+    },
+    {
+     "label": "Operação",
+     "items": [
+      "BNDES",
+      "Conselho aprova"
+     ]
+    },
+    {
+     "label": "Atenção",
+     "items": [
+      "É empréstimo",
+      "Taxas e regras"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O dinheiro é a fundo perdido?",
+     "a": "Não segundo a relatora: os financiamentos são reembolsáveis."
+    },
+    {
+     "q": "Quem organiza a aplicação?",
+     "a": "O BNDES elabora o plano, que depende de aprovação de um conselho interministerial."
+    },
+    {
+     "q": "Pessoa física pode pegar o crédito?",
+     "a": "A notícia oficial fala em empresas exportadoras afetadas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Está começando? Leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdLiHPkdw"
+}

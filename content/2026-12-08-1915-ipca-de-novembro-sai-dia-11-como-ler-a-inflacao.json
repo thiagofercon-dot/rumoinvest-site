@@ -1,0 +1,225 @@
+{
+ "slug": "ipca-de-novembro-sai-dia-11-como-ler-a-inflacao",
+ "title": "IPCA de novembro sai dia 11: como ler a inflação e o que ela faz com seus R$ 100",
+ "subtitle": "O IBGE divulga o índice na sexta-feira. Aprenda a diferença entre o número do mês, o do ano e o de 12 meses, e como calcular o ganho acima da inflação.",
+ "category": "educacao",
+ "date": "2026-12-08",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "IPCA de novembro sai em 11/12: entenda mês, ano e 12 meses, a diferença para o IPCA-15 e calcule o ganho real com um exemplo em R$ 100.",
+ "focus_kw": "IPCA de novembro",
+ "tags": [
+  "IPCA de novembro",
+  "O que é IPCA",
+  "Inflação hoje",
+  "Juro real",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: IPCA fica em 0,14% em outubro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "IPCA de novembro",
+  "ref": "08/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 08/12 19:15)",
+ "source_topic": "IPCA de novembro",
+ "image": "assets/covers/ipca-de-novembro-sai-dia-11-como-ler-a-inflacao.jpg",
+ "image_alt": "Carrinho de supermercado com alimentos em corredor de mercado",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IPCA de novembro** é um assunto em alta nesta semana: a divulgação está prevista para sexta-feira (11/12), às 9h. O IPCA é a inflação oficial do Brasil, calculada pelo IBGE, e serve de referência para a meta que o Banco Central persegue."
+  },
+  {
+   "type": "h2",
+   "text": "O que o índice mede"
+  },
+  {
+   "type": "p",
+   "text": "O IPCA acompanha o preço de uma cesta de produtos e serviços consumidos por famílias com renda de 1 a 40 salários mínimos. São **nove grupos**, como alimentação, habitação, transportes, saúde e educação. Cada um tem um peso: o que as famílias mais gastam influencia mais o resultado."
+  },
+  {
+   "type": "h2",
+   "text": "Três números diferentes"
+  },
+  {
+   "type": "p",
+   "text": "Os dados mais recentes são os de **outubro**:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Medida",
+    "Outubro/2026",
+    "O que mostra"
+   ],
+   "rows": [
+    [
+     "No mês",
+     "0,14%",
+     "Variação só de outubro"
+    ],
+    [
+     "No ano",
+     "4,10%",
+     "De janeiro a outubro"
+    ],
+    [
+     "Em 12 meses",
+     "4,63%",
+     "Os últimos 12 meses somados"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Há ainda o **IPCA-15**, uma prévia com coleta em período diferente. Em novembro, ele ficou em 0,22%. Prévia ajuda a calibrar a expectativa, mas não é o resultado final."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o ganho real com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 100 por um ano a 100% de um CDI de 13,65%, com IR de 17,5% sobre o rendimento, e inflação repetindo 4,63%."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Conta",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Rendimento bruto",
+       "R$ 13,65"
+      ],
+      [
+       "IR (17,5%)",
+       "R$ 2,39"
+      ],
+      [
+       "Saldo líquido",
+       "R$ 111,26"
+      ],
+      [
+       "Cesta que custava R$ 100",
+       "R$ 104,63"
+      ],
+      [
+       "Ganho real",
+       "cerca de 6,3%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O ganho real é (111,26 ÷ 104,63) − 1. As taxas e a inflação mudam, e rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que importa para juros e Bolsa"
+  },
+  {
+   "type": "p",
+   "text": "Inflação alta ou acima do esperado tende a manter os juros elevados por mais tempo. Isso favorece parte da renda fixa pós-fixada e pesa em empresas endividadas e em cotas de FIIs. O Copom decide a [Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) nesta quarta (9/12), antes da divulgação do IPCA."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que inflação menor significa preços caindo: normalmente significa que sobem **mais devagar**.",
+    "Comparar o rendimento de um ano com a inflação de um único mês.",
+    "Esquecer o Imposto de Renda ao calcular o ganho real.",
+    "Imaginar que sua inflação pessoal é igual ao índice."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar na sexta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O número do mês e o acumulado em 12 meses.",
+    "Quais grupos mais puxaram o resultado.",
+    "A comparação com a expectativa do mercado, que costuma mexer com os preços."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para aprofundar, veja [o que é juro real](#materia-selic-a-13-75-e-ipca-de-4-63-o-que-e-juro-real-e-quanto-rende-r-100-no-cdb)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IPCA",
+   "center": "IPCA",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Inflação oficial",
+      "IBGE"
+     ]
+    },
+    {
+     "label": "Leituras",
+     "items": [
+      "Mês",
+      "Ano",
+      "12 meses"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros",
+      "Poder de compra",
+      "Ativos"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Ganho real",
+      "Impostos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando sai o IPCA de novembro?",
+     "a": "A previsão é 11/12/2026, às 9h."
+    },
+    {
+     "q": "IPCA-15 e IPCA são iguais?",
+     "a": "Não. O IPCA-15 usa um período de coleta diferente e funciona como prévia."
+    },
+    {
+     "q": "Meu investimento precisa render mais que o IPCA?",
+     "a": "Para aumentar o poder de compra, o rendimento líquido de impostos precisa superar a inflação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Antes de investir, monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdLsKmfoc"
+}

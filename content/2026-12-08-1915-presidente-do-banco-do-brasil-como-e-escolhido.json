@@ -1,0 +1,201 @@
+{
+ "slug": "presidente-do-banco-do-brasil-como-e-escolhido",
+ "title": "Presidente do Banco do Brasil: como é escolhido e o que muda para quem tem BBAS3",
+ "subtitle": "A notícia de uma possível troca no comando mexeu com as ações. Entenda os requisitos da Lei das Estatais, as etapas da indicação e o que observar.",
+ "category": "educacao",
+ "date": "2026-12-08",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "Presidente do Banco do Brasil: veja como é a indicação, o que exige a Lei das Estatais e por que a notícia mexe com BBAS3. Exemplo com R$ 100.",
+ "focus_kw": "presidente do Banco do Brasil",
+ "tags": [
+  "Presidente do Banco do Brasil",
+  "BBAS3",
+  "Lei das Estatais",
+  "Ações de estatais",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Planalto: Lei 13.303/2016 (Lei das Estatais)",
+   "url": "https://planalto.gov.br/ccivil%5F03/_Ato2015-2018/2016/Lei/L13303.htm"
+  },
+  {
+   "t": "Planalto: Decreto 8.945/2016",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8945.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Troca no comando do Banco do Brasil",
+  "ref": "08/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 08/12 19:15)",
+ "source_topic": "Troca no comando do Banco do Brasil",
+ "image": "assets/covers/presidente-do-banco-do-brasil-como-e-escolhido.jpg",
+ "image_alt": "Sala de reunião de diretoria com mesa de madeira e cadeira da cabeceira em destaque",
+ "body": [
+  {
+   "type": "p",
+   "text": "A escolha do **presidente do Banco do Brasil** virou assunto em alta nesta terça (8/12). Segundo a imprensa, **Rossano Maranhão**, que já comandou o banco, pode ser indicado no lugar de Tarciana Medeiros. **Não houve confirmação oficial** até a publicação deste texto. As ações (BBAS3) subiram cerca de 7% no dia."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o governo participa da escolha"
+  },
+  {
+   "type": "p",
+   "text": "O Banco do Brasil é uma **sociedade de economia mista**: tem ações negociadas na Bolsa, mas quem controla é a União. Por isso a indicação para o comando parte do governo federal. Quem compra BBAS3 vira sócio minoritário, ou seja, participa dos resultados, mas não decide quem dirige a empresa."
+  },
+  {
+   "type": "h2",
+   "text": "O que a Lei das Estatais exige"
+  },
+  {
+   "type": "p",
+   "text": "A **Lei 13.303**, de 2016, vale também para o presidente de uma estatal. Entre os pontos:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Reputação ilibada** e notório conhecimento.",
+    "**Experiência mínima**, por um dos caminhos da lei (por exemplo, 10 anos na área de atuação da empresa ou 4 anos em certos cargos de direção).",
+    "**Formação acadêmica** compatível com o cargo.",
+    "**Vedações**: não podem ser indicados, entre outros, ministros, dirigentes de partido, parlamentares e quem atuou em campanha ou direção partidária nos últimos 36 meses."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "As etapas, de forma simples"
+  },
+  {
+   "type": "p",
+   "text": "Pelo **Decreto 8.945**, nas indicações feitas pela União, o nome passa por um **comitê de elegibilidade**, que tem oito dias úteis para opinar sobre requisitos e vedações, e segue para análise da Casa Civil. Depois vêm os atos formais previstos nas regras da própria empresa. Em outras palavras: um nome noticiado ainda não é um presidente empossado."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 e a notícia",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 100 em BBAS3 antes de uma alta de 7% passariam a valer cerca de R$ 107. Se depois a ação caísse 7%, o valor iria para cerca de R$ 99,51, e não voltaria a R$ 100."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Momento",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Início",
+       "R$ 100,00"
+      ],
+      [
+       "Alta de 7%",
+       "R$ 107,00"
+      ],
+      [
+       "Queda de 7% em seguida",
+       "R$ 99,51"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Preço que sobe com expectativa pode cair se ela não se confirmar. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que muda para quem pensa em dividendos"
+  },
+  {
+   "type": "p",
+   "text": "A troca de comando, sozinha, não altera um provento já anunciado. No longo prazo, o que pesa é o lucro, a política de distribuição e a forma de gestão. Vale revisar [como funcionam data-com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas) e acompanhar também a proposta de [CSLL maior para bancos](#materia-csll-dos-bancos-o-que-e-e-o-que-muda-com-aliquota-de-25)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comprar ou vender só por causa de um nome ainda não confirmado.",
+    "Achar que um presidente novo muda os resultados em poucas semanas.",
+    "Concentrar todo o dinheiro em uma única ação, mesmo de empresa conhecida."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Acompanhe o comunicado oficial do banco (fato relevante), a conclusão da análise do indicado e os próximos balanços."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: comando do Banco do Brasil",
+   "center": "Presidente do BB",
+   "branches": [
+    {
+     "label": "Controle",
+     "items": [
+      "União controla",
+      "Ações na Bolsa"
+     ]
+    },
+    {
+     "label": "Requisitos",
+     "items": [
+      "Experiência",
+      "Formação",
+      "Sem vedações"
+     ]
+    },
+    {
+     "label": "Etapas",
+     "items": [
+      "Indicação",
+      "Comitê",
+      "Atos formais"
+     ]
+    },
+    {
+     "label": "Investidor",
+     "items": [
+      "Fato relevante",
+      "Lucro",
+      "Diversificar"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A troca já está confirmada?",
+     "a": "Não até a publicação deste texto: havia apenas notícias de imprensa."
+    },
+    {
+     "q": "Qualquer pessoa pode presidir o BB?",
+     "a": "Não. A Lei das Estatais exige experiência e formação e traz vedações."
+    },
+    {
+     "q": "A mudança cancela dividendos anunciados?",
+     "a": "Uma troca de comando, por si só, não cancela provento já anunciado."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja o guia sobre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdLoO7vkI"
+}
