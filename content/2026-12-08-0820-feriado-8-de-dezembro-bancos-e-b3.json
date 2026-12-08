@@ -1,0 +1,54 @@
+{
+ "slug": "feriado-8-de-dezembro-bancos-fecham-b3-funciona-e-o-que-fazer-com-boletos",
+ "title": "Feriado 8 de dezembro: bancos fecham? B3 funciona? Entenda em 5 minutos",
+ "subtitle": "Em algumas cidades as agências não abrem nesta terça, mas a Bolsa tem pregão normal. Veja o que muda para boletos, Pix e investimentos.",
+ "category": "educacao",
+ "date": "2026-12-08",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Feriado 8 de dezembro: veja onde os bancos fecham, por que a B3 funciona, como ficam Pix e boletos e quais dias a Bolsa ainda para em 2026.",
+ "focus_kw": "feriado 8 de dezembro",
+ "tags": ["Feriado 8 de dezembro", "Bancos abrem no feriado", "B3 funciona hoje", "Boleto no feriado", "Calendário da Bolsa"],
+ "sources": [
+  {"t": "Presidência da República - Lei nº 7.089/1983 (juros em título vencido em feriado ou fim de semana)", "url": "https://planalto.gov.br/ccivil_03/leis/L7089.htm"}
+ ],
+ "trend": {"rank": 3, "term": "Feriado 8 de dezembro: bancos e B3", "ref": "08/12"},
+ "source_doc": "1g-UIXHKgSK2xnsFY_0x8driZl9Htk7AAPUflokXpCd8",
+ "source_topic": "Feriado 8 de dezembro / Funcionamento B3 e bancos",
+ "image": "assets/covers/feriado-8-de-dezembro-bancos-e-b3.jpg",
+ "image_alt": "Pessoa usa o celular em frente a uma agência bancária fechada",
+ "canva_media_id": "MAHdIwYQYsU",
+ "body": [
+  {"type": "p", "text": "O **feriado 8 de dezembro**, dia de Nossa Senhora da Conceição, é assunto em alta porque não vale para o país inteiro. É um feriado local: em algumas cidades o banco não abre, em outras o dia é comum. E a Bolsa tem **pregão normal** nesta terça-feira."},
+  {"type": "h2", "text": "Onde é feriado e o que acontece com os bancos"},
+  {"type": "p", "text": "Belo Horizonte, Salvador, Manaus e Maceió estão entre as cidades que param nesta data. Onde o dia é feriado, **as agências não abrem**. Como a regra muda de município para município, confira o calendário da sua cidade antes de sair de casa."},
+  {"type": "ul", "items": ["**Aplicativo e internet banking:** continuam disponíveis para consultar saldo e agendar pagamentos.", "**Pix:** funciona 24 horas, todos os dias.", "**Outros serviços:** prazos de transferências, resgates e atendimento podem variar. Confirme no seu banco."]},
+  {"type": "h2", "text": "Boleto que vence no feriado"},
+  {"type": "p", "text": "A **Lei nº 7.089/1983** proíbe bancos e instituições financeiras de cobrar juros de mora sobre título que vence em sábado, domingo ou feriado, desde que o pagamento seja feito no primeiro dia seguinte. Na prática, quem está numa cidade com feriado deve quitar a conta no próximo dia útil, ou antes, pelo aplicativo. Para impostos e taxas, siga o vencimento indicado pelo órgão que emitiu a guia."},
+  {"type": "h2", "text": "Por que a B3 abre mesmo assim"},
+  {"type": "p", "text": "A B3 publica um calendário próprio de dias sem negociação, e o 8 de dezembro não está nele. Por isso, quem mora em uma cidade em feriado também pode acompanhar e enviar ordens pela corretora. Depois desta data, o calendário da B3 para 2026 não prevê pregão nos dias:"},
+  {"type": "table", "head": ["Data", "Pregão na B3"], "rows": [["24/12 (quinta)", "Não há"], ["25/12 (sexta)", "Não há (Natal)"], ["31/12 (quinta)", "Não há"]]},
+  {"type": "giga", "title": "Giga explica: o boleto de R$ 100", "blocks": [
+    {"type": "p", "text": "Exemplo **ilustrativo**: você mora numa cidade em feriado e tem um boleto de R$ 100 vencendo hoje. Suponha que o atraso comum custasse multa de 2%."},
+    {"type": "table", "head": ["Quando paga", "Quanto paga"], "rows": [["Hoje, pelo app", "R$ 100"], ["No próximo dia útil (09/12)", "R$ 100"], ["Atraso depois disso (hipótese de multa)", "R$ 102 mais juros"]]},
+    {"type": "p", "text": "Os encargos reais estão no próprio boleto ou contrato. Na dúvida, pague antes: é o caminho mais simples."}
+  ]},
+  {"type": "h2", "text": "E para quem investe"},
+  {"type": "p", "text": "Pregão aberto não é motivo para agir. Se você acompanha BBAS3, TAEE4, MXRF11, GARE11 ou ações abaixo de R$ 10, elas são negociadas normalmente hoje e os preços podem oscilar. Antes de enviar uma ordem, veja se há dinheiro disponível na corretora, já que uma transferência feita de última hora pode ter prazo diferente. Para dinheiro de curto prazo, vale entender a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."},
+  {"type": "h2", "text": "Erros comuns"},
+  {"type": "ul", "items": ["**Achar que feriado na sua cidade fecha a Bolsa:** não fecha.", "**Achar que todo mundo está de folga:** o vencimento só muda onde há feriado oficial.", "**Deixar para pagar na agência:** ela pode estar fechada."]},
+  {"type": "mindmap", "title": "Mapa mental: feriado de 8 de dezembro", "center": "8 de dezembro", "branches": [
+    {"label": "Bancos", "items": ["Fecham onde é feriado", "App disponível"]},
+    {"label": "Pagamentos", "items": ["Pix 24 horas", "Boleto: dia seguinte útil"]},
+    {"label": "Bolsa", "items": ["Pregão normal", "Para em 24, 25 e 31/12"]},
+    {"label": "Cuidados", "items": ["Ver calendário local", "Programar pagamentos"]}
+  ]},
+  {"type": "faq", "title": "Perguntas frequentes", "items": [
+    {"q": "A B3 funciona em 8 de dezembro de 2026?", "a": "Sim. A data não está entre os dias sem negociação do calendário da B3."},
+    {"q": "Os bancos abrem no dia 8 de dezembro?", "a": "Depende da cidade. Onde há feriado local, as agências ficam fechadas."},
+    {"q": "Posso fazer Pix no feriado?", "a": "Sim, o Pix funciona 24 horas por dia, todos os dias."},
+    {"q": "Quando a Bolsa para de novo em 2026?", "a": "Não há pregão em 24, 25 e 31 de dezembro."}
+  ]},
+  {"type": "cta", "title": "Continue aprendendo", "text": "Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e entenda [a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."}
+ ]
+}
