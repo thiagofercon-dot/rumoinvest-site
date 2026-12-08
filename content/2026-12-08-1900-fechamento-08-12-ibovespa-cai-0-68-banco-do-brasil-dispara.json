@@ -1,0 +1,165 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-08-12-ibovespa-cai-0-68-banco-do-brasil-dispara",
+ "title": "Ibovespa cai 0,68% na sexta baixa seguida; Banco do Brasil dispara cerca de 7%",
+ "subtitle": "Preocupação com as contas públicas pesou na Bolsa e levou o dólar a R$ 5,72. Nesta quarta, saem as decisões de juros do Copom e do Federal Reserve.",
+ "category": "mercado",
+ "date": "2026-12-08",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 08/12: Ibovespa cai 0,68%, aos 167.726 pontos, dólar sobe a R$ 5,72 e BBAS3 dispara cerca de 7% na véspera da Super Quarta.",
+ "focus_kw": "fechamento Ibovespa 8 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "BBAS3",
+  "Super Quarta",
+  "Copom",
+  "FIIs hoje"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 08/12 - 18h (Drive id 1o84JxSI9IX1vXjjlC354nWTpfn5i55vMBZRl2_cIPTU)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa cai 0,68%, aos 167.726 pontos, na sexta queda seguida",
+  "Dólar sobe para R$ 5,72",
+  "Banco do Brasil sobe cerca de 7% com rumor de troca no comando"
+ ],
+ "image": "assets/covers/fechamento-08-12-ibovespa-cai-0-68-banco-do-brasil-dispara.jpg",
+ "image_alt": "Agência bancária iluminada em avenida de centro financeiro à noite",
+ "canva_media_id": "MAHdLqJ2F_I",
+ "body": [
+  {
+   "type": "p",
+   "text": "A Bolsa teve mais um dia no vermelho. Nesta terça-feira (8/12), o **Ibovespa**, principal índice da B3, recuou **0,68%**, aos **167.726 pontos**, na **sexta queda seguida**. O **dólar** subiu cerca de 0,6%, para **R$ 5,72**. O termômetro é **Alerta**."
+  },
+  {
+   "type": "h2",
+   "text": "Contas públicas seguem no centro"
+  },
+  {
+   "type": "p",
+   "text": "O mercado continuou digerindo o **pacote fiscal**, o conjunto de medidas do governo para controlar gastos e arrecadar mais. A dúvida é se ele será suficiente e se passará no Congresso. Os **juros futuros**, que mostram quanto o mercado espera de juros nos próximos anos, passaram de **14% ao ano** em prazos mais longos."
+  },
+  {
+   "type": "p",
+   "text": "O Banco Central vendeu **US$ 2 bilhões** em dois leilões de linha (venda de dólares com compromisso de recompra), e a moeda terminou abaixo da máxima do dia. Entenda [como funciona o leilão de linha](#materia-leilao-de-linha-do-banco-central-o-que-e-e-o-que-faz-com-o-dolar)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-08-12-ibovespa-cai-0-68-banco-do-brasil-dispara-1.jpg",
+   "alt": "Vista aérea da Avenida Paulista ao entardecer, com trânsito e prédios iluminados"
+  },
+  {
+   "type": "h2",
+   "text": "Banco do Brasil na contramão"
+  },
+  {
+   "type": "p",
+   "text": "O destaque foi o **Banco do Brasil (BBAS3)**, com alta de cerca de **7%**, que ajudou o índice a reduzir as perdas. O motivo foi a notícia de que **Rossano Maranhão**, que já presidiu o banco, pode ser indicado para o comando. **Não houve confirmação oficial** até o fechamento. O banco tem pagamento de proventos previsto para quinta (10/12)."
+  },
+  {
+   "type": "p",
+   "text": "Já as construtoras, sensíveis aos juros altos, caíram forte: **Tenda (TEND3)** perdeu cerca de 6%, e **MRV (MRVE3)**, **Cury (CURY3)** e **Cyrela (CYRE3)**, em torno de 5% ou mais. A **PRIO3** subiu, com o petróleo em alta. Entre as ações abaixo de R$ 10, a **Natura (NATU3)** avançou mais de 2%."
+  },
+  {
+   "type": "h2",
+   "text": "FIIs: dia de pouca variação nos citados"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fundo",
+    "Preço",
+    "No dia"
+   ],
+   "rows": [
+    [
+     "MXRF11",
+     "R$ 8,76",
+     "estável"
+    ],
+    [
+     "GARE11",
+     "R$ 7,99",
+     "-0,13%"
+    ],
+    [
+     "HGLG11",
+     "R$ 142,00",
+     "-0,69%"
+    ],
+    [
+     "KNCR11",
+     "R$ 102,44",
+     "+0,02%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O **KNCR11** tem pagamento de **R$ 1,00 por cota** em 11/12. **MXRF11** (R$ 0,095) e **HGLG11** (R$ 1,17) pagam em 14/12, para quem tinha as cotas na data-com de 30/11."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-08-12-ibovespa-cai-0-68-banco-do-brasil-dispara-2.jpg",
+   "alt": "Complexo de edifícios corporativos com jardins ao anoitecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um único dia",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: quanto virariam R$ 100 posicionados desde o fechamento de segunda, sem contar custos e impostos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "R$ 100 em",
+      "Ao fim de terça"
+     ],
+     "rows": [
+      [
+       "BBAS3",
+       "cerca de R$ 107"
+      ],
+      [
+       "TEND3",
+       "cerca de R$ 94"
+      ],
+      [
+       "100% do CDI (13,65% ao ano)",
+       "cerca de R$ 100,05, antes do IR"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A ação pode ganhar ou perder muito em poucas horas. A renda fixa pós-fixada anda devagar e com mais previsibilidade. Um dia não diz nada sobre o futuro: antes de pensar em risco, vale montar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora e a Super Quarta"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o **S&P 500** subiu **0,48%**, o Dow Jones, **0,63%**, e o Nasdaq, **0,84%**. Para quarta (9/12), a expectativa predominante é de **Selic mantida em 13,75% ao ano** pelo Copom e de **alta de 0,25 ponto** nos juros dos EUA, hoje entre 3,75% e 4%. São projeções, não decisões. O comunicado do Copom deve ser lido com atenção ao que disser sobre o risco fiscal."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
