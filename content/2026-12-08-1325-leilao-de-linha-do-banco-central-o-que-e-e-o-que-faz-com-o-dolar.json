@@ -1,0 +1,204 @@
+{
+ "slug": "leilao-de-linha-do-banco-central-o-que-e-e-o-que-faz-com-o-dolar",
+ "title": "Leilão de linha do Banco Central: o que é e o que faz com o dólar",
+ "subtitle": "O BC ofertou até US$ 2 bilhões nesta terça, e mesmo assim a moeda abriu em alta. Entenda por que esse leilão não serve para fixar a cotação.",
+ "category": "educacao",
+ "date": "2026-12-08",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Leilão de linha: entenda a venda de dólares com recompra do Banco Central, a diferença para a venda definitiva e o efeito do dólar no seu bolso.",
+ "focus_kw": "leilão de linha",
+ "tags": [
+  "Leilão de linha",
+  "Dólar hoje",
+  "Banco Central dólar",
+  "Por que o dólar sobe",
+  "Câmbio para iniciantes"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - documentação das atuações no mercado de câmbio",
+   "url": "https://www.bcb.gov.br/conteudo/dadosabertos/BCBDepin/documentacao-atuacoes-mercado-cambio.pdf"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Dólar em alta e leilões do Banco Central",
+  "ref": "08/12"
+ },
+ "source_doc": "170EUynJFhtXf1FIarwbZithCNpK57Ay-qAq7zBe9kYM",
+ "source_topic": "Dólar em alta e leilões do Banco Central",
+ "image": "assets/covers/leilao-de-linha-do-banco-central-o-que-e-e-o-que-faz-com-o-dolar.jpg",
+ "image_alt": "Porto de contêineres com guindastes ao entardecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **leilão de linha** é uma venda de dólares pelo Banco Central **com compromisso de recompra**: o dinheiro sai agora e volta numa data marcada. É como um empréstimo de moeda estrangeira ao mercado. Nesta terça-feira (8), o BC ofertou até US$ 2 bilhões, com liquidação em 10/12 e recompras previstas para **02/02/2027** e **04/10/2027**."
+  },
+  {
+   "type": "h2",
+   "text": "Linha não é a mesma coisa que venda definitiva"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Operação",
+    "O que acontece",
+    "Para que costuma servir"
+   ],
+   "rows": [
+    [
+     "Leilão de linha",
+     "BC vende e recompra depois",
+     "Dar liquidez quando falta dólar"
+    ],
+    [
+     "Venda à vista",
+     "Dólar sai das reservas sem volta marcada",
+     "Atender demanda por moeda"
+    ],
+    [
+     "Swap cambial",
+     "Contrato acertado em reais",
+     "Oferecer proteção contra a alta"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Dezembro costuma ter mais remessas de empresas ao exterior, e a linha ajuda a evitar falta de moeda nesse período. Ela **não define um preço** para o dólar."
+  },
+  {
+   "type": "h2",
+   "text": "Então por que o dólar subiu?"
+  },
+  {
+   "type": "p",
+   "text": "Por volta das 9h55 desta terça, antes dos leilões, o dólar comercial estava em **R$ 5,756**, alta de 1,13%. Entre os motivos citados pelo mercado estavam as dúvidas sobre o pacote fiscal, o dólar mais forte lá fora e a espera pelas decisões de juros nos EUA e no Brasil, na quarta (9). O preço pode ter mudado muito ao longo do dia."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/leilao-de-linha-do-banco-central-o-que-e-e-o-que-faz-com-o-dolar-1.jpg",
+   "alt": "Silos de grãos e lavouras no interior do Brasil ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Como o câmbio chega até você"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Viagem e compras em dólar:** ficam mais caras.",
+    "**Preços internos:** insumos importados podem pressionar a inflação.",
+    "**Exportadoras:** recebem mais reais por dólar vendido, mas podem ter custos e dívidas em dólar."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: US$ 100 em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem IOF nem taxas, comparando o fechamento da véspera (cerca de R$ 5,69) com a cotação da manhã:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cotação",
+      "Custo de US$ 100"
+     ],
+     "rows": [
+      [
+       "R$ 5,69",
+       "R$ 569,00"
+      ],
+      [
+       "R$ 5,756",
+       "R$ 575,60"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença é de R$ 6,60. No cartão ou na casa de câmbio, o valor final é maior que o do dólar comercial."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Esperar que o leilão derrube o dólar na hora:** a linha trata de liquidez.",
+    "**Comprar moeda por susto:** quem tem viagem marcada pode dividir as compras ao longo do tempo para não depender de um único dia.",
+    "**Observar:** novos anúncios do BC, o andamento do pacote fiscal e os juros."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Antes de pensar em câmbio, vale ter a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) em reais, que é a moeda das suas contas."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: leilão de linha",
+   "center": "Leilão de linha",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Venda de dólar",
+      "Com recompra"
+     ]
+    },
+    {
+     "label": "Para que serve",
+     "items": [
+      "Liquidez",
+      "Período de remessas"
+     ]
+    },
+    {
+     "label": "O que não faz",
+     "items": [
+      "Não fixa preço",
+      "Não elimina o risco"
+     ]
+    },
+    {
+     "label": "Seu bolso",
+     "items": [
+      "Viagem",
+      "Inflação",
+      "Exportadoras"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O leilão de linha reduz as reservas para sempre?",
+     "a": "Não. Os dólares voltam ao BC na data da recompra."
+    },
+    {
+     "q": "Quem participa?",
+     "a": "Instituições autorizadas que operam câmbio com o BC, não a pessoa física."
+    },
+    {
+     "q": "Dólar alto é bom para a Bolsa?",
+     "a": "Depende da empresa. Exportadoras podem ganhar receita em reais, e quem importa pode pagar mais."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [os juros futuros](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem) e [a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Veja também [a CIDE-Digital](#materia-cide-digital-o-que-e-e-por-que-mexe-com-mglu3). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdKGQmrAo"
+}

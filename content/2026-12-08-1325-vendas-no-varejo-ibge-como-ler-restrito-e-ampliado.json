@@ -1,0 +1,199 @@
+{
+ "slug": "vendas-no-varejo-ibge-como-ler-restrito-e-ampliado",
+ "title": "Vendas no varejo: como ler os números do IBGE em 5 minutos",
+ "subtitle": "O comércio variou 0,1% em outubro, mas o varejo ampliado caiu 0,8%. Entenda a diferença e a relação com os juros.",
+ "category": "educacao",
+ "date": "2026-12-08",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Vendas no varejo: entenda a pesquisa do IBGE, a diferença entre restrito e ampliado, os dados de outubro de 2026 e o peso dos juros.",
+ "focus_kw": "vendas no varejo",
+ "tags": [
+  "Vendas no varejo",
+  "IBGE PMC",
+  "Varejo ampliado",
+  "Juros e consumo",
+  "O que é varejo restrito"
+ ],
+ "sources": [
+  {
+   "t": "IBGE - Pesquisa Mensal de Comércio (PMC)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9227-pesquisa-mensal-de-comercio.html"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Vendas no varejo (IBGE) e juros",
+  "ref": "08/12"
+ },
+ "source_doc": "170EUynJFhtXf1FIarwbZithCNpK57Ay-qAq7zBe9kYM",
+ "source_topic": "Vendas no varejo (IBGE) e juros",
+ "image": "assets/covers/vendas-no-varejo-ibge-como-ler-restrito-e-ampliado.jpg",
+ "image_alt": "Consumidora com carrinho de compras no corredor de um supermercado",
+ "body": [
+  {
+   "type": "p",
+   "text": "As **vendas no varejo** mostram se as famílias estão comprando mais ou menos. O IBGE mede isso todo mês na Pesquisa Mensal de Comércio. Os dados de outubro, divulgados nesta terça-feira (8), mostram um consumo quase parado."
+  },
+  {
+   "type": "h2",
+   "text": "Os números de outubro"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "Sobre setembro",
+    "Sobre outubro de 2025"
+   ],
+   "rows": [
+    [
+     "Varejo restrito",
+     "+0,1%",
+     "+1,7%"
+    ],
+    [
+     "Varejo ampliado",
+     "-0,8%",
+     "-1,9%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A comparação com o mês anterior tem **ajuste sazonal**, que retira efeitos típicos do calendário."
+  },
+  {
+   "type": "h2",
+   "text": "Restrito x ampliado"
+  },
+  {
+   "type": "p",
+   "text": "O **restrito** reúne atividades como supermercados, farmácias, roupas, móveis e combustíveis. O **ampliado** soma veículos, material de construção e atacado de alimentos. Como carro e obra costumam depender de crédito, o ampliado tende a sentir mais os juros."
+  },
+  {
+   "type": "p",
+   "text": "No mês, **supermercados (+1,1%)** foram a única das oito atividades do restrito a subir. Como pesam mais da metade do índice, seguraram o resultado. Veículos caíram 3,2% e material de construção, 4,2%."
+  },
+  {
+   "type": "h2",
+   "text": "Onde entram os juros"
+  },
+  {
+   "type": "p",
+   "text": "Com a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) em 13,75% ao ano, parcelar e financiar custa caro. As famílias adiam compras grandes e mantêm o essencial. O Copom decide sobre os juros nesta quarta-feira (9)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é 0,1%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que o comércio vendesse o equivalente a R$ 100 em um mês."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Mês seguinte"
+     ],
+     "rows": [
+      [
+       "Restrito (+0,1%)",
+       "R$ 100,10"
+      ],
+      [
+       "Ampliado (-0,8%)",
+       "R$ 99,20"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A pesquisa mede **volume**, ou seja, descontada a variação de preços. Os valores em reais servem só para visualizar o percentual."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que isso diz para quem investe"
+  },
+  {
+   "type": "p",
+   "text": "Dados fracos podem pesar sobre empresas de consumo, inclusive várias ações abaixo de R$ 10, mas cada negócio é diferente. Quem acompanha fundos de shoppings ou galpões pode observar vacância e inadimplência nos relatórios. Um único mês não forma tendência."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Misturar as comparações:** mensal e anual respondem perguntas diferentes.",
+    "**Olhar só o número geral:** os setores se comportam de formas distintas.",
+    "**Decidir por uma divulgação:** o IBGE pode revisar dados anteriores."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: vendas no varejo",
+   "center": "Varejo (IBGE)",
+   "branches": [
+    {
+     "label": "Restrito",
+     "items": [
+      "Supermercados",
+      "Roupas e móveis",
+      "+0,1% no mês"
+     ]
+    },
+    {
+     "label": "Ampliado",
+     "items": [
+      "Veículos",
+      "Construção",
+      "-0,8% no mês"
+     ]
+    },
+    {
+     "label": "Juros",
+     "items": [
+      "Crédito caro",
+      "Compras adiadas"
+     ]
+    },
+    {
+     "label": "Como ler",
+     "items": [
+      "Mês x ano",
+      "Olhar setores"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a PMC?",
+     "a": "É a Pesquisa Mensal de Comércio do IBGE, que acompanha o desempenho do varejo."
+    },
+    {
+     "q": "Por que o ampliado caiu se o restrito subiu?",
+     "a": "Porque veículos e material de construção, que só entram no ampliado, recuaram."
+    },
+    {
+     "q": "Varejo fraco faz os juros caírem?",
+     "a": "É um dos dados que o Copom observa, junto com inflação e expectativas. Sozinho não decide."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como funciona a reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e leia sobre [a CIDE-Digital e o varejo online](#materia-cide-digital-o-que-e-e-por-que-mexe-com-mglu3). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdKBU2x6c"
+}
