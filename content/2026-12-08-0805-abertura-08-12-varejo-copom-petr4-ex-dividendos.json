@@ -1,0 +1,126 @@
+{
+ "capa": "dia",
+ "slug": "abertura-08-12-varejo-copom-petr4-ex-dividendos",
+ "title": "Abertura 8/12: após cinco quedas do Ibovespa, mercado espera Copom e Fed",
+ "subtitle": "Dia tem dados do varejo, começo da reunião do Copom e PETR4 sem direito ao dividendo extraordinário. As decisões de juros saem amanhã.",
+ "category": "mercado",
+ "date": "2026-12-08",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 8/12: Ibovespa vem de cinco quedas. Veja varejo, Copom, Fed, dólar, PETR4 ex-dividendos e o pacote fiscal.",
+ "focus_kw": "abertura de mercado 08/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Super Quarta",
+  "Copom",
+  "PETR4 ex-dividendos",
+  "Selic"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: Pesquisa Mensal de Comércio",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9227-pesquisa-mensal-de-comercio.html"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 08/12 - 07h (Drive id 11NBdjoG0MFXcBELwXtW8n_AoC_mzKfca9XSc-Eqx0XQ)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou segunda em 168.867 pontos (-0,83%), a quinta queda seguida",
+  "Varejo de outubro sai às 9h e o Copom começa a se reunir",
+  "PETR4 passa a ser negociada sem o direito aos R$ 1,21 por ação"
+ ],
+ "image": "assets/covers/abertura-08-12-varejo-copom-petr4-ex-dividendos.jpg",
+ "image_alt": "Mesa com café, calculadora e notas de real diante de prédios ao amanhecer",
+ "canva_media_id": "MAHdIwnn3Ok",
+ "body": [
+  {
+   "type": "p",
+   "text": "A terça-feira começa com o mercado em **Alerta**. Como a B3 ainda não abriu, os números do pregão são os de segunda (7/12): o **Ibovespa** fechou em **168.867 pontos**, queda de **0,83%** e a quinta seguida. O **dólar** terminou perto de **R$ 5,69** e, por volta das 7h35 de hoje, rondava o mesmo nível (R$ 5,687)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-08-12-varejo-copom-petr4-ex-dividendos-1.jpg",
+   "alt": "Vista aérea da Avenida Paulista ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "O que ainda pesa: o pacote fiscal"
+  },
+  {
+   "type": "p",
+   "text": "O mercado segue digerindo as propostas do governo, entre elas a alta da **CSLL** (um imposto sobre o lucro) dos bancos de **20% para 25%** e a cobrança de **IOF** em novas emissões de **LCI e LCA** a partir de 2027. São propostas, que podem mudar. Entenda [o que muda com a CSLL dos bancos](#materia-csll-dos-bancos-o-que-e-e-o-que-muda-com-aliquota-de-25) e [o IOF em LCI e LCA](#materia-iof-em-lci-e-lca-o-que-muda-nas-novas-aplicacoes)."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda: varejo hoje, juros amanhã"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**9h:** o IBGE divulga as **vendas no varejo** de outubro, um termômetro do consumo das famílias.",
+    "**10h:** o **Copom** começa a reunião de dois dias.",
+    "**Quarta (9/12):** a chamada **Super Quarta**, com as decisões de juros do Copom e do Federal Reserve (o banco central dos EUA)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A expectativa de mercado citada no relatório desta manhã é de **Selic mantida em 13,75% ao ano** e de **alta de 0,25 ponto** nos juros dos EUA, para a faixa de 4% a 4,25%. São projeções, não decisões."
+  },
+  {
+   "type": "h2",
+   "text": "Lá fora"
+  },
+  {
+   "type": "p",
+   "text": "Na segunda, o **S&P 500** caiu **1,02%** e o **Nasdaq**, **1,49%**, com perdas em ações de tecnologia. Nesta manhã, os contratos futuros americanos ensaiavam recuperação (S&P 500 em alta de 0,37%). Na Ásia, as bolsas fecharam em alta: Tóquio subiu 0,65% e Hong Kong, 0,90%. O **petróleo Brent** estava quase estável, perto de **US$ 89,94** o barril, depois de cair 1,90% na véspera."
+  },
+  {
+   "type": "h2",
+   "text": "PETR4 e a agenda de proventos"
+  },
+  {
+   "type": "p",
+   "text": "A **PETR4** passa a ser negociada hoje **ex-dividendos**: quem comprar a partir de agora não recebe o provento extraordinário de cerca de **R$ 1,21 por ação**, que será pago em **23/12** a quem tinha o papel no fim do pregão de ontem. O **BBAS3** tem pagamento previsto para **10/12**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que a ação ajusta quando fica ex-dividendos",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: pense em uma caixa que vale R$ 100 e tem R$ 3 dentro, já prometidos a quem era dono até ontem. Quem compra hoje leva a caixa sem esses R$ 3, então tende a pagar perto de R$ 97."
+    },
+    {
+     "type": "p",
+     "text": "Com a ação é parecido: o preço de referência desconta o provento. Por isso uma queda no dia ex não significa, sozinha, que a empresa piorou. No caso da PETR4, quem tinha 100 ações no fim de segunda tem direito a cerca de R$ 121."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, caiu **0,19%** na segunda, aos **3.584,52 pontos**. Entre os pagamentos anunciados, o **KNCR11** distribui R$ 1,00 por cota em 11/12; em 14/12 é a vez do **MXRF11** (R$ 0,095) e do **HGLG11** (R$ 1,17)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-08-12-varejo-copom-petr4-ex-dividendos-2.jpg",
+   "alt": "Terminal portuário com contêineres e guindastes ao nascer do sol"
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Os números são de pré-abertura e do fechamento de 7/12 e podem mudar. Datas e valores de proventos podem ser alterados pelas empresas e fundos."
+  }
+ ]
+}
