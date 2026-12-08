@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "08/12/2026 14:41",
+ "updated": "08/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.222,54",
-     "v": -1.02
+     "p": "7.257,08",
+     "v": 0.48
     },
     {
      "t": "Dow Jones",
-     "p": "50.420,61",
-     "v": -0.67
+     "p": "50.738,80",
+     "v": 0.63
     },
     {
      "t": "Nasdaq",
-     "p": "23.826,04",
-     "v": -1.49
+     "p": "24.026,10",
+     "v": 0.84
     }
    ],
-   "fechamento": "07/12/2026"
+   "fechamento": "08/12/2026"
   },
   {
    "nome": "Europa",
@@ -86,16 +86,6 @@
    "title": "Money Times (Estadão Conteúdo): Crise política na França e expectativa por juros pressionam bolsas europeias; Stoxx 600 cai",
    "url": "https://www.moneytimes.com.br/europa-8-12-26-lils/",
    "data": "08/12/2026"
-  },
-  {
-   "title": "KRMG (Associated Press): How major US stock indexes fared Monday 12/7/2026",
-   "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
-   "data": "07/12/2026"
-  },
-  {
-   "title": "Jornal do Comércio: Bolsas de NY fecham em queda com noticiário corporativo e pressão de tecnos",
-   "url": "https://www.jornaldocomercio.com/economia/2026/12/1273163-bolsas-de-ny-fecham-em-queda-com-noticiario-corporativo-e-pressao-de-tecnos.html",
-   "data": "07/12/2026"
   }
  ]
 }
