@@ -1,5 +1,5 @@
 {
- "updated": "04/12/2026 07:25",
+ "updated": "08/12/2026 07:35",
  "itens": [
   {
    "t": "GARE11",
@@ -1339,9 +1339,9 @@
    "tipo": "JCP",
    "v": 0.1333,
    "com": "2025-12-29",
-   "pg": "2026-12-30",
+   "pg": "2026-12-11",
    "st": "anunciado",
-   "f": "xp"
+   "f": "b3"
   },
   {
    "t": "VBBR3",
@@ -1485,7 +1485,108 @@
    "pg": "2027-02-08",
    "st": "projecao",
    "f": "padrao"
+  },
+  {
+   "t": "BEES3",
+   "n": "Banestes",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.076536,
+   "com": "2026-12-03",
+   "pg": "2026-12-21",
+   "st": "anunciado",
+   "f": "avnews"
+  },
+  {
+   "t": "BEES4",
+   "n": "Banestes",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.076536,
+   "com": "2026-12-03",
+   "pg": "2026-12-21",
+   "st": "anunciado",
+   "f": "avnews"
+  },
+  {
+   "t": "ISAE3",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.302575,
+   "com": "2026-12-10",
+   "pg": "2026-12-22",
+   "st": "anunciado",
+   "f": "spacemoney"
+  },
+  {
+   "t": "ISAE4",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.302575,
+   "com": "2026-12-10",
+   "pg": "2026-12-22",
+   "st": "anunciado",
+   "f": "spacemoney"
   }
  ],
- "fontes": {}
+ "fontes": {
+  "inv10": [
+   "Investidor10 — agenda de dividendos",
+   "https://investidor10.com.br/acoes/dividendos/"
+  ],
+  "xp": [
+   "XP Investimentos — calendário de dividendos de novembro",
+   "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-novembro-de-2026/"
+  ],
+  "gaz": [
+   "Gazeta Mercantil — datas com da semana",
+   "https://gazetamercantil.com/dividendos-12-empresas-b3-data-com-novembro-2026"
+  ],
+  "irc": [
+   "Investir é Cuidar — agenda de novembro",
+   "https://investirecocaresocomecar.com.br/agenda-dividendos-novembro-2026/"
+  ],
+  "fiis": [
+   "Fiis.com.br — rendimentos anunciados",
+   "https://fiis.com.br/mxrf11/"
+  ],
+  "fiis2": [
+   "Fiis.com.br — pagamentos da semana",
+   "https://fiis.com.br/noticias/dividendos-ultima-semana-novembro-2026/"
+  ],
+  "rico": [
+   "Rico — calendário de FIIs de novembro",
+   "https://riconnect.rico.com.vc/analises/fiis-calendario-de-dividendos/"
+  ],
+  "clube": [
+   "Clube FII — tabela de dividendos",
+   "https://www.clubefii.com.br/fundos-imobiliarios/61818/tabela-de-dividendos"
+  ],
+  "padrao": [
+   "Projeção do RumoInvest: último rendimento anunciado e padrão de datas do fundo",
+   "#"
+  ],
+  "infomoney": [
+   "InfoMoney — agenda de dividendos de dezembro",
+   "https://www.infomoney.com.br/onde-investir/petrobras-ultrapar-e-gerdau-pagam-dividendos-em-dezembro-veja-a-agenda/"
+  ],
+  "avnews": [
+   "AVNews — comunicados de proventos",
+   "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-banestes-bees4-quem-recebe-o-jcp-e-quando-as-acoes-ficam-ex-direitos"
+  ],
+  "opetroleo": [
+   "O Petróleo — datas com de dezembro",
+   "https://opetroleo.com.br/petrobras-itau-copel-e-mais-7-empresas-veja-quem-ainda-da-direito-a-dividendos-em-2026/"
+  ],
+  "b3": [
+   "B3 Bora Investir — agenda de dividendos da semana",
+   "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/agenda-de-dividendos-isa-energia-isae4-e-petroreconcavo-recv3-remuneram-o-investidor-nesta-semana/"
+  ],
+  "spacemoney": [
+   "SpaceMoney — JCP da ISA Energia",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/isa-energia-isae4-jcp-data-com-2026-12-10"
+  ]
+ }
 }
