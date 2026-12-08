@@ -1,0 +1,204 @@
+{
+ "slug": "tesouro-prefixado-passa-de-14-o-que-muda-nos-seus-r-100",
+ "capa": "dia",
+ "title": "Tesouro Prefixado passa de 14%: o que muda para os seus R$ 100",
+ "subtitle": "Um dia após o pacote fiscal, as taxas dos prefixados subiram cerca de 0,20 ponto. Entenda por que isso muda o preço de quem já tem o título.",
+ "category": "renda-fixa",
+ "date": "2026-12-08",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Tesouro Prefixado passa de 14% em 08/12 após o pacote fiscal. Veja o que muda para quem vai investir e para quem já tem o título, com exemplo em R$ 100.",
+ "focus_kw": "Tesouro Prefixado 14%",
+ "tags": [
+  "Tesouro Prefixado",
+  "Tesouro Direto hoje",
+  "Marcação a mercado",
+  "Tesouro Selic",
+  "Copom"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/"
+  },
+  {
+   "t": "Banco Central: Copom e meta da taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "source_doc": "1lL9wlwpPrx0Bo76LfcbEXC0TTmvIxhVRZ9JNG_mZV3k",
+ "source_topic": "Tesouro Prefixado acima de 14% após pacote fiscal e abertura dos juros futuros (08/12)",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro Prefixado** amanheceu mais caro em juros nesta terça-feira (08/12). Na comparação com o fim da segunda, as taxas dos três prefixados subiram cerca de 0,20 ponto percentual. O Prefixado 2032, por exemplo, passou de 14,40% para **14,61% ao ano**. O movimento veio um dia depois do anúncio do pacote fiscal do governo, recebido com desconfiança pelo mercado."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título (manhã de 08/12)",
+    "Taxa ao ano"
+   ],
+   "rows": [
+    [
+     "Tesouro Prefixado 2029",
+     "14,12%"
+    ],
+    [
+     "Tesouro Prefixado 2032",
+     "14,61%"
+    ],
+    [
+     "Prefixado com Juros Semestrais 2037",
+     "14,68%"
+    ],
+    [
+     "Tesouro IPCA+ 2032",
+     "IPCA + 7,63%"
+    ],
+    [
+     "Tesouro IPCA+ 2040",
+     "IPCA + 7,30%"
+    ],
+    [
+     "Tesouro Selic 2031",
+     "Selic + 0,1211%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As taxas e os preços mudam ao longo do dia. Confira o valor no Tesouro Direto no momento da consulta."
+  },
+  {
+   "type": "h2",
+   "text": "Por que os juros subiram"
+  },
+  {
+   "type": "p",
+   "text": "Quando investidores ficam em dúvida sobre as contas públicas, passam a pedir um juro maior para emprestar dinheiro ao governo por prazos longos. Isso também apareceu nos **juros futuros** negociados na Bolsa: perto do meio-dia, o contrato para janeiro de 2029 ia a 14,035% (ante 13,805%)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/tesouro-prefixado-passa-de-14-o-que-muda-nos-seus-r-100-1.jpg",
+   "alt": "Avenida movimentada cercada de prédios no centro financeiro de São Paulo"
+  },
+  {
+   "type": "h2",
+   "text": "Taxa maior é boa notícia? Depende de que lado você está"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Quem vai comprar agora** e levar até o vencimento contrata a taxa do dia da compra.",
+    "**Quem já tem o prefixado** vê o preço do título cair quando a taxa sobe. É a **marcação a mercado**: a perda só se concretiza se houver venda antes do prazo.",
+    "**Quem tem Tesouro Selic** sente pouco essa oscilação, porque o rendimento acompanha a taxa básica."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no prefixado",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, antes de Imposto de Renda e taxa de custódia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Quanto fica"
+     ],
+     "rows": [
+      [
+       "R$ 100 rendendo 14,12% por 12 meses completos",
+       "cerca de R$ 114,12"
+      ],
+      [
+       "R$ 100 no Prefixado 2032 aplicados na segunda e avaliados na manhã de terça",
+       "cerca de R$ 99,13"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A primeira linha mostra só o efeito da taxa em um ano: se você vender antes do vencimento, o valor pode ser maior ou menor. A segunda mostra que o preço oscila de um dia para o outro. No vencimento, vale a taxa contratada."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E agora? O Copom decide amanhã"
+  },
+  {
+   "type": "p",
+   "text": "O Copom começou hoje a última reunião de 2026 e anuncia a decisão na quarta (09/12). A expectativa do mercado é de **Selic mantida em 13,75% ao ano**. Os prefixados, porém, refletem o que se espera dos juros por vários anos, e não apenas a decisão desta semana. Entenda melhor no guia sobre [a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: prefixado acima de 14%",
+   "center": "Tesouro Prefixado",
+   "branches": [
+    {
+     "label": "O que houve",
+     "items": [
+      "Taxas sobem cerca de 0,20 ponto",
+      "Dia seguinte ao pacote fiscal"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Taxa sobe, preço cai",
+      "Perda só se vender antes"
+     ]
+    },
+    {
+     "label": "Vantagem e risco",
+     "items": [
+      "Taxa conhecida na compra",
+      "Inflação pode reduzir o ganho"
+     ]
+    },
+    {
+     "label": "Antes de decidir",
+     "items": [
+      "Prazo do dinheiro",
+      "Reserva de emergência separada",
+      "IR e custos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre Tesouro Prefixado",
+   "items": [
+    {
+     "q": "Posso perder dinheiro no Tesouro Prefixado?",
+     "a": "Sim, se vender antes do vencimento depois de uma alta das taxas. Levando até o fim, vale a taxa contratada."
+    },
+    {
+     "q": "Prefixado serve para reserva de emergência?",
+     "a": "Ele pode oscilar justamente quando você precisa do dinheiro. Reserva costuma pedir baixa oscilação e resgate rápido."
+    },
+    {
+     "q": "Qual a diferença para o IPCA+?",
+     "a": "O IPCA+ paga a inflação mais uma taxa fixa. O prefixado paga só a taxa combinada, sem correção pela inflação."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja o guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "image": "assets/covers/tesouro-prefixado-passa-de-14-o-que-muda-nos-seus-r-100.jpg",
+ "image_alt": "Notas de real, pilhas de moedas, calculadora e xícara de café sobre uma mesa",
+ "canva_media_id": "MAHdKPpvKTc"
+}
