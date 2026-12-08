@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
-<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/acoes/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/fiis/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/renda-fixa/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
@@ -220,4 +220,5 @@
 <url><loc>https://rumoinvest.com/materia/csll-dos-bancos-o-que-e-e-o-que-muda-com-aliquota-de-25/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/gatilho-de-gastos-o-que-e-o-limite-de-1-8-proposto-na-pec/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/iof-em-lci-e-lca-o-que-muda-nas-novas-aplicacoes/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://rumoinvest.com/materia/abertura-08-12-varejo-copom-petr4-ex-dividendos/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 </urlset>
