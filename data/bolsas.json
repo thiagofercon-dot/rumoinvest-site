@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "08/12/2026 06:06",
+ "updated": "08/12/2026 14:41",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,26 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.976,93",
-     "v": 0.01
+     "p": "10.951,74",
+     "v": -0.23
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.790,08",
-     "v": -0.49
+     "p": "25.752,96",
+     "v": -0.18
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.346,75",
-     "v": -0.01
+     "p": "8.310,46",
+     "v": -0.43
+    },
+    {
+     "t": "Stoxx 600",
+     "p": "653,20",
+     "v": -0.27
     }
    ],
-   "fechamento": "07/12/2026"
+   "fechamento": "08/12/2026"
   },
   {
    "nome": "Ásia",
@@ -78,9 +83,9 @@
    "data": "08/12/2026"
   },
   {
-   "title": "O Povo (Agência Estado): Bolsas da Europa fecham sem direção única com incerteza sobre IA e possível aperto pelo BCE",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/07/bolsas-da-europa-fecham-sem-direcao-unica-com-incerteza-sobre-ia-e-possivel-aperto-pelo-bce.html",
-   "data": "07/12/2026"
+   "title": "Money Times (Estadão Conteúdo): Crise política na França e expectativa por juros pressionam bolsas europeias; Stoxx 600 cai",
+   "url": "https://www.moneytimes.com.br/europa-8-12-26-lils/",
+   "data": "08/12/2026"
   },
   {
    "title": "KRMG (Associated Press): How major US stock indexes fared Monday 12/7/2026",
