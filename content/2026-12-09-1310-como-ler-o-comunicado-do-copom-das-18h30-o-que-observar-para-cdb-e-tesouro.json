@@ -1,0 +1,191 @@
+{
+ "slug": "como-ler-o-comunicado-do-copom-das-18h30-o-que-observar-para-cdb-e-tesouro",
+ "capa": "dia",
+ "title": "Copom decide hoje às 18h30: como ler o comunicado e o que ele muda no CDB e no Tesouro",
+ "subtitle": "Além do número da Selic, o texto que acompanha a decisão ajuda a entender para onde os juros podem ir. Veja o que observar, com exemplo em R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-09",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Copom decide a Selic hoje, 9/12, às 18h30. Veja como ler o comunicado e o que ele pode mudar no CDB, no Tesouro Selic e nos prefixados, com exemplo em R$ 100.",
+ "focus_kw": "comunicado do Copom",
+ "tags": [
+  "Copom",
+  "Selic",
+  "Comunicado do Copom",
+  "CDB",
+  "Tesouro Selic",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: Copom e meta da taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Banco Central: relatório Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda sobre renda fixa)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (relatório do Drive de 09/12 12h sem seção de renda fixa)",
+ "source_topic": "Como ler o comunicado do Copom de 09/12 e efeito em CDB e Tesouro",
+ "image": "assets/covers/como-ler-o-comunicado-do-copom-das-18h30-o-que-observar-para-cdb-e-tesouro.jpg",
+ "image_alt": "Mesa com notas de real, calculadora e relógio diante de prédios do centro financeiro ao entardecer",
+ "canva_media_id": "MAHdQGbBkY0",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **comunicado do Copom** sai hoje, quarta-feira (09/12), às **18h30**, no fim da última reunião de 2026. A Selic está em **13,75% ao ano** e a expectativa do mercado é de manutenção: no Boletim Focus de 30/11, do Banco Central, a mediana para o fim de 2026 era 13,75%. Expectativa não é decisão e o resultado ainda não saiu."
+  },
+  {
+   "type": "p",
+   "text": "Quem investe em renda fixa costuma olhar só o número. Mas o texto que acompanha a decisão também conta, porque explica como o Banco Central enxerga a inflação e o que pode vir nas próximas reuniões."
+  },
+  {
+   "type": "h2",
+   "text": "O que procurar no comunicado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A decisão:** manter, subir ou cortar a Selic, e em quantos pontos.",
+    "**O balanço de riscos:** se o texto aponta mais risco de inflação alta ou de atividade fraca.",
+    "**O tom sobre os próximos passos:** se o Banco Central indica manter os juros altos por mais tempo ou abre espaço para cortes.",
+    "**A votação:** se a decisão foi unânime ou dividida."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Mudanças de tom costumam mexer mais com os **prefixados** e o **Tesouro IPCA+**, cujas taxas refletem os juros esperados para os próximos anos, do que com os pós-fixados, que acompanham a Selic do dia."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda no seu CDB e no Tesouro Selic"
+  },
+  {
+   "type": "p",
+   "text": "O **Tesouro Selic** e o **CDB que paga 100% do CDI** andam junto com a Selic. O CDI estava em 13,65% ao ano em 2 de dezembro, segundo o Banco Central. Se a Selic ficar parada, o ritmo de ganho tende a continuar parecido; se mudar, o rendimento muda dali em diante. O que já rendeu não volta atrás."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um CDB de 100% do CDI",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um ano inteiro, CDI constante, Imposto de Renda de 17,5% sobre o ganho (alíquota para prazos de 361 a 720 dias), sem custos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "CDI no ano",
+      "Antes do IR",
+      "Depois do IR"
+     ],
+     "rows": [
+      [
+       "13,40% (0,25 ponto a menos)",
+       "R$ 113,40",
+       "R$ 111,06"
+      ],
+      [
+       "13,65% (referência de 02/12)",
+       "R$ 113,65",
+       "R$ 111,26"
+      ],
+      [
+       "13,90% (0,25 ponto a mais)",
+       "R$ 113,90",
+       "R$ 111,47"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ou seja, 0,25 ponto muda cerca de **R$ 0,20 por ano em cada R$ 100**, depois do imposto. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E os prefixados e o IPCA+?"
+  },
+  {
+   "type": "p",
+   "text": "Quem leva um prefixado até o vencimento mantém a taxa contratada. Quem vende antes pode receber mais ou menos, porque o preço do título varia com as taxas do dia: é a marcação a mercado. Depois do comunicado, as taxas do Tesouro Direto podem se mexer no mesmo dia ou nos seguintes. Confira o valor na tela do Tesouro Direto na hora da operação."
+  },
+  {
+   "type": "callout",
+   "text": "Na sexta-feira (11/12), às 9h, o IBGE divulga o IPCA de novembro. Veja [como ler a inflação](#materia-ipca-de-novembro-sai-dia-11-como-ler-a-inflacao)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: comunicado do Copom",
+   "center": "Copom 09/12, 18h30",
+   "branches": [
+    {
+     "label": "Decisão",
+     "items": [
+      "Selic hoje: 13,75%",
+      "Manter, subir ou cortar"
+     ]
+    },
+    {
+     "label": "Texto",
+     "items": [
+      "Balanço de riscos",
+      "Sinal para as próximas reuniões"
+     ]
+    },
+    {
+     "label": "Pós-fixados",
+     "items": [
+      "Tesouro Selic",
+      "CDB de 100% do CDI"
+     ]
+    },
+    {
+     "label": "Prefixado e IPCA+",
+     "items": [
+      "Taxas refletem juros futuros",
+      "Preço oscila antes do prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o Copom e a renda fixa",
+   "items": [
+    {
+     "q": "O que é o Copom?",
+     "a": "É o Comitê de Política Monetária do Banco Central, que define a meta da taxa Selic. Veja o [guia da Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+    },
+    {
+     "q": "Se a Selic cair, meu CDB pós-fixado perde o que já rendeu?",
+     "a": "Não. O que já foi apurado fica. A mudança vale para o rendimento dali em diante."
+    },
+    {
+     "q": "CDI e Selic são a mesma coisa?",
+     "a": "São parecidos, mas não iguais. Entenda no texto sobre [o que é o CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi)."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e informativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Compare em [Tesouro Selic ou CDB de 100% do CDI](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano) e veja o guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
