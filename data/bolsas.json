@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "09/12/2026 14:45",
+ "updated": "09/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.257,08",
-     "v": 0.48
+     "p": "7.258,07",
+     "v": 0.01
     },
     {
      "t": "Dow Jones",
-     "p": "50.738,80",
-     "v": 0.63
+     "p": "50.735,17",
+     "v": -0.01
     },
     {
      "t": "Nasdaq",
-     "p": "24.026,10",
-     "v": 0.84
+     "p": "24.063,38",
+     "v": 0.16
     }
    ],
-   "fechamento": "08/12/2026"
+   "fechamento": "09/12/2026"
   },
   {
    "nome": "Europa",
@@ -85,6 +85,11 @@
   {
    "title": "Money Times (Estadão Conteúdo): Bolsas da Europa têm dia positivo à espera de decisão de juros nos EUA",
    "url": "https://www.moneytimes.com.br/europa-9-12-26-lils/",
+   "data": "09/12/2026"
+  },
+  {
+   "title": "Gazeta do Povo (EFE): Wall Street fecha misto após alta de juros do Fed",
+   "url": "https://www.gazetadopovo.com.br/economia/wall-street-fecha-misto-apos-alta-de-juros-do-fed-micron-sobe-11/",
    "data": "09/12/2026"
   }
  ]
