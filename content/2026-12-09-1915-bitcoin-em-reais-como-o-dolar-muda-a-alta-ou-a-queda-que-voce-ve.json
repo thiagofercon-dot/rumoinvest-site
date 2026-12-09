@@ -1,0 +1,195 @@
+{
+ "slug": "bitcoin-em-reais-como-o-dolar-muda-a-alta-ou-a-queda-que-voce-ve",
+ "title": "Bitcoin em reais: como o dólar muda a alta ou a queda que você vê",
+ "subtitle": "O Bitcoin passou de R$ 287 mil na tarde desta quarta, com o dólar em queda. Entenda por que o preço em reais depende de duas coisas ao mesmo tempo.",
+ "category": "educacao",
+ "date": "2026-12-09",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "focus_kw": "Bitcoin em reais",
+ "meta": "Bitcoin em reais: entenda como o dólar entra na conta do preço, por que a variação em reais difere da em dólar e veja um exemplo ilustrativo em R$.",
+ "tags": [
+  "Bitcoin em reais",
+  "Bitcoin hoje",
+  "Bitcoin e dólar",
+  "Câmbio e criptomoedas",
+  "Como funciona o Bitcoin"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 2,
+  "term": "Bitcoin acima de R$ 287 mil",
+  "ref": "09/12"
+ },
+ "source_doc": "1xC9I0K5JEYtsJP5SN3_6tPSjGc1YCxmASbOjoHjydkU",
+ "source_topic": "Bitcoin acima de R$ 287 mil",
+ "image": "assets/covers/bitcoin-em-reais-como-o-dolar-muda-a-alta-ou-a-queda-que-voce-ve.jpg",
+ "image_alt": "Moeda dourada genérica de criptomoeda ao lado de notas de real e uma calculadora",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Bitcoin em reais** virou assunto em alta nesta quarta-feira (9/12). No início da tarde, a criptomoeda era negociada perto de **R$ 287,4 mil**, com alta de cerca de **6,4%** no dia, segundo cotações do mercado por volta das 12h. No mesmo horário, o **dólar** caía cerca de 0,5%, e fechou o dia em **R$ 5,69** (queda de 0,66%). Parece só um número, mas ele esconde uma conta com duas partes."
+  },
+  {
+   "type": "h2",
+   "text": "O preço do Bitcoin nasce em dólar"
+  },
+  {
+   "type": "p",
+   "text": "O Bitcoin é negociado no mundo inteiro, e a referência principal do mercado é o preço em **dólar**. Quando você vê a cotação em reais, na prática está vendo uma conversão: **preço em dólar × cotação do dólar em reais**. Por isso, o que acontece no câmbio também entra no seu resultado."
+  },
+  {
+   "type": "h2",
+   "text": "Duas forças ao mesmo tempo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Preço em dólar:** sobe ou cai com a procura global pela criptomoeda, notícias e humor dos investidores.",
+    "**Câmbio:** se o dólar cai frente ao real, o mesmo Bitcoin vale menos reais; se o dólar sobe, vale mais.",
+    "Num dia como hoje, em que o dólar caiu, a alta em reais tende a ser **um pouco menor** do que a alta em dólar. Entenda o câmbio em [dólar alto: como ele afeta preços, juros e investimentos](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bitcoin-em-reais-como-o-dolar-muda-a-alta-ou-a-queda-que-voce-ve-1.jpg",
+   "alt": "Barra dourada sobre pedra escura envolvida por fios de fibra óptica iluminados"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do Bitcoin em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com números redondos e hipotéticos: imagine R$ 100 aplicados num ativo cotado em dólar, com o dólar a R$ 5,00."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Ativo em dólar",
+      "Dólar",
+      "Resultado em reais"
+     ],
+     "rows": [
+      [
+       "Início",
+       "US$ 20,00",
+       "R$ 5,00",
+       "R$ 100,00"
+      ],
+      [
+       "Ativo sobe 7%, dólar estável",
+       "US$ 21,40",
+       "R$ 5,00",
+       "R$ 107,00"
+      ],
+      [
+       "Ativo sobe 7%, dólar cai 1%",
+       "US$ 21,40",
+       "R$ 4,95",
+       "R$ 105,93"
+      ],
+      [
+       "Ativo estável, dólar sobe 3%",
+       "US$ 20,00",
+       "R$ 5,15",
+       "R$ 103,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Veja que o câmbio pode reduzir um ganho ou até gerar ganho sem o ativo se mexer. E o mesmo vale para perdas."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns de quem está começando"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que uma alta forte num dia indica tendência: a volatilidade é alta para os dois lados. Revise [por que +8,6% não desfaz -8,6%](#materia-bitcoin-sobe-8-6-em-um-dia-o-que-e-volatilidade-e-por-que-o-risco-continua).",
+    "Esquecer o câmbio ao comparar o próprio resultado com notícias que falam em dólar.",
+    "Colocar no Bitcoin o dinheiro da [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "Ignorar custos e tributação ao comprar por corretora, exchange ou fundo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Quem acompanha o tema pode olhar três coisas: a variação em dólar, a variação do câmbio e o peso que o ativo tem no total do patrimônio. Para muitos iniciantes, a ordem costuma ser primeiro dívidas e reserva, depois [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) com objetivos claros. Há também os ETFs negociados na B3, explicados em [o que é ETF de Bitcoin](#materia-bitcoin-em-queda-o-que-e-etf-de-bitcoin-e-como-equilibrar-risco-na-carteira). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Criptomoedas não têm garantia do FGC e podem oscilar muito em poucas horas. Este conteúdo é educativo e não é recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Bitcoin em reais",
+   "center": "Bitcoin em reais",
+   "branches": [
+    {
+     "label": "Preço em dólar",
+     "items": [
+      "Procura global",
+      "Notícias",
+      "Humor do mercado"
+     ]
+    },
+    {
+     "label": "Câmbio",
+     "items": [
+      "Dólar cai: menos reais",
+      "Dólar sobe: mais reais"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Volatilidade alta",
+      "Sem FGC",
+      "Custos e impostos"
+     ]
+    },
+    {
+     "label": "Antes de investir",
+     "items": [
+      "Reserva de emergência",
+      "Objetivo e prazo",
+      "Peso pequeno no total"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Por que o Bitcoin em reais sobe diferente do Bitcoin em dólar?",
+     "a": "Porque o preço em reais é o preço em dólar convertido pelo câmbio. Se o dólar cai no mesmo dia, a alta em reais fica menor."
+    },
+    {
+     "q": "O dólar alto é bom para quem tem Bitcoin?",
+     "a": "Ele aumenta o valor em reais, mas o câmbio também pode virar. Não dá para contar com isso como ganho certo."
+    },
+    {
+     "q": "Bitcoin tem garantia do FGC?",
+     "a": "Não. O FGC cobre produtos como CDB, LCI e LCA, dentro de limites, e não cobre criptomoedas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e entenda [a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdRp-7JEw"
+}

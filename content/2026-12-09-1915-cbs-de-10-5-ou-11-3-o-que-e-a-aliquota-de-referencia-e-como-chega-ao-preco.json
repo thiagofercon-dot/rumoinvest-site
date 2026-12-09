@@ -1,0 +1,177 @@
+{
+ "slug": "cbs-de-10-5-ou-11-3-o-que-e-a-aliquota-de-referencia-e-como-chega-ao-preco",
+ "title": "CBS de 10,5% ou 11,3%: o que é a alíquota de referência e como chega ao preço",
+ "subtitle": "O relator no Senado propôs reduzir a alíquota da CBS para 10,5% a partir de 2027. Entenda o que é esse número, por que ele mudou e o que ainda falta decidir.",
+ "category": "educacao",
+ "date": "2026-12-09",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "focus_kw": "alíquota da CBS",
+ "meta": "Alíquota da CBS: entenda o que é a alíquota de referência, por que o relator propôs 10,5% em vez de 11,3% e veja um exemplo ilustrativo em reais.",
+ "tags": [
+  "Alíquota da CBS",
+  "CBS 10,5%",
+  "Reforma tributária",
+  "O que é CBS",
+  "Imposto sobre consumo",
+  "IBS e CBS"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República - Lei Complementar nº 214/2025 (regulamenta IBS e CBS)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Alíquota da CBS de 10,5%",
+  "ref": "09/12"
+ },
+ "source_doc": "1xC9I0K5JEYtsJP5SN3_6tPSjGc1YCxmASbOjoHjydkU",
+ "source_topic": "Alíquota da CBS de 10,5%",
+ "image": "assets/covers/cbs-de-10-5-ou-11-3-o-que-e-a-aliquota-de-referencia-e-como-chega-ao-preco.jpg",
+ "image_alt": "Carrinho de supermercado com produtos sem marca em frente a um caixa de loja",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **alíquota da CBS** voltou a ser assunto em alta nesta quarta-feira (9/12). O relator do tema na Comissão de Assuntos Econômicos (CAE) do Senado, senador **Eduardo Braga** (MDB-AM), propôs fixar a alíquota de referência em **10,5%**, abaixo dos **11,3%** calculados pelo Tribunal de Contas da União (TCU). Segundo o senador, houve acordo com os técnicos da Fazenda e da Receita. A proposta ainda depende de votação."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a CBS"
+  },
+  {
+   "type": "p",
+   "text": "A **CBS (Contribuição sobre Bens e Serviços)** é o tributo federal criado pela reforma tributária para substituir o PIS e a Cofins. Ela funciona junto com o **IBS**, de estados e municípios. Os dois incidem sobre o consumo e seguem a lógica do crédito: cada etapa da cadeia paga só sobre o valor que acrescentou. Veja [como funciona o crédito de imposto](#materia-ibs-e-cbs-como-funciona-o-credito-de-imposto-no-novo-sistema). A cobrança da CBS começa em 2027."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a alíquota de referência"
+  },
+  {
+   "type": "p",
+   "text": "A reforma foi desenhada para **não aumentar a carga** sobre o consumo. A alíquota de referência é o percentual calculado para que a CBS arrecade, em proporção da economia, o mesmo que o PIS e a Cofins arrecadavam. O cálculo é técnico e foi feito pelo TCU, que chegou a 11,3%. Relembre [por que o Senado pediu explicações sobre os 11,3%](#materia-reforma-tributaria-e-cbs-o-que-e-a-aliquota-de-11-3-e-por-que-o-senado-pediu-explicacoes)."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o relator propôs 10,5%"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Sonegação menor:** o relatório considera que o chamado hiato de conformidade (o imposto devido que não é pago) será menor do que o TCU estimou, o que permite uma alíquota mais baixa para arrecadar o mesmo.",
+    "**Ano de referência:** o relatório sugere usar só a arrecadação de 2024 como base, e não a média de 2023 e 2024.",
+    "**Prazo:** se o Senado não fixar a alíquota a tempo, segundo a imprensa até 15/12, prevalece o número de 11,3%."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que 0,8 ponto muda no preço",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo** e simplificado: considere só a CBS sobre uma compra de R$ 100, sem o IBS, sem reduções e sem créditos ao longo da cadeia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Alíquota",
+      "CBS sobre R$ 100"
+     ],
+     "rows": [
+      [
+       "11,3%",
+       "R$ 11,30"
+      ],
+      [
+       "10,5%",
+       "R$ 10,50"
+      ],
+      [
+       "Diferença",
+       "R$ 0,80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na vida real, o preço final depende também do IBS, de alíquotas reduzidas para alguns produtos e de como as empresas repassam a mudança. O exemplo só mostra a ordem de grandeza."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que isso tem a ver com investimentos"
+  },
+  {
+   "type": "p",
+   "text": "Impostos sobre consumo mexem com preços, margens das empresas e inflação, o que influencia juros e Bolsa. Varejistas, como a **Magazine Luiza (MGLU3)**, ação abaixo de R$ 10, costumam ser citadas nesse debate. Fique atento a três pontos: a votação na CAE e no plenário, o número final aprovado e as regras de transição. Entenda também [como a Selic afeta o seu dinheiro](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "callout",
+   "text": "A alíquota de 10,5% é uma proposta do relator e ainda pode mudar. Conteúdo educativo, sem recomendação de compra ou venda de ativos."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: alíquota da CBS",
+   "center": "Alíquota da CBS",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Tributo federal",
+      "Substitui PIS e Cofins",
+      "Começa em 2027"
+     ]
+    },
+    {
+     "label": "Os números",
+     "items": [
+      "TCU: 11,3%",
+      "Relator: 10,5%",
+      "Diferença: 0,8 ponto"
+     ]
+    },
+    {
+     "label": "Por que mudou",
+     "items": [
+      "Menos sonegação prevista",
+      "Ano-base 2024"
+     ]
+    },
+    {
+     "label": "Próximos passos",
+     "items": [
+      "Votação na CAE",
+      "Plenário do Senado",
+      "Sem decisão: 11,3%"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A CBS de 10,5% já está valendo?",
+     "a": "Não. É a proposta do relator no Senado e ainda depende de votação. A cobrança da CBS começa em 2027."
+    },
+    {
+     "q": "CBS e IBS somam quanto?",
+     "a": "As alíquotas são definidas separadamente. Este artigo trata só da CBS, a parte federal."
+    },
+    {
+     "q": "A reforma aumenta o imposto sobre consumo?",
+     "a": "A regra é manter a carga. A alíquota de referência é calculada para arrecadar o mesmo que os tributos substituídos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e [quanto guardar na reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "canva_media_id": "MAHdRoD6EjU"
+}
