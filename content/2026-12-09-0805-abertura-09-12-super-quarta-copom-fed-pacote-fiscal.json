@@ -1,0 +1,106 @@
+{
+ "capa": "dia",
+ "slug": "abertura-09-12-super-quarta-copom-fed-pacote-fiscal",
+ "title": "Abertura 9/12: Super Quarta, Copom e Fed decidem juros após seis quedas do Ibovespa",
+ "subtitle": "Fed decide às 16h e o Copom às 18h30, enquanto a Câmara deve votar o pacote fiscal. Veja dólar, petróleo e a agenda de proventos.",
+ "category": "mercado",
+ "date": "2026-12-09",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 9/12: Super Quarta com Copom e Fed, pacote fiscal na Câmara, Ibovespa após seis quedas, dólar, petróleo e proventos de BBAS3 e RADL3.",
+ "focus_kw": "abertura de mercado 09/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Super Quarta",
+  "Copom",
+  "Fed",
+  "Ibovespa hoje",
+  "Selic"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 09/12 - 07h (Drive id 1USsp9mvWClijXmsqS_jhed-g01IKurEsu2QDdyWe9Us)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou ontem em 167.726 pontos (-0,68%), a sexta queda seguida",
+  "Fed decide às 16h e Copom às 18h30; expectativa é de Selic mantida em 13,75%",
+  "BBAS3 tem pagamento previsto para 10/12 e RADL3 tem data-com hoje"
+ ],
+ "image": "assets/covers/abertura-09-12-super-quarta-copom-fed-pacote-fiscal.jpg",
+ "image_alt": "Mesa de investidor com tablet, café e notas de real diante de prédios ao amanhecer",
+ "canva_media_id": "MAHdO0vJgUs",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quarta-feira começa em **Alerta**. É a **Super Quarta**: o Federal Reserve (Fed, o banco central dos EUA) decide os juros às **16h** e o Copom, às **18h30** (horário de Brasília). Como a B3 ainda não abriu, os números do pregão são os de ontem (8/12): o **Ibovespa** fechou em **167.726 pontos**, queda de **0,68%** e a sexta seguida. O **dólar** fechou perto de **R$ 5,72**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-09-12-super-quarta-copom-fed-pacote-fiscal-1.jpg",
+   "alt": "Fachada neoclássica de prédio financeiro no centro de São Paulo ao amanhecer, com pessoas caminhando pela praça"
+  },
+  {
+   "type": "h2",
+   "text": "O que o mercado espera dos juros"
+  },
+  {
+   "type": "p",
+   "text": "A expectativa citada nos relatórios desta manhã é de **Selic mantida em 13,75% ao ano**. Nos EUA, a projeção é de **alta de 0,25 ponto percentual**. São previsões, não decisões: o resultado só vale quando os comunicados saírem. Na curva de juros futuros, os contratos vão de cerca de 13,66% (janeiro de 2028) a 14,54% (janeiro de 2035), sinal de que o mercado não vê juros baixos tão cedo."
+  },
+  {
+   "type": "h2",
+   "text": "Pacote fiscal na Câmara"
+  },
+  {
+   "type": "p",
+   "text": "Os deputados também devem votar hoje o pacote fiscal do governo, o que divide a atenção dos investidores com as decisões de juros. Antes da abertura, o **mini dólar** subia cerca de 0,5% e os futuros do **S&P 500** recuavam cerca de 0,6%, com o Nasdaq futuro em queda perto de 1,1%."
+  },
+  {
+   "type": "h2",
+   "text": "Commodities e dividendos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Petróleo Brent:** perto de US$ 90,79 o barril, quase estável.",
+    "**Minério de ferro:** em torno de US$ 90,91 a tonelada.",
+    "**BBAS3:** fechou ontem a R$ 16,16, alta de 7,45%, com o pagamento de proventos previsto para **10/12**.",
+    "**RADL3:** é o dia da data-com do JCP de R$ 0,0948 por ação. Quem comprar a partir de amanhã não tem direito a esse valor."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é data-com",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um JCP (juros sobre capital próprio, uma forma de a empresa distribuir lucro) de R$ 0,0948 por ação. Quem tinha 100 ações no fim da data-com receberia cerca de **R$ 9,48**, antes de impostos."
+    },
+    {
+     "type": "p",
+     "text": "Quem compra no dia seguinte já entra \"ex\", sem direito ao valor. Por isso o preço da ação costuma ajustar para baixo nesse dia."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "Entre os pagamentos anunciados: **KNCR11** paga R$ 1,00 por cota em 11/12; **MXRF11** (R$ 0,095), **HGLG11** (R$ 1,17) e **XPLG11** (R$ 0,82) pagam em 14/12. Se você tivesse 100 cotas de MXRF11, o rendimento seria de cerca de R$ 9,50 no mês (exemplo ilustrativo; o valor muda a cada mês). Entenda [como funciona a Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) para ligar juros altos aos fundos de papel."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Os números são de pré-abertura e do fechamento de 8/12 e podem mudar. Datas e valores de proventos podem ser alterados pelas empresas e fundos."
+  }
+ ]
+}
