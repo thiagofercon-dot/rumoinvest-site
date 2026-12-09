@@ -1,0 +1,192 @@
+{
+ "slug": "pacote-fiscal-na-camara-como-um-projeto-vira-lei-passo-a-passo",
+ "title": "Pacote fiscal na Câmara: como um projeto vira lei, passo a passo, e o que acompanhar na votação",
+ "subtitle": "A votação de hoje (9) é só uma etapa. Entenda o caminho do texto no Congresso e como cada proposta do pacote afeta o seu bolso, se for aprovada.",
+ "category": "educacao",
+ "date": "2026-12-09",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Pacote fiscal na Câmara: veja como um projeto vira lei, as etapas depois da votação e o que CSLL, CIDE-Digital e IOF em LCI/LCA significam para o investidor.",
+ "focus_kw": "Pacote fiscal Câmara",
+ "tags": [
+  "Pacote fiscal",
+  "Câmara dos Deputados",
+  "Como vira lei",
+  "CSLL",
+  "IOF em LCI e LCA"
+ ],
+ "sources": [
+  {
+   "t": "Constituição Federal - processo legislativo (arts. 59 a 69)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "t": "Câmara dos Deputados - portal oficial",
+   "url": "https://www.camara.leg.br"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Votação do pacote fiscal na Câmara",
+  "ref": "09/12"
+ },
+ "source_doc": "1j5mq_yo_OEQM_i3rCfgcmY53tMMsXHNb-DI_KbDa2a0",
+ "source_topic": "Votação do Pacote Fiscal na Câmara (CSLL, CIDE-Digital e IOF em LCI/LCA)",
+ "image": "assets/covers/pacote-fiscal-na-camara-como-um-projeto-vira-lei-passo-a-passo.jpg",
+ "image_alt": "Pasta fechada, caneta, notas de real e calculadora sobre mesa de reunião",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **pacote fiscal na Câmara** entra em votação nesta quarta (9), segundo o noticiário, em meio ao temor de que o texto seja desidratado. Para quem investe, o importante é saber que votar na Câmara **não é o fim do caminho**: um projeto ainda precisa passar por outras etapas para virar lei, e pode mudar ao longo delas."
+  },
+  {
+   "type": "h2",
+   "text": "O caminho de um projeto até virar lei"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**1. Câmara dos Deputados:** o texto é analisado em comissões e votado no plenário. Pode ser aprovado, alterado ou rejeitado.",
+    "**2. Senado Federal:** se aprovado na Câmara, segue para o Senado, que também pode alterar. Alterações voltam para a Câmara.",
+    "**3. Sanção ou veto:** o presidente da República sanciona (aprova) ou veta, no todo ou em parte.",
+    "**4. Publicação:** a lei só vale depois de publicada. Muitas regras têm prazo próprio para começar a valer."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/pacote-fiscal-na-camara-como-um-projeto-vira-lei-passo-a-passo-1.jpg",
+   "alt": "Praça dos Três Poderes em Brasília ao entardecer, com o Congresso Nacional ao fundo"
+  },
+  {
+   "type": "h2",
+   "text": "O que o pacote reúne"
+  },
+  {
+   "type": "p",
+   "text": "As propostas em debate incluem a **CSLL de 25% para bancos**, a **CIDE-Digital de 5%** e o **IOF em LCI e LCA**. Cada uma tem seu texto e pode ter destino diferente na votação. Leia os guias: [CSLL dos bancos](#materia-csll-dos-bancos-o-que-e-e-o-que-muda-com-aliquota-de-25), [CIDE-Digital](#materia-cide-digital-o-que-e-e-por-que-mexe-com-mglu3) e [IOF em LCI e LCA](#materia-iof-em-lci-e-lca-o-que-muda-nas-novas-aplicacoes)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que a votação mexe com o mercado",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: se uma regra pode reduzir o lucro de um setor em, digamos, 10%, os investidores passam a avaliar a ação por um lucro menor no futuro. Mesmo antes de a lei existir, o preço pode se mover, porque ele reflete **expectativas**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação (ilustrativa)",
+      "Efeito possível no preço"
+     ],
+     "rows": [
+      [
+       "Texto aprovado como proposto",
+       "Mercado revê as estimativas de lucro"
+      ],
+      [
+       "Texto desidratado",
+       "Parte da preocupação se desfaz"
+      ],
+      [
+       "Texto adiado",
+       "Incerteza continua"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quem tem R$ 100 em ações do setor pode ver o valor oscilar sem que nada tenha mudado ainda na empresa. Esse é o risco de tomar decisão com base na manchete."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar hoje"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**O que foi aprovado e o que ficou de fora:** compare o resultado com o texto original.",
+    "**Os próximos passos:** Senado, prazos e eventuais mudanças.",
+    "**A data de início das regras:** muitas só valem depois de um prazo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que votação na Câmara equivale a lei em vigor.",
+    "Vender ou comprar no impulso de uma manchete.",
+    "Esquecer que as regras podem mudar no Senado ou ser vetadas em parte."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: como o projeto vira lei",
+   "center": "Pacote fiscal",
+   "branches": [
+    {
+     "label": "Câmara",
+     "items": [
+      "Comissões",
+      "Plenário"
+     ]
+    },
+    {
+     "label": "Senado",
+     "items": [
+      "Análise",
+      "Pode alterar"
+     ]
+    },
+    {
+     "label": "Presidente",
+     "items": [
+      "Sanção",
+      "Veto"
+     ]
+    },
+    {
+     "label": "Para o investidor",
+     "items": [
+      "Expectativas",
+      "Prazo de vigência",
+      "Ler o texto final"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Votou na Câmara, já vale?",
+     "a": "Não. O texto ainda precisa passar pelo Senado e pela sanção, e só vale depois de publicado."
+    },
+    {
+     "q": "O pacote pode mudar no caminho?",
+     "a": "Sim, em cada etapa o texto pode ser alterado, e o presidente pode vetar partes."
+    },
+    {
+     "q": "Isso muda meu CDB ou minha LCI hoje?",
+     "a": "Só se a regra for aprovada, sancionada e começar a valer. Veja o guia do IOF em LCI e LCA."
+    },
+    {
+     "q": "Onde acompanho a tramitação?",
+     "a": "No portal da Câmara dos Deputados e no do Senado Federal, na ficha de tramitação de cada projeto."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Acompanhe com método",
+   "text": "Leia também o guia do [Orçamento 2027 (PLOA)](#materia-orcamento-2027-ploa-o-que-e-e-como-o-congresso-vota) e o de [bloqueio e contingenciamento](#materia-bloqueio-e-contingenciamento-no-orcamento-qual-a-diferenca)."
+  }
+ ],
+ "canva_media_id": "MAHdO3umjpo"
+}

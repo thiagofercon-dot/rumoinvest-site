@@ -1,0 +1,190 @@
+{
+ "slug": "fed-e-copom-no-mesmo-dia-o-que-cada-decisao-muda-para-o-seu-dinheiro",
+ "title": "Fed e Copom no mesmo dia: o que cada decisão de juros muda para o seu dinheiro",
+ "subtitle": "Hoje, quarta (9), os EUA decidem às 16h e o Brasil às 18h30. Veja, passo a passo, como ler os dois resultados sem cair em conclusões apressadas.",
+ "category": "educacao",
+ "date": "2026-12-09",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Fed e Copom no mesmo dia: entenda o que cada decisão de juros muda para dólar, Selic e renda fixa, com exemplo em R$ 100 e passo a passo para ler o resultado.",
+ "focus_kw": "Fed e Copom",
+ "tags": [
+  "Fed e Copom",
+  "Super Quarta",
+  "Selic",
+  "Juros nos EUA",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Copom: calendário, comunicados e atas",
+   "url": "https://www.bcb.gov.br/controleinflacao/copom"
+  },
+  {
+   "t": "Federal Reserve - calendário e comunicados do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Super Quarta: Fed e Copom",
+  "ref": "09/12"
+ },
+ "source_doc": "1j5mq_yo_OEQM_i3rCfgcmY53tMMsXHNb-DI_KbDa2a0",
+ "source_topic": "Super Quarta: Fed (16h) e Copom (18h30)",
+ "image": "assets/covers/fed-e-copom-no-mesmo-dia-o-que-cada-decisao-muda-para-o-seu-dinheiro.jpg",
+ "image_alt": "Notas de real e de dólar sobre uma mesa, ao lado de calculadora e relógio",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Fed e Copom** são os comitês que definem os juros básicos dos Estados Unidos e do Brasil. Nesta quarta-feira (9), as duas decisões saem no mesmo dia: a americana às 16h e a brasileira às 18h30 (horário de Brasília). O mercado, segundo o noticiário, trabalha com **manutenção da Selic em 13,75% ao ano** e **alta de 0,25 ponto percentual** nos EUA, sobre a faixa de 3,75% a 4,00%. São expectativas, não resultados: só vale o que o comunicado oficial disser."
+  },
+  {
+   "type": "h2",
+   "text": "O que é cada comitê"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Copom (Banco Central do Brasil):** define a meta da taxa Selic, que baliza Tesouro Selic, CDB e a maior parte da renda fixa. Veja o [guia da Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes).",
+    "**Fed (banco central dos EUA):** define a faixa dos juros americanos. Ela influencia o dólar e o apetite global por risco, inclusive por ações brasileiras."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fed-e-copom-no-mesmo-dia-o-que-cada-decisao-muda-para-o-seu-dinheiro-1.jpg",
+   "alt": "Balança de latão ao lado de moedas sobre uma mesa de mármore"
+  },
+  {
+   "type": "h2",
+   "text": "Por que a decisão dos EUA importa aqui"
+  },
+  {
+   "type": "p",
+   "text": "Quando os juros americanos sobem, aplicações em dólar ficam mais atraentes e parte do dinheiro estrangeiro pode deixar mercados emergentes. O efeito costuma aparecer no **dólar** e nos **juros futuros**, que já vinham pressionados: o [DI explicado aqui](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem) ajuda a entender o mecanismo. O Ibovespa chegou a esta quarta depois de seis quedas seguidas e fechou a terça (8) em 167.726 pontos (-0,68%)."
+  },
+  {
+   "type": "h2",
+   "text": "O que olhar além da taxa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**O comunicado do Copom:** a Selic é um número; o texto indica o que o comitê pensa sobre inflação e próximos passos.",
+    "**O tom do Fed:** a entrevista e o comunicado costumam mexer mais com o mercado do que a taxa em si, quando ela já era esperada.",
+    "**A reação no dia seguinte:** movimentos de poucas horas podem se desfazer. Evite decidir no calor da notícia."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 0,25 ponto em R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: a Selic a 13,75% ao ano, antes de imposto, rende cerca de R$ 13,75 em um ano sobre R$ 100. Se ela subisse 0,25 ponto, o rendimento anual bruto passaria a R$ 14,00, ou seja, **R$ 0,25 a mais por ano**. Já uma Selic mantida deixa a conta como está."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário (ilustrativo)",
+      "Selic ao ano",
+      "Rende em 1 ano sobre R$ 100 (bruto)"
+     ],
+     "rows": [
+      [
+       "Mantida",
+       "13,75%",
+       "R$ 13,75"
+      ],
+      [
+       "Alta de 0,25 ponto",
+       "14,00%",
+       "R$ 14,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O rendimento real depende de prazo, imposto e do produto escolhido. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar a projeção do mercado como se fosse o resultado.",
+    "Achar que juro mais alto é bom para todo mundo: ele ajuda a renda fixa nova, mas encarece crédito e pesa em ações e FIIs sensíveis a juros, como MXRF11 e GARE11.",
+    "Mudar a carteira inteira por causa de um dia de decisão."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Fed e Copom",
+   "center": "Super Quarta",
+   "branches": [
+    {
+     "label": "Quem decide",
+     "items": [
+      "Copom às 18h30",
+      "Fed às 16h"
+     ]
+    },
+    {
+     "label": "O que decidem",
+     "items": [
+      "Selic no Brasil",
+      "Faixa de juros nos EUA"
+     ]
+    },
+    {
+     "label": "Reflexos",
+     "items": [
+      "Dólar",
+      "Juros futuros",
+      "Renda fixa"
+     ]
+    },
+    {
+     "label": "O que observar",
+     "items": [
+      "Comunicado",
+      "Tom do Fed",
+      "Reação nos dias seguintes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem decide a Selic?",
+     "a": "O Copom, comitê do Banco Central do Brasil, que se reúne a cada cerca de seis semanas."
+    },
+    {
+     "q": "O Fed manda no Brasil?",
+     "a": "Não, mas os juros americanos influenciam o dólar e o fluxo de capital global, o que chega ao mercado brasileiro."
+    },
+    {
+     "q": "A Selic mantida significa que a renda fixa não muda?",
+     "a": "Os títulos já contratados seguem as regras do contrato. O que muda são as taxas de novas aplicações, que acompanham as expectativas de juros."
+    },
+    {
+     "q": "Onde confiro o resultado?",
+     "a": "No comunicado oficial do Copom, no site do Banco Central, e no comunicado do FOMC, no site do Federal Reserve."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quer entender melhor o efeito dos juros?",
+   "text": "Leia também [Super Quarta: o que é e como Copom, Fed e Focus mexem com o seu dinheiro](#materia-super-quarta-o-que-e-e-como-copom-fed-e-focus-mexem-com-o-seu-dinheiro) e o guia de [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "canva_media_id": "MAHdO5vZ10U"
+}

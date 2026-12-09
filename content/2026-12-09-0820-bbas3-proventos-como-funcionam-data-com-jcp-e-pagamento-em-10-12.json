@@ -1,0 +1,212 @@
+{
+ "slug": "bbas3-proventos-como-funcionam-data-com-jcp-e-pagamento-em-10-12",
+ "title": "BBAS3 e proventos: como funcionam data-com, JCP e pagamento (e o que muda com o preço da ação)",
+ "subtitle": "A ação do Banco do Brasil subiu 7,45% na terça (8) e o banco paga proventos amanhã (10). Entenda o que é cada data e por que a cotação ajusta.",
+ "category": "educacao",
+ "date": "2026-12-09",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "BBAS3 e proventos: entenda data-com, JCP e data de pagamento, com exemplo em R$ 100 e o que muda no preço da ação do Banco do Brasil, sem recomendação.",
+ "focus_kw": "BBAS3 proventos",
+ "tags": [
+  "BBAS3",
+  "Proventos",
+  "JCP",
+  "Data-com",
+  "Banco do Brasil"
+ ],
+ "sources": [
+  {
+   "t": "Banco do Brasil - Relações com Investidores (comunicados e proventos)",
+   "url": "https://ri.bb.com.br"
+  },
+  {
+   "t": "Portal do Investidor (CVM) - ações e proventos",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Banco do Brasil (BBAS3) e Rossano Maranhão",
+  "ref": "09/12"
+ },
+ "source_doc": "1j5mq_yo_OEQM_i3rCfgcmY53tMMsXHNb-DI_KbDa2a0",
+ "source_topic": "Banco do Brasil (BBAS3) e Rossano Maranhão",
+ "image": "assets/covers/bbas3-proventos-como-funcionam-data-com-jcp-e-pagamento-em-10-12.jpg",
+ "image_alt": "Notas de real, moedas, calculadora e caderno sobre uma mesa de madeira",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **proventos de BBAS3** voltaram ao radar: a ação do Banco do Brasil subiu 7,45% na terça (8), a R$ 16,16, após a notícia de que o nome de Rossano Maranhão foi cogitado para a presidência, e o banco tem pagamento de proventos marcado para esta quinta (10), segundo o noticiário. Aqui o foco é ensinar como funcionam as datas, não opinar sobre o papel."
+  },
+  {
+   "type": "h2",
+   "text": "O que são proventos: dividendos e JCP"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dividendos:** parte do lucro distribuída ao acionista. As regras de imposto sobre dividendos mudaram recentemente; confira a tributação vigente na Receita Federal e no comunicado.",
+    "**JCP (juros sobre capital próprio):** outra forma de distribuir lucro, com **imposto retido na fonte** pelas regras vigentes. Confira a alíquota e as condições no comunicado de cada pagamento."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "As três datas que você precisa conhecer"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Data",
+    "O que significa"
+   ],
+   "rows": [
+    [
+     "Data-com",
+     "Último dia para ter a ação na carteira e ter direito ao provento."
+    ],
+    [
+     "Data ex",
+     "Primeiro dia em que a ação negocia sem o direito. O preço costuma ajustar."
+    ],
+    [
+     "Pagamento",
+     "Dia em que o valor cai na conta da corretora."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem comprou a ação **depois** da data-com não recebe aquele provento. Quem já tinha o papel na data-com recebe, mesmo que venda depois. Veja mais no guia de [data-com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que o preço ajusta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma ação custa R$ 10,00 e vai pagar R$ 0,50 por ação. Na data ex, o preço tende a cair cerca de R$ 0,50, porque esse valor deixou de pertencer ao papel."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Valor (ilustrativo)"
+     ],
+     "rows": [
+      [
+       "Preço antes da data ex",
+       "R$ 10,00"
+      ],
+      [
+       "Provento por ação",
+       "R$ 0,50"
+      ],
+      [
+       "Preço de referência após o ajuste",
+       "R$ 9,50"
+      ],
+      [
+       "Quem tinha 100 ações recebe",
+       "R$ 50,00 (antes de imposto, se for JCP)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ou seja, o provento **não é dinheiro extra**: parte do valor da empresa sai do preço da ação e vai para o seu bolso."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que o provento do banco varia"
+  },
+  {
+   "type": "p",
+   "text": "Os proventos dependem do **lucro** e da política de distribuição. O relatório do dia lembra que o lucro do Banco do Brasil no 3º trimestre de 2026 foi de R$ 1,27 bilhão, queda de 66,5%, pressionado pela inadimplência no agronegócio. Quando o lucro cai, o espaço para distribuir tende a diminuir. Há mais contexto em [dividendos em 2027 e a diversificação](#materia-dividendos-em-2027-como-diversificar-apos-o-corte-de-payout-do-banco-do-brasil)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comprar só por causa do provento: o preço ajusta e o risco da empresa continua.",
+    "Ignorar o imposto do JCP na hora de comparar com outros investimentos.",
+    "Olhar uma data isolada: confira o valor, a data-com e o pagamento no comunicado oficial do banco, no site de Relações com Investidores.",
+    "Confundir ação abaixo ou acima de R$ 10 com ser 'barata' ou 'cara'."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este texto é educativo e não recomenda comprar, vender ou manter BBAS3. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: proventos de BBAS3",
+   "center": "Proventos",
+   "branches": [
+    {
+     "label": "Tipos",
+     "items": [
+      "Dividendos",
+      "JCP com imposto"
+     ]
+    },
+    {
+     "label": "Datas",
+     "items": [
+      "Data-com",
+      "Data ex",
+      "Pagamento"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Ajuste na data ex",
+      "Provento não é extra"
+     ]
+    },
+    {
+     "label": "Fatores",
+     "items": [
+      "Lucro do trimestre",
+      "Política de payout",
+      "Inadimplência"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem compra BBAS3 hoje recebe o provento de amanhã?",
+     "a": "Depende da data-com informada no comunicado do banco. Quem compra depois dela não tem direito àquele provento."
+    },
+    {
+     "q": "Todo provento tem imposto?",
+     "a": "Depende do tipo e do valor recebido: o JCP tem retenção na fonte e as regras sobre dividendos mudaram recentemente. Confira a Receita Federal e o comunicado."
+    },
+    {
+     "q": "O preço da ação sempre cai na data ex?",
+     "a": "Tende a ajustar, mas outros fatores também mexem com o preço no mesmo dia."
+    },
+    {
+     "q": "Onde confiro valores e datas?",
+     "a": "No site de Relações com Investidores do Banco do Brasil e nos fatos relevantes da CVM."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quer ir além do provento?",
+   "text": "Veja o comparativo [BBAS3 e TAEE4: o que os resultados recentes mostram](#materia-bbas3-e-taee4-o-que-os-resultados-recentes-mostram-sobre-duas-pagadoras-de-dividendos) e o guia de [dividendos em dezembro](#materia-dividendos-em-dezembro-data-com-jcp-e-imposto)."
+  }
+ ],
+ "canva_media_id": "MAHdO4yp7pM"
+}
