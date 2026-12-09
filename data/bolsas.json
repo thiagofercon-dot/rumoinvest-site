@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "08/12/2026 19:40",
+ "updated": "09/12/2026 06:10",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -54,33 +54,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "60.012,33",
-     "v": 0.65
+     "p": "59.354,99",
+     "v": -1.1
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.552,78",
-     "v": 0.9
+     "p": "22.443,29",
+     "v": -0.49
     },
     {
      "t": "Xangai Composto",
-     "p": "3.639,59",
-     "v": 1.08
+     "p": "3.635,07",
+     "v": -0.12
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.328,41",
-     "v": 2.0
+     "p": "5.260,88",
+     "v": -1.27
     }
    ],
-   "fechamento": "08/12/2026"
+   "fechamento": "09/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "O Povo (Agência Estado): Bolsas da Ásia fecham em alta apesar de queda de ações de tecnologia em Wall Street",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/08/bolsas-da-asia-fecham-em-alta-apesar-de-queda-de-acoes-de-tecnologia-em-wall-street.html",
-   "data": "08/12/2026"
+   "title": "Estadão Conteúdo (Dow Jones Newswires): Bolsas da Ásia fecham em baixa com cautela antes de decisão de juros do Fed",
+   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-baixa-com-cautela-antes-de-decisao-de-juros-do-fed/",
+   "data": "09/12/2026"
   },
   {
    "title": "Money Times (Estadão Conteúdo): Crise política na França e expectativa por juros pressionam bolsas europeias; Stoxx 600 cai",
