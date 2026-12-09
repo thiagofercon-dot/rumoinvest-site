@@ -1,0 +1,67 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-09-12-ibovespa-sobe-0-23-copom-mantem-selic-fed-sobe-juros",
+ "title": "Ibovespa sobe 0,23% e encerra seis quedas; Copom mantém Selic em 13,75% e Fed sobe juros",
+ "subtitle": "Petrobras puxou a primeira alta da Bolsa em dezembro e o dólar caiu a R$ 5,69. Na Super Quarta, o Banco Central manteve os juros e o Fed elevou a taxa dos EUA.",
+ "category": "mercado",
+ "date": "2026-12-09",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "Fechamento 09/12: Ibovespa sobe 0,23%, aos 168.112 pontos, dólar cai a R$ 5,69, Copom mantém a Selic em 13,75% e Fed eleva juros nos EUA.",
+ "focus_kw": "fechamento Ibovespa 9 de dezembro 2026",
+ "tags": [
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Copom Selic 13,75%",
+  "Super Quarta",
+  "PETR4",
+  "FIIs hoje"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário das reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 09/12 - 18h (Drive id 1dw7i7k3l1rXqDv0lgLuvjshG0aCG603YmzMvLhT9drU)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa sobe 0,23%, aos 168.112 pontos, e interrompe seis quedas",
+  "Dólar cai 0,66%, para R$ 5,69",
+  "Copom mantém a Selic em 13,75%; Fed eleva juros dos EUA"
+ ],
+ "image": "assets/covers/fechamento-09-12-ibovespa-sobe-0-23-copom-mantem-selic-fed-sobe-juros.jpg",
+ "image_alt": "Centro financeiro com prédios de vidro iluminados ao anoitecer",
+ "canva_media_id": "MAHdRlvIofQ",
+ "body": [
+  {"type": "p", "text": "A Bolsa finalmente respirou. Nesta quarta-feira (9/12), dia da chamada **Super Quarta**, o **Ibovespa**, principal índice da B3, subiu **0,23%**, aos **168.112 pontos**. Foi o **primeiro fechamento positivo de dezembro**, depois de **seis quedas seguidas**. Na máxima do dia, o índice chegou perto dos 169.548 pontos. O **dólar** caiu **0,66%**, para **R$ 5,69**. O termômetro é **Neutro**: alívio no pregão, mas com cautela."},
+  {"type": "h2", "text": "Petrobras puxou a alta"},
+  {"type": "p", "text": "O principal apoio veio da **Petrobras (PETR4)**, que subiu **2,19%**, a **R$ 41,48**, mesmo com o petróleo Brent em leve queda no fim do dia. A **B3 (B3SA3)** avançou **2,36%**, a **R$ 15,61**, e a **Embraer (EMBJ3)**, **2%**. Também ajudou a percepção de avanço nas negociações do **ajuste fiscal** no Congresso, o pacote de medidas para equilibrar as contas públicas."},
+  {"type": "p", "text": "Na outra ponta, o **Banco do Brasil (BBAS3)** recuou **2,10%**, a **R$ 15,82**, devolvendo parte da alta de mais de 7% da véspera. O banco paga proventos nesta **quinta (10/12)**. A **Vale (VALE3)** caiu **0,72%**. A **Cosan (CSAN3)** chegou a cair mais de 6% após anunciar a venda de 10% da Rumo à Cofco por **R$ 3,42 bilhões**. Entre as ações abaixo de R$ 10, a **Magazine Luiza (MGLU3)** subiu **0,69%**, a **R$ 8,81**."},
+  {"type": "image", "src": "assets/figuras/fechamento-09-12-ibovespa-sobe-0-23-copom-mantem-selic-fed-sobe-juros-1.jpg", "alt": "Avenida com prédios corporativos iluminados e trânsito ao anoitecer"},
+  {"type": "h2", "text": "Super Quarta: Selic parada, juros americanos em alta"},
+  {"type": "p", "text": "Às 16h, o **Federal Reserve** (o banco central dos EUA) elevou os juros em **0,25 ponto**, para a faixa de **4% a 4,25% ao ano**, e sinalizou mais altas em 2027. As bolsas de Nova York fecharam em queda: o Dow Jones perdeu **0,62%** e o Nasdaq, **0,45%**."},
+  {"type": "p", "text": "Depois do fechamento, o **Copom** decidiu, **por unanimidade**, manter a **Selic em 13,75% ao ano**, como o mercado esperava. É a segunda manutenção seguida. O comunicado citou atividade econômica em desaceleração e um cenário externo incerto, e não deu pistas sobre os próximos passos. A projeção de inflação do Banco Central para 2026 caiu de 5,6% para **5,5%**, ainda acima do teto da meta. Veja [o que observar no comunicado](#materia-como-ler-o-comunicado-do-copom-das-18h30-o-que-observar-para-cdb-e-tesouro) e [como a Selic afeta o seu dinheiro](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."},
+  {"type": "h2", "text": "FIIs: dia positivo para a maioria"},
+  {"type": "table", "head": ["Fundo", "Preço", "No dia"], "rows": [["KNRI11", "R$ 149,71", "+1,49%"], ["VISC11", "R$ 100,32", "+1,23%"], ["XPML11", "R$ 90,02", "+1,08%"], ["GARE11", "R$ 7,99", "+0,63%"], ["KNCR11", "R$ 102,73", "+0,56%"], ["MXRF11", "R$ 8,81", "+0,11%"], ["HGLG11", "R$ 142,81", "-0,13%"], ["BTLG11", "R$ 96,80", "-0,70%"]]},
+  {"type": "p", "text": "O **KNCR11** paga **R$ 1,00 por cota** na sexta (11/12). **MXRF11** (R$ 0,095), **HGLG11** (R$ 1,17), **KNRI11** (R$ 1,10) e **VISC11** (R$ 0,84) pagam em 14/12, para quem tinha as cotas na data-com."},
+  {"type": "image", "src": "assets/figuras/fechamento-09-12-ibovespa-sobe-0-23-copom-mantem-selic-fed-sobe-juros-2.jpg", "alt": "Complexo de edifícios corporativos com jardins e espelhos d'água ao anoitecer"},
+  {"type": "giga", "title": "Giga explica: R$ 100 no fechamento de hoje", "blocks": [
+   {"type": "p", "text": "Exemplo **ilustrativo**, sem custos nem impostos, com os preços de fechamento desta quarta:"},
+   {"type": "table", "head": ["Com R$ 100", "O que dá"], "rows": [["MXRF11 (R$ 8,81)", "11 cotas (R$ 96,91); com R$ 0,095 por cota, cerca de R$ 1,05 no mês"], ["GARE11 (R$ 7,99)", "12 cotas (R$ 95,88)"], ["Dólar (R$ 5,69)", "cerca de US$ 17,58"]]},
+   {"type": "p", "text": "O rendimento de FII muda todo mês e não é garantido. Antes de buscar renda variável, vale ter a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) montada."}
+  ]},
+  {"type": "h2", "text": "O que olhar na quinta (10/12)"},
+  {"type": "ul", "items": [
+   "Reação de juros futuros, dólar e Bolsa ao comunicado do Copom.",
+   "**10h30**: inflação ao consumidor (CPI) de novembro nos EUA, primeiro dado importante depois da alta do Fed.",
+   "Pagamento de proventos de **BBAS3**, **CPFE3** e **RECV3**; data-com de **ISAE4** (JCP de R$ 0,3026 por ação). **SUZB3** tem data-com na sexta (11/12).",
+   "Andamento do ajuste fiscal no Congresso até sexta."
+  ]},
+  {"type": "callout", "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."}
+ ]
+}
