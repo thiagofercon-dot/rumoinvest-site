@@ -1,0 +1,157 @@
+{
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 10/12 19:15)",
+ "slug": "grafico-de-pontos-do-fed-o-que-e-o-dot-plot-e-por-que-mexe-com-as-bolsas",
+ "title": "Gráfico de pontos do Fed: o que é o dot plot e por que a sinalização de juros mexe com as bolsas",
+ "subtitle": "Um dia depois de o Fed subir os juros e indicar novas altas em 2027, as bolsas de Nova York caíram perto de 3%. Entenda a ferramenta que mostra para onde os dirigentes acham que os juros vão.",
+ "sentiment": "Alerta",
+ "meta": "Gráfico de pontos do Fed (dot plot): entenda o que é, como ler a mediana, por que a sinalização de juros mexe com bolsas, dólar e seus investimentos no Brasil.",
+ "focus_kw": "gráfico de pontos do Fed",
+ "tags": [
+  "Gráfico de pontos do Fed",
+  "Dot plot",
+  "Juros nos EUA",
+  "Federal Reserve",
+  "Bolsas de Nova York"
+ ],
+ "sources": [
+  {
+   "t": "Federal Reserve (EUA): calendário e decisões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Fed sinaliza novas altas de juros e Nova York cai 3%",
+  "ref": "10/12"
+ },
+ "source_topic": "Gráfico de pontos do Fed / sinalização de altas em 2027 e queda de Nova York",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **gráfico de pontos do Fed** (em inglês, *dot plot*) entrou no radar depois que o Federal Reserve, o banco central dos EUA, elevou os juros para a faixa de **4% a 4,25% ao ano** na quarta-feira (9/12) e sinalizou novas altas em 2027. Nesta quinta (10/12), as bolsas de Nova York fecharam em forte queda: o **S&P 500 caiu 2,91%**, o **Dow Jones 3,13%** e o **Nasdaq 3,03%**, com o mercado pesando os juros mais altos e preocupações com o financiamento de projetos de inteligência artificial. Entenda a ferramenta em 5 minutos."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o gráfico de pontos"
+  },
+  {
+   "type": "p",
+   "text": "Quatro vezes por ano, junto com a decisão de juros, o Fed publica projeções econômicas dos seus dirigentes. Uma delas é um gráfico em que **cada ponto representa a opinião de um dirigente** sobre qual deve ser a taxa de juros no fim de cada ano à frente e no longo prazo. Os pontos não têm nome: mostram apenas onde cada participante acha que os juros devem estar."
+  },
+  {
+   "type": "p",
+   "text": "O mercado costuma olhar a **mediana**, o ponto do meio quando todos são colocados em ordem. Se a mediana para o fim do ano seguinte está acima da taxa atual, a leitura é de que a maioria espera **novas altas**; se está abaixo, espera **cortes**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como ler a mediana",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine 5 formigas votando onde guardar a comida no inverno: 3%, 3,5%, 4%, 4,5% e 5% do caminho. Colocando em ordem, a do meio é **4%**: essa é a mediana. Se hoje a comida está a 3,5% e a mediana é 4%, a maioria quer ir mais longe. Exemplo ilustrativo."
+    },
+    {
+     "type": "p",
+     "text": "No Fed é igual: se os juros estão em 4% a 4,25% e a mediana para o fim de 2027 aparece acima disso, o recado é de juros mais altos à frente. Não é promessa: os dirigentes mudam de opinião conforme os dados de inflação e emprego."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que a sinalização mexe com as bolsas"
+  },
+  {
+   "type": "p",
+   "text": "Juros mais altos encarecem o crédito para empresas e consumidores e tornam os títulos do governo americano mais atraentes do que ações. Além disso, o lucro futuro das empresas passa a valer menos hoje quando os juros sobem, o que pesa mais sobre empresas de crescimento, como as de tecnologia. Por isso, uma sinalização mais dura do Fed costuma derrubar bolsas e fortalecer o dólar."
+  },
+  {
+   "type": "h2",
+   "text": "E o que isso tem a ver com o Brasil"
+  },
+  {
+   "type": "p",
+   "text": "Com juros maiores nos EUA, parte do dinheiro global tende a sair de mercados emergentes. Nesta quinta, o dólar subiu cerca de 1,7% e fechou a **R$ 5,78**, e o Ibovespa caiu **1,51%**, aos 165.566 pontos, também pressionado pelas dúvidas sobre o ajuste fiscal no Brasil. Entenda [por que Ibovespa e dólar andam em sentidos opostos](#materia-bolsa-cai-e-dolar-sobe-por-que-ibovespa-e-dolar-andam-em-sentidos-opostos) e [o que o CPI dos EUA tem a ver com o Fed](#materia-cpi-dos-eua-o-que-e-a-inflacao-americana-e-por-que-mexe-com-o-dolar)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar o gráfico como promessa: são projeções que mudam a cada reunião.",
+    "Olhar um ponto isolado em vez da mediana.",
+    "Achar que queda forte em Nova York é sinal para comprar ou vender: decisões dependem do seu objetivo e prazo.",
+    "Esquecer o fator doméstico: no Brasil, o cenário fiscal pesa tanto quanto o Fed."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: gráfico de pontos do Fed",
+   "center": "Dot plot",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Projeções dos dirigentes",
+      "Um ponto por dirigente",
+      "4 vezes por ano"
+     ]
+    },
+    {
+     "label": "Como ler",
+     "items": [
+      "Mediana",
+      "Acima da taxa: altas",
+      "Abaixo: cortes"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Bolsas",
+      "Dólar",
+      "Juros futuros"
+     ]
+    },
+    {
+     "label": "Brasil",
+     "items": [
+      "Saída de capital",
+      "Real mais fraco",
+      "Fiscal também pesa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O gráfico de pontos obriga o Fed a subir os juros?",
+     "a": "Não. É um conjunto de projeções individuais; as decisões são tomadas reunião a reunião, conforme os dados."
+    },
+    {
+     "q": "Quando sai o próximo gráfico?",
+     "a": "Ele acompanha as reuniões do Fed em que há projeções econômicas, quatro vezes por ano; o calendário está no site do Federal Reserve."
+    },
+    {
+     "q": "Juros altos nos EUA afetam a Selic?",
+     "a": "Podem influenciar o câmbio e a inflação no Brasil, que entram na análise do Copom, mas a Selic é decidida pelo Banco Central brasileiro."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Revise [como Fed e Copom mexem com o seu dinheiro](#materia-fed-e-copom-no-mesmo-dia-o-que-cada-decisao-muda-para-o-seu-dinheiro) e [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "image": "assets/covers/grafico-de-pontos-do-fed-o-que-e-o-dot-plot-e-por-que-mexe-com-as-bolsas.jpg",
+ "canva_media_id": "MAHdXuZumFo",
+ "image_alt": "Fachada clássica com colunas ao lado de painel de vidro com pontos luminosos"
+}

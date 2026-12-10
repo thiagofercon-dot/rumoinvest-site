@@ -1,0 +1,167 @@
+{
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 10/12 19:15)",
+ "slug": "emendas-parlamentares-o-que-sao-e-por-que-o-corte-mexe-com-o-ajuste-fiscal",
+ "title": "Emendas parlamentares: o que são e por que o tamanho do corte mexe com o ajuste fiscal",
+ "subtitle": "O Senado aprovou a PEC do ajuste fiscal, mas reduziu o corte nas emendas de 30% para 10%. Entenda o que são as emendas, como funcionam e por que o mercado reagiu.",
+ "sentiment": "Alerta",
+ "meta": "Emendas parlamentares: entenda o que são, os tipos, por que o corte caiu de 30% para 10% na PEC do ajuste fiscal e como isso mexe com dólar e juros.",
+ "focus_kw": "emendas parlamentares",
+ "tags": [
+  "Emendas parlamentares",
+  "O que são emendas parlamentares",
+  "Ajuste fiscal",
+  "PEC no Senado",
+  "Orçamento público"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 3,
+  "term": "Senado aprova ajuste fiscal com corte menor nas emendas",
+  "ref": "10/12"
+ },
+ "source_topic": "Emendas parlamentares / PEC do ajuste fiscal no Senado (corte de 30% para 10%)",
+ "body": [
+  {
+   "type": "p",
+   "text": "As **emendas parlamentares** viraram assunto em alta nesta quinta-feira (10/12). O Senado aprovou em dois turnos a PEC do ajuste fiscal, mas reduziu o corte previsto nas emendas de **30% para 10%**, o que diminui a economia esperada com o pacote. O texto segue para a Câmara dos Deputados. No mesmo dia, o dólar fechou a **R$ 5,78** e o Ibovespa caiu **1,51%**. Entenda o que está em jogo."
+  },
+  {
+   "type": "h2",
+   "text": "O que são emendas parlamentares"
+  },
+  {
+   "type": "p",
+   "text": "Todo ano, o governo envia ao Congresso a proposta de **Orçamento** (a Lei Orçamentária Anual), com quanto pretende gastar em cada área. Deputados e senadores podem alterar essa proposta por meio de **emendas**: indicações de onde parte do dinheiro deve ser aplicada, como uma obra, um hospital ou um equipamento para o município de sua base eleitoral."
+  },
+  {
+   "type": "p",
+   "text": "Há emendas **individuais** (de cada parlamentar), **de bancada** (dos parlamentares de um mesmo estado) e **de comissão** (das comissões temáticas do Congresso). Parte delas é de execução obrigatória: o governo precisa pagar, o que reduz a margem para cortar gastos quando as contas apertam."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o tamanho do corte importa"
+  },
+  {
+   "type": "p",
+   "text": "O ajuste fiscal busca equilibrar receitas e despesas para frear o crescimento da [dívida pública](#materia-divida-publica-o-que-e-a-divida-bruta-e-por-que-83-7-do-pib-importa). Quanto menor o corte em uma despesa, menor a economia total. Quando o mercado percebe que o ajuste ficou mais fraco, tende a exigir juros maiores para financiar o governo, o dólar sobe e a Bolsa sente. Foi esse o tom do pregão desta quinta."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o corte em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine que um formigueiro reserva **R$ 100** para pedidos dos vizinhos. Com corte de 30%, sobram R$ 70 e a economia é de **R$ 30**. Com corte de 10%, sobram R$ 90 e a economia cai para **R$ 10**. A conta do formigueiro fica R$ 20 mais apertada. Exemplo ilustrativo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Corte",
+      "Gasto que fica",
+      "Economia"
+     ],
+     "rows": [
+      [
+       "30%",
+       "R$ 70",
+       "R$ 30"
+      ],
+      [
+       "10%",
+       "R$ 90",
+       "R$ 10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acontece agora"
+  },
+  {
+   "type": "p",
+   "text": "Como é uma **PEC** (proposta de emenda à Constituição), o texto precisa ser aprovado em dois turnos nas duas Casas, com pelo menos três quintos dos votos. Depois do Senado, vai para a Câmara, que pode manter ou alterar as mudanças. Entenda o rito em [PEC fiscal: o que é e como é aprovada](#materia-pec-fiscal-o-que-e-e-como-e-aprovada-no-congresso)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar como investidor"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A votação na Câmara e o valor final da economia prevista.",
+    "O comportamento dos [juros futuros (DI)](#materia-juros-futuros-di-o-que-sao-e-por-que-sobem), que reagem ao risco fiscal.",
+    "O dólar e as taxas do Tesouro Prefixado e IPCA+.",
+    "Lembre: notícia fiscal não é sinal de compra ou venda; avalie seus objetivos e prazos."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: emendas parlamentares",
+   "center": "Emendas",
+   "branches": [
+    {
+     "label": "O que são",
+     "items": [
+      "Mudanças no Orçamento",
+      "Feitas por parlamentares"
+     ]
+    },
+    {
+     "label": "Tipos",
+     "items": [
+      "Individuais",
+      "De bancada",
+      "De comissão"
+     ]
+    },
+    {
+     "label": "Ajuste fiscal",
+     "items": [
+      "Corte de 30% para 10%",
+      "Economia menor",
+      "Texto vai à Câmara"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Dólar",
+      "Juros futuros",
+      "Bolsa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Emendas parlamentares são ilegais?",
+     "a": "Não. São um instrumento previsto na Constituição para o Congresso participar da definição do Orçamento."
+    },
+    {
+     "q": "O corte nas emendas já está valendo?",
+     "a": "Não. A PEC ainda precisa passar pela Câmara e ser promulgada pelo Congresso."
+    },
+    {
+     "q": "Isso muda o rendimento do Tesouro Direto?",
+     "a": "Pode mexer com o preço dos títulos antes do vencimento (marcação a mercado). Quem leva o título até o vencimento recebe a taxa contratada."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [a diferença entre política fiscal e monetária](#materia-politica-fiscal-e-monetaria-o-que-fazem-fazenda-e-banco-central) e [como montar sua reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "image": "assets/covers/emendas-parlamentares-o-que-sao-e-por-que-o-corte-mexe-com-o-ajuste-fiscal.jpg",
+ "canva_media_id": "MAHdXoe2QJQ",
+ "image_alt": "Plenário com cadeiras azuis vazias e documentos com calculadora sobre a mesa"
+}

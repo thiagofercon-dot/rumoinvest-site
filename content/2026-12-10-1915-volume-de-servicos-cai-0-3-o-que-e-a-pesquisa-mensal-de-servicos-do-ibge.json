@@ -1,0 +1,185 @@
+{
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 10/12 19:15)",
+ "slug": "volume-de-servicos-cai-0-3-o-que-e-a-pesquisa-mensal-de-servicos-do-ibge",
+ "title": "Volume de serviços cai 0,3%: o que é a Pesquisa Mensal de Serviços do IBGE e por que ela importa",
+ "subtitle": "O setor que vai do cabeleireiro ao transporte de cargas recuou em outubro, abaixo do esperado. Entenda o que o IBGE mede, como ler o número e o que ele sinaliza para juros e Bolsa.",
+ "sentiment": "Alerta",
+ "meta": "Volume de serviços: entenda o que é a Pesquisa Mensal de Serviços do IBGE, por que caiu 0,3% em outubro e como o dado mexe com juros, Bolsa e seus R$ 100.",
+ "focus_kw": "volume de serviços",
+ "tags": [
+  "Volume de serviços",
+  "Pesquisa Mensal de Serviços",
+  "PMS IBGE",
+  "Setor de serviços",
+  "Economia brasileira"
+ ],
+ "sources": [
+  {
+   "t": "IBGE, Agência de Notícias: Volume dos Serviços varia -0,3% em outubro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Volume de serviços cai 0,3% em outubro",
+  "ref": "10/12"
+ },
+ "source_topic": "Volume de serviços cai 0,3% em outubro (PMS/IBGE)",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **volume de serviços** no Brasil caiu **0,3%** em outubro na comparação com setembro, segundo o IBGE, que divulgou o dado nesta quinta-feira (10/12). O resultado ficou abaixo do que economistas esperavam e virou assunto em alta porque os serviços são a maior fatia da economia brasileira. Neste guia, você entende em poucos minutos o que é essa pesquisa e como ler o número."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a Pesquisa Mensal de Serviços"
+  },
+  {
+   "type": "p",
+   "text": "A **Pesquisa Mensal de Serviços (PMS)** é o levantamento do IBGE que acompanha, todo mês, quanto as empresas de serviços faturam e quanto efetivamente produzem. Ela olha cinco grandes grupos: **serviços prestados às famílias** (restaurantes, hotéis, salões), **informação e comunicação** (internet, telefonia, publicidade), **serviços profissionais e administrativos** (contabilidade, limpeza, segurança), **transportes e correio** e **outros serviços**."
+  },
+  {
+   "type": "p",
+   "text": "Existem dois números principais: a **receita nominal**, que é o faturamento em reais, e o **volume**, que desconta a inflação e mostra se o setor realmente produziu mais ou menos. Para entender a atividade econômica, o volume é o mais importante."
+  },
+  {
+   "type": "h2",
+   "text": "O que o dado de outubro mostrou"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Comparação",
+    "Volume de serviços"
+   ],
+   "rows": [
+    [
+     "Outubro contra setembro (com ajuste sazonal)",
+     "-0,3%"
+    ],
+    [
+     "Outubro de 2026 contra outubro de 2025",
+     "-1,3%"
+    ],
+    [
+     "Acumulado de janeiro a outubro",
+     "+1,2%"
+    ],
+    [
+     "Acumulado em 12 meses",
+     "+1,5%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Três das cinco atividades recuaram no mês: serviços às famílias (**-1,7%**), informação e comunicação (**-1,2%**) e serviços profissionais e administrativos (**-1,1%**). Transportes (**+1,5%**) e outros serviços (**+1,7%**) subiram. Em agosto o setor havia ficado estável e, em setembro, caiu 0,1%. Mesmo assim, o volume ainda está **19,2% acima** do nível de fevereiro de 2020, antes da pandemia, e **1% abaixo** do pico, registrado em outubro de 2025."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: volume e receita não são a mesma coisa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine um salão que faturou **R$ 100** em um mês, cobrando R$ 50 por corte (2 cortes). No ano seguinte, fatura **R$ 104**, mas o corte passou a custar R$ 52. A receita subiu 4%, mas o salão fez os mesmos **2 cortes**: o volume ficou parado. Exemplo ilustrativo."
+    },
+    {
+     "type": "p",
+     "text": "Foi o que aconteceu em outubro: na comparação com outubro de 2025, a **receita nominal subiu 4,9%**, mas o **volume caiu 1,3%**. Ou seja, os preços subiram, mas a quantidade de serviços prestados diminuiu."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que esse número mexe com juros e Bolsa"
+  },
+  {
+   "type": "p",
+   "text": "A PMS ajuda a medir o ritmo da economia. Depois de o PIB do 3º trimestre ter recuado, um setor de serviços mais fraco reforça a leitura de desaceleração (veja [o que é recessão técnica](#materia-recessao-tecnica-o-que-e-e-o-que-o-pib-de-menos-0-4-significa)). Para o Banco Central, atividade mais fraca pode aliviar a pressão sobre os preços ao longo do tempo, o que entra na conta das decisões sobre a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Para as empresas listadas na Bolsa, menos demanda pode significar vendas e lucros menores."
+  },
+  {
+   "type": "p",
+   "text": "Isso não quer dizer que um único dado decide o rumo dos juros ou das ações: o Banco Central olha inflação, expectativas, emprego e o cenário fiscal em conjunto."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao ler o dado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Olhar só a receita: o faturamento pode subir só por causa da inflação.",
+    "Confundir comparações: contra o mês anterior (com ajuste sazonal) e contra o mesmo mês do ano anterior contam histórias diferentes.",
+    "Tirar conclusão de um mês só: o IBGE lembra que outubro de 2026 teve menos dias úteis que outubro de 2025, o que pesa na comparação anual.",
+    "Achar que dado fraco é sinal automático de compra ou venda de ativos: não é."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Pesquisa Mensal de Serviços",
+   "center": "Volume de serviços",
+   "branches": [
+    {
+     "label": "O que mede",
+     "items": [
+      "Produção do setor",
+      "5 grupos de atividades",
+      "Divulgação mensal"
+     ]
+    },
+    {
+     "label": "Dois números",
+     "items": [
+      "Receita nominal",
+      "Volume (sem inflação)"
+     ]
+    },
+    {
+     "label": "Outubro",
+     "items": [
+      "-0,3% no mês",
+      "-1,3% no ano",
+      "3 de 5 em queda"
+     ]
+    },
+    {
+     "label": "Por que importa",
+     "items": [
+      "Ritmo da economia",
+      "Decisões sobre a Selic",
+      "Lucro das empresas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando sai a próxima Pesquisa Mensal de Serviços?",
+     "a": "O IBGE prevê a divulgação dos dados de novembro para 13 de janeiro de 2027."
+    },
+    {
+     "q": "Queda nos serviços significa recessão?",
+     "a": "Não sozinha. Recessão técnica costuma ser definida por dois trimestres seguidos de queda do PIB, que reúne vários setores."
+    },
+    {
+     "q": "O dado muda o rendimento do meu CDB?",
+     "a": "Não diretamente. O CDB acompanha o CDI, que segue a Selic; o dado pode influenciar as expectativas para os juros ao longo do tempo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda também [como ler o PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/volume-de-servicos-cai-0-3-o-que-e-a-pesquisa-mensal-de-servicos-do-ibge.jpg",
+ "canva_media_id": "MAHdXpSKXhw",
+ "image_alt": "Cafeteria e salão em rua comercial com poucos clientes ao entardecer"
+}
