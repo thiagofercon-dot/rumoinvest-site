@@ -1,0 +1,119 @@
+{
+ "capa": "dia",
+ "slug": "abertura-10-12-copom-mantem-selic-fed-sobe-juros-cpi-dos-eua",
+ "title": "Abertura 10/12: Selic fica em 13,75%, Fed sobe juros e mercado espera a inflação dos EUA",
+ "subtitle": "Depois da Super Quarta, os índices futuros americanos recuam e o bitcoin cai mais de 5%. No Brasil, BBAS3 paga proventos hoje e o IPCA de novembro sai amanhã.",
+ "category": "mercado",
+ "date": "2026-12-10",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 10/12: Copom mantém Selic em 13,75%, Fed sobe juros, CPI dos EUA às 10h30, IPCA amanhã e proventos de BBAS3 hoje. Veja o que muda.",
+ "focus_kw": "abertura de mercado 10/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Selic 13,75%",
+  "Fed",
+  "CPI dos EUA",
+  "Dividendos BBAS3"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário e decisões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "t": "IBGE: calendário de divulgações (IPCA e Pesquisa Mensal de Serviços)",
+   "url": "https://www.ibge.gov.br/calendario-indicadores-novoportal.html"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 10/12 - 07h (Drive id 10fdPf6HOLBQcxUZ6kZoWTRgBVYMlI9CR9zjYWeW4t3Q)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Copom manteve a Selic em 13,75% e o Fed subiu os juros para 4,00%–4,25%",
+  "Índices futuros dos EUA recuam antes do CPI de novembro, às 10h30",
+  "BBAS3 paga proventos hoje; IPCA de novembro sai amanhã (11/12)"
+ ],
+ "image": "assets/covers/abertura-10-12-copom-mantem-selic-fed-sobe-juros-cpi-dos-eua.jpg",
+ "image_alt": "Mesa de investidor com café, caderno e notas de real diante de janela com prédios ao amanhecer",
+ "canva_media_id": "MAHdU3oV8O0",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quinta-feira começa em **Alerta**. A Super Quarta passou e deixou dois recados: no Brasil, o **Copom manteve a Selic em 13,75% ao ano**, pela segunda reunião seguida; nos Estados Unidos, o **Federal Reserve (Fed) subiu os juros em 0,25 ponto percentual**, para a faixa de **4,00% a 4,25%**, e indicou mais duas altas em 2027. Como a B3 ainda não abriu, a referência é o fechamento de ontem (9/12): o **Ibovespa** subiu **0,23%**, aos **168.112 pontos**, e o **dólar** fechou em **R$ 5,686**, queda de **0,66%**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-10-12-copom-mantem-selic-fed-sobe-juros-cpi-dos-eua-1.jpg",
+   "alt": "Pessoas caminhando entre prédios corporativos espelhados em avenida de centro financeiro ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Wall Street amanhece no vermelho"
+  },
+  {
+   "type": "p",
+   "text": "O tom mais duro do Fed pesa nos mercados americanos. Pela manhã, o **S&P 500 futuro** recuava cerca de **0,84%**, o **Dow Jones futuro**, **0,87%**, e o **Nasdaq futuro**, **1,31%**. Juros mais altos nos EUA tendem a atrair dinheiro para os títulos americanos e a fortalecer o dólar no mundo, o que costuma pressionar bolsas e moedas de países emergentes, como o Brasil. Por aqui, o **Ibovespa futuro** era negociado perto de **168.570 pontos** no início da manhã."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda do dia: serviços e inflação americana"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**9h:** IBGE divulga o volume de serviços no Brasil.",
+    "**10h30:** sai o **CPI de novembro dos EUA** (a inflação ao consumidor). A expectativa é de **3,7% em 12 meses**, igual ao dado anterior.",
+    "**Amanhã (11/12):** IBGE publica o **IPCA de novembro**. A inflação acumulada em 12 meses está em **4,63%**, e o boletim Focus projeta **5,18%** para 2026, acima do teto da meta (4,5%)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Commodities e cripto"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** operava perto de **US$ 89,48** o barril, em leve queda, e o **ouro** caía mais de **1,5%** após o Fed. O **minério de ferro** subiu **1,48%** na China ontem, um ponto de apoio para mineradoras e siderúrgicas. Entre as criptomoedas, o **bitcoin** recuava cerca de **5%**, a aproximadamente **R$ 271,8 mil**, em realização de lucros depois da decisão americana."
+  },
+  {
+   "type": "h2",
+   "text": "Proventos: BBAS3 paga hoje"
+  },
+  {
+   "type": "p",
+   "text": "O **Banco do Brasil (BBAS3)**, que fechou ontem a **R$ 15,84**, faz hoje o pagamento de proventos já anunciados. **CPFE3** (R$ 0,2170 por ação) e **RECV3** (R$ 0,3413 por ação) também pagam nesta quinta. A **ISAE4** tem **data-com hoje** (R$ 0,3026 por ação, pagamento em 22/12), e **SUZB3** tem data-com amanhã (R$ 0,8941 por ação, pagamento em 12/01/2027). Entre os fundos imobiliários, **MXRF11** (R$ 8,81) e **HGLG11** (R$ 142,81) pagam rendimentos em 14/12."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que a Selic parada significa para os seus R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Com a Selic mantida em 13,75% ao ano, um título pós-fixado como o **Tesouro Selic** segue rendendo perto desse patamar. **Exemplo ilustrativo:** se a taxa ficasse igual por 12 meses, **R$ 100** virariam cerca de **R$ 113,75** brutos. Descontando 17,5% de Imposto de Renda sobre o lucro (resgate após um ano), sobrariam cerca de **R$ 111,34**."
+    },
+    {
+     "type": "table",
+     "head": ["Situação (ilustrativa, 12 meses)", "Valor"],
+     "rows": [
+      ["Valor aplicado", "R$ 100,00"],
+      ["Rendimento bruto a 13,75% a.a.", "R$ 13,75"],
+      ["IR de 17,5% sobre o lucro", "- R$ 2,41"],
+      ["Valor líquido aproximado", "R$ 111,34"]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A taxa pode mudar nas próximas reuniões do Copom, e o cálculo não considera taxas de custódia. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar hoje:** a reação do dólar e dos juros futuros ao CPI americano das 10h30 e a preparação do mercado para o IPCA de amanhã."
+  }
+ ]
+}
