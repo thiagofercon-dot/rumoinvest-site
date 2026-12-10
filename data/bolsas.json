@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "09/12/2026 19:40",
+ "updated": "10/12/2026 06:06",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -54,33 +54,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "59.354,99",
-     "v": -1.1
+     "p": "59.814,04",
+     "v": 0.77
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.443,29",
-     "v": -0.49
+     "p": "22.424,43",
+     "v": -0.08
     },
     {
      "t": "Xangai Composto",
-     "p": "3.635,07",
-     "v": -0.12
+     "p": "3.652,71",
+     "v": 0.49
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.260,88",
-     "v": -1.27
+     "p": "5.351,09",
+     "v": 1.71
     }
    ],
-   "fechamento": "09/12/2026"
+   "fechamento": "10/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Estadão Conteúdo (Dow Jones Newswires): Bolsas da Ásia fecham em baixa com cautela antes de decisão de juros do Fed",
-   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-baixa-com-cautela-antes-de-decisao-de-juros-do-fed/",
-   "data": "09/12/2026"
+   "title": "Diário do Grande ABC (Dow Jones Newswires): Bolsas da Ásia fecham majoritariamente em alta, impulsionadas por ações de IA",
+   "url": "https://www.dgabc.com.br/Noticia/4373455/bolsas-da-asia-fecham-majoritariamente-em-alta-impulsionadas-por-acoes-de-ia",
+   "data": "10/12/2026"
   },
   {
    "title": "Money Times (Estadão Conteúdo): Bolsas da Europa têm dia positivo à espera de decisão de juros nos EUA",
