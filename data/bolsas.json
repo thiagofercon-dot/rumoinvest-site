@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "10/12/2026 06:06",
+ "updated": "10/12/2026 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,26 +28,26 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.978,17",
-     "v": 0.24
+     "p": "10.877,32",
+     "v": -0.92
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.975,26",
-     "v": 0.84
+     "p": "25.605,05",
+     "v": -1.43
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.375,78",
-     "v": 0.79
+     "p": "8.260,81",
+     "v": -1.37
     },
     {
      "t": "Stoxx 600",
-     "p": "656,02",
-     "v": 0.43
+     "p": "647,81",
+     "v": -1.25
     }
    ],
-   "fechamento": "09/12/2026"
+   "fechamento": "10/12/2026"
   },
   {
    "nome": "Ásia",
@@ -83,9 +83,9 @@
    "data": "10/12/2026"
   },
   {
-   "title": "Money Times (Estadão Conteúdo): Bolsas da Europa têm dia positivo à espera de decisão de juros nos EUA",
-   "url": "https://www.moneytimes.com.br/europa-9-12-26-lils/",
-   "data": "09/12/2026"
+   "title": "Money Times (Estadão Conteúdo): Bolsas da Europa caem com expectativas de novas altas de juros pelo Fed e BCE",
+   "url": "https://www.moneytimes.com.br/europa-10-12-26-lils/",
+   "data": "10/12/2026"
   },
   {
    "title": "Gazeta do Povo (EFE): Wall Street fecha misto após alta de juros do Fed",
