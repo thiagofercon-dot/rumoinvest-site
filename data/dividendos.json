@@ -1,5 +1,5 @@
 {
- "updated": "08/12/2026 07:35",
+ "updated": "10/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -101,6 +101,17 @@
    "f": "xp"
   },
   {
+   "t": "BRAP3",
+   "n": "Bradespar",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.59,
+   "com": "2026-11-11",
+   "pg": "2026-11-23",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
    "t": "BRAP4",
    "n": "Bradespar",
    "k": "acao",
@@ -110,6 +121,17 @@
    "pg": "2026-11-23",
    "st": "anunciado",
    "f": "xp"
+  },
+  {
+   "t": "BRAP4",
+   "n": "Bradespar",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.64,
+   "com": "2026-11-11",
+   "pg": "2026-11-23",
+   "st": "anunciado",
+   "f": "inv10"
   },
   {
    "t": "PETR3",
@@ -299,6 +321,61 @@
    "f": "infomoney"
   },
   {
+   "t": "ITUB3",
+   "n": "Itaú Unibanco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018182,
+   "com": "2026-10-30",
+   "pg": "2026-12-01",
+   "st": "anunciado",
+   "f": "ri"
+  },
+  {
+   "t": "ITUB4",
+   "n": "Itaú Unibanco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018182,
+   "com": "2026-10-30",
+   "pg": "2026-12-01",
+   "st": "anunciado",
+   "f": "ri"
+  },
+  {
+   "t": "RADL3",
+   "n": "RD Saúde",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.027222,
+   "com": "2026-07-03",
+   "pg": "2026-12-01",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "RADL3",
+   "n": "RD Saúde",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.088356,
+   "com": "2026-07-03",
+   "pg": "2026-12-01",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "RADL3",
+   "n": "RD Saúde",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.086015,
+   "com": "2026-04-06",
+   "pg": "2026-12-01",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
    "t": "ALOS3",
    "n": "Allos",
    "k": "acao",
@@ -354,6 +431,17 @@
    "f": "inv10"
   },
   {
+   "t": "GARE11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.083,
+   "com": "2026-11-30",
+   "pg": "2026-12-07",
+   "st": "anunciado",
+   "f": "fiis"
+  },
+  {
    "t": "ISAE3",
    "n": "ISA Energia",
    "k": "acao",
@@ -376,6 +464,17 @@
    "f": "irc"
   },
   {
+   "t": "ISAE3",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.188959,
+   "com": "2026-10-08",
+   "pg": "2026-12-07",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
    "t": "ISAE4",
    "n": "ISA Energia",
    "k": "acao",
@@ -396,6 +495,17 @@
    "pg": "2026-12-07",
    "st": "anunciado",
    "f": "irc"
+  },
+  {
+   "t": "ISAE4",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.188959,
+   "com": "2026-10-08",
+   "pg": "2026-12-07",
+   "st": "anunciado",
+   "f": "inv10"
   },
   {
    "t": "CAML3",
@@ -407,17 +517,6 @@
    "pg": "2026-12-08",
    "st": "anunciado",
    "f": "xp"
-  },
-  {
-   "t": "GARE11",
-   "n": "",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.083,
-   "com": "2026-11-30",
-   "pg": "2026-12-07",
-   "st": "anunciado",
-   "f": "fiis"
   },
   {
    "t": "GRND3",
@@ -442,6 +541,39 @@
    "f": "inv10"
   },
   {
+   "t": "RDOR3",
+   "n": "Rede D'Or",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.951717,
+   "com": "2025-12-18",
+   "pg": "2026-12-09",
+   "st": "anunciado",
+   "f": "gaz"
+  },
+  {
+   "t": "CPFE3",
+   "n": "CPFL Energia",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.216965,
+   "com": "2026-04-29",
+   "pg": "2026-12-10",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "RECV3",
+   "n": "PetroReconcavo",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.341323,
+   "com": "2026-01-08",
+   "pg": "2026-12-10",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
    "t": "REDE3",
    "n": "Rede Energia",
    "k": "acao",
@@ -453,6 +585,17 @@
    "f": "infomoney"
   },
   {
+   "t": "EQTL3",
+   "n": "Equatorial",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1333,
+   "com": "2025-12-29",
+   "pg": "2026-12-11",
+   "st": "anunciado",
+   "f": "b3"
+  },
+  {
    "t": "KNCR11",
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
@@ -462,28 +605,6 @@
    "pg": "2026-12-11",
    "st": "anunciado",
    "f": "fiis"
-  },
-  {
-   "t": "GGBR3",
-   "n": "Gerdau",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.34,
-   "com": "2026-11-10",
-   "pg": "2026-12-15",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "GGBR4",
-   "n": "Gerdau",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.34,
-   "com": "2026-11-10",
-   "pg": "2026-12-15",
-   "st": "anunciado",
-   "f": "inv10"
   },
   {
    "t": "HGLG11",
@@ -530,6 +651,50 @@
    "f": "fiis"
   },
   {
+   "t": "GGBR3",
+   "n": "Gerdau",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.34,
+   "com": "2026-11-10",
+   "pg": "2026-12-15",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "GGBR4",
+   "n": "Gerdau",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.34,
+   "com": "2026-11-10",
+   "pg": "2026-12-15",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "VIVT3",
+   "n": "Telefônica Brasil (Vivo)",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.062586,
+   "com": "2026-03-25",
+   "pg": "2026-12-15",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "VIVT3",
+   "n": "Telefônica Brasil (Vivo)",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1017,
+   "com": "2026-02-23",
+   "pg": "2026-12-15",
+   "st": "anunciado",
+   "f": "xp"
+  },
+  {
    "t": "GOAU3",
    "n": "Metalúrgica Gerdau",
    "k": "acao",
@@ -552,6 +717,39 @@
    "f": "inv10"
   },
   {
+   "t": "VBBR3",
+   "n": "Vibra Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.763449,
+   "com": "2025-11-25",
+   "pg": "2026-12-16",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "SAUD3",
+   "n": "Dasa",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.1926,
+   "com": "2025-12-18",
+   "pg": "2026-12-17",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
+   "t": "SAUD3",
+   "n": "Dasa",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0509,
+   "com": "2025-12-18",
+   "pg": "2026-12-17",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
    "t": "LEVE3",
    "n": "Mahle Metal Leve",
    "k": "acao",
@@ -563,6 +761,39 @@
    "f": "infomoney"
   },
   {
+   "t": "VLID3",
+   "n": "Valid",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.3765,
+   "com": "2025-11-28",
+   "pg": "2026-12-18",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "BEES3",
+   "n": "Banestes",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.076536,
+   "com": "2026-12-03",
+   "pg": "2026-12-21",
+   "st": "anunciado",
+   "f": "avnews"
+  },
+  {
+   "t": "BEES4",
+   "n": "Banestes",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.076536,
+   "com": "2026-12-03",
+   "pg": "2026-12-21",
+   "st": "anunciado",
+   "f": "avnews"
+  },
+  {
    "t": "PETR3",
    "n": "Petrobras",
    "k": "acao",
@@ -605,6 +836,50 @@
    "pg": "2026-12-21",
    "st": "anunciado",
    "f": "xp"
+  },
+  {
+   "t": "ISAE3",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.302575,
+   "com": "2026-12-10",
+   "pg": "2026-12-22",
+   "st": "anunciado",
+   "f": "spacemoney"
+  },
+  {
+   "t": "ISAE4",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.302575,
+   "com": "2026-12-10",
+   "pg": "2026-12-22",
+   "st": "anunciado",
+   "f": "spacemoney"
+  },
+  {
+   "t": "BRSR3",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.17115983,
+   "com": "2026-12-11",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "sago"
+  },
+  {
+   "t": "BRSR6",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.17115983,
+   "com": "2026-12-11",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "sago"
   },
   {
    "t": "CPLE3",
@@ -640,6 +915,215 @@
    "f": "infomoney"
   },
   {
+   "t": "MTRE3",
+   "n": "Mitre Realty",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.0378,
+   "com": "2026-12-11",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "opetroleo"
+  },
+  {
+   "t": "PETR3",
+   "n": "Petrobras",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 1.210359,
+   "com": "2026-12-07",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "sec"
+  },
+  {
+   "t": "PETR4",
+   "n": "Petrobras",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 1.210359,
+   "com": "2026-12-07",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "sec"
+  },
+  {
+   "t": "JSLG3",
+   "n": "JSL",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.7402,
+   "com": "2025-12-29",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
+   "t": "CMIG3",
+   "n": "Cemig",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.1182,
+   "com": "2026-04-30",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CMIG4",
+   "n": "Cemig",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.118178,
+   "com": "2026-04-30",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "HYPE3",
+   "n": "Hypera",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2925,
+   "com": "2025-09-26",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
+   "t": "HYPE3",
+   "n": "Hypera",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2925,
+   "com": "2025-12-26",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
+   "t": "MDIA3",
+   "n": "M. Dias Branco",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.03,
+   "com": "2026-12-18",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "MULT3",
+   "n": "Multiplan",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.306542,
+   "com": "2025-12-29",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "TEND3",
+   "n": "Tenda",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.6363,
+   "com": "2026-08-13",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "ABEV3",
+   "n": "Ambev",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0713,
+   "com": "2026-09-21",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "ABEV3",
+   "n": "Ambev",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0449,
+   "com": "2026-06-22",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.0478,
+   "com": "2026-01-02",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0302,
+   "com": "2026-01-02",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.1415,
+   "com": "2026-04-16",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "CPFE3",
+   "n": "CPFL Energia",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.086507,
+   "com": "2026-04-29",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
+   "t": "HYPE3",
+   "n": "Hypera",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2925,
+   "com": "2025-03-27",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
+   "t": "HYPE3",
+   "n": "Hypera",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2925,
+   "com": "2025-06-26",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "xpdez"
+  },
+  {
    "t": "PASS3",
    "n": "Compass",
    "k": "acao",
@@ -649,6 +1133,17 @@
    "pg": "2026-12-31",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "ROMI3",
+   "n": "Indústrias Romi",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.18,
+   "com": "2026-12-30",
+   "pg": "2026-12-31",
+   "st": "anunciado",
+   "f": "xp"
   },
   {
    "t": "ALUP11",
@@ -682,6 +1177,50 @@
    "pg": "2027-01-04",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "BBDC3",
+   "n": "Bradesco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.01725,
+   "com": "2026-12-01",
+   "pg": "2027-01-04",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "BBDC4",
+   "n": "Bradesco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018975,
+   "com": "2026-12-01",
+   "pg": "2027-01-04",
+   "st": "anunciado",
+   "f": "infomoney"
+  },
+  {
+   "t": "BEES3",
+   "n": "Banestes",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0288,
+   "com": "2026-12-01",
+   "pg": "2027-01-04",
+   "st": "anunciado",
+   "f": "opetroleo"
+  },
+  {
+   "t": "BEES4",
+   "n": "Banestes",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0288,
+   "com": "2026-12-01",
+   "pg": "2027-01-04",
+   "st": "anunciado",
+   "f": "opetroleo"
   },
   {
    "t": "ITSA3",
@@ -739,6 +1278,17 @@
    "f": "padrao"
   },
   {
+   "t": "SUZB3",
+   "n": "Suzano",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.894083,
+   "com": "2026-12-11",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
    "t": "KNCR11",
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
@@ -748,6 +1298,17 @@
    "pg": "2027-01-13",
    "st": "projecao",
    "f": "padrao"
+  },
+  {
+   "t": "SMFT3",
+   "n": "Smart Fit",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.890397,
+   "com": "2026-12-01",
+   "pg": "2027-01-14",
+   "st": "anunciado",
+   "f": "infomoney"
   },
   {
    "t": "HGLG11",
@@ -816,6 +1377,17 @@
    "f": "inv10"
   },
   {
+   "t": "TIMS3",
+   "n": "TIM",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.21668,
+   "com": "2026-09-22",
+   "pg": "2027-01-22",
+   "st": "anunciado",
+   "f": "inv10"
+  },
+  {
    "t": "TAEE11",
    "n": "Taesa",
    "k": "acao",
@@ -849,189 +1421,24 @@
    "f": "inv10"
   },
   {
-   "t": "PETR3",
-   "n": "Petrobras",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 1.210359,
-   "com": "2026-12-07",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "sec"
-  },
-  {
-   "t": "PETR4",
-   "n": "Petrobras",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 1.210359,
-   "com": "2026-12-07",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "sec"
-  },
-  {
-   "t": "RDOR3",
-   "n": "Rede D'Or",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.951717,
-   "com": "2025-12-18",
-   "pg": "2026-12-09",
-   "st": "anunciado",
-   "f": "gaz"
-  },
-  {
-   "t": "SMFT3",
-   "n": "Smart Fit",
+   "t": "BEES3",
+   "n": "Banestes",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.890397,
-   "com": "2026-12-01",
-   "pg": "2027-01-14",
+   "v": 0.028777,
+   "com": "2027-01-04",
+   "pg": "2027-02-01",
    "st": "anunciado",
-   "f": "infomoney"
+   "f": "avnews"
   },
   {
-   "t": "RECV3",
-   "n": "PetroReconcavo",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.341323,
-   "com": "2026-01-08",
-   "pg": "2026-12-10",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "RADL3",
-   "n": "RD Saúde",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.027222,
-   "com": "2026-07-03",
-   "pg": "2026-12-01",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "RADL3",
-   "n": "RD Saúde",
+   "t": "BEES4",
+   "n": "Banestes",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.088356,
-   "com": "2026-07-03",
-   "pg": "2026-12-01",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "RADL3",
-   "n": "RD Saúde",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.086015,
-   "com": "2026-04-06",
-   "pg": "2026-12-01",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "CPFE3",
-   "n": "CPFL Energia",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.216965,
-   "com": "2026-04-29",
-   "pg": "2026-12-10",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "CPFE3",
-   "n": "CPFL Energia",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.086507,
-   "com": "2026-04-29",
-   "pg": "2026-12-31",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "VBBR3",
-   "n": "Vibra Energia",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.763449,
-   "com": "2025-11-25",
-   "pg": "2026-12-16",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "MULT3",
-   "n": "Multiplan",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.306542,
-   "com": "2025-12-29",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "MULT3",
-   "n": "Multiplan",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.285477,
-   "com": "2026-03-30",
-   "pg": "2027-03-31",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "ABEV3",
-   "n": "Ambev",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0713,
-   "com": "2026-09-21",
-   "pg": "2026-12-31",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "ABEV3",
-   "n": "Ambev",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0449,
-   "com": "2026-06-22",
-   "pg": "2026-12-31",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "TIMS3",
-   "n": "TIM",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.21668,
-   "com": "2026-09-22",
-   "pg": "2027-01-22",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "WEGE3",
-   "n": "WEG",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.107212,
-   "com": "2026-09-18",
-   "pg": "2027-03-10",
+   "v": 0.028777,
+   "com": "2027-01-04",
+   "pg": "2027-02-01",
    "st": "anunciado",
    "f": "avnews"
   },
@@ -1041,10 +1448,10 @@
    "k": "acao",
    "tipo": "JCP",
    "v": 0.018182,
-   "com": "2026-10-30",
-   "pg": "2026-12-01",
+   "com": "2026-12-30",
+   "pg": "2027-02-01",
    "st": "anunciado",
-   "f": "ri"
+   "f": "avnews"
   },
   {
    "t": "ITUB4",
@@ -1052,129 +1459,30 @@
    "k": "acao",
    "tipo": "JCP",
    "v": 0.018182,
-   "com": "2026-10-30",
-   "pg": "2026-12-01",
+   "com": "2026-12-30",
+   "pg": "2027-02-01",
    "st": "anunciado",
-   "f": "ri"
+   "f": "avnews"
   },
   {
-   "t": "BBDC3",
-   "n": "Bradesco",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.01725,
-   "com": "2026-12-01",
-   "pg": "2027-01-04",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "BBDC4",
-   "n": "Bradesco",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.018975,
-   "com": "2026-12-01",
-   "pg": "2027-01-04",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "BEES3",
-   "n": "Banestes",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0288,
-   "com": "2026-12-01",
-   "pg": "2027-01-04",
-   "st": "anunciado",
-   "f": "opetroleo"
-  },
-  {
-   "t": "BEES4",
-   "n": "Banestes",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0288,
-   "com": "2026-12-01",
-   "pg": "2027-01-04",
-   "st": "anunciado",
-   "f": "opetroleo"
-  },
-  {
-   "t": "BRAP3",
-   "n": "Bradespar",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.59,
-   "com": "2026-11-11",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "BRAP4",
-   "n": "Bradespar",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.64,
-   "com": "2026-11-11",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "MTRE3",
-   "n": "Mitre Realty",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.0378,
-   "com": "2026-12-11",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "opetroleo"
-  },
-  {
-   "t": "MDIA3",
-   "n": "M. Dias Branco",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.03,
-   "com": "2026-12-18",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "SBSP3",
-   "n": "Sabesp",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.75,
-   "com": "2026-11-10",
-   "pg": "2027-04-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "BRST3",
+   "t": "GARE11",
    "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.07,
-   "com": "2026-12-29",
-   "pg": "2027-06-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "MXRF11",
-   "n": "Maxi Renda",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 0.095,
+   "v": 0.083,
    "com": "2027-01-29",
-   "pg": "2027-02-15",
+   "pg": "2027-02-08",
+   "st": "projecao",
+   "f": "padrao"
+  },
+  {
+   "t": "KNCR11",
+   "n": "Kinea Rendimentos Imobiliários",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2027-01-29",
+   "pg": "2027-02-12",
    "st": "projecao",
    "f": "padrao"
   },
@@ -1184,6 +1492,17 @@
    "k": "fii",
    "tipo": "Rendimento",
    "v": 1.17,
+   "com": "2027-01-29",
+   "pg": "2027-02-15",
+   "st": "projecao",
+   "f": "padrao"
+  },
+  {
+   "t": "MXRF11",
+   "n": "Maxi Renda",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.095,
    "com": "2027-01-29",
    "pg": "2027-02-15",
    "st": "projecao",
@@ -1212,103 +1531,26 @@
    "f": "padrao"
   },
   {
-   "t": "ISAE3",
-   "n": "ISA Energia",
+   "t": "WEGE3",
+   "n": "WEG",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.188959,
-   "com": "2026-10-08",
-   "pg": "2026-12-07",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "ISAE4",
-   "n": "ISA Energia",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.188959,
-   "com": "2026-10-08",
-   "pg": "2026-12-07",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "ITUB3",
-   "n": "Itaú Unibanco",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.018182,
-   "com": "2026-12-30",
-   "pg": "2027-02-01",
+   "v": 0.107212,
+   "com": "2026-09-18",
+   "pg": "2027-03-10",
    "st": "anunciado",
    "f": "avnews"
   },
   {
-   "t": "ITUB4",
-   "n": "Itaú Unibanco",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.018182,
-   "com": "2026-12-30",
-   "pg": "2027-02-01",
-   "st": "anunciado",
-   "f": "avnews"
-  },
-  {
-   "t": "BEES3",
-   "n": "Banestes",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.028777,
-   "com": "2027-01-04",
-   "pg": "2027-02-01",
-   "st": "anunciado",
-   "f": "avnews"
-  },
-  {
-   "t": "BEES4",
-   "n": "Banestes",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.028777,
-   "com": "2027-01-04",
-   "pg": "2027-02-01",
-   "st": "anunciado",
-   "f": "avnews"
-  },
-  {
-   "t": "CMIG3",
-   "n": "Cemig",
+   "t": "VBBR3",
+   "n": "Vibra Energia",
    "k": "acao",
    "tipo": "Dividendo",
-   "v": 0.1182,
-   "com": "2026-04-30",
-   "pg": "2026-12-30",
+   "v": 0.438753,
+   "com": "2026-12-30",
+   "pg": "2027-03-15",
    "st": "anunciado",
    "f": "infomoney"
-  },
-  {
-   "t": "CMIG4",
-   "n": "Cemig",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.118178,
-   "com": "2026-04-30",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "KNCR11",
-   "n": "Kinea Rendimentos Imobiliários",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.0,
-   "com": "2027-01-29",
-   "pg": "2027-02-12",
-   "st": "projecao",
-   "f": "padrao"
   },
   {
    "t": "FLRY3",
@@ -1322,35 +1564,90 @@
    "f": "inv10"
   },
   {
-   "t": "EQTL3",
-   "n": "Equatorial",
+   "t": "MULT3",
+   "n": "Multiplan",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.23,
-   "com": "2026-12-03",
-   "pg": "2027-12-29",
+   "v": 0.285477,
+   "com": "2026-03-30",
+   "pg": "2027-03-31",
    "st": "anunciado",
    "f": "inv10"
   },
   {
-   "t": "EQTL3",
-   "n": "Equatorial",
+   "t": "ISAE3",
+   "n": "ISA Energia",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.1333,
-   "com": "2025-12-29",
-   "pg": "2026-12-11",
+   "v": 0.100858,
+   "com": "2027-01-28",
+   "pg": "2027-04-30",
    "st": "anunciado",
-   "f": "b3"
+   "f": "sago2"
   },
   {
-   "t": "VBBR3",
-   "n": "Vibra Energia",
+   "t": "ISAE3",
+   "n": "ISA Energia",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.465536,
-   "com": "2026-12-30",
-   "pg": "2027-12-15",
+   "v": 0.100858,
+   "com": "2027-02-25",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "sago2"
+  },
+  {
+   "t": "ISAE3",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.100858,
+   "com": "2027-03-30",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "sago2"
+  },
+  {
+   "t": "ISAE4",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.100858,
+   "com": "2027-01-28",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "sago2"
+  },
+  {
+   "t": "ISAE4",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.100858,
+   "com": "2027-02-25",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "sago2"
+  },
+  {
+   "t": "ISAE4",
+   "n": "ISA Energia",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.100858,
+   "com": "2027-03-30",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "sago2"
+  },
+  {
+   "t": "SBSP3",
+   "n": "Sabesp",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.75,
+   "com": "2026-11-10",
+   "pg": "2027-04-30",
    "st": "anunciado",
    "f": "inv10"
   },
@@ -1366,169 +1663,37 @@
    "f": "infomoney"
   },
   {
-   "t": "VBBR3",
-   "n": "Vibra Energia",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.438753,
-   "com": "2026-12-30",
-   "pg": "2027-03-15",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "VIVT3",
-   "n": "Telefônica Brasil (Vivo)",
+   "t": "BRST3",
+   "n": "",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.062586,
-   "com": "2026-03-25",
-   "pg": "2026-12-15",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "VIVT3",
-   "n": "Telefônica Brasil (Vivo)",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.1017,
-   "com": "2026-02-23",
-   "pg": "2026-12-15",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "VLID3",
-   "n": "Valid",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.3765,
-   "com": "2025-11-28",
-   "pg": "2026-12-18",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "TEND3",
-   "n": "Tenda",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.6363,
-   "com": "2026-08-13",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "CMIN3",
-   "n": "CSN Mineração",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.0478,
-   "com": "2026-01-02",
-   "pg": "2026-12-31",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "CMIN3",
-   "n": "CSN Mineração",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0302,
-   "com": "2026-01-02",
-   "pg": "2026-12-31",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "CMIN3",
-   "n": "CSN Mineração",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.1415,
-   "com": "2026-04-16",
-   "pg": "2026-12-31",
-   "st": "anunciado",
-   "f": "infomoney"
-  },
-  {
-   "t": "SUZB3",
-   "n": "Suzano",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.894083,
-   "com": "2026-12-11",
-   "pg": "2027-01-12",
+   "v": 0.07,
+   "com": "2026-12-29",
+   "pg": "2027-06-30",
    "st": "anunciado",
    "f": "inv10"
   },
   {
-   "t": "ROMI3",
-   "n": "Indústrias Romi",
+   "t": "VBBR3",
+   "n": "Vibra Energia",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.18,
+   "v": 0.465536,
    "com": "2026-12-30",
-   "pg": "2026-12-31",
+   "pg": "2027-12-15",
    "st": "anunciado",
-   "f": "xp"
+   "f": "inv10"
   },
   {
-   "t": "GARE11",
-   "n": "",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.083,
-   "com": "2027-01-29",
-   "pg": "2027-02-08",
-   "st": "projecao",
-   "f": "padrao"
-  },
-  {
-   "t": "BEES3",
-   "n": "Banestes",
+   "t": "EQTL3",
+   "n": "Equatorial",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.076536,
+   "v": 0.23,
    "com": "2026-12-03",
-   "pg": "2026-12-21",
+   "pg": "2027-12-29",
    "st": "anunciado",
-   "f": "avnews"
-  },
-  {
-   "t": "BEES4",
-   "n": "Banestes",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.076536,
-   "com": "2026-12-03",
-   "pg": "2026-12-21",
-   "st": "anunciado",
-   "f": "avnews"
-  },
-  {
-   "t": "ISAE3",
-   "n": "ISA Energia",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.302575,
-   "com": "2026-12-10",
-   "pg": "2026-12-22",
-   "st": "anunciado",
-   "f": "spacemoney"
-  },
-  {
-   "t": "ISAE4",
-   "n": "ISA Energia",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.302575,
-   "com": "2026-12-10",
-   "pg": "2026-12-22",
-   "st": "anunciado",
-   "f": "spacemoney"
+   "f": "inv10"
   }
  ],
  "fontes": {
@@ -1587,6 +1752,18 @@
   "spacemoney": [
    "SpaceMoney — JCP da ISA Energia",
    "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/isa-energia-isae4-jcp-data-com-2026-12-10"
+  ],
+  "sago": [
+   "Sago Investimentos — comunicados de JCP",
+   "https://www.sagoinvestimentos.com.br/post/banrisul-brsr6-jcp-70-milhoes-dezembro-2026"
+  ],
+  "sago2": [
+   "Sago Investimentos — JCP da ISA Energia",
+   "https://www.sagoinvestimentos.com.br/post/isa-energia-isae4-jcp-425-6-milhoes-dezembro-2026"
+  ],
+  "xpdez": [
+   "XP Investimentos — calendário de dividendos de dezembro",
+   "https://conteudos.xpi.com.br/acoes/relatorios/acoes-confira-o-calendario-de-dividendos-de-dezembro-de-2026/"
   ]
  }
 }
