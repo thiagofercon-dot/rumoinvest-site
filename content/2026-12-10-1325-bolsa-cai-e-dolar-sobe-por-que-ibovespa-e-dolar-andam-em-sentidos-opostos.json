@@ -1,0 +1,191 @@
+{
+ "slug": "bolsa-cai-e-dolar-sobe-por-que-ibovespa-e-dolar-andam-em-sentidos-opostos",
+ "title": "Bolsa cai e dólar sobe: por que Ibovespa e dólar costumam andar em sentidos opostos",
+ "subtitle": "Nesta quinta, o Ibovespa recuou perto de 166 mil pontos enquanto o dólar subiu a R$ 5,73. Entenda o papel do investidor estrangeiro, dos juros lá fora e quando a regra não vale.",
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Ibovespa e dólar: entenda por que a bolsa costuma cair quando o dólar sobe, o papel do investidor estrangeiro e dos juros dos EUA, com exemplo em reais.",
+ "focus_kw": "Ibovespa e dólar",
+ "tags": [
+  "Ibovespa e dólar",
+  "Por que o dólar sobe",
+  "Ibovespa hoje",
+  "Investidor estrangeiro",
+  "Câmbio e bolsa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: cotações e boletins (histórico de câmbio)",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+  },
+  {
+   "t": "U.S. Bureau of Labor Statistics: Consumer Price Index (CPI)",
+   "url": "https://www.bls.gov/cpi/"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Ibovespa aos 166 mil pontos e dólar a R$ 5,73",
+  "ref": "10/12"
+ },
+ "source_doc": "Relatório de Tendências - 10/12 - 12h20 (Drive id 1u7SwgAw2ufNStUoawAfbiBhqEgj5CHjolrf1wRnx-Kg)",
+ "source_topic": "Ibovespa aos 166 mil pontos e Dólar a R$ 5,73 após CPI dos EUA",
+ "image": "assets/covers/bolsa-cai-e-dolar-sobe-por-que-ibovespa-e-dolar-andam-em-sentidos-opostos.jpg",
+ "image_alt": "Balança de latão equilibrando um pequeno globo terrestre e uma pilha de moedas",
+ "canva_media_id": "MAHdWJ4gzZ8",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Ibovespa e dólar** em lados opostos de novo. Por volta do meio-dia desta quinta (10/12), segundo levantamentos de mercado, a bolsa brasileira recuava cerca de **1,23%**, perto dos **166 mil pontos**, enquanto o dólar subia **0,80%**, para **R$ 5,73**. O movimento veio depois da divulgação da [inflação ao consumidor dos EUA (CPI)](#materia-cpi-dos-eua-o-que-e-a-inflacao-americana-e-por-que-mexe-com-o-dolar), que manteve a moeda americana forte no mundo. Os números são do pregão em andamento e podem mudar até o fechamento."
+  },
+  {
+   "type": "p",
+   "text": "Por que isso acontece tantas vezes? A resposta passa por quem compra e vende ações no Brasil."
+  },
+  {
+   "type": "h2",
+   "text": "O peso do investidor estrangeiro"
+  },
+  {
+   "type": "p",
+   "text": "Uma parte importante do dinheiro negociado na B3 vem de fora. Para comprar ações aqui, o estrangeiro **traz dólares e troca por reais**; para sair, **vende as ações e compra dólares**. Quando o humor piora, os dois movimentos acontecem juntos: venda de ações (bolsa cai) e procura por dólar (câmbio sobe). Por isso a relação inversa aparece com frequência."
+  },
+  {
+   "type": "h2",
+   "text": "Juros lá fora e risco aqui"
+  },
+  {
+   "type": "p",
+   "text": "Quando os juros americanos sobem ou a inflação dos EUA indica juros altos por mais tempo, aplicar em títulos americanos fica mais atraente e o dinheiro tende a sair de mercados emergentes, como o Brasil. Do lado de cá, dúvidas sobre as contas públicas, como o debate do pacote fiscal, aumentam o prêmio de risco e reforçam o mesmo movimento."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bolsa-cai-e-dolar-sobe-por-que-ibovespa-e-dolar-andam-em-sentidos-opostos-1.jpg",
+   "alt": "Sede corporativa moderna de concreto e vidro cercada por árvores sob céu azul"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o estrangeiro perde duas vezes",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um investidor estrangeiro trouxe **US$ 1.000** com o dólar a **R$ 5,00** e comprou **R$ 5.000** em ações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Ações em reais",
+      "Dólar",
+      "Valor em dólares"
+     ],
+     "rows": [
+      [
+       "Início",
+       "R$ 5.000",
+       "R$ 5,00",
+       "US$ 1.000"
+      ],
+      [
+       "Bolsa estável, dólar sobe",
+       "R$ 5.000",
+       "R$ 5,50",
+       "US$ 909"
+      ],
+      [
+       "Bolsa cai 5%, dólar sobe",
+       "R$ 4.750",
+       "R$ 5,50",
+       "US$ 864"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Por isso, quando teme alta do dólar, o estrangeiro tende a vender antes, o que pressiona a bolsa. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quando a regra não vale"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Exportadoras:** empresas que vendem em dólar, como mineradoras e petroleiras, podem se beneficiar do câmbio mais alto, e suas ações às vezes sobem junto com o dólar.",
+    "**Dias de notícia local:** um fato específico de uma empresa pode mover a ação em qualquer direção.",
+    "**Correlação não é lei:** há dias em que bolsa e dólar sobem ou caem juntos."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Para quem investe em ações abaixo de R$ 10, em pagadoras de dividendos como **BBAS3** e **TAEE4** ou em FIIs como **MXRF11** e **GARE11**, a oscilação de um dia diz pouco. Vale acompanhar a tendência dos juros nos EUA, o andamento do ajuste fiscal e o próprio histórico de cada ativo. Para entender o dólar oficial, veja [o que é a PTAX](#materia-ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente). Isto não é recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Ibovespa x dólar",
+   "center": "Bolsa e câmbio",
+   "branches": [
+    {
+     "label": "Estrangeiro",
+     "items": [
+      "Entra: vende dólar",
+      "Sai: compra dólar"
+     ]
+    },
+    {
+     "label": "Juros nos EUA",
+     "items": [
+      "CPI e Fed",
+      "Dinheiro sai de emergentes"
+     ]
+    },
+    {
+     "label": "Risco Brasil",
+     "items": [
+      "Contas públicas",
+      "Prêmio de risco"
+     ]
+    },
+    {
+     "label": "Exceções",
+     "items": [
+      "Exportadoras",
+      "Notícias de empresas",
+      "Correlação não é lei"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Dólar subindo é sempre ruim para a bolsa?",
+     "a": "Não sempre. Costuma pesar no índice, mas empresas exportadoras podem se beneficiar."
+    },
+    {
+     "q": "Por que um dado de inflação dos EUA mexe com o Ibovespa?",
+     "a": "Porque influencia os juros americanos, que atraem ou afastam o dinheiro global dos mercados emergentes."
+    },
+    {
+     "q": "Devo vender ações quando o dólar sobe?",
+     "a": "Este conteúdo não faz recomendação. Decisões devem considerar seus objetivos, prazo e perfil de risco."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Comece pelo básico com [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ]
+}

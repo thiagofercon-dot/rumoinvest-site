@@ -1,0 +1,207 @@
+{
+ "slug": "isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5",
+ "title": "Isenção de IR dos FIIs: como funciona e por que os fundos imobiliários ficaram fora do IR de 5%",
+ "subtitle": "A Câmara aprovou IR de 5% para novas LCI e LCA, mas os rendimentos de FIIs seguem isentos no texto. Entenda as regras da isenção, o que é tributado e os cuidados antes de comparar.",
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Isenção de IR dos FIIs: veja as regras para o rendimento mensal ser isento, quando há imposto na venda das cotas e como comparar com LCI e LCA com IR de 5%.",
+ "focus_kw": "isenção de IR dos FIIs",
+ "tags": [
+  "Isenção de IR dos FIIs",
+  "FII paga imposto",
+  "Fundos imobiliários isentos",
+  "IR em LCI e LCA",
+  "PL 6155/2026",
+  "MXRF11"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (art. 3º, isenção de rendimentos de FII)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  },
+  {
+   "t": "Presidência da República: Lei 8.668/1993 (fundos de investimento imobiliário)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm"
+  },
+  {
+   "t": "Presidência da República: Lei 14.754/2023 (tributação de fundos)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm"
+  },
+  {
+   "t": "Câmara dos Deputados: Câmara aprova projeto do ajuste fiscal (PL 6155/26)",
+   "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+  },
+  {
+   "t": "Senado Notícias: aprovado na Câmara, projeto com medidas fiscais chega ao Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Fim da isenção total de LCI, LCA, CRI e CRA",
+  "ref": "10/12"
+ },
+ "source_doc": "Relatório de Tendências - 10/12 - 12h20 (Drive id 1u7SwgAw2ufNStUoawAfbiBhqEgj5CHjolrf1wRnx-Kg)",
+ "source_topic": "Fim da isenção total de LCI, LCA, CRI, CRA e LIG (PL 6.155/2026) / isenção dos FIIs",
+ "image": "assets/covers/isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5.jpg",
+ "image_alt": "Edifício comercial moderno de vidro ao entardecer com árvores na calçada",
+ "canva_media_id": "MAHdWDgpqeY",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **isenção de IR dos FIIs** voltou ao centro da conversa. Na noite de quarta-feira (9/12), a Câmara aprovou, por **361 votos a 122**, o **Projeto de Lei 6.155/2026**, que cria **5% de Imposto de Renda na fonte** sobre os rendimentos de novas LCI, LCA e outras letras hoje isentas, emitidas a partir de 2027. No texto aprovado, os rendimentos mensais dos **fundos imobiliários (FIIs)** continuam isentos para a pessoa física. O projeto ainda depende do Senado."
+  },
+  {
+   "type": "p",
+   "text": "Mas o que exatamente é isento num FII? E quando o investidor paga imposto? Vamos ao passo a passo, sem economês. Detalhes do projeto estão na nossa matéria sobre o [IR de 5% em LCI e LCA](#materia-ir-de-5-em-lci-e-lca-passa-na-camara-o-que-muda-nos-seus-r-100)."
+  },
+  {
+   "type": "h2",
+   "text": "O que é isento e o que é tributado"
+  },
+  {
+   "type": "p",
+   "text": "O FII junta o dinheiro de vários cotistas para investir em imóveis (galpões, shoppings, lajes) ou em papéis ligados ao setor, como CRIs. Ele distribui periodicamente parte do resultado, o chamado **rendimento**. Pela **Lei 11.033/2004**, esse rendimento mensal pago à pessoa física é **isento de IR**, desde que algumas condições sejam cumpridas."
+  },
+  {
+   "type": "p",
+   "text": "Já o **lucro na venda das cotas** é outra história: a Lei 8.668/1993 prevê **20% de IR sobre o ganho de capital**, sem a faixa de isenção que existe para vendas pequenas de ações. O próprio investidor calcula e paga por DARF até o último dia útil do mês seguinte."
+  },
+  {
+   "type": "h2",
+   "text": "As condições para o rendimento ser isento"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cotas negociadas só em bolsa ou balcão organizado:** a isenção vale para fundos listados, como os da B3.",
+    "**Mínimo de 100 cotistas:** regra atualizada pela Lei 14.754/2023 (antes eram 50).",
+    "**Cotista com menos de 10%:** quem tem 10% ou mais das cotas, ou direito a 10% ou mais dos rendimentos, perde a isenção.",
+    "**Grupo ligado com menos de 30%:** cotistas vinculados entre si (parentes, por exemplo) não podem somar 30% ou mais das cotas."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para a imensa maioria dos pequenos investidores de fundos grandes e populares, essas condições são cumpridas pelo próprio fundo. Ainda assim, vale conferir no informe do FII se ele declara atender aos requisitos."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5-1.jpg",
+   "alt": "Átrio corporativo iluminado com piso claro, plantas e pessoas circulando. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 de rendimento em cada caso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, só para comparar a tributação, sem considerar diferenças de risco e rentabilidade entre os produtos:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Rendimento bruto",
+      "Imposto",
+      "Fica no bolso"
+     ],
+     "rows": [
+      [
+       "Rendimento mensal de FII (isento)",
+       "R$ 100,00",
+       "R$ 0,00",
+       "R$ 100,00"
+      ],
+      [
+       "Nova LCI/LCA com IR de 5% (se virar lei)",
+       "R$ 100,00",
+       "R$ 5,00",
+       "R$ 95,00"
+      ],
+      [
+       "Lucro na venda de cotas de FII",
+       "R$ 100,00",
+       "R$ 20,00",
+       "R$ 80,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na prática: o **MXRF11**, cotado perto de **R$ 8,81**, anunciou **R$ 0,095 por cota** a pagar em 14/12. Quem tem 100 cotas recebe **R$ 9,50**, sem IR no rendimento. Valores passados não garantem pagamentos futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Isento não quer dizer sem risco"
+  },
+  {
+   "type": "p",
+   "text": "FII é **renda variável**: o preço da cota oscila todo dia, o rendimento muda de mês a mês e não há garantia do FGC. Uma LCI, mesmo com IR de 5%, tem rentabilidade combinada na compra e cobertura do FGC dentro dos limites. Comparar só o imposto é um erro comum. Antes, entenda [como ler o anúncio de dividendos de um FII](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende) e a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: isenção de IR dos FIIs",
+   "center": "IR nos FIIs",
+   "branches": [
+    {
+     "label": "Isento",
+     "items": [
+      "Rendimento mensal",
+      "Pessoa física",
+      "Fundo listado em bolsa"
+     ]
+    },
+    {
+     "label": "Condições",
+     "items": [
+      "100+ cotistas",
+      "Cotista < 10%",
+      "Vinculados < 30%"
+     ]
+    },
+    {
+     "label": "Tributado",
+     "items": [
+      "Venda com lucro: 20%",
+      "DARF no mês seguinte"
+     ]
+    },
+    {
+     "label": "Contexto 2027",
+     "items": [
+      "PL 6.155/2026",
+      "IR de 5% em novas LCI/LCA",
+      "Depende do Senado"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Os FIIs vão passar a pagar IR de 5%?",
+     "a": "No texto aprovado pela Câmara em 9/12, não: os rendimentos de FIIs seguem isentos para pessoa física. O projeto ainda será analisado pelo Senado."
+    },
+    {
+     "q": "Preciso declarar FII no Imposto de Renda?",
+     "a": "Sim. As cotas vão em Bens e Direitos e os rendimentos isentos em Rendimentos Isentos e Não Tributáveis."
+    },
+    {
+     "q": "Pago imposto ao vender cotas com prejuízo?",
+     "a": "Não há imposto sobre prejuízo; ele pode ser compensado com lucros futuros na venda de cotas de FIIs."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Está começando agora? Veja o guia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ]
+}

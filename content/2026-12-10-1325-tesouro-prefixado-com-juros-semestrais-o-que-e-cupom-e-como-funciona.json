@@ -1,0 +1,182 @@
+{
+ "slug": "tesouro-prefixado-com-juros-semestrais-o-que-e-cupom-e-como-funciona",
+ "title": "Tesouro Prefixado com Juros Semestrais: o que é o cupom e como funciona, em 5 minutos",
+ "subtitle": "Com os prefixados longos acima de 14% ao ano, o título que paga juros a cada seis meses ganhou atenção. Entenda o cupom de 10%, o IR em cada pagamento e os cuidados.",
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Prefixado com Juros Semestrais: entenda o cupom de 10% ao ano, quanto cai na conta a cada semestre, o IR em cada pagamento e quando ele faz sentido.",
+ "focus_kw": "Tesouro Prefixado com Juros Semestrais",
+ "tags": [
+  "Tesouro Prefixado com Juros Semestrais",
+  "O que é cupom",
+  "Tesouro Direto",
+  "Prefixado 2037",
+  "Juros semestrais",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Direto (Tesouro Nacional): O que são juros semestrais?",
+   "url": "https://www.tesourodireto.com.br/b/o-que-sao-juros-semestrais-"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Tesouro Direto reage a Copom e Fed (prefixados em alta)",
+  "ref": "10/12"
+ },
+ "source_doc": "Relatório de Tendências - 10/12 - 12h20 (Drive id 1u7SwgAw2ufNStUoawAfbiBhqEgj5CHjolrf1wRnx-Kg)",
+ "source_topic": "Tesouro Direto reage a Copom e Fed (Prefixados em alta) / juros semestrais",
+ "image": "assets/covers/tesouro-prefixado-com-juros-semestrais-o-que-e-cupom-e-como-funciona.jpg",
+ "image_alt": "Cofrinho verde-azulado ao lado de moedas empilhadas e de um vaso com uma planta brotando",
+ "canva_media_id": "MAHdWCMjMec",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro Prefixado com Juros Semestrais** entrou no radar depois da Super Quarta. Na manhã desta quinta (10/12), segundo levantamentos de mercado, o **Prefixado com Juros Semestrais 2037** chegou a **14,53% ao ano** e o **Prefixado 2032** a **14,41% ao ano**, depois das decisões do Copom e do Fed. Mas o que muda quando o título paga juros no meio do caminho? Vamos explicar."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o cupom semestral"
+  },
+  {
+   "type": "p",
+   "text": "No **Tesouro Prefixado comum**, você recebe tudo de uma vez no vencimento: R$ 1.000 por título. Na versão **com juros semestrais**, a taxa contratada na compra continua valendo até o fim, mas parte do rendimento é paga antes, a cada seis meses. Esse pagamento é o **cupom**."
+  },
+  {
+   "type": "p",
+   "text": "Segundo o Tesouro Direto, o cupom desse título é de **10% ao ano**, o que equivale a cerca de **4,88% a cada semestre** sobre o valor de face de R$ 1.000, ou seja, perto de **R$ 48,81 por título**, pagos em 1º de janeiro e 1º de julho. No vencimento, você recebe o último cupom mais os R$ 1.000."
+  },
+  {
+   "type": "h2",
+   "text": "Se o cupom é 10%, como o título rende 14,53%?"
+  },
+  {
+   "type": "p",
+   "text": "Porque o **preço de compra** se ajusta. Quando a taxa do mercado está acima de 10%, o título é vendido **abaixo de R$ 1.000**. Você paga menos hoje, recebe cupons fixos e os R$ 1.000 no fim: a soma disso resulta na taxa contratada, desde que você fique até o vencimento. Se vender antes, vale o preço do dia, com a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/tesouro-prefixado-com-juros-semestrais-o-que-e-cupom-e-como-funciona-1.jpg",
+   "alt": "Barra dourada e relógio de pulso sobre mesa de madeira iluminada pelo sol da tarde"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto cai na conta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, para quem tem **1 título** com valor de face de R$ 1.000 e já passou de 2 anos da compra (IR de 15%):"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Cupom bruto do semestre",
+       "R$ 48,81"
+      ],
+      [
+       "IR de 15% sobre o cupom",
+       "R$ 7,32"
+      ],
+      [
+       "Valor líquido na conta",
+       "R$ 41,49"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Com frações menores, o valor é proporcional: com 0,1 título, o cupom bruto fica perto de **R$ 4,88**. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Imposto e custos: o detalhe que muitos esquecem"
+  },
+  {
+   "type": "p",
+   "text": "O **IR é cobrado em cada cupom**, pela tabela regressiva (de 22,5% até 15%), contando o prazo desde a compra. Ou seja, parte do imposto é antecipada. Além disso, o dinheiro do cupom cai na conta e precisa ser **reinvestido**; se as taxas estiverem menores nesse momento, você reinveste pior. É o chamado **risco de reinvestimento**."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Achar que o cupom é lucro extra:** ele é parte da mesma taxa contratada, não um bônus.",
+    "**Ignorar a oscilação:** título longo varia muito de preço; quem pode precisar do dinheiro antes deve olhar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) primeiro.",
+    "**Comparar só a taxa:** veja prazo, IR, custos da corretora e se você quer renda periódica ou acumular até o fim.",
+    "**Esquecer o reinvestimento:** decida antes o destino dos cupons."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Prefixado com Juros Semestrais",
+   "center": "Prefixado com cupom",
+   "branches": [
+    {
+     "label": "Como paga",
+     "items": [
+      "Cupom de 10% ao ano",
+      "Jan e jul",
+      "R$ 1.000 no vencimento"
+     ]
+    },
+    {
+     "label": "Taxa",
+     "items": [
+      "Definida na compra",
+      "Preço abaixo de R$ 1.000 se taxa > 10%"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "IR em cada cupom",
+      "Tabela regressiva"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Marcação a mercado",
+      "Reinvestimento",
+      "Prazo longo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O cupom muda se a taxa do mercado mudar?",
+     "a": "Não. O cupom é fixo em 10% ao ano sobre o valor de face; o que muda é o preço do título no mercado."
+    },
+    {
+     "q": "Prefixado com juros semestrais rende mais que o comum?",
+     "a": "Não necessariamente. As taxas são parecidas; a diferença está no fluxo de pagamentos e no IR antecipado."
+    },
+    {
+     "q": "Para quem esse título costuma ser indicado?",
+     "a": "Para quem busca renda periódica e pretende ficar até o vencimento. Não é recomendação: avalie seus objetivos e prazos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda também a diferença entre o [Tesouro Prefixado e a Selic](#materia-tesouro-prefixado-2029-paga-13-75-igual-a-selic-qual-a-diferenca) e [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ]
+}
