@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
-<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/acoes/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/fiis/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/renda-fixa/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
@@ -238,4 +238,5 @@
 <url><loc>https://rumoinvest.com/materia/fechamento-09-12-ibovespa-sobe-0-23-copom-mantem-selic-fed-sobe-juros/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/bitcoin-em-reais-como-o-dolar-muda-a-alta-ou-a-queda-que-voce-ve/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/cbs-de-10-5-ou-11-3-o-que-e-a-aliquota-de-referencia-e-como-chega-ao-preco/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+<url><loc>https://rumoinvest.com/materia/abertura-10-12-copom-mantem-selic-fed-sobe-juros-cpi-dos-eua/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
 </urlset>
