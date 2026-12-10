@@ -1,0 +1,205 @@
+{
+ "slug": "ir-de-5-em-lci-e-lca-passa-na-camara-o-que-muda-nos-seus-r-100",
+ "capa": "dia",
+ "title": "IR de 5% em LCI e LCA passa na Câmara: o que muda nos seus R$ 100",
+ "subtitle": "Deputados aprovaram imposto na fonte sobre novas letras imobiliárias e do agronegócio. Quem já tem o título segue isento. Veja a conta e o que ainda depende do Senado.",
+ "category": "renda-fixa",
+ "date": "2026-12-10",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Câmara aprova IR de 5% sobre novas LCI e LCA. Entenda quem segue isento, o que depende do Senado e quanto muda em R$ 100 na comparação com o CDB.",
+ "focus_kw": "IR de 5% em LCI e LCA",
+ "tags": [
+  "IR em LCI e LCA",
+  "Fim da isenção de LCI",
+  "LCI ou CDB",
+  "PL 6.155/2026",
+  "Renda fixa",
+  "Pacote fiscal"
+ ],
+ "sources": [
+  {
+   "t": "Câmara dos Deputados: Câmara aprova projeto do ajuste fiscal (PL 6155/26)",
+   "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+  },
+  {
+   "t": "Senado Notícias: aprovado na Câmara, projeto com medidas fiscais chega ao Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda sobre aplicações de renda fixa)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 10/12 - 12h (Drive id 1MjDf-MfqIWl4jcInF-e6J-9Wmn0qTtjbdpk86Od_6TA) + pesquisa própria do Claude",
+ "source_topic": "IR de 5% sobre novas LCI e LCA aprovado na Câmara (PL 6.155/2026) e comparação com CDB em R$ 100 (10/12)",
+ "image": "assets/covers/ir-de-5-em-lci-e-lca-passa-na-camara-o-que-muda-nos-seus-r-100.jpg",
+ "image_alt": "Cofrinho azul, notas de real, maquete de casa e grãos sobre mesa de madeira",
+ "resumo": [
+  "Câmara aprovou 5% de IR na fonte sobre rendimentos de novas LCI, LCA e LIG para pessoas físicas",
+  "Títulos emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento",
+  "O texto ainda precisa passar pelo Senado e ser sancionado"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IR de 5% em LCI e LCA** deu um passo importante. Na noite de quarta-feira (9/12), a Câmara dos Deputados aprovou o **Projeto de Lei 6.155/2026**, do pacote fiscal do governo, por **361 votos a 122**. O texto cria uma cobrança de **5% de Imposto de Renda retido na fonte** sobre os rendimentos de pessoas físicas em letras imobiliárias e do agronegócio que hoje são isentas, como **LCI, LCA e LIG**. A imprensa especializada também cita CRI e CRA no mesmo grupo. O projeto agora segue para o **Senado**."
+  },
+  {
+   "type": "p",
+   "text": "O humor é de **Alerta**: a mudança mexe no principal atrativo desses títulos, a isenção. Mas não é motivo para pressa. A regra ainda não está em vigor e quem já investiu não é afetado."
+  },
+  {
+   "type": "h2",
+   "text": "Quem continua isento"
+  },
+  {
+   "type": "p",
+   "text": "Segundo a Agência Câmara, a nova regra **não se aplica aos títulos emitidos e integralizados até 31 de dezembro de 2026**, que continuam isentos, **inclusive se forem vendidos depois no mercado secundário**. Ou seja: a LCI ou LCA que você já tem segue sem IR até o vencimento. A poupança não está entre os títulos citados, e a imprensa informa que as aplicações de **FIIs e Fiagros** nesses papéis seguem isentas, desde que cumpridos os requisitos legais."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ir-de-5-em-lci-e-lca-passa-na-camara-o-que-muda-nos-seus-r-100-1.jpg",
+   "alt": "Prédio comercial de tijolos e vidro em avenida arborizada com pedestres na calçada"
+  },
+  {
+   "type": "h2",
+   "text": "O que ainda falta definir"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Senado:** precisa aprovar o texto. Se mudar o conteúdo, ele volta à Câmara. Depois, vai à sanção do presidente.",
+    "**Data de início:** a previsão divulgada é 1º de janeiro de 2027. Pela Constituição, aumento de Imposto de Renda só vale no ano seguinte ao da publicação da lei, por isso o calendário de sanção importa.",
+    "**Regras da Receita Federal:** quem retém o imposto e em que momento (resgate, vencimento ou pagamento de juros) ainda dependem de regulamentação."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: suponha que **R$ 100** rendam **R$ 12** em um ano, tanto numa LCI quanto num CDB. O CDB paga IR pela tabela regressiva da Lei 11.033/2004 (17,5% de 361 a 720 dias; 15% acima de 720 dias)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aplicação de R$ 100",
+      "Imposto sobre o ganho",
+      "Você fica com"
+     ],
+     "rows": [
+      [
+       "LCI emitida até 31/12/2026",
+       "0%",
+       "R$ 12,00"
+      ],
+      [
+       "Nova LCI com a regra aprovada",
+       "5%",
+       "R$ 11,40"
+      ],
+      [
+       "CDB de 361 a 720 dias",
+       "17,5%",
+       "R$ 9,90"
+      ],
+      [
+       "CDB acima de 720 dias",
+       "15%",
+       "R$ 10,20"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na comparação por percentual do CDI: uma LCI que paga **90% do CDI** equivale hoje a um CDB de cerca de **105,9% do CDI** (prazo acima de 2 anos). Com os 5%, a mesma LCI passaria a equivaler a cerca de **100,6% do CDI**. A vantagem diminui, mas não some."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como olhar daqui para frente"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Compare sempre o rendimento líquido**, depois do imposto, e não a taxa bruta. Veja [como comparar CDB, LCI e LCA](#materia-cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc).",
+    "**Olhe a carência:** LCI e LCA costumam prender o dinheiro por meses, o que pesa para a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Proteção do FGC:** continua a mesma, até R$ 250 mil por CPF e instituição. Entenda [o que o FGC cobre](#materia-fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026).",
+    "**FIIs não são renda fixa:** fundos como MXRF11 e GARE11 têm cotas que oscilam e não contam com FGC, mesmo com rendimento isento."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**O que observar:** a votação no Senado e a data de publicação da lei, que definem quando a cobrança começa. Até lá, nada muda no seu extrato."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IR de 5% em LCI e LCA",
+   "center": "IR de 5% nas letras",
+   "branches": [
+    {
+     "label": "O que foi aprovado",
+     "items": [
+      "PL 6.155/2026",
+      "361 a 122 na Câmara",
+      "5% retido na fonte"
+     ]
+    },
+    {
+     "label": "Quem segue isento",
+     "items": [
+      "Emitidos até 31/12/2026",
+      "Mesmo se vendidos depois"
+     ]
+    },
+    {
+     "label": "Falta definir",
+     "items": [
+      "Votação no Senado",
+      "Sanção e data de início",
+      "Regras da Receita"
+     ]
+    },
+    {
+     "label": "Como comparar",
+     "items": [
+      "Rendimento líquido",
+      "Prazo e carência",
+      "FGC"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Minha LCI atual vai pagar IR?",
+     "a": "Pelo texto aprovado na Câmara, não: títulos emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento."
+    },
+    {
+     "q": "A cobrança já vale?",
+     "a": "Não. O projeto ainda precisa passar pelo Senado e ser sancionado."
+    },
+    {
+     "q": "Isso é o mesmo que o IOF anunciado em 7/12?",
+     "a": "Não. Aquela ideia era um IOF por decreto. O texto aprovado na Câmara cria Imposto de Renda de 5% por lei. Veja [o que foi anunciado sobre o IOF](#materia-iof-em-lci-e-lca-o-que-muda-nas-novas-aplicacoes)."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e informativo, sem recomendação de investimento. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [por que CDBs e LCIs pagam um percentual do CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi) e [como um projeto vira lei](#materia-pacote-fiscal-na-camara-como-um-projeto-vira-lei-passo-a-passo)."
+  }
+ ],
+ "canva_media_id": "MAHdWK9eTIQ"
+}
