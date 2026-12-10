@@ -1,0 +1,178 @@
+{
+ "slug": "cpi-dos-eua-o-que-e-a-inflacao-americana-e-por-que-mexe-com-o-dolar",
+ "title": "CPI dos EUA: o que é a inflação americana e por que ela mexe com o dólar e a Bolsa",
+ "subtitle": "Um dia depois de o Fed subir os juros para a faixa de 4% a 4,25%, o índice de preços ao consumidor dos Estados Unidos sai às 10h30. Entenda como ler o dado.",
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "CPI dos EUA: entenda o que é a inflação americana, como o dado orienta os juros do Fed e por que ele mexe com o dólar, a Bolsa e seus R$ 100 no Brasil.",
+ "focus_kw": "CPI dos EUA",
+ "tags": [
+  "CPI dos EUA",
+  "Inflação americana",
+  "Juros do Fed",
+  "Dólar hoje",
+  "Federal Reserve"
+ ],
+ "sources": [
+  {
+   "t": "U.S. Bureau of Labor Statistics: Consumer Price Index (CPI)",
+   "url": "https://www.bls.gov/cpi/"
+  },
+  {
+   "t": "Federal Reserve (EUA): calendário e decisões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Alta de juros do Fed e CPI dos EUA",
+  "ref": "10/12"
+ },
+ "source_doc": "Relatório de Tendências - 10/12 - 07h20 (Drive id 1FcLoF7iSMC9AQulOYWRk3V4r8y9dhBuATvOF5nJ-_b8)",
+ "source_topic": "Alta de juros do Federal Reserve e CPI dos EUA",
+ "image": "assets/covers/cpi-dos-eua-o-que-e-a-inflacao-americana-e-por-que-mexe-com-o-dolar.jpg",
+ "image_alt": "Sacolas de compras e notas de dólar sobre bancada em um supermercado",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **CPI dos EUA** (sigla em inglês para Índice de Preços ao Consumidor) é o principal termômetro da inflação americana. O dado de novembro sai nesta quinta-feira (10/12), às **10h30** (horário de Brasília), um dia depois de o **Federal Reserve** ter elevado os juros em 0,25 ponto, para a faixa de **4% a 4,25% ao ano**, e sinalizado mais altas em 2027. Por isso, o número ganhou peso extra."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o CPI"
+  },
+  {
+   "type": "p",
+   "text": "O CPI é calculado pelo Departamento de Estatísticas do Trabalho dos EUA (BLS). Ele mede quanto variou, em média, o preço de uma cesta de bens e serviços comprados pelas famílias urbanas: comida, aluguel, combustível, transporte, saúde e outros. É o equivalente americano ao nosso **IPCA**, que o IBGE divulga amanhã; veja [como ler a inflação](#materia-ipca-de-novembro-sai-dia-11-como-ler-a-inflacao)."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**CPI cheio:** inclui todos os itens da cesta.",
+    "**Núcleo (core CPI):** exclui alimentos e energia, que oscilam muito. O mercado olha esse número para saber se a inflação está espalhada.",
+    "**Variação mensal e em 12 meses:** o mensal mostra o ritmo recente; o anual, a tendência."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que um dado americano mexe com o Brasil"
+  },
+  {
+   "type": "p",
+   "text": "Se a inflação americana vier acima do esperado, cresce a aposta de que o Fed precisará subir mais os juros. Juros mais altos nos EUA tornam os títulos americanos mais atraentes e costumam fortalecer o dólar no mundo. Isso pode pressionar o real, a Bolsa brasileira e os juros futuros aqui. Se o dado vier abaixo, o efeito tende a ser o contrário. É uma tendência, não uma regra: outros fatores, como o cenário fiscal brasileiro, também pesam. Revise [como Fed e Copom mexem com o seu dinheiro](#materia-fed-e-copom-no-mesmo-dia-o-que-cada-decisao-muda-para-o-seu-dinheiro)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o dólar e os seus R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem taxas nem impostos. O dólar fechou quarta-feira (9/12) a cerca de **R$ 5,69**:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário hipotético do dólar",
+      "Quanto R$ 100 compram"
+     ],
+     "rows": [
+      [
+       "R$ 5,69 (fechamento de 9/12)",
+       "cerca de US$ 17,57"
+      ],
+      [
+       "R$ 5,90 (hipótese de alta)",
+       "cerca de US$ 16,95"
+      ],
+      [
+       "R$ 5,50 (hipótese de queda)",
+       "cerca de US$ 18,18"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os valores de R$ 5,90 e R$ 5,50 são apenas hipóteses para mostrar o efeito, não previsões."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Olhar só o número cheio:** compare o resultado com a expectativa do mercado e com o núcleo.",
+    "**Tomar decisão no minuto da divulgação:** a primeira reação costuma ser exagerada e pode se inverter ao longo do dia.",
+    "**Esquecer o prazo:** para quem investe com objetivo de longo prazo, um dado mensal raramente muda o plano.",
+    "**Confundir dólar alto com oportunidade garantida:** variação cambial tem risco nos dois sentidos."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: CPI dos EUA",
+   "center": "CPI dos EUA",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Inflação ao consumidor",
+      "Calculado pelo BLS"
+     ]
+    },
+    {
+     "label": "Como ler",
+     "items": [
+      "Cheio x núcleo",
+      "Mensal x 12 meses"
+     ]
+    },
+    {
+     "label": "Fed",
+     "items": [
+      "Juros em 4% a 4,25%",
+      "Sinal de altas em 2027"
+     ]
+    },
+    {
+     "label": "Brasil",
+     "items": [
+      "Dólar",
+      "Bolsa e juros futuros"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem divulga o CPI?",
+     "a": "O Bureau of Labor Statistics (BLS), órgão de estatísticas do Departamento do Trabalho dos EUA, uma vez por mês."
+    },
+    {
+     "q": "Qual a diferença entre CPI e IPCA?",
+     "a": "Os dois medem inflação ao consumidor, mas em países, cestas e metodologias diferentes. O IPCA é calculado pelo IBGE no Brasil."
+    },
+    {
+     "q": "O CPI decide os juros do Fed sozinho?",
+     "a": "Não. O Fed avalia vários dados, como emprego e outros índices de preços, antes de cada decisão."
+    },
+    {
+     "q": "Devo comprar dólar antes do dado?",
+     "a": "Este conteúdo não faz recomendação. Tentar adivinhar o resultado é especulação e envolve risco."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Leia [o que a Selic mantida em 13,75% significa para você](#materia-selic-mantida-em-13-75-o-que-significa-para-cdb-tesouro-e-fiis) e o guia [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "canva_media_id": "MAHdUxmzGvg"
+}

@@ -1,0 +1,188 @@
+{
+ "slug": "selic-mantida-em-13-75-o-que-significa-para-cdb-tesouro-e-fiis",
+ "title": "Selic mantida em 13,75%: o que significa para CDB, Tesouro Selic, poupança e FIIs",
+ "subtitle": "O Copom deixou os juros parados pela segunda reunião seguida. Entenda, com exemplos em reais, o que muda (e o que não muda) no rendimento do seu dinheiro.",
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Selic mantida em 13,75%: entenda o que a decisão do Copom significa para CDB, Tesouro Selic, poupança e FIIs de papel, com exemplo em R$ 1.000.",
+ "focus_kw": "Selic mantida em 13,75%",
+ "tags": [
+  "Selic mantida em 13,75%",
+  "Decisão do Copom",
+  "Quanto rende o CDB",
+  "Tesouro Selic",
+  "Poupança ou CDB",
+  "FIIs de papel"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Banco Central do Brasil: Copom, comunicados e atas",
+   "url": "https://www.bcb.gov.br/controleinflacao/copom"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Decisão do Copom e Selic em 13,75%",
+  "ref": "10/12"
+ },
+ "source_doc": "Relatório de Tendências - 10/12 - 07h20 (Drive id 1FcLoF7iSMC9AQulOYWRk3V4r8y9dhBuATvOF5nJ-_b8)",
+ "source_topic": "Decisão do Copom e Selic em 13,75% a.a.",
+ "image": "assets/covers/selic-mantida-em-13-75-o-que-significa-para-cdb-tesouro-e-fiis.jpg",
+ "image_alt": "Cofrinho, notas de real e calculadora sobre mesa de madeira diante de janela com prédios ao amanhecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **Selic mantida em 13,75%** ao ano foi a decisão do Copom, o comitê do Banco Central, na noite de quarta-feira (9/12). A escolha foi **unânime** e é a **segunda manutenção seguida**. Para quem investe, a pergunta prática é simples: o que acontece com o meu dinheiro quando os juros ficam parados? A resposta curta: o rendimento da renda fixa pós-fixada segue alto, e o que muda são as expectativas para 2027."
+  },
+  {
+   "type": "h2",
+   "text": "O que significa \"manter\" a Selic"
+  },
+  {
+   "type": "p",
+   "text": "A Selic é a taxa básica de juros da economia. Ela serve de referência para o quanto os bancos pagam (e cobram) pelo dinheiro. Manter a taxa significa que o Banco Central avaliou que o nível atual é suficiente para trazer a inflação de volta à meta, sem precisar subir nem cortar. No comunicado, o BC reduziu sua projeção de inflação para 2026 de 5,6% para **5,5%**, ainda acima do teto da meta. Entenda o básico no [guia da Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "Como a decisão chega aos seus investimentos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro Selic e CDB pós-fixado:** acompanham a Selic ou o CDI, que anda colado a ela. Com a taxa parada, o rendimento bruto continua perto de 13,75% ao ano.",
+    "**Poupança:** pela regra vigente, quando a Selic está acima de 8,5% ao ano, a poupança rende 0,5% ao mês mais a Taxa Referencial (TR). Ou seja, rende bem menos que a Selic.",
+    "**Prefixados e Tesouro IPCA+:** o preço desses títulos muda todos os dias conforme o mercado aposta nos juros futuros. Quem vende antes do vencimento pode ganhar ou perder.",
+    "**FIIs de papel:** fundos que investem em títulos atrelados ao CDI, como o KNCR11, tendem a distribuir mais quando os juros estão altos. O MXRF11, híbrido e citado na tese do portal, anunciou **R$ 0,095 por cota**, com pagamento em 14/12. Rendimento de FII muda todo mês e não é garantido."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/selic-mantida-em-13-75-o-que-significa-para-cdb-tesouro-e-fiis-1.jpg",
+   "alt": "Balança de latão e xícara de café sobre mesa de madeira diante de janela com vista da cidade ao amanhecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 1.000 com a Selic a 13,75%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, supondo a taxa constante por 12 meses e sem custos:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aplicação de R$ 1.000",
+      "Em 12 meses (aprox.)"
+     ],
+     "rows": [
+      [
+       "Rendimento bruto a 13,75% ao ano",
+       "R$ 137,50"
+      ],
+      [
+       "Mesmo valor, após Imposto de Renda de 17,5% (prazo entre 361 e 720 dias)",
+       "cerca de R$ 113,44"
+      ],
+      [
+       "Equivalente mensal bruto",
+       "cerca de R$ 10,80 por mês"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A taxa pode mudar nas próximas reuniões, e rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar agora"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Achar que \"juros parados\" é sinônimo de rendimento parado:** o dinheiro continua rendendo todo dia útil; só a taxa de referência não mudou.",
+    "**Esquecer a inflação:** o ganho real é o que sobra depois do IPCA. O dado de novembro sai na sexta (11/12); veja [como ler a inflação](#materia-ipca-de-novembro-sai-dia-11-como-ler-a-inflacao).",
+    "**Correr para um título só pelo nome:** compare prazo, liquidez, imposto e garantia antes de escolher. O guia [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) ajuda nessa comparação.",
+    "**Ignorar a reserva:** antes de buscar rendimento maior, tenha a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) em um lugar com liquidez diária."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Selic mantida em 13,75%",
+   "center": "Selic 13,75%",
+   "branches": [
+    {
+     "label": "Decisão",
+     "items": [
+      "Copom unânime",
+      "2ª manutenção seguida"
+     ]
+    },
+    {
+     "label": "Pós-fixados",
+     "items": [
+      "Tesouro Selic",
+      "CDB atrelado ao CDI"
+     ]
+    },
+    {
+     "label": "Poupança",
+     "items": [
+      "0,5% ao mês + TR",
+      "Rende menos que a Selic"
+     ]
+    },
+    {
+     "label": "FIIs de papel",
+     "items": [
+      "Ligados ao CDI",
+      "Renda varia todo mês"
+     ]
+    },
+    {
+     "label": "Próximos passos",
+     "items": [
+      "IPCA de novembro",
+      "Próximas reuniões do Copom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A Selic mantida muda o rendimento do meu CDB?",
+     "a": "Se o CDB é pós-fixado, ele segue o CDI, que continua perto de 13,75% ao ano. A taxa contratada (por exemplo, 100% do CDI) não muda."
+    },
+    {
+     "q": "A poupança passa a render mais?",
+     "a": "Não. Com a Selic acima de 8,5% ao ano, a poupança rende 0,5% ao mês mais TR, independentemente de a Selic subir ou ficar parada."
+    },
+    {
+     "q": "Quando o Copom volta a se reunir?",
+     "a": "O calendário oficial das reuniões fica no site do Banco Central. A decisão sai sempre no segundo dia de cada reunião."
+    },
+    {
+     "q": "Isso é uma recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo; cada pessoa deve avaliar objetivos, prazo e risco."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também [como Fed e Copom mexem com o seu dinheiro](#materia-fed-e-copom-no-mesmo-dia-o-que-cada-decisao-muda-para-o-seu-dinheiro) e o guia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "canva_media_id": "MAHdUzMgdwc"
+}

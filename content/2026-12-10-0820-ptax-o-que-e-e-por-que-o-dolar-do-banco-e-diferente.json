@@ -1,0 +1,196 @@
+{
+ "slug": "ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente",
+ "title": "PTAX: o que é o dólar oficial do Banco Central e por que ele difere do que você paga",
+ "subtitle": "Com o dólar fechando abaixo de R$ 5,70 e o ajuste fiscal no centro do noticiário, entenda a diferença entre PTAX, dólar comercial e dólar turismo.",
+ "category": "educacao",
+ "date": "2026-12-10",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "PTAX: entenda o que é o dólar oficial do Banco Central, como é calculado e por que difere do dólar comercial e do turismo, com exemplo em US$ 100.",
+ "focus_kw": "PTAX",
+ "tags": [
+  "PTAX",
+  "O que é PTAX",
+  "Dólar comercial",
+  "Dólar turismo",
+  "Dólar hoje"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: cotações e boletins (taxa PTAX)",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Dólar abaixo de R$ 5,70 e pacote fiscal",
+  "ref": "10/12"
+ },
+ "source_doc": "Relatório de Tendências - 10/12 - 07h20 (Drive id 1FcLoF7iSMC9AQulOYWRk3V4r8y9dhBuATvOF5nJ-_b8)",
+ "source_topic": "Dólar abaixo de R$ 5,70 e Pacote Fiscal",
+ "image": "assets/covers/ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente.jpg",
+ "image_alt": "Notas de real e de dólar lado a lado sobre mesa de vidro de escritório",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **PTAX** é a taxa de câmbio oficial calculada todos os dias pelo **Banco Central**. Ela aparece no noticiário sempre que o dólar se movimenta, como na quarta-feira (9/12), quando a moeda americana caiu **0,66%** e fechou perto de **R$ 5,69**, em meio às discussões do ajuste fiscal no Congresso e à decisão do Copom. Mas por que o dólar que você paga na viagem ou no cartão é diferente? Vamos por partes."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a PTAX e como é calculada"
+  },
+  {
+   "type": "p",
+   "text": "O Banco Central consulta, em quatro janelas ao longo da manhã, os preços de compra e venda praticados pelas instituições que operam câmbio com ele (os dealers). A PTAX do dia é a média dessas consultas, descartando valores fora do padrão. O resultado é divulgado no início da tarde e fica no histórico do site do BC."
+  },
+  {
+   "type": "p",
+   "text": "Para que serve? A PTAX é usada como referência em contratos, na liquidação de derivativos de câmbio, em balanços de empresas e na conversão de valores em moeda estrangeira para fins fiscais, como bens no exterior na declaração do Imposto de Renda."
+  },
+  {
+   "type": "h2",
+   "text": "PTAX, comercial e turismo: qual a diferença"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tipo",
+    "O que é",
+    "Quem usa"
+   ],
+   "rows": [
+    [
+     "PTAX",
+     "Média oficial calculada pelo Banco Central",
+     "Contratos, impostos, balanços"
+    ],
+    [
+     "Dólar comercial",
+     "Preço negociado entre bancos e empresas ao longo do dia",
+     "Importação, exportação, mercado"
+    ],
+    [
+     "Dólar turismo",
+     "Preço para pessoa física comprar papel-moeda ou cartão pré-pago",
+     "Viajantes"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O dólar turismo costuma ser mais caro porque inclui custos de transporte e guarda das notas, a margem (spread) da casa de câmbio e, conforme a operação, o IOF. Por isso, o número que aparece no jornal raramente é o que você paga no balcão."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente-1.jpg",
+   "alt": "Prédios corporativos espelhados em avenida arborizada de centro financeiro ao amanhecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto custam US$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, antes de impostos:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cotação usada",
+      "Custo de US$ 100"
+     ],
+     "rows": [
+      [
+       "R$ 5,69 (perto do fechamento comercial de 9/12)",
+       "R$ 569"
+      ],
+      [
+       "R$ 5,95 (hipótese de dólar turismo com custos)",
+       "R$ 595"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O valor de R$ 5,95 é hipotético, só para mostrar o efeito do spread. Consulte sempre o custo efetivo total antes de fechar a operação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Comparar a cotação do jornal com a da casa de câmbio:** são produtos diferentes; compare o custo final em reais.",
+    "**Achar que o Banco Central fixa o dólar:** o câmbio é flutuante; a PTAX apenas registra a média do mercado. O BC pode atuar com [leilões](#materia-leilao-de-linha-do-banco-central-o-que-e-e-o-que-faz-com-o-dolar), mas não define o preço.",
+    "**Ignorar o cenário fiscal:** notícias sobre as contas públicas mexem com a percepção de risco e, por consequência, com o dólar.",
+    "**Tentar acertar o melhor dia:** para quem precisa de dólar no futuro, comprar aos poucos reduz o risco de pegar só um pico."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: PTAX e tipos de dólar",
+   "center": "PTAX",
+   "branches": [
+    {
+     "label": "Cálculo",
+     "items": [
+      "Banco Central",
+      "Média de 4 consultas"
+     ]
+    },
+    {
+     "label": "Uso",
+     "items": [
+      "Contratos e derivativos",
+      "Imposto de Renda"
+     ]
+    },
+    {
+     "label": "Outros dólares",
+     "items": [
+      "Comercial",
+      "Turismo"
+     ]
+    },
+    {
+     "label": "O que move",
+     "items": [
+      "Juros aqui e nos EUA",
+      "Cenário fiscal"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Onde consulto a PTAX?",
+     "a": "No site do Banco Central, na área de cotações e boletins, que traz o valor do dia e o histórico."
+    },
+    {
+     "q": "A PTAX é o dólar que pago no cartão de crédito no exterior?",
+     "a": "Não necessariamente. Cada emissor define sua cotação e há IOF. Confira as regras do seu banco."
+    },
+    {
+     "q": "Por que a PTAX difere do fechamento do dólar comercial?",
+     "a": "Porque a PTAX é a média de consultas feitas pela manhã, enquanto o fechamento reflete o último preço negociado no fim da tarde."
+    },
+    {
+     "q": "Dólar abaixo de R$ 5,70 é hora de comprar?",
+     "a": "Este conteúdo é educativo e não faz recomendação. O câmbio pode subir ou cair a qualquer momento."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [o CPI dos EUA e o efeito no dólar](#materia-cpi-dos-eua-o-que-e-a-inflacao-americana-e-por-que-mexe-com-o-dolar) e o guia [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "canva_media_id": "MAHdU7T8GpM"
+}
