@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "10/12/2026 14:45",
+ "updated": "10/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.258,07",
-     "v": 0.01
+     "p": "7.046,57",
+     "v": -2.91
     },
     {
      "t": "Dow Jones",
-     "p": "50.735,17",
-     "v": -0.01
+     "p": "49.148,59",
+     "v": -3.13
     },
     {
      "t": "Nasdaq",
-     "p": "24.063,38",
-     "v": 0.16
+     "p": "23.334,34",
+     "v": -3.03
     }
    ],
-   "fechamento": "09/12/2026"
+   "fechamento": "10/12/2026"
   },
   {
    "nome": "Europa",
@@ -88,9 +88,9 @@
    "data": "10/12/2026"
   },
   {
-   "title": "Gazeta do Povo (EFE): Wall Street fecha misto após alta de juros do Fed",
-   "url": "https://www.gazetadopovo.com.br/economia/wall-street-fecha-misto-apos-alta-de-juros-do-fed-micron-sobe-11/",
-   "data": "09/12/2026"
+   "title": "Yahoo Finance (Associated Press): How major US stock indexes fared Thursday 12/10/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+   "data": "10/12/2026"
   }
  ]
 }
