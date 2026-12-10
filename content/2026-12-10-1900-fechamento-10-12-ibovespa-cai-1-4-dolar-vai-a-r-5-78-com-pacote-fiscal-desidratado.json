@@ -1,0 +1,48 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-10-12-ibovespa-cai-1-4-dolar-vai-a-r-5-78-com-pacote-fiscal-desidratado",
+ "title": "Ibovespa cai 1,4% e dólar vai a R$ 5,78 com pacote fiscal desidratado e queda em Nova York",
+ "subtitle": "Economia prevista no ajuste fiscal encolheu de R$ 17,2 bilhões para R$ 5,7 bilhões, e as bolsas americanas recuaram quase 3%. Amanhã sai o IPCA de novembro.",
+ "category": "mercado",
+ "date": "2026-12-10",
+ "time": "19:00",
+ "sentiment": "Pessimista",
+ "meta": "Fechamento 10/12: Ibovespa cai 1,40%, aos 165.765 pontos, dólar sobe a R$ 5,78 com pacote fiscal menor e Nova York em queda. IPCA sai na sexta.",
+ "focus_kw": "fechamento do mercado 10 de dezembro 2026",
+ "tags": ["Ibovespa hoje", "Dólar hoje", "Fechamento de mercado", "Pacote fiscal", "IPCA de novembro", "FIIs hoje"],
+ "sources": [
+  {"t": "IBGE: Pesquisa Mensal de Serviços", "url": "https://www.ibge.gov.br/estatisticas/economicas/servicos/9229-pesquisa-mensal-de-servicos.html"},
+  {"t": "Banco Central: histórico das reuniões do Copom e meta da Selic", "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"},
+  {"t": "U.S. Bureau of Labor Statistics: Consumer Price Index (CPI)", "url": "https://www.bls.gov/cpi/"}
+ ],
+ "source_doc": "Relatório de Mercado - 10/12 - 18h (Drive id 1wcbGPoiFsLENklzWtez_5Vo_EnPzkqpUwsCLAUWEyh0)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa cai 1,40%, aos 165.765 pontos (dado preliminar)",
+  "Dólar sobe 1,69%, para R$ 5,78",
+  "Pacote fiscal encolhe e bolsas de Nova York caem quase 3%"
+ ],
+ "image": "assets/covers/fechamento-10-12-ibovespa-cai-1-4-dolar-vai-a-r-5-78-com-pacote-fiscal-desidratado.jpg",
+ "image_alt": "Avenida de centro financeiro com prédios de vidro sob céu nublado ao anoitecer",
+ "canva_media_id": "MAHdXiq7Oss",
+ "body": [
+  {"type": "p", "text": "O alívio de ontem durou pouco. Nesta quinta-feira (10/12), o **Ibovespa**, principal índice da B3, caiu **1,40%**, aos **165.765 pontos** (dado preliminar), depois de oscilar entre 164.871 e 168.111 pontos. O **dólar** subiu **1,69%**, para **R$ 5,78**. O termômetro do dia é **Pessimista**: o investidor fugiu do risco aqui e lá fora."},
+  {"type": "h2", "text": "Por que a Bolsa caiu"},
+  {"type": "p", "text": "O principal motivo doméstico foi a **desidratação do pacote fiscal** no Congresso. A economia prevista com as medidas para equilibrar as contas públicas encolheu de **R$ 17,2 bilhões para R$ 5,7 bilhões**. Quando o governo economiza menos, o mercado passa a cobrar juros maiores para financiar a dívida, e isso pesa sobre as ações e fortalece o dólar."},
+  {"type": "p", "text": "Ajudaram a piorar o clima a **Selic mantida em 13,75% ao ano** pelo Copom, com sinal de juros altos por mais tempo, e o **volume de serviços** de outubro, que recuou **0,3%** segundo o IBGE, o quarto mês seguido sem crescimento."},
+  {"type": "image", "src": "assets/figuras/fechamento-10-12-ibovespa-cai-1-4-dolar-vai-a-r-5-78-com-pacote-fiscal-desidratado-1.jpg", "alt": "Avenida movimentada entre prédios corporativos iluminados ao entardecer"},
+  {"type": "h2", "text": "Nova York em queda forte"},
+  {"type": "p", "text": "Nos Estados Unidos, a inflação ao consumidor (**CPI**) de novembro veio com **queda de 0,1%** no mês e alta de **3,7%** em 12 meses. Mesmo assim, as bolsas desabaram: o **S&P 500** caiu **2,91%**, o **Dow Jones**, **3,13%**, e o **Nasdaq**, **3,03%**. Pesaram a dúvida sobre o financiamento de projetos de inteligência artificial e o tom duro do **Federal Reserve**, que ontem subiu os juros para a faixa de **4% a 4,25%** e indicou novas altas em 2027."},
+  {"type": "h2", "text": "Ações e fundos imobiliários"},
+  {"type": "p", "text": "O **Banco do Brasil (BBAS3)**, que pagou proventos hoje, recuou **3,03%**, a **R$ 15,36**, e o **Itaú (ITUB4)** caiu **1,11%**. A **Vale (VALE3)** perdeu **2,15%**, a **R$ 56,98**, com o minério de ferro em baixa. A **Klabin (KLBN11)** caiu **4,17%** após revisar projeções. Na contramão, a **Petrobras (PETR4)** subiu **0,22%**, a **R$ 41,27**. A **Taesa (TAEE11)** recuou **0,88%**."},
+  {"type": "p", "text": "O **IFIX**, índice dos fundos imobiliários, caiu **0,76%**, aos **3.517 pontos**, pressionado pela alta dos juros futuros. **KNCR11** recuou **0,52%** e **HGLG11**, **0,70%**. Um ponto de apoio para o setor: o texto-base aprovado na Câmara que cria **IR de 5%** para novas LCI e LCA a partir de 2027 **mantém a isenção** dos rendimentos dos FIIs para pessoa física."},
+  {"type": "giga", "title": "Giga explica: o que o dólar a R$ 5,78 faz com R$ 100", "blocks": [
+   {"type": "p", "text": "Exemplo **ilustrativo**: com **R$ 100**, dava para comprar cerca de **US$ 17,58** com o dólar de ontem (R$ 5,687). Com o dólar de hoje (R$ 5,78), os mesmos R$ 100 compram cerca de **US$ 17,30**. Parece pouco, mas é isso que encarece viagens, eletrônicos e produtos importados."},
+   {"type": "table", "head": ["Dólar", "R$ 100 compram"], "rows": [["R$ 5,687 (9/12)", "US$ 17,58"], ["R$ 5,78 (10/12)", "US$ 17,30"]]},
+   {"type": "p", "text": "Do mesmo jeito, quem tivesse R$ 100 em um fundo que acompanha o Ibovespa veria o valor ir para cerca de **R$ 98,60** no dia, antes de custos. Oscilações assim são normais na renda variável e não indicam o resultado futuro."}
+  ]},
+  {"type": "h2", "text": "O que observar amanhã"},
+  {"type": "ul", "items": ["**IPCA de novembro** (IBGE), na sexta (11/12): dado decisivo para os juros futuros.", "**Data com** de proventos de **SUZB3** e **MTRE3** na sexta.", "Pagamento de rendimentos do **KNCR11** (R$ 1,00 por cota) em 11/12."]},
+  {"type": "callout", "text": "Conteúdo informativo. Não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."}
+ ]
+}
