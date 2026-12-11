@@ -1,0 +1,219 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "08:20",
+ "source_doc": "1nwPfu32rAVQaM9OjFoYv7w4ol5Og36Q6eyZtqtsKNlM",
+ "slug": "lci-com-ir-de-5-x-cdb-como-calcular-a-taxa-equivalente-passo-a-passo",
+ "title": "LCI com IR de 5% x CDB: como calcular a taxa equivalente, passo a passo",
+ "subtitle": "O projeto aprovado na Câmara prevê Imposto de Renda de 5% para novas LCI, LCA, CRI e CRA a partir de 2027, preservando o estoque e a isenção dos FIIs. Aprenda a conta que compara um título isento ou com IR menor com um CDB.",
+ "sentiment": "Neutro",
+ "meta": "LCI com IR de 5% x CDB: aprenda a calcular a taxa equivalente, veja exemplos em R$ 100 e entenda o que o PL 6.155/2026 muda para LCI, LCA e FIIs.",
+ "focus_kw": "LCI com IR de 5%",
+ "tags": [
+  "LCI com IR de 5%",
+  "Taxa equivalente LCI CDB",
+  "LCI e LCA 2027",
+  "PL 6.155/2026",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Lei nº 11.033/2004 (tabela regressiva do IR e isenção de LCI/LCA)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"
+  },
+  {
+   "t": "Câmara dos Deputados: Entenda o processo legislativo",
+   "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "LCI, LCA e FIIs no PL 6.155/2026",
+  "ref": "11/12"
+ },
+ "source_topic": "LCI, LCA e FIIs no PL 6.155/2026 (taxa equivalente LCI x CDB)",
+ "body": [
+  {
+   "type": "p",
+   "text": "Um dos assuntos em alta entre investidores pessoa física é a **LCI com IR de 5%**. O PL 6.155/2026, aprovado na Câmara, prevê essa alíquota para **novas emissões** de LCI, LCA, CRI e CRA a partir de 2027. Os títulos já comprados (o estoque) seguem isentos e os rendimentos de fundos imobiliários para pessoa física continuam fora da cobrança, como explicamos em [IR de 5% em LCI e LCA](#materia-ir-de-5-em-lci-e-lca-passa-na-camara-o-que-muda-nos-seus-r-100) e em [isenção de IR dos FIIs](#materia-isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5). O texto ainda depende do Senado. A pergunta prática é: **como comparar uma LCI tributada com um CDB?**"
+  },
+  {
+   "type": "h2",
+   "text": "Por que a comparação muda"
+  },
+  {
+   "type": "p",
+   "text": "Hoje, o CDB segue a **tabela regressiva do Imposto de Renda** (Lei nº 11.033/2004), enquanto a LCI e a LCA são isentas para pessoa física. Por isso, uma LCI que paga \"menos\" pode render igual ou mais que um CDB no fim. Com a alíquota de 5% nas novas emissões, a vantagem diminui, mas não desaparece, porque 5% segue abaixo da menor faixa do CDB."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Prazo da aplicação",
+    "IR do CDB (tabela regressiva)"
+   ],
+   "rows": [
+    [
+     "Até 180 dias",
+     "22,5%"
+    ],
+    [
+     "De 181 a 360 dias",
+     "20%"
+    ],
+    [
+     "De 361 a 720 dias",
+     "17,5%"
+    ],
+    [
+     "Acima de 720 dias",
+     "15%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A conta da taxa equivalente"
+  },
+  {
+   "type": "p",
+   "text": "O raciocínio tem dois passos. Primeiro, descubra a **taxa líquida** de cada título: taxa bruta × (1 − alíquota do IR). Depois, compare os líquidos. Para saber qual CDB empata com uma LCI, faça: **taxa líquida da LCI ÷ (1 − IR do CDB)**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 por um ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com taxas hipotéticas e prazo de um ano (IR de 17,5% no CDB):**"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Título",
+      "Taxa bruta",
+      "IR",
+      "Saldo líquido"
+     ],
+     "rows": [
+      [
+       "CDB",
+       "13% ao ano",
+       "17,5%",
+       "R$ 110,73"
+      ],
+      [
+       "LCI nova (com IR)",
+       "11,5% ao ano",
+       "5%",
+       "R$ 110,93"
+      ],
+      [
+       "LCI antiga (isenta)",
+       "11% ao ano",
+       "0%",
+       "R$ 111,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na LCI nova, o ganho de R$ 11,50 perde R$ 0,58 de imposto e vira cerca de R$ 10,93. Para um CDB empatar com ela nesse prazo, ele precisaria pagar cerca de **13,24% ao ano** (10,925 ÷ 0,825). As taxas são apenas para mostrar a conta; não são ofertas reais e rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/lci-com-ir-de-5-x-cdb-como-calcular-a-taxa-equivalente-passo-a-passo-1.jpg",
+   "alt": "Vista aérea de galpões logísticos cercados por área verde. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar além da taxa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prazo e liquidez:** LCI e LCA costumam ter carência; o CDB pode ter liquidez diária. Dinheiro da [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) precisa estar disponível.",
+    "**Garantia:** CDB, LCI e LCA contam com o FGC até R$ 250 mil por CPF e por instituição; CRI e CRA não têm essa cobertura.",
+    "**Data da compra:** pelo texto aprovado na Câmara, o que define a regra é a data de emissão do título, não a do resgate.",
+    "**FIIs:** fundos de papel como MXRF11 e fundos de tijolo como GARE11 seguem com rendimentos isentos para pessoa física, dentro das condições da lei, mas têm risco de mercado, ao contrário da renda fixa com FGC."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comparar taxa bruta com taxa bruta, sem descontar o IR.",
+    "Esquecer que o IR do CDB depende do prazo.",
+    "Supor que a regra já vale: o projeto ainda precisa passar pelo Senado e ser sancionado.",
+    "Escolher só pela taxa e ignorar liquidez, garantia e emissor."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: LCI com IR x CDB",
+   "center": "Taxa equivalente",
+   "branches": [
+    {
+     "label": "Regra proposta",
+     "items": [
+      "5% em novas emissões",
+      "Vale a partir de 2027",
+      "Estoque segue isento"
+     ]
+    },
+    {
+     "label": "CDB",
+     "items": [
+      "Tabela regressiva",
+      "22,5% a 15%"
+     ]
+    },
+    {
+     "label": "A conta",
+     "items": [
+      "Bruta × (1 − IR)",
+      "LCI líquida ÷ (1 − IR do CDB)"
+     ]
+    },
+    {
+     "label": "Além da taxa",
+     "items": [
+      "Liquidez",
+      "FGC",
+      "Prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Minha LCI comprada em 2026 vai pagar 5% de IR?",
+     "a": "Pelo texto aprovado na Câmara, não: títulos já emitidos seguem isentos. A regra ainda depende do Senado e da sanção."
+    },
+    {
+     "q": "Os FIIs passam a pagar IR?",
+     "a": "O texto aprovado na Câmara preservou a isenção dos rendimentos de fundos imobiliários para pessoa física, dentro das condições já previstas em lei."
+    },
+    {
+     "q": "Como calcular a taxa equivalente de um CDB?",
+     "a": "Divida a taxa líquida da LCI por (1 menos a alíquota de IR do CDB no prazo escolhido)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [a diferença entre renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "image": "assets/covers/lci-com-ir-de-5-x-cdb-como-calcular-a-taxa-equivalente-passo-a-passo.jpg",
+ "image_alt": "Calculadora, caderno aberto, cédulas de real e maquete de casa sobre a mesa",
+ "canva_media_id": "MAHda1wnfn8"
+}

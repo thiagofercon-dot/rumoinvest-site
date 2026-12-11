@@ -1,0 +1,200 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "08:20",
+ "source_doc": "1nwPfu32rAVQaM9OjFoYv7w4ol5Og36Q6eyZtqtsKNlM",
+ "slug": "resultado-primario-o-que-e-e-por-que-o-pacote-fiscal-mexe-com-dolar-e-juros",
+ "title": "Resultado primário: o que é e por que o pacote fiscal mexe com o dólar e os juros",
+ "subtitle": "Com o ajuste fiscal avançando na Câmara e dúvidas sobre o tamanho do efeito nas contas públicas, entenda o conceito que está no centro do debate e como ele chega ao seu bolso.",
+ "sentiment": "Alerta",
+ "meta": "Resultado primário: entenda o que é, a diferença para o resultado nominal e por que o pacote fiscal aprovado na Câmara mexe com dólar, juros e Bolsa.",
+ "focus_kw": "resultado primário",
+ "tags": [
+  "Resultado primário",
+  "O que é meta fiscal",
+  "Pacote fiscal",
+  "Arcabouço fiscal",
+  "Contas públicas"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Lei Complementar nº 200/2023 (regime fiscal sustentável)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+  },
+  {
+   "t": "Banco Central do Brasil: nota metodológica das estatísticas fiscais",
+   "url": "https://www.bcb.gov.br/content/estatisticas/notas_metodologicas/estatisticas-fiscais/estatisticasfiscais.pdf"
+  },
+  {
+   "t": "Câmara dos Deputados: Entenda o processo legislativo",
+   "url": "https://www.camara.leg.br/entenda-o-processo-legislativo/"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Pacote fiscal e aprovação na Câmara",
+  "ref": "11/12"
+ },
+ "source_topic": "Pacote fiscal e aprovação na Câmara (resultado primário)",
+ "body": [
+  {
+   "type": "p",
+   "text": "A Câmara dos Deputados aprovou o texto-base da PEC e do projeto de lei do ajuste fiscal, e o assunto em alta agora é outro: **o pacote vai mesmo melhorar as contas públicas?** Por trás dessa dúvida está um conceito que aparece em toda discussão sobre o tema, o **resultado primário**. Neste guia, você entende o que ele é e por que mexe com o dólar, que fechou a quinta-feira (10/12) perto de R$ 5,78, e com o Ibovespa, que terminou na casa dos 165,5 mil pontos."
+  },
+  {
+   "type": "h2",
+   "text": "O que é resultado primário"
+  },
+  {
+   "type": "p",
+   "text": "O **resultado primário** é a diferença entre o que o governo arrecada (impostos, contribuições) e o que gasta com saúde, educação, previdência, salários, investimentos e demais despesas, **sem contar os juros da dívida pública**. Quando sobra dinheiro, é superávit primário; quando falta, déficit primário."
+  },
+  {
+   "type": "p",
+   "text": "Já o **resultado nominal** inclui os juros. Como a dívida brasileira é grande e a Selic está em 13,75% ao ano, a conta de juros pesa muito, e o resultado nominal costuma ser bem pior que o primário."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: as contas de casa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma família ganha R$ 5.000 por mês e gasta R$ 4.800 com aluguel, comida e contas. Sobram R$ 200: é o \"superávit primário\" da casa."
+    },
+    {
+     "type": "p",
+     "text": "Mas ela também paga R$ 300 de juros de um empréstimo antigo. Somando os juros, falta R$ 100 no mês: é o \"déficit nominal\". Para a dívida parar de crescer, a família precisa de uma sobra maior antes dos juros, ou de juros menores."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Conta da família",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Renda",
+       "R$ 5.000"
+      ],
+      [
+       "Gastos do dia a dia",
+       "R$ 4.800"
+      ],
+      [
+       "Resultado primário",
+       "+R$ 200"
+      ],
+      [
+       "Juros da dívida",
+       "R$ 300"
+      ],
+      [
+       "Resultado nominal",
+       "-R$ 100"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/resultado-primario-o-que-e-e-por-que-o-pacote-fiscal-mexe-com-dolar-e-juros-1.jpg",
+   "alt": "Prédios corporativos espelhados em avenida arborizada de São Paulo ao fim da tarde. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Meta fiscal e arcabouço"
+  },
+  {
+   "type": "p",
+   "text": "Desde 2023, as contas federais seguem o **regime fiscal sustentável** (Lei Complementar nº 200/2023), conhecido como arcabouço fiscal. Ele limita o crescimento das despesas e trabalha com uma **meta de resultado primário** a cada ano, com uma margem de tolerância. Medidas como as do pacote servem para cortar gastos ou aumentar receitas e ajudar a cumprir essa meta. Se você quer entender o caminho de uma proposta no Congresso, veja [como um projeto vira lei](#materia-pacote-fiscal-na-camara-como-um-projeto-vira-lei-passo-a-passo)."
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso mexe com dólar e juros"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Confiança:** quando o investidor duvida que as contas vão fechar, ele pede uma recompensa maior para emprestar ao governo. As taxas dos títulos públicos, como o Tesouro Prefixado, sobem.",
+    "**Dólar:** a desconfiança pode levar parte dos investidores a tirar dinheiro do país, o que pressiona o câmbio.",
+    "**Bolsa:** juros futuros mais altos encarecem o crédito das empresas e tornam a renda fixa mais atraente, o que pesa sobre as ações, incluindo as abaixo de R$ 10 e as pagadoras de dividendos como BBAS3 e TAEE4.",
+    "**Um efeito menor que o esperado** no ajuste costuma ser lido pelo mercado como sinal de risco fiscal maior."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confundir resultado primário com nominal: os juros fazem toda a diferença.",
+    "Achar que aprovar o texto-base encerra a votação: ainda pode haver destaques e etapas no Senado.",
+    "Tirar conclusões de investimento a partir de um único dia de reação do mercado."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: resultado primário",
+   "center": "Resultado primário",
+   "branches": [
+    {
+     "label": "Conceito",
+     "items": [
+      "Receitas menos despesas",
+      "Sem juros da dívida"
+     ]
+    },
+    {
+     "label": "Nominal",
+     "items": [
+      "Inclui os juros",
+      "Selic alta pesa mais"
+     ]
+    },
+    {
+     "label": "Regras",
+     "items": [
+      "Arcabouço fiscal",
+      "Meta anual com tolerância"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Taxas do Tesouro",
+      "Dólar",
+      "Ibovespa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual a diferença entre déficit primário e nominal?",
+     "a": "O primário não inclui os juros da dívida pública; o nominal inclui. Por isso o nominal costuma ser maior quando os juros estão altos."
+    },
+    {
+     "q": "Quem acompanha o resultado das contas públicas?",
+     "a": "O Tesouro Nacional divulga o resultado do governo central, e o Banco Central publica as estatísticas fiscais do setor público consolidado."
+    },
+    {
+     "q": "O pacote fiscal muda meu investimento?",
+     "a": "Não diretamente, mas pode influenciar juros, câmbio e preços de ativos. O mais importante é manter uma estratégia alinhada aos seus objetivos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja [por que ter uma reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) ajuda a atravessar momentos de volatilidade."
+  }
+ ],
+ "image": "assets/covers/resultado-primario-o-que-e-e-por-que-o-pacote-fiscal-mexe-com-dolar-e-juros.jpg",
+ "image_alt": "Balança dourada com cédulas de real e blocos diante de prédio institucional",
+ "canva_media_id": "MAHda4g7nJU"
+}

@@ -1,0 +1,197 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "08:20",
+ "source_doc": "1nwPfu32rAVQaM9OjFoYv7w4ol5Og36Q6eyZtqtsKNlM",
+ "slug": "ipca-e-ibc-br-no-mesmo-dia-o-que-cada-indicador-mede-e-como-ler-os-dois",
+ "title": "IPCA e IBC-Br no mesmo dia: o que cada indicador mede e como ler os dois juntos",
+ "subtitle": "A inflação oficial de novembro e a chamada \"prévia do PIB\" do Banco Central estão na agenda desta sexta. Entenda a diferença entre preço e atividade e por que a combinação dos dois mexe com juros e investimentos.",
+ "sentiment": "Alerta",
+ "meta": "IPCA e IBC-Br: entenda o que mede a inflação oficial do IBGE e a prévia do PIB do Banco Central e como os dois dados juntos influenciam Selic e investimentos.",
+ "focus_kw": "IPCA e IBC-Br",
+ "tags": [
+  "IPCA e IBC-Br",
+  "O que é IBC-Br",
+  "Prévia do PIB",
+  "IPCA de novembro",
+  "Inflação e juros"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: Índice Nacional de Preços ao Consumidor Amplo (IPCA)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
+  },
+  {
+   "t": "Banco Central do Brasil: Taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  },
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "IPCA de novembro e IBC-Br hoje",
+  "ref": "11/12"
+ },
+ "source_topic": "IPCA de novembro e IBC-Br hoje",
+ "body": [
+  {
+   "type": "p",
+   "text": "Nesta sexta-feira (11/12), dois números disputam a atenção de quem investe: o **IPCA e o IBC-Br**. O primeiro é a inflação oficial do país, calculada pelo IBGE e divulgada às 9h. O segundo é o índice de atividade econômica do Banco Central, apelidado de \"prévia do PIB\". Os dois chegam poucos dias depois de o Copom manter a Selic em **13,75% ao ano** e de o Boletim Focus elevar a projeção de inflação de 2026 para **5,22%**. Em poucos minutos, você entende o que cada um mede e por que eles são lidos em conjunto."
+  },
+  {
+   "type": "h2",
+   "text": "O que o IPCA mede"
+  },
+  {
+   "type": "p",
+   "text": "O **IPCA** acompanha quanto os preços de uma cesta de produtos e serviços consumidos pelas famílias subiram ou caíram no mês: alimentação, transporte, habitação, saúde, educação e outros grupos. É o índice usado pelo governo para a **meta de inflação**, hoje em 3% ao ano com tolerância de 1,5 ponto para cima ou para baixo. Já explicamos em detalhe [como ler o IPCA de novembro](#materia-ipca-de-novembro-sai-dia-11-como-ler-a-inflacao)."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o IBC-Br, a \"prévia do PIB\""
+  },
+  {
+   "type": "p",
+   "text": "O **IBC-Br** (Índice de Atividade Econômica do Banco Central) é um indicador mensal que reúne dados de agropecuária, indústria, serviços e impostos para estimar o ritmo da economia. O PIB oficial é calculado pelo IBGE só a cada trimestre; por isso o IBC-Br funciona como um termômetro antecipado. Ele não é igual ao PIB, e os dois podem divergir, mas costumam apontar na mesma direção."
+  },
+  {
+   "type": "h2",
+   "text": "Por que ler os dois juntos"
+  },
+  {
+   "type": "p",
+   "text": "Pense no Banco Central como alguém ajustando o volante. Se a **inflação** está alta e a **atividade** também está forte, há pressão para manter juros altos por mais tempo. Se a inflação segue alta mas a economia perde fôlego, o dilema aumenta: juros altos ajudam a segurar preços, mas pesam sobre empresas e consumo. Se os dois desaceleram, abre-se espaço, no futuro, para discutir cortes. Nenhum dado isolado decide a Selic; o Copom olha o conjunto."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Combinação",
+    "Leitura mais comum"
+   ],
+   "rows": [
+    [
+     "Inflação alta + atividade forte",
+     "Juros altos por mais tempo"
+    ],
+    [
+     "Inflação alta + atividade fraca",
+     "Dilema para o Banco Central"
+    ],
+    [
+     "Inflação em queda + atividade fraca",
+     "Espaço futuro para cortes"
+    ],
+    [
+     "Inflação em queda + atividade forte",
+     "Cenário mais confortável"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: inflação e o seu rendimento real",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** imagine R$ 100 aplicados em um título que rende 13% em um ano, antes do Imposto de Renda. No fim, você tem R$ 113. Se a inflação do período for de 5,22% (a projeção do Focus para 2026), aquilo que custava R$ 100 passa a custar R$ 105,22."
+    },
+    {
+     "type": "p",
+     "text": "O seu **ganho real**, ou seja, o aumento do poder de compra, fica em cerca de 7,4% (113 ÷ 105,22). É por isso que o IPCA importa: ele mostra quanto do rendimento é ganho de verdade. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Onde isso aparece nos investimentos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro IPCA+ e fundos de papel indexados ao IPCA** (como o KNIP11, citado no mercado nesta sexta) têm parte do rendimento corrigida pela inflação.",
+    "**CDB, Tesouro Selic e fundos atrelados ao CDI**, como o MXRF11 em parte da carteira, dependem do rumo da Selic, que reage ao conjunto inflação + atividade.",
+    "**Ações**, inclusive as abaixo de R$ 10 e pagadoras de dividendos como BBAS3 e TAEE4, sentem os juros: Selic alta encarece o crédito e torna a renda fixa mais concorrente."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confundir IBC-Br com PIB oficial: o IBC-Br é um indicador antecipado do Banco Central.",
+    "Olhar só o número do mês: a inflação acumulada em 12 meses e a média de vários meses dizem mais.",
+    "Achar que um dado isolado muda a Selic imediatamente.",
+    "Tomar decisão de compra ou venda no calor da divulgação."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IPCA e IBC-Br",
+   "center": "IPCA + IBC-Br",
+   "branches": [
+    {
+     "label": "IPCA",
+     "items": [
+      "Inflação oficial",
+      "Calculado pelo IBGE",
+      "Base da meta de inflação"
+     ]
+    },
+    {
+     "label": "IBC-Br",
+     "items": [
+      "Atividade econômica",
+      "Calculado pelo Banco Central",
+      "Mensal, \"prévia do PIB\""
+     ]
+    },
+    {
+     "label": "Leitura conjunta",
+     "items": [
+      "Preço + ritmo da economia",
+      "Guia para a Selic"
+     ]
+    },
+    {
+     "label": "No seu bolso",
+     "items": [
+      "Ganho real",
+      "Tesouro IPCA+ e CDB",
+      "Ações e FIIs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual a diferença entre IBC-Br e PIB?",
+     "a": "O PIB é calculado pelo IBGE a cada trimestre. O IBC-Br é um índice mensal do Banco Central que tenta antecipar o ritmo da atividade; os números podem diferir."
+    },
+    {
+     "q": "O IPCA alto muda o rendimento do meu CDB?",
+     "a": "Não diretamente. O CDB pós-fixado segue o CDI, que acompanha a Selic. A inflação influencia as decisões do Copom sobre a Selic ao longo do tempo."
+    },
+    {
+     "q": "O que é ganho real?",
+     "a": "É o rendimento descontada a inflação, ou seja, quanto o seu poder de compra aumentou de fato."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [o que é a taxa Selic e como ela afeta o seu dinheiro](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [a diferença entre renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "image": "assets/covers/ipca-e-ibc-br-no-mesmo-dia-o-que-cada-indicador-mede-e-como-ler-os-dois.jpg",
+ "image_alt": "Carrinho de supermercado com alimentos em frente a telas com gráficos em escritório",
+ "canva_media_id": "MAHda1kh7r0"
+}
