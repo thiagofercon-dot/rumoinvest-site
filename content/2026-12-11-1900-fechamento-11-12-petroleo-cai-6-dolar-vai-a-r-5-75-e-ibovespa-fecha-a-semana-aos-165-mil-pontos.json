@@ -1,0 +1,131 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-11-12-petroleo-cai-6-dolar-vai-a-r-5-75-e-ibovespa-fecha-a-semana-aos-165-mil-pontos",
+ "title": "Petróleo despenca 6%, dólar cai a R$ 5,75 e Ibovespa fecha a semana na casa dos 165 mil pontos",
+ "subtitle": "Bolsa acumula queda de cerca de 3% na semana com as petroleiras no vermelho, enquanto câmbio e juros futuros recuam mesmo após IPCA de 0,36% em novembro.",
+ "category": "mercado",
+ "date": "2026-12-11",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 11/12: Ibovespa na casa dos 165 mil pontos, petróleo Brent cai 6% e dólar fecha a R$ 5,75. Veja FIIs, Bitcoin e a agenda de segunda.",
+ "focus_kw": "fechamento do mercado 11 de dezembro 2026",
+ "tags": [
+  "Fechamento de Mercado",
+  "Ibovespa hoje",
+  "Petróleo Brent",
+  "Dólar hoje",
+  "Maiores FIIs B3",
+  "Dividendos Dezembro"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: Índice Nacional de Preços ao Consumidor Amplo (IPCA)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
+  },
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 11/12 - 18h (Drive id 1j3yPDuZKota2xyeLEkYvvLqvGdpc6EVuSM39k9q2eMY)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa na casa dos 165 mil pontos e queda de cerca de 3% na semana",
+  "Petróleo Brent cai 6% e dólar fecha a R$ 5,75",
+  "IPCA de novembro sobe 0,36% e FIIs pagam rendimentos na segunda"
+ ],
+ "image": "assets/covers/fechamento-11-12-petroleo-cai-6-dolar-vai-a-r-5-75-e-ibovespa-fecha-a-semana-aos-165-mil-pontos.jpg",
+ "image_alt": "Plataforma de petróleo no mar à noite ao lado de um gráfico financeiro em tela",
+ "canva_media_id": "MAHddjJFkY0",
+ "body": [
+  {
+   "type": "p",
+   "text": "A sexta-feira (11/12) fechou com sinais opostos. O **Ibovespa**, principal índice da B3, terminou na casa dos **165 mil pontos** e acumulou queda de cerca de **3% na semana**, pressionado pelas petroleiras. Já o **dólar** recuou e fechou a **R$ 5,75**. O termômetro do dia é **Alerta**: alívio no câmbio e nos juros, mas bolsa pesada e inflação acima do teto da meta."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo despenca e puxa as petroleiras"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** caiu **6,00%**, a **US$ 84,77 o barril**, e perdeu **7,49% na semana**. O **WTI** recuou **5,75%**, a **US$ 77,20**. O motivo foi o menor risco geopolítico: uma resolução da Câmara dos EUA que limita ações militares contra o Irã e a mudança de comando em Israel reduziram o chamado **prêmio de risco**, a parte do preço do petróleo que reflete o medo de guerra. Na B3, o tombo derrubou **PETR4** e **PRIO3**, enquanto a **Vale (VALE3)** mostrou resiliência."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-11-12-petroleo-cai-6-dolar-vai-a-r-5-75-e-ibovespa-fecha-a-semana-aos-165-mil-pontos-1.jpg",
+   "alt": "Prédios corporativos iluminados no centro financeiro de São Paulo ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Dólar e juros recuam, mas a inflação incomoda"
+  },
+  {
+   "type": "p",
+   "text": "Com o petróleo em queda, o dólar cedeu e os **juros futuros (DI)** também recuaram: o contrato para janeiro de 2027 ficou em **13,735%** ao ano e o de janeiro de 2031, em **14,095%**. A **Selic** segue em **13,75%** ao ano. O alívio veio mesmo depois do **IPCA de novembro**, que subiu **0,36%** e chegou a **4,82% em 12 meses**, acima do teto da meta de **4,5%**. Já o **IBC-Br** de outubro, prévia do PIB, avançou só **0,1%**."
+  },
+  {
+   "type": "h2",
+   "text": "Exterior e mercados globais"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o **S&P 500** subiu cerca de **0,3%**, aos **7.066 pontos**, e o **Nasdaq** avançou **1,09%**, enquanto o **Dow Jones** perdeu **0,16%**. Os investidores seguem atentos ao risco de paralisação do governo americano por causa do orçamento e aos gastos bilionários com infraestrutura de inteligência artificial. O **Bitcoin** ficou perto de **R$ 268,5 mil**, com queda de cerca de **0,9%** em reais."
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários e proventos"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, fechou em **3.501,64 pontos**, queda de **0,44%**. **KNCR11** terminou a **R$ 101,93** (-0,50%), **HGLG11** a **R$ 140,45** (-0,61%), **BTLG11** a **R$ 95,90** (-0,30%) e **GARE11** a **R$ 7,85** (-1,01%). Entre as ações, a data com de **SUZB3** e **MTRE3** encerrou-se hoje. Na segunda-feira (14/12), vários fundos grandes pagam rendimentos, entre eles **HGLG11** (R$ 1,17 por cota), **MXRF11** (R$ 0,095), **VISC11** (R$ 0,84), **KNRI11** (R$ 1,10) e **XPLG11** (R$ 0,82), e o **HGLG11** conclui a incorporação do **LVBI11**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que o petróleo a US$ 84,77 tem a ver com a sua carteira",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que você tenha **R$ 100** em uma ação ligada ao petróleo e ela acompanhe, só para a conta, a queda de **6%** do barril. Seus R$ 100 virariam cerca de **R$ 94** no dia. Na prática, cada empresa reage de um jeito: o preço da ação depende de resultado, dívida e dividendos, e não só do barril."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação (ilustrativa)",
+      "R$ 100 viram"
+     ],
+     "rows": [
+      [
+       "Queda de 6% no dia",
+       "R$ 94,00"
+      ],
+      [
+       "Alta de 6% no dia",
+       "R$ 106,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "É por isso que se fala em **diversificar**: quando um setor cai, outros podem segurar o resultado. Variações de um dia não indicam o que vem depois."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar na próxima semana"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Segunda (14/12):** Boletim Focus, do Banco Central, e pagamento de rendimentos dos grandes FIIs.",
+    "**Segunda (14/12):** julgamento no STF sobre as regras de transição do fim da escala 6x1.",
+    "**Petróleo e dólar:** se o alívio geopolítico continua ou se o prêmio de risco volta.",
+    "**Orçamento dos EUA:** o risco de paralisação do governo americano."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo. Não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
