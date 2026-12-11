@@ -1,0 +1,181 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 11/12 19:15)",
+ "slug": "p-vp-de-fii-o-que-e-valor-patrimonial-e-por-que-cota-abaixo-de-1-nao-e-sinonimo-de-barata",
+ "title": "P/VP de FII: o que é valor patrimonial e por que cota abaixo de 1 não é sinônimo de barata",
+ "subtitle": "Aprenda a calcular o P/VP com um exemplo de R$ 100 e veja por que o desconto sobre o patrimônio pode esconder riscos.",
+ "sentiment": "Neutro",
+ "meta": "P/VP de FII: entenda o que é, como calcular com exemplo em reais e por que cota abaixo do valor patrimonial não significa que o fundo está barato.",
+ "focus_kw": "P/VP de FII",
+ "tags": [
+  "P/VP de FII",
+  "Valor patrimonial",
+  "Fundos imobiliários",
+  "Como analisar FII",
+  "MXRF11"
+ ],
+ "sources": [
+  {
+   "t": "CVM: Comissão de Valores Mobiliários (regulação de fundos de investimento)",
+   "url": "https://www.gov.br/cvm/pt-br"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das metas da taxa Selic (Copom)",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "P/VP e valor patrimonial de FIIs",
+  "ref": "11/12"
+ },
+ "source_topic": "P/VP e valor patrimonial de FIIs",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **P/VP de FII** é um dos indicadores mais citados por quem investe em fundos imobiliários: compara o **preço de mercado da cota** com o **valor patrimonial por cota**. Na sexta (11/12), referências públicas mostravam fundos populares perto de 1,00 (como o KNCR11) e abaixo disso (como o MXRF11, perto de 0,95). Entenda em 5 minutos o que esse número diz, e o que ele não diz."
+  },
+  {
+   "type": "h2",
+   "text": "O que é P/VP e como calcular"
+  },
+  {
+   "type": "p",
+   "text": "**VP** é o valor patrimonial: tudo o que o fundo tem (imóveis, papéis, caixa) menos o que deve, dividido pelo número de cotas. **P/VP = preço da cota ÷ valor patrimonial por cota**. O valor patrimonial vem dos relatórios mensais que os fundos divulgam, regulados pela CVM."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: P/VP com exemplo de R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: um fundo tem valor patrimonial de **R$ 100 por cota** e a cota negocia a **R$ 90**. P/VP = 90 ÷ 100 = **0,90**: o mercado paga 10% menos do que o patrimônio contábil. Se a cota negociasse a R$ 110, o P/VP seria **1,10**, um ágio de 10%."
+    },
+    {
+     "type": "p",
+     "text": "Quem tem R$ 100 compraria cerca de 1,1 cota no primeiro caso e 0,9 no segundo, ilustrativamente. Mas atenção: pagar menos que o patrimônio não é automaticamente um bom negócio."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "head": [
+    "P/VP",
+    "Leitura inicial",
+    "Pergunta a fazer"
+   ],
+   "rows": [
+    [
+     "Abaixo de 1",
+     "Cota negocia com desconto sobre o patrimônio",
+     "Por que o mercado está desconfiado?"
+    ],
+    [
+     "Perto de 1",
+     "Preço próximo ao patrimônio",
+     "A carteira e os rendimentos justificam?"
+    ],
+    [
+     "Acima de 1",
+     "Cota negocia com ágio",
+     "O que sustenta pagar mais que o patrimônio?"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que desconto não é sinônimo de barato"
+  },
+  {
+   "type": "p",
+   "text": "O mercado pode estar enxergando algo que o balanço ainda não mostra: aumento de vacância (imóveis vazios), inadimplência em papéis de crédito, imóveis avaliados acima do que valeriam numa venda ou rendimentos em queda. Em época de Selic a **13,75% ao ano**, a renda fixa concorre com os fundos e pode pressionar o preço das cotas. Um P/VP baixo pode ser oportunidade de estudo, ou apenas um sinal de alerta."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Usar o P/VP sozinho: combine com vacância, qualidade dos inquilinos ou devedores e histórico de rendimentos.",
+    "Comparar fundos de tipos diferentes (tijolo e papel) como se o número tivesse o mesmo significado.",
+    "Olhar um valor patrimonial desatualizado: confira a data do último relatório.",
+    "Confundir P/VP com rentabilidade: ele não diz quanto o fundo paga."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para ligar a tese ao dia a dia, veja [como calcular a renda mensal de um FII com R$ 100](#materia-mxrf11-anuncia-r-0-10-por-cota-como-calcular-a-renda-mensal-de-um-fii-com-r-100) e [isenção de IR dos FIIs](#materia-isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5). Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: P/VP de FII",
+   "center": "P/VP",
+   "branches": [
+    {
+     "label": "Conceito",
+     "items": [
+      "Preço da cota",
+      "Valor patrimonial por cota"
+     ]
+    },
+    {
+     "label": "Leitura",
+     "items": [
+      "Abaixo de 1: desconto",
+      "Acima de 1: ágio",
+      "Perto de 1: alinhado"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Vacância e inadimplência",
+      "Tipo de fundo",
+      "Data do relatório"
+     ]
+    },
+    {
+     "label": "Contexto",
+     "items": [
+      "Selic alta concorre",
+      "Rendimento mensal",
+      "Gestão e carteira"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "P/VP abaixo de 1 significa que o FII está barato?",
+     "a": "Não necessariamente. Pode refletir riscos que o mercado enxerga, como vacância ou inadimplência. É um ponto de partida para estudar, não uma conclusão."
+    },
+    {
+     "q": "Onde encontro o valor patrimonial de um FII?",
+     "a": "No relatório gerencial e nas informações mensais que o fundo divulga, conforme as regras da CVM."
+    },
+    {
+     "q": "P/VP serve para ações também?",
+     "a": "Sim, o indicador existe para ações, mas a leitura muda conforme o setor e o tipo de ativo da empresa."
+    },
+    {
+     "q": "Um P/VP alto é sempre ruim?",
+     "a": "Não. Fundos com gestão reconhecida ou ativos escassos podem negociar com ágio, mas quem paga ágio assume mais risco de ver o preço cair."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Leia [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) para entender por que juros altos mexem com os fundos, e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "image": "assets/covers/p-vp-de-fii-o-que-e-valor-patrimonial-e-por-que-cota-abaixo-de-1-nao-e-sinonimo-de-barata.jpg",
+ "canva_media_id": "MAHddsBPBMA",
+ "image_alt": "Moedas empilhadas com uma planta crescendo ao lado de notas de real e calculadora"
+}

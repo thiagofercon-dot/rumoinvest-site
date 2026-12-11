@@ -1,0 +1,164 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 11/12 19:15)",
+ "slug": "dividend-yield-o-que-e-como-calcular-e-por-que-yield-alto-nem-sempre-e-bom-sinal",
+ "title": "Dividend yield: o que é, como calcular e por que yield alto nem sempre é bom sinal",
+ "subtitle": "Aprenda a calcular o DY com um exemplo de R$ 100 e a evitar as armadilhas de escolher só pelo maior número.",
+ "sentiment": "Neutro",
+ "meta": "Dividend yield: entenda o que é, como calcular com exemplo em reais e por que um DY alto nem sempre é bom sinal para ações e fundos imobiliários.",
+ "focus_kw": "dividend yield",
+ "tags": [
+  "Dividend yield",
+  "Como calcular DY",
+  "Dividendos",
+  "FIIs",
+  "TAEE4"
+ ],
+ "sources": [
+  {
+   "t": "CVM: Comissão de Valores Mobiliários (regulação de fundos de investimento)",
+   "url": "https://www.gov.br/cvm/pt-br"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das metas da taxa Selic (Copom)",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Dividend yield de ações e FIIs",
+  "ref": "11/12"
+ },
+ "source_topic": "Dividend yield de ações e FIIs",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **dividend yield** (DY) mostra quanto uma ação ou fundo imobiliário pagou em proventos nos últimos 12 meses em relação ao preço atual. Na sexta (11/12), referências públicas apontavam DY de 12 meses perto de **7,12%** para TAEE4 (cotada a R$ 13,00) e acima de **13%** para FIIs como MXRF11 e KNCR11. Entenda em 5 minutos como ler esse número sem cair em armadilhas."
+  },
+  {
+   "type": "h2",
+   "text": "O que é dividend yield e como calcular"
+  },
+  {
+   "type": "p",
+   "text": "A conta é simples: **DY = proventos pagos em 12 meses ÷ preço atual × 100**. Ele mede o retorno **em renda**, sem contar a valorização ou a queda do preço."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: DY com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: uma ação custa R$ 10 e pagou R$ 0,80 em proventos nos últimos 12 meses. DY = 0,80 ÷ 10 = **8%**. Quem investisse R$ 100 teria comprado 10 ações e, no mesmo padrão, receberia cerca de **R$ 8 em um ano**."
+    },
+    {
+     "type": "p",
+     "text": "Se o preço sobe para R$ 16 e o pagamento continua R$ 0,80, o DY cai para **5%**. O dinheiro recebido é o mesmo, mas quem compra agora recebe menos por real investido."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que yield alto nem sempre é bom sinal"
+  },
+  {
+   "type": "p",
+   "text": "O DY olha para trás. Ele pode estar alto porque o **preço caiu** (o mercado pode estar prevendo cortes de proventos) ou porque houve **pagamento extraordinário** que não se repete. Pode também embutir um rendimento de FII que depende de ganhos pontuais. Por isso, compare o DY com o histórico de pagamentos e com a saúde da empresa ou do fundo."
+  },
+  {
+   "type": "h2",
+   "text": "Compare com a renda fixa"
+  },
+  {
+   "type": "p",
+   "text": "Com a meta da Selic em **13,75% ao ano**, qualquer DY precisa ser lido ao lado da renda fixa: o investidor de renda variável aceita mais risco e a possibilidade de o preço cair. Lembre ainda que a tributação muda entre ações, FIIs e títulos; veja [isenção de IR dos FIIs](#materia-isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Escolher só pelo maior DY, sem olhar a origem do pagamento.",
+    "Projetar o DY passado como promessa de renda futura.",
+    "Esquecer que o preço da cota ou da ação oscila e pode anular a renda recebida.",
+    "Comparar DY de setores muito diferentes sem contexto."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para praticar, veja [como calcular a renda mensal de um FII com R$ 100](#materia-mxrf11-anuncia-r-0-10-por-cota-como-calcular-a-renda-mensal-de-um-fii-com-r-100) e [dividendos de FIIs: data-com e como ler o anúncio](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende). Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dividend yield",
+   "center": "Dividend yield",
+   "branches": [
+    {
+     "label": "Conta",
+     "items": [
+      "Proventos em 12 meses",
+      "Dividido pelo preço atual"
+     ]
+    },
+    {
+     "label": "Leitura",
+     "items": [
+      "Mede renda",
+      "Olha para o passado",
+      "Muda com o preço"
+     ]
+    },
+    {
+     "label": "Armadilhas",
+     "items": [
+      "Preço em queda",
+      "Pagamento extraordinário",
+      "Corte de proventos"
+     ]
+    },
+    {
+     "label": "Comparar",
+     "items": [
+      "Selic e renda fixa",
+      "Setor e histórico",
+      "Tributação"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Dividend yield é o mesmo que rentabilidade?",
+     "a": "Não. O DY mede só a renda dos proventos; a rentabilidade total inclui também a variação do preço."
+    },
+    {
+     "q": "Qual é um bom dividend yield?",
+     "a": "Não há número mágico. O ideal é analisar a origem dos proventos, a sustentabilidade e comparar com a renda fixa e com o risco assumido."
+    },
+    {
+     "q": "O DY de FII e de ação se calcula igual?",
+     "a": "Sim, a conta é a mesma, mas a tributação e a forma de distribuição são diferentes."
+    },
+    {
+     "q": "O DY garante renda futura?",
+     "a": "Não. Ele reflete o passado. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) para comparar renda variável com renda fixa. Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "image": "assets/covers/dividend-yield-o-que-e-como-calcular-e-por-que-yield-alto-nem-sempre-e-bom-sinal.jpg",
+ "canva_media_id": "MAHddrv7-vw",
+ "image_alt": "Macieira pequena em vaso ao lado de pilha de notas de real e cesta de maçãs"
+}

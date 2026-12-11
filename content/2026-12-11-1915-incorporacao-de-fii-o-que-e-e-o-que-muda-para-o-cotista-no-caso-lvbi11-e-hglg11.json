@@ -1,0 +1,163 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "19:15",
+ "source_doc": "Pesquisa própria do Claude (sem relatório do Drive em 11/12 19:15)",
+ "slug": "incorporacao-de-fii-o-que-e-e-o-que-muda-para-o-cotista-no-caso-lvbi11-e-hglg11",
+ "title": "Incorporação de FII: o que é e o que muda para o cotista no caso LVBI11 e HGLG11",
+ "subtitle": "Um fundo imobiliário que deixa de existir, cotas que viram outras e frações que vão a leilão. Entenda a operação passo a passo com um exemplo em reais.",
+ "sentiment": "Neutro",
+ "meta": "Incorporação de FII: entenda o que é, como funciona a relação de troca e o que muda para o cotista no caso do LVBI11 pelo HGLG11, com exemplo em reais.",
+ "focus_kw": "incorporação de FII",
+ "tags": [
+  "Incorporação de FII",
+  "LVBI11",
+  "HGLG11",
+  "Relação de troca",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "CVM: Comissão de Valores Mobiliários (regulação de fundos de investimento)",
+   "url": "https://www.gov.br/cvm/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Incorporação do LVBI11 pelo HGLG11",
+  "ref": "11/12"
+ },
+ "source_topic": "Incorporação do LVBI11 pelo HGLG11 / relação de troca",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **incorporação de FII** é quando um fundo imobiliário é absorvido por outro. É o que acontece com o **LVBI11**, que está sendo incorporado pelo **HGLG11**, com efetivação prevista para o fechamento do pregão de **segunda-feira, 14/12/2026**. Entenda em 5 minutos o que isso significa para quem tem cotas de um fundo que deixa de existir."
+  },
+  {
+   "type": "h2",
+   "text": "O que é uma incorporação de fundo imobiliário"
+  },
+  {
+   "type": "p",
+   "text": "Na incorporação, um fundo (o incorporado) é extinto e todo o seu patrimônio, imóveis e dívidas, passa para outro fundo (o incorporador). Os cotistas do fundo que some recebem **cotas do fundo que fica**, em uma proporção definida de antemão, chamada **relação de troca**. A operação precisa ser aprovada pelos cotistas em assembleia e segue as regras da CVM para fundos de investimento."
+  },
+  {
+   "type": "h2",
+   "text": "Os números do caso LVBI11 e HGLG11"
+  },
+  {
+   "type": "p",
+   "text": "Segundo os comunicados divulgados ao mercado, a relação de troca é de **0,731552 cota de HGLG11 para cada cota de LVBI11**, calculada a partir do valor patrimonial de cada fundo (cerca de R$ 166,91 por cota no HGLG11 e R$ 122,10 no LVBI11, com base em 30/11/2026). Com a união, o patrimônio do fundo resultante deve ficar em torno de **R$ 9,77 bilhões**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como a relação de troca vira cotas na sua conta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: quem tem **100 cotas** de LVBI11 recebe 100 × 0,731552 = **73,1552 cotas** de HGLG11. Como não existe cota quebrada na bolsa, você fica com **73 cotas inteiras**, e a sobra de **0,1552 cota** é a chamada **fração**."
+    },
+    {
+     "type": "p",
+     "text": "As frações são vendidas em leilão na B3 e o valor líquido é creditado ao cotista. Se houver ganho nessa venda, o imposto sobre ele deve ser calculado e pago pelo próprio investidor. Confira as datas exatas nos comunicados oficiais do fundo."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que muda e o que não muda para o cotista"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O código **LVBI11 deixa de existir**: as cotas viram cotas do HGLG11.",
+    "O valor total do seu investimento **não é criado nem destruído** na troca: o que muda é a proporção e o fundo em que ele está.",
+    "Você passa a ter os imóveis, a gestão e os rendimentos do fundo incorporador, com carteira maior e mais diversificada.",
+    "Os rendimentos mensais passam a seguir as regras do HGLG11."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que a fusão gera ganho automático: a troca é feita pelo valor patrimonial, e o preço de mercado pode oscilar normalmente.",
+    "Ignorar as frações e o imposto sobre o ganho obtido nelas.",
+    "Esquecer de acompanhar os comunicados: datas e regras finais saem nos documentos oficiais do fundo."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Isso se conecta à tese de fundos populares, como MXRF11 e GARE11: antes de olhar rendimento, vale entender o que está dentro do fundo. Veja também [como calcular a renda mensal de um FII com R$ 100](#materia-mxrf11-anuncia-r-0-10-por-cota-como-calcular-a-renda-mensal-de-um-fii-com-r-100) e [dividendos de FIIs: data-com e como ler o anúncio](#materia-dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende). Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: incorporação de FII",
+   "center": "Incorporação",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Um fundo absorve outro",
+      "Fundo incorporado é extinto"
+     ]
+    },
+    {
+     "label": "Relação de troca",
+     "items": [
+      "Baseada no valor patrimonial",
+      "LVBI11 x HGLG11: 0,731552"
+     ]
+    },
+    {
+     "label": "Para o cotista",
+     "items": [
+      "Novas cotas do incorporador",
+      "Frações vão a leilão",
+      "Imposto sobre ganho é seu"
+     ]
+    },
+    {
+     "label": "O que observar",
+     "items": [
+      "Comunicados oficiais",
+      "Datas da efetivação",
+      "Carteira do fundo final"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Preciso fazer algo para receber as cotas do HGLG11?",
+     "a": "Em geral, a troca é feita automaticamente pela custódia. Acompanhe os comunicados do fundo e da sua corretora para datas e eventuais orientações."
+    },
+    {
+     "q": "Posso perder dinheiro com a incorporação?",
+     "a": "A troca é feita pelo valor patrimonial, mas o preço de mercado das cotas continua oscilando. Rentabilidade passada não garante resultados futuros."
+    },
+    {
+     "q": "O que acontece com as frações de cota?",
+     "a": "São vendidas em leilão na B3 e o valor líquido é creditado ao cotista. Eventual imposto sobre ganho deve ser apurado pelo investidor."
+    },
+    {
+     "q": "Por que fundos se incorporam?",
+     "a": "Em geral, para ganhar escala, diversificar a carteira e reduzir custos. Cada caso tem sua justificativa nos documentos aprovados em assembleia."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "image": "assets/covers/incorporacao-de-fii-o-que-e-e-o-que-muda-para-o-cotista-no-caso-lvbi11-e-hglg11.jpg",
+ "canva_media_id": "MAHddhNQvFA",
+ "image_alt": "Complexo logístico moderno ao entardecer com galpões lado a lado"
+}
