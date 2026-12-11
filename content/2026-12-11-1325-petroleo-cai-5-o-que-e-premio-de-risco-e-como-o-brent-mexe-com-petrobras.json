@@ -1,0 +1,187 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "13:25",
+ "source_doc": "Relatório de Tendências - 11/12 - 12h20 (Drive id 12uCu7R6X5oNHQYw6hfMFUhPc5Jf-NYFFp_vSjFFkwu0)",
+ "slug": "petroleo-cai-5-o-que-e-premio-de-risco-e-como-o-brent-mexe-com-petrobras",
+ "title": "Petróleo cai 5%: o que é prêmio de risco e como o Brent mexe com a Petrobras",
+ "subtitle": "O barril tocou o menor nível desde agosto com a troca de governo em Israel e a votação no Congresso dos EUA sobre a guerra com o Irã. Entenda Brent, WTI e por que petroleiras e dividendos reagem.",
+ "sentiment": "Alerta",
+ "meta": "Petróleo cai 5%: entenda o que é prêmio de risco, a diferença entre Brent e WTI e como o preço do barril afeta Petrobras, Ibovespa e dividendos.",
+ "focus_kw": "petróleo cai",
+ "tags": [
+  "Petróleo cai",
+  "Petróleo Brent",
+  "Prêmio de risco",
+  "Brent e WTI",
+  "Petrobras e petróleo",
+  "Dividendos de petroleiras"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 3,
+  "term": "Tombo de 5% no petróleo e queda de PETR4",
+  "ref": "11/12"
+ },
+ "source_topic": "Tombo de 5% no petróleo (Brent perto de US$ 85,63, menor nível desde agosto) com troca de governo em Israel e resolução nos EUA: prêmio de risco, Brent x WTI e efeito em petroleiras e dividendos",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **petróleo cai** forte nesta sexta-feira (11/12). Pela manhã, o barril do tipo **Brent** recuava cerca de **5%**, para perto de **US$ 85,63**, e o **WTI** caía cerca de **5,2%**, para **US$ 77,68**, no **menor nível desde agosto**. A queda pressionou as ações de petroleiras na B3 e virou assunto em alta. Veja o que explica o movimento e como ele chega ao seu dinheiro."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o petróleo caiu"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Israel**: Gadi Eisenkot, ex-chefe do Exército, substituiu Benjamin Netanyahu como primeiro-ministro na quinta-feira (10/12). Analistas avaliam que o novo governo pode ser mais contido em relação ao Irã.",
+    "**Estados Unidos**: a Câmara dos Representantes aprovou, por margem estreita, uma resolução para limitar a guerra contra o Irã sem autorização do Congresso.",
+    "**Demanda**: juros mais altos nos EUA, dólar forte e importações de petróleo da China 14% menores nos 11 primeiros meses do ano reforçam a dúvida sobre o consumo em 2027.",
+    "**Cautela**: o mercado está precificando a **possibilidade** de paz, não a paz em si. Ataques a navios na região mantêm a incerteza sobre a oferta."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que é prêmio de risco"
+  },
+  {
+   "type": "p",
+   "text": "**Prêmio de risco geopolítico** é a parte do preço que existe por medo de faltar produto. Quando há guerra perto de grandes produtores ou de rotas como o [Estreito de Ormuz](#materia-estreito-de-ormuz-por-que-ele-mexe-com-o-preco-do-petroleo), compradores aceitam pagar mais para garantir o abastecimento. Se esse medo diminui, o prêmio sai do preço, mesmo que nenhum barril a mais tenha sido produzido. Foi o que o mercado fez nesta sexta."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/petroleo-cai-5-o-que-e-premio-de-risco-e-como-o-brent-mexe-com-petrobras-1.jpg",
+   "alt": "Plataforma de petróleo em alto-mar com um barco de apoio ao lado sob céu azul com nuvens"
+  },
+  {
+   "type": "h2",
+   "text": "Brent e WTI: qual a diferença"
+  },
+  {
+   "type": "p",
+   "text": "São dois tipos de petróleo usados como referência de preço. O **Brent**, extraído no Mar do Norte, é a principal referência internacional e a mais usada para o petróleo brasileiro. O **WTI** é a referência dos Estados Unidos e costuma ser negociado um pouco abaixo do Brent. Os dois tendem a andar juntos."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 5% a menos no barril, em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com números arredondados: um barril que custava **US$ 90** e cai 5% passa a valer **US$ 85,50**. Com o dólar a R$ 5,78 (fechamento de 10/12), a diferença é de cerca de **R$ 26 por barril**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação (ilustrativo)",
+      "Preço em dólar",
+      "Preço em reais (dólar a R$ 5,78)"
+     ],
+     "rows": [
+      [
+       "Antes da queda",
+       "US$ 90,00",
+       "cerca de R$ 520"
+      ],
+      [
+       "Depois de cair 5%",
+       "US$ 85,50",
+       "cerca de R$ 494"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Para uma empresa que vende milhões de barris, alguns reais a menos por barril reduzem a receita. Mas um dólar mais alto ajuda a compensar parte disso, porque o petróleo é vendido em dólar."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega às ações e aos dividendos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Receita das petroleiras**: o preço do barril é a principal variável. Empresas que só produzem petróleo tendem a sentir mais do que as que também refinam e distribuem combustíveis.",
+    "**Ibovespa**: a Petrobras é uma das empresas com maior peso no índice, então um dia ruim do petróleo costuma pesar na bolsa.",
+    "**Dividendos**: a remuneração da Petrobras depende do caixa que sobra no período. Um petróleo mais baixo por muito tempo pode reduzir valores futuros; um dia de queda, sozinho, não define isso. Entenda a data-com em [dividendo extraordinário da Petrobras](#materia-dividendo-extraordinario-da-petrobras-o-que-e-data-com-e-por-que-a-cota-ajusta).",
+    "**Diversificação**: setores com receita regulada, como transmissão de energia, dependem menos do preço de commodities. Veja como funcionam [dividendos e data-com](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: queda do petróleo",
+   "center": "Petróleo cai 5%",
+   "branches": [
+    {
+     "label": "Motivos",
+     "items": [
+      "Troca de governo em Israel",
+      "Resolução no Congresso dos EUA",
+      "Demanda mais fraca"
+     ]
+    },
+    {
+     "label": "Conceitos",
+     "items": [
+      "Prêmio de risco",
+      "Brent x WTI",
+      "Preço em dólar"
+     ]
+    },
+    {
+     "label": "Na bolsa",
+     "items": [
+      "Petroleiras recuam",
+      "Peso no Ibovespa",
+      "Dólar compensa parte"
+     ]
+    },
+    {
+     "label": "Dividendos",
+     "items": [
+      "Dependem do caixa",
+      "Efeito de prazo longo",
+      "Diversificar setores"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Por que o petróleo caiu 5% em um dia?",
+     "a": "Porque parte do medo de faltar petróleo saiu do preço, com a troca de governo em Israel e a votação no Congresso dos EUA para limitar a guerra com o Irã, somadas a dúvidas sobre a demanda."
+    },
+    {
+     "q": "O que é prêmio de risco no petróleo?",
+     "a": "É o valor extra que o mercado paga por medo de interrupção na oferta, como em guerras perto de grandes produtores. Quando o risco parece menor, o prêmio diminui."
+    },
+    {
+     "q": "A gasolina vai baixar?",
+     "a": "Não automaticamente. O preço nos postos depende de impostos, câmbio, margens e da política de preços das refinarias, além do petróleo."
+    },
+    {
+     "q": "A queda do petróleo corta os dividendos da Petrobras?",
+     "a": "Um dia de queda não define os dividendos. O que importa é o caixa gerado ao longo do período, que depende do preço médio do petróleo, do câmbio e da produção."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Entenda o básico antes de investir",
+   "text": "Veja a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e por que [bolsa e dólar costumam andar em sentidos opostos](#materia-bolsa-cai-e-dolar-sobe-por-que-ibovespa-e-dolar-andam-em-sentidos-opostos)."
+  }
+ ],
+ "image": "assets/covers/petroleo-cai-5-o-que-e-premio-de-risco-e-como-o-brent-mexe-com-petrobras.jpg",
+ "image_alt": "Barris de petróleo azuis enfileirados em um terminal portuário com navio petroleiro ao fundo ao pôr do sol",
+ "canva_media_id": "MAHdcIn19w4"
+}

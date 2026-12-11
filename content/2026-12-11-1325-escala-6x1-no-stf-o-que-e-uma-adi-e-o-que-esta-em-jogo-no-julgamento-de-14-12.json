@@ -1,0 +1,223 @@
+{
+ "category": "educacao",
+ "date": "2026-12-11",
+ "time": "13:25",
+ "source_doc": "Relatório de Tendências - 11/12 - 12h20 (Drive id 12uCu7R6X5oNHQYw6hfMFUhPc5Jf-NYFFp_vSjFFkwu0)",
+ "slug": "escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12",
+ "title": "Escala 6x1 no STF: o que é uma ADI e o que está em jogo no julgamento de 14/12",
+ "subtitle": "O Supremo julga em plenário virtual as regras de transição do fim da escala 6x1, dois dias antes de a jornada máxima cair para 42 horas. Entenda o processo, as datas e o efeito sobre os custos das empresas.",
+ "sentiment": "Neutro",
+ "meta": "Escala 6x1 no STF: entenda o que é uma ADI, como funciona o plenário virtual, as datas da jornada de 42 horas e o que o julgamento de 14/12 pode mudar.",
+ "focus_kw": "escala 6x1 STF",
+ "tags": [
+  "Escala 6x1 STF",
+  "Fim da escala 6x1",
+  "O que é ADI",
+  "Jornada de 42 horas",
+  "Plenário virtual",
+  "Custos das empresas"
+ ],
+ "sources": [
+  {
+   "t": "Senado Federal: Congresso promulga o fim da escala 6x1 (EC 141/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: Portaria MTE nº 2.041/2026",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/copy2_of_Portaria_MTE_2041_2026_retificada.pdf"
+  },
+  {
+   "t": "Secretaria de Comunicação Social: regras complementares da escala 5x2",
+   "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Fim da escala 6x1 e julgamento no STF",
+  "ref": "11/12"
+ },
+ "source_topic": "Julgamento no STF (plenário virtual de 14 e 15/12) das ADIs 8.041, 8.042, 8.051 e 8.052 sobre regras de transição do fim da escala 6x1: o que é ADI, liminar, destaque e efeito nos custos",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **escala 6x1 no STF** é assunto em alta: o presidente do Supremo, ministro Edson Fachin, marcou para **segunda-feira (14/12)** o julgamento das regras de transição do fim da escala 6x1. A sessão será no **plenário virtual**, das 9h de segunda às 23h59 de terça (15/12), a pedido do relator, ministro Flávio Dino. Em 5 minutos, entenda o que está sendo julgado e por que o tema interessa a trabalhadores e investidores."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda na jornada e quando"
+  },
+  {
+   "type": "p",
+   "text": "A base é a **Emenda Constitucional 141**, promulgada em 16 de outubro e regulamentada pelo Decreto 13.173 e pela Portaria 2.041 do Ministério do Trabalho. Ela garante **dois dias de descanso semanal remunerado** e reduz a jornada em duas etapas:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "A partir de",
+    "Jornada semanal máxima"
+   ],
+   "rows": [
+    [
+     "Hoje (até 15/12/2026)",
+     "44 horas"
+    ],
+    [
+     "16/12/2026",
+     "42 horas"
+    ],
+    [
+     "16/12/2027",
+     "40 horas"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que é uma ADI e o que está em jogo"
+  },
+  {
+   "type": "p",
+   "text": "**ADI** é a Ação Direta de Inconstitucionalidade: um pedido para que o STF diga se uma norma respeita a Constituição. São quatro ações julgadas em conjunto. As **ADIs 8.041 e 8.042** foram apresentadas pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI); as **ADIs 8.051 e 8.052** vieram depois do decreto e da portaria. Elas questionam os **prazos de transição**, a aplicação aos contratos em vigor e a adaptação de acordos e convenções coletivas."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Liminar**: Dino já havia mantido o calendário e rejeitado pedidos para adiar a entrada em vigor. No julgamento anterior, o placar estava em 4 votos a 0 por manter a decisão.",
+    "**Regra provisória**: sem acordo ou convenção coletiva até 15/12, as 42 horas podem ser distribuídas em cinco dias de até **8h24**, sem adicional sobre os 24 minutos extras, até 15/12/2027.",
+    "**Prazo para negociar**: 90 dias, a partir de 16/12, para renegociar contrapartidas de acordos e convenções.",
+    "**Destaque retirado**: o ministro Luiz Fux havia pedido para levar o caso ao plenário físico, mas recuou na quinta-feira (10/12)."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12-1.jpg",
+   "alt": "Galeria comercial com teto de vidro, lojas iluminadas e pessoas caminhando nos corredores"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que menos horas mexe no custo das empresas",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com salário hipotético: um trabalhador recebe **R$ 2.200 por mês**. Com 44 horas semanais, a referência mensal costuma ser 220 horas; com 42 horas, 210 horas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Jornada (ilustrativo)",
+      "Horas no mês",
+      "Valor da hora"
+     ],
+     "rows": [
+      [
+       "44 horas",
+       "220",
+       "R$ 10,00"
+      ],
+      [
+       "42 horas",
+       "210",
+       "cerca de R$ 10,48"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O salário é o mesmo, mas cada hora fica cerca de **4,8% mais cara**. Para cobrir o mesmo horário de funcionamento, a empresa pode precisar de horas extras ou novas contratações. Setores que usam muita mão de obra, como comércio, serviços e educação, tendem a sentir mais esse efeito nas margens."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que o investidor deve observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Margem**: quanto do faturamento vira lucro. Custo de pessoal maior pode reduzir a margem se não for compensado por preço ou produtividade.",
+    "**Ações baratas não são sinônimo de risco menor**: várias ações abaixo de R$ 10 são de varejo e serviços, setores sensíveis a custo de mão de obra e a juros.",
+    "**Dividendos**: lucro menor pode reduzir a distribuição futura. Empresas com receita regulada, como transmissoras de energia, têm dinâmica diferente das intensivas em mão de obra.",
+    "**Resultado do julgamento**: a decisão pode manter ou ajustar a transição; acompanhe as notícias depois de 15/12."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12-2.jpg",
+   "alt": "Pessoa caminhando por alameda arborizada de um parque sob luz dourada da tarde"
+  },
+  {
+   "type": "p",
+   "text": "Para o trabalhador, a mudança abre espaço na semana: veja ideias em [fim da escala 6x1: como usar o tempo livre e organizar o dinheiro](#materia-fim-da-escala-6x1-como-usar-o-tempo-livre-e-organizar-o-dinheiro-da-semana) e as regras de profissões específicas em [escala 6x1 nas categorias com regras especiais](#materia-escala-6x1-o-que-muda-nas-categorias-com-regras-especiais). Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: escala 6x1 no STF",
+   "center": "Escala 6x1 no STF",
+   "branches": [
+    {
+     "label": "A regra",
+     "items": [
+      "EC 141/2026",
+      "42h em 16/12/2026",
+      "40h em 16/12/2027",
+      "2 dias de descanso"
+     ]
+    },
+    {
+     "label": "O julgamento",
+     "items": [
+      "ADIs 8.041, 8.042, 8.051 e 8.052",
+      "Plenário virtual 14 e 15/12",
+      "Relator Flávio Dino"
+     ]
+    },
+    {
+     "label": "Transição",
+     "items": [
+      "Até 8h24 em 5 dias",
+      "90 dias para acordos",
+      "Liminar manteve datas"
+     ]
+    },
+    {
+     "label": "Investidor",
+     "items": [
+      "Custo de pessoal",
+      "Margens",
+      "Dividendos futuros"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O STF pode adiar a jornada de 42 horas?",
+     "a": "O julgamento trata das regras de transição. Até agora, a liminar do relator manteve o calendário e rejeitou pedidos de adiamento; o resultado final depende dos votos dos ministros."
+    },
+    {
+     "q": "O que é plenário virtual?",
+     "a": "É uma sessão em que os ministros registram seus votos num sistema eletrônico durante um período definido, sem debate presencial. Neste caso, de 14/12 às 9h até 15/12 às 23h59."
+    },
+    {
+     "q": "Meu salário diminui com a jornada menor?",
+     "a": "A emenda reduz a jornada máxima; a regra geral não prevê corte de salário. Confira seu caso com o RH ou o sindicato da categoria."
+    },
+    {
+     "q": "Isso afeta minhas ações?",
+     "a": "Pode afetar custos de empresas que usam muita mão de obra. O efeito varia por empresa e setor; não é recomendação de compra ou venda."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Organize a sua semana e o seu dinheiro",
+   "text": "Use o tempo extra para começar: veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "image": "assets/covers/escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12.jpg",
+ "image_alt": "Balança da justiça dourada em primeiro plano diante de um prédio de tribunal com colunas iluminado ao entardecer",
+ "canva_media_id": "MAHdcASsb4E"
+}
