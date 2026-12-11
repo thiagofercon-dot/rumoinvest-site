@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "10/12/2026 19:40",
+ "updated": "11/12/2026 06:06",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -54,33 +54,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "59.814,04",
-     "v": 0.77
+     "p": "57.564,61",
+     "v": -3.76
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.424,43",
-     "v": -0.08
+     "p": "22.227,41",
+     "v": -0.88
     },
     {
      "t": "Xangai Composto",
-     "p": "3.652,71",
-     "v": 0.49
+     "p": "3.629,10",
+     "v": -0.65
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.351,09",
-     "v": 1.71
+     "p": "5.064,32",
+     "v": -5.36
     }
    ],
-   "fechamento": "10/12/2026"
+   "fechamento": "11/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Diário do Grande ABC (Dow Jones Newswires): Bolsas da Ásia fecham majoritariamente em alta, impulsionadas por ações de IA",
-   "url": "https://www.dgabc.com.br/Noticia/4373455/bolsas-da-asia-fecham-majoritariamente-em-alta-impulsionadas-por-acoes-de-ia",
-   "data": "10/12/2026"
+   "title": "Diário do Grande ABC (Dow Jones Newswires): Bolsas da Ásia fecham em forte queda, pressionadas por ações de tecnologia e juros nos EUA",
+   "url": "https://www.dgabc.com.br/Noticia/4373693/bolsas-da-asia-fecham-em-forte-queda-pressionadas-por-acoes-de-tecnologia-e-juros-nos-eua",
+   "data": "11/12/2026"
   },
   {
    "title": "Money Times (Estadão Conteúdo): Bolsas da Europa caem com expectativas de novas altas de juros pelo Fed e BCE",
