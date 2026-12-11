@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "11/12/2026 14:50",
+ "updated": "11/12/2026 19:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.046,57",
-     "v": -2.91
+     "p": "7.066,17",
+     "v": 0.28
     },
     {
      "t": "Dow Jones",
-     "p": "49.148,59",
-     "v": -3.13
+     "p": "48.993,88",
+     "v": -0.31
     },
     {
      "t": "Nasdaq",
-     "p": "23.334,34",
-     "v": -3.03
+     "p": "23.587,96",
+     "v": 1.09
     }
    ],
-   "fechamento": "10/12/2026"
+   "fechamento": "11/12/2026"
   },
   {
    "nome": "Europa",
@@ -83,9 +83,9 @@
    "data": "11/12/2026"
   },
   {
-   "title": "Yahoo Finance (Associated Press): How major US stock indexes fared Thursday 12/10/2026",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
-   "data": "10/12/2026"
+   "title": "Money Times (Estadão Conteúdo): Bolsas de NY fecham sem direção única, com queda do petróleo e alívio no setor de tecnologia",
+   "url": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
+   "data": "11/12/2026"
   }
  ]
 }
