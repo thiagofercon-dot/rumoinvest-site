@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "11/12/2026 06:06",
+ "updated": "11/12/2026 14:50",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,26 +28,21 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.877,32",
-     "v": -0.92
+     "p": "10.790,92",
+     "v": -0.79
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.605,05",
-     "v": -1.43
+     "p": "25.268,49",
+     "v": -1.31
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.260,81",
-     "v": -1.37
-    },
-    {
-     "t": "Stoxx 600",
-     "p": "647,81",
-     "v": -1.25
+     "p": "8.230,29",
+     "v": -0.37
     }
    ],
-   "fechamento": "10/12/2026"
+   "fechamento": "11/12/2026"
   },
   {
    "nome": "Ásia",
@@ -83,9 +78,9 @@
    "data": "11/12/2026"
   },
   {
-   "title": "Money Times (Estadão Conteúdo): Bolsas da Europa caem com expectativas de novas altas de juros pelo Fed e BCE",
-   "url": "https://www.moneytimes.com.br/europa-10-12-26-lils/",
-   "data": "10/12/2026"
+   "title": "Tribuna de Petrópolis (Estadão Conteúdo/Dow Jones Newswires): Bolsas da Europa fecham em queda com temores sobre juros e IA e tombo do petróleo",
+   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-europa-fecham-em-queda-com-temores-sobre-juros-e-ia-e-tombo-do-petroleo/",
+   "data": "11/12/2026"
   },
   {
    "title": "Yahoo Finance (Associated Press): How major US stock indexes fared Thursday 12/10/2026",
