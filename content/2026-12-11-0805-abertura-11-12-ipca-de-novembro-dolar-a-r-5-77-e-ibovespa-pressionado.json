@@ -1,0 +1,113 @@
+{
+ "capa": "dia",
+ "slug": "abertura-11-12-ipca-de-novembro-dolar-a-r-5-77-e-ibovespa-pressionado",
+ "title": "Abertura 11/12: mercado espera IPCA de novembro com dólar a R$ 5,77 e Ibovespa pressionado",
+ "subtitle": "Inflação oficial e prévia do PIB saem às 9h. A Bolsa vem de queda de 1,5%, com pacote fiscal menor, Selic em 13,75% e juros mais altos nos EUA.",
+ "category": "mercado",
+ "date": "2026-12-11",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 11/12: dólar a R$ 5,77, Ibovespa após queda de 1,5% e IPCA de novembro às 9h. Veja juros, commodities, FIIs e proventos do dia.",
+ "focus_kw": "abertura de mercado 11 de dezembro 2026",
+ "tags": [
+  "Abertura de mercado",
+  "IPCA hoje",
+  "Dólar hoje",
+  "Ibovespa hoje",
+  "IBC-Br",
+  "FIIs hoje"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: IPCA - Índice Nacional de Preços ao Consumidor Amplo",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Tesouro Direto: preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 11/12 - 07h (Drive id 1CNZmLjzZkVmOgc_yCh4MIPDcJi6ZT0U4twGNFbcZOpk)",
+ "source_topic": "abertura",
+ "resumo": [
+  "IPCA de novembro e IBC-Br saem às 9h",
+  "Dólar começa o dia perto de R$ 5,77",
+  "Ibovespa vem de queda de cerca de 1,5% na quinta"
+ ],
+ "image": "assets/covers/abertura-11-12-ipca-de-novembro-dolar-a-r-5-77-e-ibovespa-pressionado.jpg",
+ "image_alt": "Mesa com tablet exibindo gráfico de linhas e xícara de café diante de janela com prédios ao amanhecer",
+ "canva_media_id": "MAHda6TwC94",
+ "body": [
+  {
+   "type": "p",
+   "text": "A sexta-feira (11/12) começa em **modo de espera**. Às 9h, o IBGE divulga o **IPCA de novembro**, a inflação oficial do país, e o Banco Central publica o **IBC-Br de outubro**, indicador visto como uma prévia do PIB. O termômetro da abertura é de **Alerta**: o investidor chega ao último pregão da semana ainda machucado pela queda de ontem."
+  },
+  {
+   "type": "h2",
+   "text": "De onde o mercado parte"
+  },
+  {
+   "type": "p",
+   "text": "Na quinta-feira, o **Ibovespa** recuou cerca de **1,5%**, para a faixa de **165,6 mil pontos**. O **dólar** subiu **1,69%** e fechou a **R$ 5,78**. Na madrugada desta sexta, a moeda americana era negociada perto de **R$ 5,77**, praticamente estável."
+  },
+  {
+   "type": "p",
+   "text": "Três fatores explicam o mau humor: a **desidratação do pacote fiscal** na Câmara, que reduziu a economia prevista para as contas públicas; a **Selic mantida em 13,75% ao ano** pelo Copom, com sinal de juros altos por mais tempo; e o **Federal Reserve**, que subiu os juros nos Estados Unidos e indicou novas altas em 2027. Em Nova York, o **S&P 500** caiu **2,91%** ontem, aos **7.046 pontos**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-11-12-ipca-de-novembro-dolar-a-r-5-77-e-ibovespa-pressionado-1.jpg",
+   "alt": "Vista aérea de centro financeiro com torres espelhadas e névoa ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Por que o IPCA importa hoje"
+  },
+  {
+   "type": "p",
+   "text": "A inflação é o principal termômetro do Copom. Um número **acima do esperado** reforça a ideia de juros altos por mais tempo, o que costuma pesar sobre ações e fundos imobiliários. Um número **mais brando** pode dar algum alívio. Fundos atrelados à inflação, como o **KNIP11**, também ficam de olho no dado."
+  },
+  {
+   "type": "h2",
+   "text": "Commodities e ações"
+  },
+  {
+   "type": "p",
+   "text": "O **minério de ferro** opera em leve queda, perto de **US$ 94 por tonelada**, o que tende a pressionar **Vale (VALE3)**, que vem de **R$ 57,33**. O **petróleo Brent** está próximo de **US$ 90 o barril**, sem direção clara, com a **Petrobras (PETR4)** como referência em **R$ 41,42**. O **ouro** recuou **2,5%** ontem, pressionado pelo dólar forte no mundo."
+  },
+  {
+   "type": "p",
+   "text": "Hoje é **data-com** da **Suzano (SUZB3)**, que paga **R$ 0,8941 por ação** em juros sobre capital próprio em 12/01/2027, e da **Mitre (MTRE3)**, com **R$ 0,038** em dividendos. Quem tiver as ações ao fim do pregão garante o direito ao provento. **Banco do Brasil (BBAS3)** é referência na faixa de **R$ 15,36 a R$ 15,59**, e **Taesa (TAEE4)**, em **R$ 13,00**."
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários e renda fixa"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX** parte de **3.517 pontos**. O **KNCR11** paga hoje **R$ 1,00 por cota**. **MXRF11** (R$ 0,095) e **HGLG11** (R$ 1,17) pagam na segunda-feira (14/12). Na renda fixa, o **Tesouro Prefixado 2032** paga **14,38% ao ano** e o **Tesouro IPCA+ 2037**, **IPCA + 7,36%**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é a data-com",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A **data-com** é o último dia em que você precisa ter a ação na carteira para receber o provento anunciado. Quem compra a partir do dia seguinte (a **data-ex**) já não recebe."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: quem tiver **10 ações da SUZB3** ao fim do pregão de hoje terá direito a **10 x R$ 0,8941 = R$ 8,94** brutos em JCP, que têm desconto de Imposto de Renda na fonte. Atenção: no dia seguinte à data-com, o preço da ação costuma ser ajustado para baixo em valor parecido com o do provento."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Agenda do dia:** IPCA de novembro (IBGE) e IBC-Br de outubro (Banco Central) às 9h. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
