@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/acoes/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/fiis/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/renda-fixa/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
@@ -250,4 +250,5 @@
 <url><loc>https://rumoinvest.com/materia/emendas-parlamentares-o-que-sao-e-por-que-o-corte-mexe-com-o-ajuste-fiscal/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/grafico-de-pontos-do-fed-o-que-e-o-dot-plot-e-por-que-mexe-com-as-bolsas/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/volume-de-servicos-cai-0-3-o-que-e-a-pesquisa-mensal-de-servicos-do-ibge/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>https://rumoinvest.com/materia/abertura-11-12-ipca-de-novembro-dolar-a-r-5-77-e-ibovespa-pressionado/</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
 </urlset>
