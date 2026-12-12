@@ -1,0 +1,165 @@
+{
+ "capa": "dia",
+ "slug": "abertura-12-12-ata-do-copom-ppi-dos-eua-e-pagamentos-de-proventos-na-agenda",
+ "title": "Depois de cair 3% na semana, Bolsa olha para a ata do Copom e a inflação ao produtor nos EUA",
+ "subtitle": "Com os mercados fechados neste sábado, o investidor tem pela frente uma semana de ata do Copom, dados americanos e proventos caindo na conta.",
+ "category": "mercado",
+ "date": "2026-12-12",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 12/12: como fecharam Ibovespa e dólar e o que vem na semana: ata do Copom, PPI dos EUA e pagamentos de FIIs e Petrobras.",
+ "focus_kw": "abertura de mercado 12/12/2026",
+ "tags": [
+  "Abertura de mercado",
+  "Ata do Copom",
+  "Ibovespa semana",
+  "Dólar hoje",
+  "Dividendos dezembro 2026",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "U.S. Bureau of Labor Statistics: calendário do índice de preços ao produtor (PPI)",
+   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 12/12 - 07h (Drive id 1x6GcheVu5Glx0yMztUG6Ye_AWehG3P-nX8FomKZFkPw)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou sexta aos 165.174 pontos, queda de 3% na semana",
+  "Ata do Copom e PPI dos EUA saem na terça (15/12)",
+  "Grandes FIIs pagam rendimentos na segunda (14/12)"
+ ],
+ "image": "assets/covers/abertura-12-12-ata-do-copom-ppi-dos-eua-e-pagamentos-de-proventos-na-agenda.jpg",
+ "image_alt": "Mesa com café e caderno junto a uma janela com vista para prédios ao amanhecer",
+ "canva_media_id": "MAHdgxi1RoY",
+ "body": [
+  {
+   "type": "p",
+   "text": "Este sábado (12/12) não tem pregão: a **B3** e as bolsas de Nova York estão fechadas. É um bom momento para organizar o que vem pela frente. O termômetro é **Alerta**, com cautela sobre as contas públicas no Brasil e o petróleo em forte queda."
+  },
+  {
+   "type": "h2",
+   "text": "Onde a semana terminou"
+  },
+  {
+   "type": "p",
+   "text": "Na sexta (11/12), o **Ibovespa**, principal índice da Bolsa, caiu **0,24%**, aos **165.174 pontos**, e perdeu **3% na semana**. O **dólar** recuou **0,54%**, a **R$ 5,75**, mas ainda subiu na semana. Nos Estados Unidos, o **S&P 500** avançou **0,28%** e o **Nasdaq**, **1,09%**."
+  },
+  {
+   "type": "p",
+   "text": "O destaque negativo foi o **petróleo Brent**, referência internacional, que caiu cerca de **6%**, a **US$ 84,77 o barril**, com a expectativa de menos tensão no Oriente Médio após a posse do novo governo em Israel. A **PETR4** recuou **3,94%**, a **R$ 39,79**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-12-12-ata-do-copom-ppi-dos-eua-e-pagamentos-de-proventos-na-agenda-1.jpg",
+   "alt": "Avenida arborizada entre prédios espelhados no centro financeiro de São Paulo"
+  },
+  {
+   "type": "h2",
+   "text": "A agenda que pode mexer com os preços"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Segunda, 14/12",
+     "Boletim Focus, do Banco Central",
+     "Mostra o que o mercado projeta para inflação e juros"
+    ],
+    [
+     "Terça, 15/12, 8h",
+     "Ata do Copom",
+     "Explica a decisão de manter a Selic em 13,75%"
+    ],
+    [
+     "Terça, 15/12, 10h30",
+     "PPI de novembro (EUA)",
+     "Inflação ao produtor, que influencia juros e dólar"
+    ],
+    [
+     "Quinta, 17/12",
+     "Relatório de Política Monetária",
+     "Traz a visão do Banco Central sobre a economia"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **Selic** é a taxa básica de juros. O **Copom**, comitê do Banco Central que a define, manteve a taxa em **13,75% ao ano** nesta semana. Na ata, vale observar o que o comitê diz sobre inflação e gastos do governo. O **STF** também começa na segunda (14/12) o julgamento virtual sobre as regras de transição do fim da escala 6x1."
+  },
+  {
+   "type": "h2",
+   "text": "Proventos caindo na conta"
+  },
+  {
+   "type": "p",
+   "text": "Na segunda (14/12), vários fundos imobiliários grandes pagam rendimentos: **MXRF11** (R$ 0,095 por cota), **HGLG11** (R$ 1,17), **KNRI11** (R$ 1,10), **VISC11** (R$ 0,84) e **XPLG11** (R$ 0,82). Só recebe quem tinha as cotas na data-com, **30/11**. Na agenda de ações, a **Petrobras** tem pagamentos previstos para **21/12** e **23/12**, também apenas para quem já tinha direito."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-12-12-ata-do-copom-ppi-dos-eua-e-pagamentos-de-proventos-na-agenda-2.jpg",
+   "alt": "Prédio de escritórios envidraçado ao lado de um galpão logístico cercado por área verde"
+  },
+  {
+   "type": "h2",
+   "text": "Cripto não para no fim de semana"
+  },
+  {
+   "type": "p",
+   "text": "Diferente da Bolsa, o **Bitcoin** é negociado sem pausa. Na manhã deste sábado (07h16), estava perto de **US$ 47,6 mil**, cerca de **R$ 274 mil**, com leve alta no dia. É um ativo de oscilação forte, e o preço pode mudar muito em poucas horas."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: data-com e data de pagamento",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A **data-com** é o último dia para ter a cota e garantir o rendimento. A **data de pagamento** é quando o dinheiro cai na conta. Comprar depois da data-com não dá direito àquele valor."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: quem tinha cotas do MXRF11 em 30/11 recebe assim no dia 14/12:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cotas em 30/11",
+      "Recebe em 14/12"
+     ],
+     "rows": [
+      [
+       "10",
+       "R$ 0,95"
+      ],
+      [
+       "100",
+       "R$ 9,50"
+      ],
+      [
+       "1.000",
+       "R$ 95,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O rendimento pode mudar de um mês para outro, e o preço da cota também oscila. Rendimento passado não garante o futuro."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo. Não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
