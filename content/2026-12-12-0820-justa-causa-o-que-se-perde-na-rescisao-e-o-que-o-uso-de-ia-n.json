@@ -1,0 +1,277 @@
+{
+ "slug": "justa-causa-o-que-se-perde-na-rescisao-e-o-que-o-uso-de-ia-no-trabalho-ensina",
+ "title": "Justa causa: o que se perde na rescisão e o que o uso de IA no trabalho ensina",
+ "subtitle": "Entenda o que a lei considera falta grave, quanto dinheiro pode ficar pelo caminho e que cuidados tomar ao usar inteligência artificial no computador da empresa.",
+ "category": "educacao",
+ "date": "2026-12-12",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Justa causa: veja o que se perde na rescisão, o que acontece com o saldo do FGTS, exemplo em R$ e cuidados ao usar IA no computador do trabalho.",
+ "focus_kw": "justa causa",
+ "tags": [
+  "Justa causa",
+  "O que se perde na justa causa",
+  "Justa causa FGTS",
+  "IA no trabalho",
+  "Rescisão de contrato"
+ ],
+ "sources": [
+  {
+   "t": "TRT da 4ª Região: demissão por justa causa e direitos do trabalhador",
+   "url": "https://www.trt4.jus.br/portais/escola/modulos/noticias/414796"
+  },
+  {
+   "t": "TRT da 4ª Região: motivos que podem levar à justa causa (art. 482 da CLT)",
+   "url": "https://www.trt4.jus.br/portais/escola/modulos/noticias/415818"
+  },
+  {
+   "t": "Presidência da República: Decreto 99.684/1990, regulamento do FGTS",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/d99684.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Justa causa e fraude com IA no trabalho",
+  "ref": "12/12"
+ },
+ "source_doc": "18-4BxWCXFgySVr_vjrQO7Rsr6ZBgkSi7qQKqZoesR1w",
+ "source_topic": "Justa causa e fraude com IA no trabalho",
+ "image": "assets/covers/justa-causa-o-que-se-perde-na-rescisao-e-o-que-o-uso-de-ia-no-trabalho-ensina.jpg",
+ "image_alt": "Mesa de escritório com notebook, pasta de documentos e martelo de juiz ao fundo",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **justa causa** é a punição mais dura da relação de emprego: o contrato acaba por uma falta grave do trabalhador, e boa parte do dinheiro da rescisão deixa de ser paga. O assunto está em alta depois que a Justiça do Trabalho em Diadema (SP) manteve a justa causa de uma funcionária que, segundo o noticiado, usou um serviço de inteligência artificial no computador da empresa para alterar um documento usado para justificar ausência."
+  },
+  {
+   "type": "h2",
+   "text": "O que pode levar à justa causa"
+  },
+  {
+   "type": "p",
+   "text": "O artigo 482 da CLT lista as hipóteses. Entre elas estão a **improbidade** (agir de má-fé para obter vantagem, como apresentar atestado falso), mau procedimento, desídia (descuido repetido), indisciplina, violação de segredo da empresa e abandono de emprego. A falta precisa ser grave e bem comprovada pela empresa, e a punição deve ser proporcional e aplicada sem demora."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/justa-causa-o-que-se-perde-na-rescisao-e-o-que-o-uso-de-ia-no-trabalho-ensina-1.jpg",
+   "alt": "Colegas de trabalho conversando em sofás de um escritório iluminado e cheio de plantas"
+  },
+  {
+   "type": "h2",
+   "text": "O que você recebe e o que perde"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Verba",
+    "Com justa causa",
+    "Sem justa causa"
+   ],
+   "rows": [
+    [
+     "Saldo de salário",
+     "Recebe",
+     "Recebe"
+    ],
+    [
+     "Férias vencidas + 1/3",
+     "Recebe",
+     "Recebe"
+    ],
+    [
+     "Férias proporcionais + 1/3",
+     "Perde",
+     "Recebe"
+    ],
+    [
+     "13º proporcional",
+     "Perde",
+     "Recebe"
+    ],
+    [
+     "Aviso prévio",
+     "Perde",
+     "Recebe"
+    ],
+    [
+     "Multa de 40% do FGTS",
+     "Perde",
+     "Recebe"
+    ],
+    [
+     "Saque do FGTS pela rescisão",
+     "Não pode",
+     "Pode, conforme a modalidade escolhida"
+    ],
+    [
+     "Seguro-desemprego",
+     "Perde",
+     "Pode pedir, se cumprir as regras"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a diferença em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo e simplificado**: salário de R$ 3.000, dois anos de casa, saída após 10 dias trabalhados no mês, um período de férias vencidas, seis meses contados para 13º e férias proporcionais e R$ 6.000 de saldo no FGTS (saque-rescisão)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Verba",
+      "Com justa causa",
+      "Sem justa causa"
+     ],
+     "rows": [
+      [
+       "Saldo de salário",
+       "R$ 1.000",
+       "R$ 1.000"
+      ],
+      [
+       "Férias vencidas + 1/3",
+       "R$ 4.000",
+       "R$ 4.000"
+      ],
+      [
+       "Aviso prévio (36 dias)",
+       "R$ 0",
+       "R$ 3.600"
+      ],
+      [
+       "13º proporcional",
+       "R$ 0",
+       "R$ 1.500"
+      ],
+      [
+       "Férias proporcionais + 1/3",
+       "R$ 0",
+       "R$ 2.000"
+      ],
+      [
+       "Multa de 40% do FGTS",
+       "R$ 0",
+       "R$ 2.400"
+      ],
+      [
+       "**Total das verbas**",
+       "**R$ 5.000**",
+       "**R$ 14.500**"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "São **R$ 9.500 a menos** nas verbas, sem contar os R$ 6.000 do FGTS, que ficam presos na conta. Valores brutos, antes de descontos."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E o dinheiro do FGTS?"
+  },
+  {
+   "type": "p",
+   "text": "O saldo **não desaparece**, mas a justa causa não libera o saque. Pelo regulamento do FGTS, quem sai assim só movimenta a conta em situações específicas previstas na própria norma. Uma delas é ficar **três anos seguidos sem receber depósitos** na conta."
+  },
+  {
+   "type": "h2",
+   "text": "Gravidez impede a justa causa?"
+  },
+  {
+   "type": "p",
+   "text": "Não necessariamente. A Constituição protege a gestante contra a dispensa **arbitrária ou sem justa causa**, da confirmação da gravidez até cinco meses após o parto. Havendo falta grave comprovada, a proteção não barra o desligamento. No caso de Diadema, esse foi o entendimento da decisão. Por ser de primeira instância, em regra ainda cabe recurso."
+  },
+  {
+   "type": "h2",
+   "text": "IA no computador da empresa: cuidados"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Leia a política de uso** de equipamentos e de segurança da informação: muitas proíbem contas pessoais.",
+    "**Não presuma privacidade** no computador corporativo. O alcance do acesso depende das circunstâncias e pode ser discutido na Justiça.",
+    "**Não coloque em ferramentas de IA** dados de clientes ou segredos da empresa sem autorização.",
+    "**Não use IA para alterar** atestados, recibos ou comprovantes. É fraude, com ou sem tecnologia."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e como se proteger"
+  },
+  {
+   "type": "p",
+   "text": "Um erro é achar que toda falta leva à justa causa; outro é supor que ela não pode ser contestada. Quem discorda deve guardar documentos e procurar um advogado, o sindicato ou a Defensoria, sem deixar para depois. No bolso, a lição vale para qualquer desligamento: uma [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) reduz o aperto. Quem está começando pode ver [como investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) só depois de montar essa base, antes de olhar ações abaixo de R$ 10 ou FIIs como MXRF11 e GARE11."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: justa causa",
+   "center": "Justa causa",
+   "branches": [
+    {
+     "label": "Motivos",
+     "items": [
+      "Improbidade",
+      "Desídia",
+      "Indisciplina",
+      "Abandono"
+     ]
+    },
+    {
+     "label": "Recebe",
+     "items": [
+      "Saldo de salário",
+      "Férias vencidas + 1/3"
+     ]
+    },
+    {
+     "label": "Perde",
+     "items": [
+      "Aviso e 13º proporcional",
+      "Multa de 40%",
+      "Seguro-desemprego"
+     ]
+    },
+    {
+     "label": "Prevenção",
+     "items": [
+      "Ler a política interna",
+      "Cuidado com IA",
+      "Reserva de emergência"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre justa causa",
+   "items": [
+    {
+     "q": "Quem é demitido por justa causa recebe férias?",
+     "a": "Recebe as férias vencidas com 1/3, se houver. As proporcionais, em regra, não."
+    },
+    {
+     "q": "Perco o dinheiro do FGTS?",
+     "a": "Não. O saldo continua na conta, mas a justa causa não permite o saque na hora."
+    },
+    {
+     "q": "Gestante pode ser demitida por justa causa?",
+     "a": "Pode, se houver falta grave comprovada."
+    },
+    {
+     "q": "A empresa precisa dar advertência antes?",
+     "a": "Depende da gravidade. Faltas leves costumam pedir punições graduais; uma falta muito grave pode levar à justa causa direto."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Prepare seu colchão financeiro",
+   "text": "Veja quanto guardar e onde deixar o dinheiro no guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "canva_media_id": "MAHdg62zYyY"
+}
