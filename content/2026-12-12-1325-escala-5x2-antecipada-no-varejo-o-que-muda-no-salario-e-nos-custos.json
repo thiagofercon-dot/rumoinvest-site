@@ -1,0 +1,238 @@
+{
+ "slug": "escala-5x2-antecipada-no-varejo-o-que-muda-no-salario-e-nos-custos",
+ "title": "Escala 5x2 antecipada no varejo: o que muda no salário e nos custos das empresas",
+ "subtitle": "Redes de farmácias e supermercados adotaram dois dias de descanso antes do prazo de 16/12. Entenda a regra, o valor da sua hora e por que o investidor acompanha.",
+ "category": "educacao",
+ "date": "2026-12-12",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Escala 5x2 antecipada no varejo: veja o que muda em 16/12 na jornada, no salário e no valor da hora, e por que isso pesa nos custos das empresas.",
+ "focus_kw": "escala 5x2",
+ "tags": [
+  "Escala 5x2",
+  "Fim da escala 6x1",
+  "Jornada de 42 horas",
+  "Valor da hora de trabalho",
+  "Varejo e farmácias"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Emenda Constitucional nº 141/2026",
+   "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  },
+  {
+   "t": "Secretaria de Comunicação Social: regras complementares da escala 5x2",
+   "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Varejo antecipa o fim da escala 6x1",
+  "ref": "12/12"
+ },
+ "source_doc": "Relatório de Tendências - 12/12 - 12h20 (Drive id 1Tqw3RalTX8iUyZYELzXIyX8-oRRwWAW6lAKqx4y7GmU)",
+ "source_topic": "Redes de varejo e farmácias antecipam a escala 5x2 antes de 16/12: regra de 42 horas, salário sem corte, valor da hora, retenção de equipes e custos",
+ "image": "assets/covers/escala-5x2-antecipada-no-varejo-o-que-muda-no-salario-e-nos-custos.jpg",
+ "image_alt": "Atendente sorridente na entrada de um supermercado iluminado no fim da tarde",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **escala 5x2** é um assunto em alta porque parte do varejo não esperou o prazo: grandes redes de farmácias e supermercados já trabalham com **dois dias de descanso por semana** antes de 16 de dezembro, quando a regra passa a valer. Em poucos minutos, entenda o que muda para quem trabalha e para quem investe."
+  },
+  {
+   "type": "h2",
+   "text": "Quem já adotou"
+  },
+  {
+   "type": "p",
+   "text": "Segundo informações das próprias empresas noticiadas pela imprensa:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**RD Saúde** (Droga Raia e Drogasil): mudança gradual desde o segundo semestre de 2025, hoje em mais de 3.500 farmácias e centros de distribuição.",
+    "**Grupo DPSP** (Drogaria São Paulo e Pacheco): 5x2 em mais de 1.600 unidades.",
+    "**Grupo Carrefour Brasil** (Carrefour, Atacadão e Sam's Club): cerca de mil lojas e centros de distribuição desde 7 de dezembro."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Atenção: **5x2 e 42 horas são mudanças diferentes**. Há empresa que já distribui o trabalho em cinco dias, mas ainda cumpre 44 horas e terá de reduzir 2 horas até o dia 16."
+  },
+  {
+   "type": "h2",
+   "text": "O que a regra garante"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ponto",
+    "Como fica"
+   ],
+   "rows": [
+    [
+     "Descanso",
+     "2 dias pagos por semana, um deles de preferência no domingo"
+    ],
+    [
+     "Jornada a partir de 16/12/2026",
+     "máximo de 42 horas semanais"
+    ],
+    [
+     "Jornada a partir de 16/12/2027",
+     "máximo de 40 horas semanais"
+    ],
+    [
+     "Salário",
+     "sem redução"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os dois dias **não precisam ser sábado e domingo** nem vir juntos, e o trabalho aos domingos continua possível, em sistema de revezamento. Acordos coletivos podem prever formas de compensação. Os prazos de transição ainda são discutidos no Supremo, como explicamos em [escala 6x1 no STF](#materia-escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12). Categorias com jornadas próprias têm [regras especiais](#materia-escala-6x1-o-que-muda-nas-categorias-com-regras-especiais)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-5x2-antecipada-no-varejo-o-que-muda-no-salario-e-nos-custos-1.jpg",
+   "alt": "Mulher descansando em uma varanda arborizada, com um copo de chá gelado e um livro sobre a mesa"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: menos horas, hora mais valiosa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** salário de R$ 2.100 por mês, usando 220 horas mensais para 44 horas semanais e 210 para 42."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Jornada",
+      "Horas no mês",
+      "Valor da hora"
+     ],
+     "rows": [
+      [
+       "44 horas",
+       "220",
+       "cerca de R$ 9,55"
+      ],
+      [
+       "42 horas",
+       "210",
+       "R$ 10,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O salário é o mesmo, mas cada hora passa a valer cerca de **4,8% a mais**. Isso também muda a base usada para calcular horas extras."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que empresas se anteciparam e o que o investidor observa"
+  },
+  {
+   "type": "p",
+   "text": "No setor, a dificuldade de contratar e manter equipes aparece como um dos motivos. Algumas redes relatam menos faltas depois da mudança, mas são dados das próprias empresas, não uma prova geral."
+  },
+  {
+   "type": "p",
+   "text": "Para o caixa, a conta tem dois lados: **menos faltas e menos rotatividade** podem ajudar, enquanto **novas contratações ou horas extras** aumentam despesas. O Carrefour informou que não contratou a mais nem vai elevar preços por causa da mudança; o efeito real só aparece nos próximos balanços."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Margem:** quanto da venda sobra como lucro.",
+    "**Despesa com pessoal:** se cresce mais rápido que a receita.",
+    "**Comentários da gestão:** o que a empresa diz sobre produtividade e quadro de funcionários."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que o salário diminui porque a jornada encurtou.",
+    "Supor que a folga será sempre no fim de semana.",
+    "Comprar ou vender uma ação apenas por causa de uma notícia sobre escala.",
+    "Contar com horas extras no orçamento, que podem mudar com a nova organização."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Se a sua renda variar com a nova escala, vale reforçar a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e, se quiser planejar o tempo livre, leia [como organizar o dinheiro da semana](#materia-fim-da-escala-6x1-como-usar-o-tempo-livre-e-organizar-o-dinheiro-da-semana). Guardar R$ 50 por mês, em um exemplo ilustrativo, soma R$ 600 em um ano, sem contar rendimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Escala 5x2",
+   "center": "Escala 5x2",
+   "branches": [
+    {
+     "label": "Regra",
+     "items": [
+      "2 dias de descanso",
+      "42 h em 16/12",
+      "40 h em 2027"
+     ]
+    },
+    {
+     "label": "Trabalhador",
+     "items": [
+      "Sem corte de salário",
+      "Hora vale mais",
+      "Folgas em rodízio"
+     ]
+    },
+    {
+     "label": "Empresa",
+     "items": [
+      "Escalas novas",
+      "Retenção de equipe",
+      "Custo de pessoal"
+     ]
+    },
+    {
+     "label": "Investidor",
+     "items": [
+      "Margem",
+      "Despesas",
+      "Balanços"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre a escala 5x2",
+   "items": [
+    {
+     "q": "A escala 5x2 reduz o salário?",
+     "a": "Não. A Emenda Constitucional 141 proíbe redução salarial em razão da mudança."
+    },
+    {
+     "q": "Vou folgar sábado e domingo?",
+     "a": "Não necessariamente. São dois dias de descanso, um deles preferencialmente no domingo."
+    },
+    {
+     "q": "Trabalhar no domingo fica proibido?",
+     "a": "Não. O domingo pode entrar na escala, com revezamento."
+    },
+    {
+     "q": "Quando começa a valer?",
+     "a": "Em 16 de dezembro de 2026, com jornada máxima de 42 horas. Em dezembro de 2027 o limite cai para 40."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Organize sua renda antes de investir: veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ]
+}
