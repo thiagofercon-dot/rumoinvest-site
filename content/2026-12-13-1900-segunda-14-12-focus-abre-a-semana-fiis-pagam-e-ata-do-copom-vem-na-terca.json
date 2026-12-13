@@ -1,0 +1,149 @@
+{
+ "capa": "noite",
+ "slug": "segunda-14-12-focus-abre-a-semana-fiis-pagam-e-ata-do-copom-vem-na-terca",
+ "title": "Segunda abre com Focus e pagamentos de FIIs; ata do Copom vem na terça",
+ "subtitle": "A Bolsa volta nesta segunda depois de cair 3% na semana. Veja como os mercados fecharam na sexta e o que acompanhar nos próximos dias.",
+ "category": "mercado",
+ "date": "2026-12-13",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Semana de 14/12: Ibovespa em 165.174 pontos, dólar a R$ 5,75, Boletim Focus, pagamentos de FIIs na segunda e ata do Copom na terça.",
+ "focus_kw": "agenda da semana do mercado 14/12",
+ "tags": [
+  "Agenda da semana",
+  "Boletim Focus",
+  "Ata do Copom",
+  "Ibovespa",
+  "Dólar",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "IBGE: IPCA fica em 0,36% em novembro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+  },
+  {
+   "t": "U.S. Bureau of Labor Statistics: calendário do índice de preços ao produtor (PPI)",
+   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 13/12 - 18h (Drive id 1rTkb-9irl5l9lQQS_Yp4X74915L3qLLstY8U0ms4loE)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa fechou sexta aos 165.174 pontos, com queda de 3% na semana",
+  "Segunda tem Boletim Focus e pagamento de rendimentos de FIIs",
+  "Ata do Copom sai na terça (15/12)"
+ ],
+ "image": "assets/covers/segunda-14-12-focus-abre-a-semana-fiis-pagam-e-ata-do-copom-vem-na-terca.jpg",
+ "image_alt": "Mesa com café, caderno e notas de real junto a uma janela com a cidade ao anoitecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "Domingo não tem pregão, então os números da **B3** são os de sexta-feira (11/12). O **Ibovespa**, principal índice da Bolsa, fechou a **165.174 pontos**, queda de **0,24%** no dia e de **3%** na semana. No ano, ainda sobe **2,51%**. O **dólar** terminou a **R$ 5,75**. O termômetro segue em **Alerta**, com cautela sobre as contas públicas e uma semana cheia pela frente."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/segunda-14-12-focus-abre-a-semana-fiis-pagam-e-ata-do-copom-vem-na-terca-1.jpg",
+   "alt": "Prédios espelhados e avenida arborizada em um centro financeiro de São Paulo ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "O que pesou na sexta"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent**, referência internacional, caiu cerca de **6%**, a **US$ 84,77 o barril**, e derrubou as petroleiras: **PETR4** recuou **3,94%** e **PRIO3**, **6,50%**. A **VALE3** foi na direção contrária e subiu **1,15%**. O mercado também digeriu o pacote fiscal aprovado na Câmara e a inflação: o **IPCA** subiu **0,36%** em novembro e acumula **4,82%** em 12 meses, acima do teto da meta, de 4,5%."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda: o que observar"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que acontece",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Segunda, 14/12",
+     "Boletim Focus, pela manhã",
+     "Mostra o que o mercado projeta para inflação e juros"
+    ],
+    [
+     "Segunda, 14/12",
+     "Balança comercial semanal, à tarde",
+     "Ajuda a entender a entrada de dólares no país"
+    ],
+    [
+     "Segunda, 14/12, 23h",
+     "Produção industrial da China",
+     "A China é grande compradora de produtos brasileiros"
+    ],
+    [
+     "Terça, 15/12",
+     "Ata do Copom e PPI dos EUA",
+     "Dão pistas sobre juros aqui e lá fora"
+    ],
+    [
+     "Quinta, 17/12",
+     "Relatório de Política Monetária",
+     "Traz a visão do Banco Central sobre a economia"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **ata do Copom** explica por que o comitê de juros do Banco Central manteve a **Selic**, a taxa básica, em **13,75% ao ano**. Veja [o que ela pode mudar no Tesouro e no CDB](#materia-ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "Proventos caindo na conta"
+  },
+  {
+   "type": "p",
+   "text": "Na segunda, pagam rendimentos os fundos imobiliários **MXRF11** (R$ 0,095 por cota), **HGLG11** (R$ 1,17), **KNRI11** (R$ 1,10), **VISC11** (R$ 0,84) e **XPLG11** (R$ 0,82), para quem tinha as cotas na data-com, 30/11. Entre as ações, a **Petrobras** tem pagamentos previstos para **21/12** e **23/12**, e a **TAEE4**, para **27/01/2027**, também apenas para quem já tinha direito."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/segunda-14-12-focus-abre-a-semana-fiis-pagam-e-ata-do-copom-vem-na-terca-2.jpg",
+   "alt": "Interior de um shopping center com escadas rolantes, plantas e visitantes"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que uma queda de 3% faz com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um investimento de **R$ 100** que acompanhasse exatamente o Ibovespa na semana, sem taxas, terminaria perto de **R$ 97**. Para voltar aos R$ 100, precisaria subir cerca de **3,09%**, um pouco mais do que caiu, porque a alta parte de uma base menor."
+    },
+    {
+     "type": "p",
+     "text": "É por isso que o dinheiro com data para ser usado não costuma combinar com a Bolsa: a oscilação pode chegar bem na hora do saque."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cripto não para"
+  },
+  {
+   "type": "p",
+   "text": "O **Bitcoin** é negociado todos os dias. Neste domingo, às 18h02, valia cerca de **US$ 47,9 mil** (R$ 275 mil), alta de **0,66%** desde o começo do dia no horário universal (UTC). O **Ethereum** avançava **1,35%**. São ativos de oscilação forte."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Datas e valores podem mudar. Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "canva_media_id": "MAHdpgIct5A"
+}
