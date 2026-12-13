@@ -1,0 +1,232 @@
+{
+ "slug": "escala-5x2-para-quem-ganha-por-hora-novo-valor-e-prazo-no-esocial",
+ "title": "Escala 5x2 para quem ganha por hora: novo valor e prazo no eSocial",
+ "subtitle": "A jornada cai para 42 horas na quarta-feira (16/12) sem redução de salário. Veja como recalcular o valor da hora, quando as folgas podem ser compensadas e o que a empresa informa até janeiro.",
+ "category": "educacao",
+ "date": "2026-12-13",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Escala 5x2 para horistas: veja como fica o valor da hora a partir de 16/12, a regra para compensar folgas e o prazo das empresas no eSocial.",
+ "focus_kw": "escala 5x2 para horistas",
+ "tags": [
+  "Escala 5x2",
+  "Fim da escala 6x1",
+  "Horista valor da hora",
+  "Portaria 2.184/2026",
+  "eSocial jornada",
+  "Jornada de 42 horas"
+ ],
+ "sources": [
+  {
+   "t": "eSocial: empregadores devem informar as mudanças nas jornadas até 15 de janeiro",
+   "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: escala 5x2, o que o empregador deve fazer",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/perguntas-frequentes/escala-5x2/o-que-o-empregador-deve"
+  },
+  {
+   "t": "Presidência da República: Emenda Constitucional nº 141/2026",
+   "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Fim da escala 6x1: portaria e eSocial",
+  "ref": "13/12"
+ },
+ "source_doc": "Relatório de Tendências - 13/12 - 12h20 (Drive id 1DeEmGJczjB4JlpYnkhiCuG1SY-XyQAIG7BOs4hA1jqE) + pesquisa própria do Claude",
+ "source_topic": "Portaria MTE 2.184/2026: valor da hora de horistas e tarefeiros, compensação de folgas por acordo coletivo e prazo de 15/01/2027 no eSocial",
+ "image": "assets/covers/escala-5x2-para-quem-ganha-por-hora-novo-valor-e-prazo-no-esocial.jpg",
+ "image_alt": "Trabalhadora de avental organizando frutas em um mercado iluminado pela manhã",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **escala 5x2 para horistas** levanta uma conta importante: se a jornada encolhe, o pagamento do mês encolhe junto? A resposta é não. A partir de **16 de dezembro**, o limite cai de 44 para **42 horas semanais**, com dois dias de descanso, e a **Emenda Constitucional 141** proíbe reduzir o salário por causa da mudança."
+  },
+  {
+   "type": "h2",
+   "text": "Como fica quem ganha por hora"
+  },
+  {
+   "type": "p",
+   "text": "Para quem recebe por hora, diária, tarefa ou peça, o valor de cada unidade precisa subir para manter a remuneração mensal. A **Portaria 2.184/2026** do Ministério do Trabalho, publicada em 11 de dezembro, tratou do tema. Segundo a orientação do ministério, a base é a média recebida nos **12 meses anteriores** a 16/12 (ou no período do contrato, se for menor), dividida pelo novo número de horas do mês:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Jornada semanal",
+    "Divisor mensal",
+    "Vale a partir de"
+   ],
+   "rows": [
+    [
+     "42 horas",
+     "210",
+     "16/12/2026"
+    ],
+    [
+     "40 horas",
+     "200",
+     "16/12/2027"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Se um acordo coletivo ou contrato já usar um divisor mais favorável ao trabalhador, ele continua valendo."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a mesma renda em menos horas",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** quem recebia R$ 10 por hora e teve média de R$ 2.200 por mês."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Conta",
+      "Valor mínimo da hora"
+     ],
+     "rows": [
+      [
+       "44 horas",
+       "R$ 2.200 ÷ 220",
+       "R$ 10,00"
+      ],
+      [
+       "42 horas",
+       "R$ 2.200 ÷ 210",
+       "cerca de R$ 10,48"
+      ],
+      [
+       "40 horas",
+       "R$ 2.200 ÷ 200",
+       "R$ 11,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A renda do mês é preservada e cada hora passa a valer mais. Horas extras, comissões variáveis e faltas podem mudar o total do seu contracheque."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-5x2-para-quem-ganha-por-hora-novo-valor-e-prazo-no-esocial-1.jpg",
+   "alt": "Homem descansando à mesa de madeira em um parque arborizado, com uma xícara de café"
+  },
+  {
+   "type": "h2",
+   "text": "As folgas podem ser compensadas?"
+  },
+  {
+   "type": "p",
+   "text": "Em regra, são dois dias de descanso por semana, um deles de preferência no domingo. A nova portaria abre a mais categorias a possibilidade de **compensar** folgas, mas com condições: é preciso **acordo ou convenção coletiva** e uma situação que impeça, por um período, conceder os dois descansos na mesma semana. A empresa não pode cortar a folga sozinha, e ninguém deve trabalhar mais de seis dias seguidos."
+  },
+  {
+   "type": "h2",
+   "text": "O prazo do eSocial"
+  },
+  {
+   "type": "p",
+   "text": "O **eSocial** é o sistema em que a empresa informa dados de seus empregados ao governo. Os empregadores têm até **15 de janeiro de 2027** para atualizar a jornada de todos os vínculos ativos. Contratações a partir de 16/12 já devem usar os novos códigos. A regra de trabalho, porém, vale desde 16 de dezembro: o prazo de janeiro é só para o registro."
+  },
+  {
+   "type": "h2",
+   "text": "O que conferir no seu caso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Contracheque:** se o valor da hora foi reajustado.",
+    "**Escala:** quais serão os dois dias de descanso, informados por escrito.",
+    "**Banco de horas:** o saldo que você tem em 15/12.",
+    "**Sindicato:** se há acordo coletivo sobre compensação de folgas."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confundir o prazo do eSocial com o começo da nova jornada.",
+    "Achar que o salário do horista cai junto com as horas.",
+    "Contar com horas extras no orçamento antes de conhecer a nova escala."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O Supremo marcou para 14 e 15/12 o julgamento de ações sobre a transição, o que pode alterar detalhes: entenda em [escala 6x1 no STF](#materia-escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12). Veja também o que muda [no salário e nos custos das empresas](#materia-escala-5x2-antecipada-no-varejo-o-que-muda-no-salario-e-nos-custos). Para o investidor, custo com pessoal é um item a acompanhar nos balanços, inclusive de empresas com ações abaixo de R$ 10, sem que o preço da ação diga nada sozinho."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Escala 5x2 para horistas",
+   "center": "Escala 5x2",
+   "branches": [
+    {
+     "label": "Jornada",
+     "items": [
+      "42 h em 16/12",
+      "40 h em 2027",
+      "2 folgas"
+     ]
+    },
+    {
+     "label": "Pagamento",
+     "items": [
+      "Sem redução",
+      "Média de 12 meses",
+      "Divisor 210"
+     ]
+    },
+    {
+     "label": "Folgas",
+     "items": [
+      "Acordo coletivo",
+      "Situação temporária",
+      "Máximo 6 dias seguidos"
+     ]
+    },
+    {
+     "label": "eSocial",
+     "items": [
+      "Até 15/01/2027",
+      "Todos os vínculos",
+      "Novos códigos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O horista vai ganhar menos com a escala 5x2?",
+     "a": "Não por causa da redução da jornada. O valor da hora precisa ser ajustado para manter a remuneração mensal."
+    },
+    {
+     "q": "A empresa tem até janeiro para começar a escala nova?",
+     "a": "Não. A jornada de 42 horas vale em 16/12/2026. O dia 15/01/2027 é o prazo de atualização no eSocial."
+    },
+    {
+     "q": "A empresa pode juntar ou compensar folgas?",
+     "a": "Somente nas hipóteses previstas, como por acordo ou convenção coletiva e dentro das condições da regra."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Se a sua renda varia, reforce a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) antes de pensar em investir."
+  }
+ ],
+ "canva_media_id": "MAHdoBUf07w"
+}

@@ -1,0 +1,237 @@
+{
+ "slug": "ir-de-5-nos-fiis-como-funciona-a-cobranca-dentro-do-fundo",
+ "title": "IR de 5% nos FIIs: como a cobrança funciona dentro do fundo",
+ "subtitle": "O imposto incide sobre ganhos do fundo com CRI, LCI e outros títulos novos, e não sobre o aluguel. Entenda quem paga, a partir de quando e faça a conta em reais.",
+ "category": "educacao",
+ "date": "2026-12-13",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "IR de 5% nos FIIs: entenda o que o fundo passa a pagar sobre CRI e LCI novos, o que segue isento para o cotista e veja um exemplo em reais.",
+ "focus_kw": "IR de 5% nos FIIs",
+ "tags": [
+  "IR de 5% nos FIIs",
+  "taxação FIIs 2027",
+  "imposto de renda fundos imobiliários",
+  "FIIs de papel e tijolo",
+  "MXRF11",
+  "PL 6.155/2026"
+ ],
+ "sources": [
+  {
+   "t": "Câmara dos Deputados: Câmara conclui votação do projeto do ajuste fiscal; texto segue para sanção",
+   "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+  },
+  {
+   "t": "Senado Notícias: ajuste fiscal vai à sanção",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (isenção de rendimentos de FII)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  },
+  {
+   "t": "Presidência da República: Constituição Federal (arts. 66 e 150)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "IR de 5% em FIIs e Fiagros",
+  "ref": "13/12"
+ },
+ "source_doc": "Relatório de Tendências - 13/12 - 12h20 (Drive id 1DeEmGJczjB4JlpYnkhiCuG1SY-XyQAIG7BOs4hA1jqE) + pesquisa própria do Claude",
+ "source_topic": "Como funciona o IR de 5% dentro de FIIs e Fiagros (ganhos com CRI, CRA, LCI, LCA e LIG novos), o que segue isento para o cotista e diferença entre papel e tijolo",
+ "image": "assets/covers/ir-de-5-nos-fiis-como-funciona-a-cobranca-dentro-do-fundo.jpg",
+ "image_alt": "Maquete de galpão logístico e prédio de vidro ao lado de pilhas de moedas sobre uma mesa",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IR de 5% nos FIIs** virou assunto em alta depois que o Congresso concluiu a votação do **Projeto de Lei 6.155/2026**. A dúvida é direta: o rendimento que cai na sua conta passa a ter imposto? Pelo texto aprovado, a cobrança acontece **dentro do fundo**, sobre um tipo específico de ganho. O projeto ainda depende da sanção presidencial."
+  },
+  {
+   "type": "h2",
+   "text": "Quem paga e sobre o quê"
+  },
+  {
+   "type": "p",
+   "text": "Um fundo imobiliário (FII) junta o dinheiro de muitos cotistas para investir em imóveis ou em títulos ligados a eles. Os Fiagros fazem algo parecido no agronegócio. Parte dessas carteiras é formada por **CRI, CRA, LCI, LCA e LIG**, papéis de crédito que pagam juros."
+  },
+  {
+   "type": "p",
+   "text": "Pela versão aprovada, o ganho que o fundo tiver com títulos **novos** desses tipos passa a sofrer **5% de Imposto de Renda na fonte**, de forma definitiva. O aluguel recebido de imóveis não entra nessa conta."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situação",
+    "Como fica no texto aprovado"
+   ],
+   "rows": [
+    [
+     "Título emitido e integralizado até 31/12/2026",
+     "Continua isento"
+    ],
+    [
+     "Título novo, a partir de 2027",
+     "5% sobre o ganho do fundo"
+    ],
+    [
+     "Aluguel de imóvel",
+     "Não é alcançado por essa cobrança"
+    ],
+    [
+     "Rendimento pago à pessoa física",
+     "Segue isento, se cumpridas as condições legais"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As condições da isenção para o cotista vêm da **Lei 11.033/2004**: cotas negociadas em bolsa ou balcão organizado, fundo com pelo menos 100 cotistas e investidor com menos de 10% das cotas, entre outras."
+  },
+  {
+   "type": "h2",
+   "text": "Fundo de papel e fundo de tijolo"
+  },
+  {
+   "type": "p",
+   "text": "Os **FIIs de papel**, como o MXRF11, que têm títulos de crédito na carteira, tendem a sentir mais, e aos poucos: os papéis antigos continuam isentos até o vencimento, e o imposto aparece conforme o fundo compra títulos novos. Os **FIIs de tijolo**, como o HGLG11, vivem principalmente de aluguel e só são alcançados na parte do caixa aplicada nesses títulos. A carteira de cada fundo está no relatório gerencial."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ir-de-5-nos-fiis-como-funciona-a-cobranca-dentro-do-fundo-1.jpg",
+   "alt": "Vista aérea de galpões logísticos e prédios comerciais ao lado de uma rodovia ao entardecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto isso dá em reais?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo**, com um fundo imaginário que distribui R$ 0,10 por cota e que, no futuro, obtenha 40% desse valor de títulos novos. Supondo que nada mais mude:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Conta",
+      "Valor por cota"
+     ],
+     "rows": [
+      [
+       "Parte vinda de títulos novos",
+       "R$ 0,040"
+      ],
+      [
+       "Imposto de 5% sobre essa parte",
+       "R$ 0,002"
+      ],
+      [
+       "Rendimento depois do imposto",
+       "R$ 0,098"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quem tivesse **1.000 cotas** receberia R$ 98 em vez de R$ 100 no mês. Na vida real, o resultado também depende dos juros que os novos títulos pagarem e das decisões do gestor."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que ainda falta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Sanção:** o presidente pode aprovar ou vetar, no todo ou em parte.",
+    "**Prazo:** para valer em 2027, a lei precisa ser publicada ainda em 2026, pela regra constitucional da anterioridade.",
+    "**Regulamentação:** detalhes práticos da retenção ainda podem ser definidos pela Receita Federal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que todo o rendimento do FII passará a ter 5% de desconto.",
+    "Pensar que os títulos antigos da carteira perdem a isenção.",
+    "Vender ou comprar cotas apenas por causa da manchete, sem olhar a carteira do fundo.",
+    "Olhar só o rendimento mensal e esquecer o preço da cota, explicado em [P/VP de FIIs](#materia-p-vp-de-fii-o-que-e-valor-patrimonial-e-por-que-cota-abaixo-de-1-nao-e-sinonimo-de-barata)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para quem aplica direto em LCI ou LCA, a regra é outra conta: veja [o que vale até 31/12](#materia-ir-de-5-em-lci-e-lca-vai-a-sancao-o-que-vale-ate-31-12) e como [comparar LCI com CDB](#materia-lci-com-ir-de-5-x-cdb-como-calcular-a-taxa-equivalente-passo-a-passo). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IR de 5% nos FIIs",
+   "center": "IR nos FIIs",
+   "branches": [
+    {
+     "label": "O que paga",
+     "items": [
+      "CRI e CRA novos",
+      "LCI, LCA e LIG novas",
+      "5% na fonte"
+     ]
+    },
+    {
+     "label": "O que não muda",
+     "items": [
+      "Aluguel",
+      "Títulos até 2026",
+      "Isenção do cotista"
+     ]
+    },
+    {
+     "label": "Quem sente mais",
+     "items": [
+      "FIIs de papel",
+      "Fiagros com CRA",
+      "Efeito gradual"
+     ]
+    },
+    {
+     "label": "Acompanhar",
+     "items": [
+      "Sanção",
+      "Regulamentação",
+      "Relatório gerencial"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o IR de 5% nos FIIs",
+   "items": [
+    {
+     "q": "Vou pagar IR sobre o rendimento mensal do FII?",
+     "a": "Pelo texto aprovado, a pessoa física segue isenta se as condições legais forem cumpridas. A cobrança ocorre antes, dentro do fundo."
+    },
+    {
+     "q": "Os CRIs que o fundo já tem passam a ser tributados?",
+     "a": "Não os emitidos e integralizados até 31 de dezembro de 2026."
+    },
+    {
+     "q": "FII de tijolo é afetado?",
+     "a": "Muito menos, porque o aluguel não entra. Só ganhos com os títulos alcançados pela regra."
+    },
+    {
+     "q": "A regra já está valendo?",
+     "a": "Não. O projeto depende de sanção e, se publicado em 2026, passa a ter efeito a partir de 2027."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de investir em qualquer ativo, garanta sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "canva_media_id": "MAHdoNwJYY0"
+}
