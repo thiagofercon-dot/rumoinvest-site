@@ -1,0 +1,235 @@
+{
+ "slug": "bitcoin-caiu-quase-30-em-um-mes-quanto-precisa-subir-para-voltar",
+ "title": "Bitcoin caiu quase 30% em um mês: quanto precisa subir para voltar?",
+ "subtitle": "Perder 30% e ganhar 30% não dá empate. Entenda a matemática das perdas, onde as moedas ficam guardadas e quando a Receita precisa ser avisada.",
+ "category": "educacao",
+ "date": "2026-12-13",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "Bitcoin caiu quase 30% em um mês: veja por que é preciso subir cerca de 43% para voltar, com exemplo em reais, custódia e regras da Receita.",
+ "focus_kw": "Bitcoin caiu 30%",
+ "tags": [
+  "Bitcoin caiu 30%",
+  "Bitcoin hoje",
+  "como funciona o Bitcoin",
+  "custódia de criptomoedas",
+  "DeCripto",
+  "volatilidade"
+ ],
+ "sources": [
+  {
+   "t": "Ministério da Fazenda: Receita Federal atualiza a regulamentação de criptoativos (DeCripto)",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/novembro/receita-federal-atualiza-regulamentacao-de-criptoativos-para-adapta-la-ao-padrao-internacional"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Bitcoin perto de US$ 48 mil",
+  "ref": "13/12"
+ },
+ "source_doc": "Relatório de Tendências - 13/12 - 12h20 (termo 3, ainda não coberto; Drive id 1DeEmGJczjB4JlpYnkhiCuG1SY-XyQAIG7BOs4hA1jqE) + pesquisa própria do Claude",
+ "source_topic": "Matemática das perdas (queda de 30% exige alta de 43%), custódia em corretora x carteira própria e DeCripto",
+ "image": "assets/covers/bitcoin-caiu-quase-30-em-um-mes-quanto-precisa-subir-para-voltar.jpg",
+ "image_alt": "Moeda dourada com o símbolo do Bitcoin apoiada em um degrau de escada",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Bitcoin caiu quase 30%** nos últimos 30 dias e segue como assunto em alta. Neste domingo (13/12), a moeda era negociada perto de **US$ 48 mil**, algo em torno de R$ 275 mil. O preço muda o tempo todo, inclusive aos fins de semana, e a pergunta que fica é: quanto precisa subir para recuperar o que caiu?"
+  },
+  {
+   "type": "h2",
+   "text": "Por que 30% de queda não se resolve com 30% de alta"
+  },
+  {
+   "type": "p",
+   "text": "Depois da perda, a alta é calculada sobre um valor menor. Por isso o percentual necessário para voltar ao ponto de partida é sempre maior que o percentual da queda."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Queda",
+    "Alta necessária para voltar"
+   ],
+   "rows": [
+    [
+     "10%",
+     "11,1%"
+    ],
+    [
+     "30%",
+     "42,9%"
+    ],
+    [
+     "50%",
+     "100%"
+    ],
+    [
+     "70%",
+     "233,3%"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo**, sem taxas nem variação do dólar. Você coloca R$ 100 e o preço cai 30%: sobram **R$ 70**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Depois da queda",
+      "Saldo"
+     ],
+     "rows": [
+      [
+       "Alta de 30% sobre R$ 70",
+       "R$ 91"
+      ],
+      [
+       "Alta de 42,9% sobre R$ 70",
+       "R$ 100"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ou seja: com os mesmos 30% de alta, ainda faltariam R$ 9."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Volatilidade: o nome desse sobe e desce"
+  },
+  {
+   "type": "p",
+   "text": "**Volatilidade** é o tamanho e a velocidade das oscilações de preço. O Bitcoin não paga juros, aluguel nem dividendos: o resultado de quem compra depende apenas do preço na hora de vender. É um perfil bem diferente do das aplicações de renda fixa, como explicamos em [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "p",
+   "text": "Para quem compra em reais, há um segundo fator: o dólar. O preço em reais combina a cotação da moeda digital com o câmbio, e os dois podem andar em sentidos diferentes."
+  },
+  {
+   "type": "h2",
+   "text": "Onde o Bitcoin fica guardado"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bitcoin-caiu-quase-30-em-um-mes-quanto-precisa-subir-para-voltar-1.jpg",
+   "alt": "Pequeno aparelho metálico com tela e botões sobre uma mesa de madeira"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Forma",
+    "Quem controla a chave",
+    "Principal cuidado"
+   ],
+   "rows": [
+    [
+     "Conta em corretora",
+     "A empresa",
+     "Risco de falha ou problema na empresa"
+    ],
+    [
+     "Carteira própria (aplicativo ou aparelho)",
+     "Você",
+     "Perder a senha de recuperação pode significar perder tudo"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **chave** é o código que autoriza movimentar as moedas. Nenhuma das duas formas protege contra a queda do preço, e criptomoeda não tem a cobertura do Fundo Garantidor de Créditos (FGC)."
+  },
+  {
+   "type": "h2",
+   "text": "Quando a Receita precisa ser informada"
+  },
+  {
+   "type": "p",
+   "text": "A Receita Federal criou a **DeCripto**, declaração de criptoativos válida a partir de julho de 2026. As corretoras brasileiras informam as operações todos os meses. Já a pessoa que negocia **sem usar uma corretora brasileira** precisa declarar quando as operações passam de **R$ 35 mil no mês**. Essa regra trata de informação, não cria imposto."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que caiu muito e por isso não pode cair mais.",
+    "Colocar em cripto o dinheiro das contas ou da [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "Guardar a senha de recuperação em foto no celular ou enviar a alguém.",
+    "Acreditar em promessa de retorno garantido: em cripto ele não existe."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem acompanha ações abaixo de R$ 10, dividendos de BBAS3 e TAEE4 ou FIIs como MXRF11 e GARE11 conhece outro tipo de oscilação. A matemática das perdas, porém, vale para todos. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: queda do Bitcoin",
+   "center": "Bitcoin caiu 30%",
+   "branches": [
+    {
+     "label": "Matemática",
+     "items": [
+      "-30% exige +42,9%",
+      "-50% exige +100%"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Cotação em dólar",
+      "Câmbio em reais"
+     ]
+    },
+    {
+     "label": "Guarda",
+     "items": [
+      "Corretora",
+      "Carteira própria",
+      "Sem FGC"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Reserva separada",
+      "Desconfiar de promessas",
+      "DeCripto"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Se o Bitcoin subir 30%, eu recupero a queda de 30%?",
+     "a": "Não. Depois de cair 30%, é preciso subir cerca de 42,9% para voltar ao valor anterior."
+    },
+    {
+     "q": "Bitcoin tem garantia do FGC?",
+     "a": "Não. Criptomoedas não têm essa cobertura."
+    },
+    {
+     "q": "Preciso declarar na DeCripto?",
+     "a": "Se você usa corretora brasileira, ela envia as informações. Operações sem corretora brasileira acima de R$ 35 mil no mês precisam ser declaradas por você."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Antes de pensar em risco, organize a base",
+   "text": "Veja quanto guardar e onde deixar a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entenda a diferença entre [renda fixa e renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "canva_media_id": "MAHdpu4ipWo"
+}

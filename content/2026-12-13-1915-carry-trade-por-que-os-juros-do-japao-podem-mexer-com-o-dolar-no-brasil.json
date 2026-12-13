@@ -1,0 +1,199 @@
+{
+ "slug": "carry-trade-por-que-os-juros-do-japao-podem-mexer-com-o-dolar-no-brasil",
+ "title": "Carry trade: por que os juros do Japão podem mexer com o dólar no Brasil",
+ "subtitle": "O Banco do Japão decide os juros nesta semana. Entenda a operação que toma dinheiro barato em um país para aplicar em outro e onde mora o risco.",
+ "category": "educacao",
+ "date": "2026-12-13",
+ "time": "19:15",
+ "sentiment": "Alerta",
+ "meta": "Carry trade explicado em reais: por que a decisão de juros do Japão em 18/12 pode mexer com o dólar e o real, e onde está o risco da operação.",
+ "focus_kw": "carry trade",
+ "tags": [
+  "carry trade",
+  "o que é carry trade",
+  "juros do Japão",
+  "Banco do Japão",
+  "iene",
+  "dólar hoje"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Juros no Japão e carry trade",
+  "ref": "13/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório de tendências novo no Drive em 13/12 19:15)",
+ "source_topic": "Carry trade e reunião do Banco do Japão de 17 e 18/12 (alta esperada de 1,25% para 1,5%)",
+ "image": "assets/covers/carry-trade-por-que-os-juros-do-japao-podem-mexer-com-o-dolar-no-brasil.jpg",
+ "image_alt": "Torres de Tóquio iluminadas ao entardecer com moedas empilhadas em primeiro plano",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Carry trade** é o nome de uma operação que volta à conversa sempre que o Japão mexe nos juros. O Banco do Japão se reúne em **17 e 18 de dezembro**, e a expectativa do mercado é de alta de **1,25% para 1,5% ao ano**. A decisão ainda não saiu, e expectativa não é certeza."
+  },
+  {
+   "type": "h2",
+   "text": "O que é carry trade"
+  },
+  {
+   "type": "p",
+   "text": "É pegar dinheiro emprestado onde o juro é **baixo** e aplicar onde o juro é **alto**, tentando ficar com a diferença. O iene japonês é um exemplo clássico de moeda usada para tomar emprestado. Do outro lado, o Brasil, com a [Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) em **13,75% ao ano**, é um dos destinos possíveis."
+  },
+  {
+   "type": "h2",
+   "text": "Onde está o risco: o câmbio"
+  },
+  {
+   "type": "p",
+   "text": "A dívida é em uma moeda e a aplicação em outra. Se a moeda do empréstimo ficar mais cara, o ganho com juros pode sumir."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta em um ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo e simplificado.** Alguém toma o equivalente a R$ 1.000 em ienes, a 1,5% ao ano, e aplica no Brasil a 13,75%. Sem impostos, custos ou spread do banco."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Iene em relação ao real",
+      "Aplicação",
+      "Dívida em reais",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Estável",
+       "R$ 1.137,50",
+       "R$ 1.015,00",
+       "+R$ 122,50"
+      ],
+      [
+       "Sobe 10%",
+       "R$ 1.137,50",
+       "R$ 1.116,50",
+       "+R$ 21,00"
+      ],
+      [
+       "Sobe 15%",
+       "R$ 1.137,50",
+       "R$ 1.167,25",
+       "-R$ 29,75"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença de juros é conhecida de antemão neste exemplo. O câmbio não é."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso pode mexer com o dólar aqui"
+  },
+  {
+   "type": "p",
+   "text": "Quando o juro japonês sobe ou o iene se valoriza rápido, parte dos investidores pode **desfazer a operação**: vende o ativo, compra ienes e paga a dívida. Se muita gente faz isso ao mesmo tempo, moedas de países emergentes, como o real, podem perder valor, e o dólar subir em reais. Não é automático: parte da alta já pode estar no preço, e outras notícias pesam na mesma semana, inclusive as do Brasil."
+  },
+  {
+   "type": "p",
+   "text": "Entenda os efeitos do câmbio no dia a dia em [como o dólar alto afeta preços e investimentos](#dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A decisão e, principalmente, a sinalização sobre os próximos passos.",
+    "O comportamento do iene nos dias seguintes.",
+    "A Ata do Copom, na terça (15/12), que também mexe com juros e câmbio no Brasil."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar a diferença de juros como lucro garantido.",
+    "Comprar ou vender dólar no susto por causa de uma manchete.",
+    "Esquecer que custos e impostos reduzem o ganho."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para a carteira de quem acompanha ações abaixo de R$ 10, BBAS3, TAEE4, MXRF11 ou GARE11, o efeito é indireto: passa pelo humor dos mercados, pelo câmbio e pelos juros. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: carry trade",
+   "center": "Carry trade",
+   "branches": [
+    {
+     "label": "Como funciona",
+     "items": [
+      "Empresta barato",
+      "Aplica onde paga mais"
+     ]
+    },
+    {
+     "label": "Risco",
+     "items": [
+      "Câmbio",
+      "Custos",
+      "Saída em massa"
+     ]
+    },
+    {
+     "label": "Japão",
+     "items": [
+      "Reunião 17 e 18/12",
+      "Alta esperada"
+     ]
+    },
+    {
+     "label": "Brasil",
+     "items": [
+      "Selic 13,75%",
+      "Dólar em reais"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Carry trade é garantia de ganho?",
+     "a": "Não. A variação do câmbio pode apagar a diferença de juros e gerar prejuízo."
+    },
+    {
+     "q": "Alta de juros no Japão sempre faz o dólar subir no Brasil?",
+     "a": "Não. Pode haver pressão, mas o resultado depende do que o mercado já esperava e de outras notícias."
+    },
+    {
+     "q": "Preciso fazer algo antes da decisão?",
+     "a": "A decisão é um evento para entender, não um sinal de compra ou venda. O importante é ter prazo e reserva definidos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como a Selic afeta o seu dinheiro](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [o que é a PTAX](#ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente), a taxa de referência do dólar."
+  }
+ ],
+ "canva_media_id": "MAHdpgac3hY"
+}

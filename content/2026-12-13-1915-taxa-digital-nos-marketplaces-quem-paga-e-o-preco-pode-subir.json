@@ -1,0 +1,221 @@
+{
+ "slug": "taxa-digital-nos-marketplaces-quem-paga-e-o-preco-pode-subir",
+ "title": "Taxa digital nos marketplaces: quem paga os 5% e o preço pode subir?",
+ "subtitle": "A CIDE-Digital aprovada pelo Congresso atinge grandes empresas e aguarda sanção. Entenda sobre qual valor incide e como um imposto pode chegar ao preço.",
+ "category": "educacao",
+ "date": "2026-12-13",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "Taxa digital nos marketplaces: veja quem paga os 5% da CIDE-Digital, sobre qual valor, quando começa e como isso pode chegar ao preço final.",
+ "focus_kw": "taxa digital nos marketplaces",
+ "tags": [
+  "taxa digital nos marketplaces",
+  "CIDE-Digital",
+  "imposto em compras online",
+  "Mercado Livre",
+  "PL 6.155/2026",
+  "repasse de preço"
+ ],
+ "sources": [
+  {
+   "t": "Senado Notícias: ajuste fiscal que taxa big techs vai à sanção",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+  },
+  {
+   "t": "Câmara dos Deputados: Câmara aprova projeto do ajuste fiscal que taxa big techs",
+   "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Taxa digital nos marketplaces",
+  "ref": "13/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório de tendências novo no Drive em 13/12 19:15)",
+ "source_topic": "Repasse de imposto ao preço: base de cálculo da CIDE-Digital na intermediação em marketplaces (ângulo novo em relação ao artigo de 08/12)",
+ "image": "assets/covers/taxa-digital-nos-marketplaces-quem-paga-e-o-preco-pode-subir.jpg",
+ "image_alt": "Caixas de encomenda, celular, notebook fechado e pote de moedas sobre mesa azul",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **taxa digital nos marketplaces** virou assunto em alta: empresas do setor, como o Mercado Livre, alertam que a cobrança pode encarecer as vendas pela internet. O nome oficial é **CIDE-Digital**. Ela está no Projeto de Lei 6.155/2026, aprovado pelo Congresso e enviado à **sanção presidencial**. Enquanto não for sancionado, não é lei."
+  },
+  {
+   "type": "h2",
+   "text": "Quem paga e a partir de quando"
+  },
+  {
+   "type": "p",
+   "text": "A alíquota é de **5% por mês sobre a receita bruta** de certos serviços digitais, como publicidade, intermediação entre compradores e vendedores e exploração de dados. Há exceções previstas no texto."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Só grupos de grande porte: receita mundial acima de **€ 750 milhões**.",
+    "E, além disso, ao menos **R$ 100 milhões** de receita com esses serviços no Brasil.",
+    "Início previsto para **abril de 2027**."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O pequeno vendedor que anuncia num marketplace não é o contribuinte dessa cobrança. O efeito sobre ele viria por outro caminho: eventual mudança nas tarifas da plataforma."
+  },
+  {
+   "type": "h2",
+   "text": "Sobre qual valor incide"
+  },
+  {
+   "type": "p",
+   "text": "**Marketplace** é o shopping virtual que aproxima quem vende de quem compra e cobra por isso. Pelo texto aprovado na Câmara, o dinheiro repassado ao vendedor não entra na base: a conta recai sobre a receita da própria plataforma com a intermediação, e não sobre o preço cheio do produto."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: os 5% em uma venda de R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo.** Imagine um produto de R$ 100 em que a plataforma fica com R$ 15 de comissão. A comissão é inventada para a conta e outros tributos ficam de fora."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Conta",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Preço pago pelo comprador",
+       "R$ 100,00"
+      ],
+      [
+       "Receita da plataforma (comissão)",
+       "R$ 15,00"
+      ],
+      [
+       "CIDE-Digital (5% de R$ 15)",
+       "R$ 0,75"
+      ],
+      [
+       "Repasse ao vendedor",
+       "R$ 85,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Se a plataforma repassasse os R$ 0,75 inteiros, o efeito seria de 0,75% sobre o preço, neste exemplo. Na prática, o resultado depende das tarifas de cada empresa e de como os outros tributos entram na conta."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Imposto sempre vira preço?"
+  },
+  {
+   "type": "p",
+   "text": "Não necessariamente. O nome disso é **repasse**: a empresa pode aumentar a tarifa, absorver o custo na margem de lucro ou dividir entre os dois. A decisão costuma depender da concorrência. Se o cliente troca de loja com facilidade, repassar fica mais difícil."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Caminho",
+    "Quem sente"
+   ],
+   "rows": [
+    [
+     "Aumentar a tarifa",
+     "Vendedor e, talvez, comprador"
+    ],
+    [
+     "Absorver o custo",
+     "Lucro da empresa e seus acionistas"
+    ],
+    [
+     "Dividir",
+     "Um pouco de cada"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que isso tem a ver com investimentos"
+  },
+  {
+   "type": "p",
+   "text": "Custo novo pode afetar margens de empresas do setor, mas uma ação não se avalia por um único imposto. Para quem acompanha ações abaixo de R$ 10, vale a mesma regra: preço baixo na tela não diz se a empresa lucra. Explicamos o efeito sobre o varejo em [CIDE-Digital e MGLU3](#cide-digital-o-que-e-e-por-que-mexe-com-mglu3)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que são 5% sobre tudo o que você compra.",
+    "Tratar o projeto como lei antes da sanção.",
+    "Antecipar compras por medo: a previsão de início é abril de 2027."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: taxa digital",
+   "center": "CIDE-Digital",
+   "branches": [
+    {
+     "label": "Quem paga",
+     "items": [
+      "Grandes grupos",
+      "€ 750 mi no mundo",
+      "R$ 100 mi no Brasil"
+     ]
+    },
+    {
+     "label": "Base",
+     "items": [
+      "Receita do serviço",
+      "Repasse ao vendedor fora"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Repassar",
+      "Absorver",
+      "Dividir"
+     ]
+    },
+    {
+     "label": "Etapas",
+     "items": [
+      "Sanção pendente",
+      "Abril de 2027"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A taxa digital já está valendo?",
+     "a": "Não. O texto aguarda sanção e o início previsto é abril de 2027."
+    },
+    {
+     "q": "O vendedor pequeno paga os 5%?",
+     "a": "Não como contribuinte. A cobrança mira grupos de grande porte, mas tarifas das plataformas podem mudar."
+    },
+    {
+     "q": "Os 5% são sobre o preço do produto?",
+     "a": "Pelo texto aprovado na Câmara, o valor repassado ao vendedor fica fora da base de cálculo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Entenda o resto da história",
+   "text": "Leia sobre a [CIDE-Digital e o varejo](#cide-digital-o-que-e-e-por-que-mexe-com-mglu3) e veja como organizar a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) para lidar com preços que mudam."
+  }
+ ],
+ "canva_media_id": "MAHdppTNED4"
+}
