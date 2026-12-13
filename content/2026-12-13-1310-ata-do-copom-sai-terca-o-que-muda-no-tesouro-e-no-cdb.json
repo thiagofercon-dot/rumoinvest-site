@@ -1,0 +1,193 @@
+{
+ "slug": "ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb",
+ "capa": "dia",
+ "title": "Ata do Copom sai terça: o que ela pode mudar no Tesouro e no CDB",
+ "subtitle": "Com a Selic em 13,75% e a inflação acima do teto da meta, o documento de 15/12 deve detalhar o que o Banco Central viu. Saiba o que procurar.",
+ "category": "renda-fixa",
+ "date": "2026-12-13",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Ata do Copom sai em 15/12: entenda o que procurar no texto e como ele pode afetar Tesouro Selic, prefixados, IPCA+ e CDB, com exemplo em R$ 100.",
+ "focus_kw": "ata do Copom",
+ "tags": [
+  "Ata do Copom",
+  "Selic hoje",
+  "Tesouro Direto",
+  "CDB",
+  "Tesouro Prefixado",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Copom, comunicados e atas",
+   "url": "https://www.bcb.gov.br/controleinflacao/copom"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Banco Central do Brasil: metas para a inflação",
+   "url": "https://www.bcb.gov.br/controleinflacao/metainflacao"
+  },
+  {
+   "t": "IBGE: IPCA fica em 0,36% em novembro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda na renda fixa)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "109A2pfBQB7UA1DqCAt8NZz05QeXdnfUkH3-pfyaKHwQ",
+ "source_topic": "Prévia da ata do Copom de 15/12 (reunião de 8 e 9/12): o que procurar e efeito no Tesouro e no CDB (13/12)",
+ "image": "assets/covers/ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb.jpg",
+ "image_alt": "Caderno, óculos, café, notas de real e moedas sobre mesa de madeira diante de uma janela em Brasília",
+ "canva_media_id": "MAHdoCDJrMQ",
+ "resumo": [
+  "A ata da reunião que manteve a Selic em 13,75% sai na terça-feira (15/12)",
+  "O IPCA acumula 4,82% em 12 meses, acima do teto da meta, de 4,5%",
+  "Mudanças nas expectativas de juros mexem com o preço de prefixados e Tesouro IPCA+"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "A **ata do Copom** que sai nesta terça-feira (15/12) é o principal documento da semana para quem tem renda fixa. Ela explica a decisão de quarta passada (9/12), quando o comitê de juros do Banco Central manteve a **Selic em 13,75% ao ano**, por unanimidade, pela segunda reunião seguida. O comunicado daquele dia não antecipou o próximo passo."
+  },
+  {
+   "type": "p",
+   "text": "O humor é de **Alerta**: o IPCA, a inflação oficial, chegou a **4,82% em 12 meses** até novembro, segundo o IBGE, acima do teto da meta, que é de **4,5%** (centro de 3%)."
+  },
+  {
+   "type": "h2",
+   "text": "O que procurar na ata"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Projeções de inflação:** o BC passou a esperar **5,5%** para 2026 (antes, 5,6%). No horizonte que mais pesa na decisão, o 2º trimestre de 2028, a estimativa subiu de 3,5% para cerca de **3,6%**, ainda distante dos 3%.",
+    "**Riscos para cima:** inflação de serviços persistente e real mais fraco foram citados no comunicado. Veja se a ata dá mais peso a eles.",
+    "**Próximos passos:** procure qualquer pista sobre quando os juros poderiam cair. Se não houver, isso também é informação."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb-1.jpg",
+   "alt": "Avenida de centro financeiro em São Paulo, com prédios espelhados, carros e pedestres em um dia de sol"
+  },
+  {
+   "type": "h2",
+   "text": "Por que o texto mexe com o Tesouro"
+  },
+  {
+   "type": "p",
+   "text": "No **Tesouro Selic** e no **CDB pós-fixado**, o rendimento acompanha os juros do dia: com a Selic parada, pouco muda. Já o **prefixado** e o **Tesouro IPCA+** têm preço que oscila conforme o mercado aposta nos juros futuros. Uma ata lida como mais dura costuma pressionar as taxas para cima e o preço para baixo. O contrário também vale."
+  },
+  {
+   "type": "p",
+   "text": "Na manhã de sexta-feira (11/12), o **Prefixado 2029** pagava **13,83% ao ano**; o Prefixado 2032, 14,36%; o **IPCA+ 2032**, inflação mais 7,53%; e o **Tesouro Selic 2031**, Selic mais 0,11%. As taxas mudam ao longo do dia."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 antes e depois da ata",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com um prefixado de cerca de dois anos a 13,83% ao ano, sem taxas. Se levado até o vencimento, **R$ 100** viram perto de **R$ 130** antes do Imposto de Renda. Para quem vende no meio do caminho, o valor depende da taxa do dia:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Logo após a compra, a taxa do título",
+      "Seus R$ 100 valeriam"
+     ],
+     "rows": [
+      [
+       "Cai 0,50 ponto",
+       "cerca de R$ 100,90"
+      ],
+      [
+       "Fica igual",
+       "R$ 100,00"
+      ],
+      [
+       "Sobe 0,50 ponto",
+       "cerca de R$ 99,10"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Já num pós-fixado, R$ 100 a 13,75% ao ano, por 12 meses e com a taxa constante, renderiam R$ 13,75. Com IR de 17,5%, sobrariam **R$ 111,34**. Na prática, um CDB de 100% do CDI rende um pouco menos, porque o CDI costuma ficar logo abaixo da Selic."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que evitar"
+  },
+  {
+   "type": "p",
+   "text": "Não mude a carteira por causa de uma única frase da ata. Antes, confira o prazo do seu dinheiro. A [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) pede liquidez, e não um título que pode oscilar. Vale também acompanhar o **Boletim Focus** na segunda (14/12), com as projeções do mercado. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: ata do Copom",
+   "center": "Ata de 15/12",
+   "branches": [
+    {
+     "label": "Ponto de partida",
+     "items": [
+      "Selic em 13,75%",
+      "IPCA em 4,82%"
+     ]
+    },
+    {
+     "label": "O que ler",
+     "items": [
+      "Projeções",
+      "Riscos",
+      "Próximos passos"
+     ]
+    },
+    {
+     "label": "Pós-fixados",
+     "items": [
+      "Tesouro Selic",
+      "CDB atrelado ao CDI"
+     ]
+    },
+    {
+     "label": "Oscilam no preço",
+     "items": [
+      "Prefixado",
+      "Tesouro IPCA+"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a ata do Copom?",
+     "a": "É o documento que detalha os motivos da decisão sobre a Selic, publicado pelo Banco Central dias depois da reunião."
+    },
+    {
+     "q": "A ata pode mudar a Selic?",
+     "a": "Não. A taxa só muda por decisão em uma reunião do Copom. A ata explica a última decisão."
+    },
+    {
+     "q": "Se o prefixado cair de preço, perco dinheiro?",
+     "a": "Só há perda se você vender antes do vencimento por menos do que pagou. No vencimento, vale a taxa contratada, considerando o risco do emissor, impostos e taxas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como ler o comunicado do Copom](#materia-como-ler-o-comunicado-do-copom-das-18h30-o-que-observar-para-cdb-e-tesouro) e entenda [o que é o CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi)."
+  }
+ ]
+}
