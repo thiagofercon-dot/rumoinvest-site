@@ -1,0 +1,206 @@
+{
+ "slug": "salario-minimo-2027-de-r-1-743-como-a-conta-fechou-e-o-que-muda",
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "08:20",
+ "source_doc": "Relatório de Tendências - 14/12 - 07h20 (Drive id 1zx8f4-VrTIOUG5kNsLoNP7cP9qJPFnaIVkB76-S5e2Y) + pesquisa própria do Claude",
+ "image": "assets/covers/salario-minimo-2027-de-r-1-743-como-a-conta-fechou-e-o-que-muda.jpg",
+ "title": "Salário mínimo 2027 de R$ 1.743: como a conta fechou e o que muda",
+ "subtitle": "Com a inflação de novembro conhecida e o PIB de 2025 revisado, a regra leva o piso a R$ 1.743, R$ 122 acima do atual. O decreto ainda precisa sair.",
+ "sentiment": "Neutro",
+ "meta": "Salário mínimo 2027: veja como o INPC de 4,89% e o PIB de 2,5% levam o piso a R$ 1.743 e o que muda no INSS, no BPC e no MEI.",
+ "focus_kw": "salário mínimo 2027",
+ "tags": [
+  "salário mínimo 2027",
+  "salário mínimo R$ 1.743",
+  "INPC novembro 2026",
+  "reajuste INSS 2027",
+  "MEI 2027"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: INPC e IPCA de novembro de 2026",
+   "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_2026_nov.pdf"
+  },
+  {
+   "t": "Câmara dos Deputados: Lei 15.077/2024 e o limite de ganho real do salário mínimo",
+   "url": "https://www.camara.leg.br/noticias/1125220-lei-que-endurece-regras-do-bpc-e-sancionada-com-veto/"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Salário mínimo de 2027",
+  "ref": "14/12"
+ },
+ "source_topic": "Salário mínimo 2027 em R$ 1.743: cálculo com INPC de novembro (4,89%) e PIB 2025 revisado (2,5%), efeitos e planejamento",
+ "image_alt": "Mãos colocando uma moeda em um cofrinho sobre a mesa, ao lado de uma sacola de feira com verduras",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **salário mínimo 2027** deve ser de **R$ 1.743**, contra os R$ 1.621 de hoje. São **R$ 122 a mais**, alta de cerca de **7,5%**, a partir de 1º de janeiro. As duas peças que faltavam na conta saíram neste mês. O valor, porém, só fica oficial com a publicação do decreto."
+  },
+  {
+   "type": "h2",
+   "text": "A regra em duas partes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Inflação:** o INPC (índice do IBGE para famílias de renda mais baixa) acumulado em 12 meses até novembro. Deu **4,89%**.",
+    "**Ganho real:** o crescimento do PIB de dois anos antes. O de 2025 foi revisado pelo IBGE de 2,3% para **2,5%**.",
+    "**Teto:** a Lei 15.077/2024 limita o ganho acima da inflação a **2,5% ao ano** até 2030."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do R$ 1.743",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Piso atual",
+       "R$ 1.621,00"
+      ],
+      [
+       "+ 4,89% de inflação",
+       "R$ 1.700,27"
+      ],
+      [
+       "+ 2,5% de ganho real",
+       "R$ 1.742,77"
+      ],
+      [
+       "Arredondado para cima",
+       "R$ 1.743,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Simulação ilustrativa:** com o PIB antigo, de 2,3%, a mesma conta daria cerca de **R$ 1.739,37**. A revisão vale pouco mais de R$ 3 por mês."
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No fim de novembro, a [previsão do Orçamento era de R$ 1.741](#materia-salario-minimo-2027-como-e-calculado-o-valor-previsto-de-r-1741), calculada com outras estimativas."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/salario-minimo-2027-de-r-1-743-como-a-conta-fechou-e-o-que-muda-1.jpg",
+   "alt": "Mulher estudando e fazendo anotações em uma mesa de biblioteca iluminada pelo sol"
+  },
+  {
+   "type": "h2",
+   "text": "O que muda junto com o piso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**INSS:** benefícios no valor do piso sobem para o novo mínimo. Quem recebe acima tem reajuste só pela inflação, calculada com o INPC do ano fechado, que sai em janeiro.",
+    "**BPC:** o benefício é de um salário mínimo.",
+    "**Seguro-desemprego e abono PIS/Pasep:** o valor mínimo do seguro e o máximo do abono seguem o piso.",
+    "**MEI:** a parcela do INSS, de 5% do mínimo, passaria de R$ 81,05 para **R$ 87,15**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como usar os R$ 122 com cuidado"
+  },
+  {
+   "type": "p",
+   "text": "O reajuste aparece no salário de janeiro, normalmente pago no início de fevereiro. Até lá, não vale assumir parcelas contando com ele. Para quem recebe o piso:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Liste as contas que também sobem no começo do ano, como aluguel, escola e transporte.",
+    "Se sobrar algo, separe primeiro para a reserva. **Exemplo ilustrativo:** R$ 30 por mês somam R$ 360 em um ano, sem contar rendimento.",
+    "Com dívida cara, como rotativo do cartão, priorize quitar antes de investir."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que todo benefício do INSS sobe 7,5%.",
+    "Confundir o valor bruto com o que cai na conta, que tem descontos.",
+    "Esquecer que parte do aumento só repõe a inflação: o ganho de poder de compra é de 2,5%."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para entender o índice por trás do reajuste, veja [como a inflação é calculada](#materia-inflacao-dos-alimentos-por-que-o-tomate-pesa-no-ipca-e-como-o-indice-e-calculado)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: salário mínimo 2027",
+   "center": "R$ 1.743",
+   "branches": [
+    {
+     "label": "Conta",
+     "items": [
+      "INPC 4,89%",
+      "PIB 2,5%",
+      "Teto legal"
+     ]
+    },
+    {
+     "label": "Quando",
+     "items": [
+      "1º de janeiro",
+      "Decreto pendente"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "INSS no piso",
+      "BPC",
+      "MEI"
+     ]
+    },
+    {
+     "label": "Orçamento",
+     "items": [
+      "Contas de janeiro",
+      "Reserva",
+      "Dívidas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o salário mínimo 2027",
+   "items": [
+    {
+     "q": "O valor de R$ 1.743 já é oficial?",
+     "a": "Ainda falta o decreto do presidente. O cálculo segue a regra em vigor."
+    },
+    {
+     "q": "Quando o novo piso cai na conta?",
+     "a": "Vale a partir de 1º de janeiro de 2027. Em geral, aparece no pagamento feito no começo de fevereiro."
+    },
+    {
+     "q": "Quem ganha acima do mínimo tem o mesmo reajuste?",
+     "a": "Não necessariamente. O salário de cada categoria depende de convenção ou acordo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Comece pelo colchão de segurança: veja [quanto guardar na reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "canva_media_id": "MAHds3hrk38"
+}

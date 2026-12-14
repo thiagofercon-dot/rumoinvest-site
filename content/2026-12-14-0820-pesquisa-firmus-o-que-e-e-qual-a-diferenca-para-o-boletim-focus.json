@@ -1,0 +1,230 @@
+{
+ "slug": "pesquisa-firmus-o-que-e-e-qual-a-diferenca-para-o-boletim-focus",
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "08:20",
+ "source_doc": "Relatório de Tendências - 14/12 - 07h20 (Drive id 1zx8f4-VrTIOUG5kNsLoNP7cP9qJPFnaIVkB76-S5e2Y) + pesquisa própria do Claude",
+ "image": "assets/covers/pesquisa-firmus-o-que-e-e-qual-a-diferenca-para-o-boletim-focus.jpg",
+ "title": "Pesquisa Firmus: o que é e qual a diferença para o Boletim Focus",
+ "subtitle": "O Focus ouve principalmente o mercado financeiro toda semana. A Firmus pergunta a empresas de fora dele, a cada três meses, sobre preços, custos e economia.",
+ "sentiment": "Neutro",
+ "meta": "Pesquisa Firmus: entenda o que o Banco Central pergunta às empresas, como difere do Boletim Focus e como isso afeta a Selic.",
+ "focus_kw": "Pesquisa Firmus",
+ "tags": [
+  "Pesquisa Firmus",
+  "Boletim Focus",
+  "expectativas de inflação",
+  "ata do Copom",
+  "Selic 13,75%"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Pesquisa Firmus",
+   "url": "https://www.bcb.gov.br/publicacoes/firmus"
+  },
+  {
+   "t": "Banco Central do Brasil: Relatório de Política Monetária, quadro sobre a Firmus (junho de 2026)",
+   "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202606/rpm202606b5p.pdf"
+  },
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Boletim Focus, Pesquisa Firmus e ata do Copom",
+  "ref": "14/12"
+ },
+ "source_topic": "Pesquisa Firmus: o que é, quem responde, diferença para o Focus, números da rodada de agosto e relação com a Selic",
+ "image_alt": "Empresária com avental em um galpão, pensativa ao lado de prateleiras de produtos",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **Pesquisa Firmus** é o levantamento do Banco Central que pergunta a **empresas de fora do setor financeiro** o que elas esperam da economia e dos próprios negócios. Há divulgação marcada para esta segunda-feira (14), mesmo dia do Boletim Focus, numa semana em que sai a [ata do Copom](#materia-ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "Firmus x Focus"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Firmus",
+    "Focus"
+   ],
+   "rows": [
+    [
+     "Quem responde",
+     "Empresas não financeiras",
+     "Principalmente o mercado financeiro"
+    ],
+    [
+     "Frequência",
+     "A cada 3 meses",
+     "Semanal"
+    ],
+    [
+     "Coletas",
+     "Fevereiro, maio, agosto e novembro",
+     "Contínuas"
+    ],
+    [
+     "O que capta",
+     "Preços, custos, margens, crédito e PIB",
+     "Inflação, juros, câmbio e PIB"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A diferença importa porque é a empresa que decide quanto cobrar, quanto pagar de salário e se vai investir. O que ela espera da inflação ajuda a formar os preços que você encontra depois."
+  },
+  {
+   "type": "h2",
+   "text": "O que a rodada anterior mostrou"
+  },
+  {
+   "type": "p",
+   "text": "Na coleta de 10 a 28 de agosto, com 379 respostas completas, a **mediana** (o valor do meio das respostas) para o IPCA de 2026 ficou em **5%**. Para 2027, subiu de 4% para **4,5%**. A projeção de crescimento do PIB em 2027 caiu de cerca de 1,8% para **1,5%**. A edição de hoje pode mudar esse retrato."
+  },
+  {
+   "type": "p",
+   "text": "No Focus de 7 de dezembro, o [IPCA esperado para 2027 já era de 5,32%](#materia-focus-ipca-2027-sobe-a-5-32-quanto-sobra-dos-seus-r-100-depois-da-inflacao). Como as datas de coleta são bem diferentes, os dois números não devem ser comparados diretamente."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/pesquisa-firmus-o-que-e-e-qual-a-diferenca-para-o-boletim-focus-1.jpg",
+   "alt": "Torres de transmissão de energia sobre colinas verdes com névoa ao amanhecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que 1 ponto de inflação pesa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma compra que hoje custa **R$ 100**, um ano depois:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Inflação no ano",
+      "A mesma compra custaria"
+     ],
+     "rows": [
+      [
+       "4,5%",
+       "R$ 104,50"
+      ],
+      [
+       "5,5%",
+       "R$ 105,50"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Parece pouco, mas vale para o orçamento inteiro e se acumula ano após ano."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como isso chega aos seus investimentos"
+  },
+  {
+   "type": "p",
+   "text": "O Banco Central usa a meta de inflação como guia: o centro é **3%**, com tolerância até **4,5%**. Expectativas acima disso dificultam cortar a Selic, hoje em **13,75% ao ano**. Juros altos favorecem o rendimento da renda fixa pós-fixada e encarecem o crédito das empresas."
+  },
+  {
+   "type": "p",
+   "text": "Na Bolsa, o efeito muda de empresa para empresa. Bancos como o BBAS3, transmissoras como a TAEE4 e fundos como MXRF11 e GARE11 reagem a juros por caminhos diferentes. Nenhuma pesquisa de expectativas diz o que comprar ou vender."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar a expectativa como fato: são opiniões, e elas erram.",
+    "Comparar pesquisas feitas em datas diferentes.",
+    "Mudar todos os investimentos por causa de uma única divulgação."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A inflação esperada pelas empresas para 2027 e 2028.",
+    "O que elas dizem sobre custo de insumos e de mão de obra, em semana de mudança de jornada.",
+    "Se a intenção de reajustar preços fica acima da inflação esperada."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Pesquisa Firmus",
+   "center": "Firmus",
+   "branches": [
+    {
+     "label": "Quem",
+     "items": [
+      "Empresas",
+      "Fora das finanças"
+     ]
+    },
+    {
+     "label": "Quando",
+     "items": [
+      "Trimestral",
+      "Divulgada pelo BC"
+     ]
+    },
+    {
+     "label": "Pergunta",
+     "items": [
+      "Preços",
+      "Custos",
+      "PIB e câmbio"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Copom",
+      "Selic",
+      "Seu bolso"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre a Pesquisa Firmus",
+   "items": [
+    {
+     "q": "A Firmus substitui o Focus?",
+     "a": "Não. Ela complementa, com o olhar das empresas."
+    },
+    {
+     "q": "Qualquer pessoa responde?",
+     "a": "Não. É voltada a empresas não financeiras cadastradas no Banco Central."
+    },
+    {
+     "q": "Ela decide a Selic?",
+     "a": "Não. É uma das informações que o Copom acompanha."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Relembre [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) antes de ler a ata desta terça."
+  }
+ ],
+ "canva_media_id": "MAHds9I-PPA"
+}

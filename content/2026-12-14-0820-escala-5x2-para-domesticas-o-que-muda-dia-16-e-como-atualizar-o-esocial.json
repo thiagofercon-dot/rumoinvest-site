@@ -1,0 +1,230 @@
+{
+ "slug": "escala-5x2-para-domesticas-o-que-muda-dia-16-e-como-atualizar-o-esocial",
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "08:20",
+ "source_doc": "Relatório de Tendências - 14/12 - 07h20 (Drive id 1zx8f4-VrTIOUG5kNsLoNP7cP9qJPFnaIVkB76-S5e2Y) + pesquisa própria do Claude",
+ "image": "assets/covers/escala-5x2-para-domesticas-o-que-muda-dia-16-e-como-atualizar-o-esocial.jpg",
+ "title": "Escala 5x2 para domésticas: o que muda dia 16 e como atualizar o eSocial",
+ "subtitle": "A jornada máxima cai para 42 horas, com dois descansos pagos por semana e sem corte de salário. O empregador tem até 15 de janeiro para registrar a mudança.",
+ "sentiment": "Alerta",
+ "meta": "Escala 5x2 para domésticas a partir de 16/12: veja a jornada de 42 horas, as folgas, o valor da hora extra e o prazo no eSocial.",
+ "focus_kw": "escala 5x2 para domésticas",
+ "tags": [
+  "escala 5x2 doméstica",
+  "fim da escala 6x1",
+  "eSocial doméstico",
+  "empregada doméstica 42 horas",
+  "hora extra doméstica"
+ ],
+ "sources": [
+  {
+   "t": "eSocial: empregador doméstico precisa atualizar o contrato de todos os empregados",
+   "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial"
+  },
+  {
+   "t": "Presidência da República: Emenda Constitucional nº 141/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: escala 5x2",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/escala-5x2"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Fim da escala 6x1",
+  "ref": "14/12"
+ },
+ "source_topic": "Escala 5x2 no emprego doméstico: 42 horas, duas folgas, sábado, hora extra, diaristas e atualização no eSocial até 15/01/2027",
+ "image_alt": "Duas mulheres conversando à mesa da cozinha com um caderno e xícaras de café",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **escala 5x2 para domésticas** começa nesta quarta-feira, **16 de dezembro**. Para quem tem carteira assinada em casa de família, como empregada, babá ou cuidadora, o limite semanal cai de 44 para **42 horas**, com **dois descansos pagos** por semana, um deles de preferência no domingo. Em dezembro de 2027, o limite passa a 40 horas."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda e o que fica"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tema",
+    "A partir de 16/12"
+   ],
+   "rows": [
+    [
+     "Jornada semanal",
+     "No máximo 42 horas"
+    ],
+    [
+     "Jornada diária",
+     "Segue a regra de 8 horas"
+    ],
+    [
+     "Descanso",
+     "2 dias pagos por semana"
+    ],
+    [
+     "Salário",
+     "Não pode ser reduzido"
+    ],
+    [
+     "Hora extra",
+     "Pelo menos 50% a mais"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem costumava trabalhar de segunda a sexta e meio sábado precisa reorganizar a semana. O combinado deve ser feito por escrito, e o ponto precisa ser anotado todos os dias."
+  },
+  {
+   "type": "p",
+   "text": "Há um ponto em julgamento: o **STF** analisa até terça (15/12) pedidos ligados à transição. O relator votou por manter o início em 16/12 e propôs que, sem acordo coletivo, as 42 horas possam ser divididas em cinco dias de até **8h24** nessa fase. O resultado ainda pode mudar essa regra. Entenda [o que é esse tipo de ação](#materia-escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto passa a valer a hora",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo** com salário de **R$ 2.000** por mês. O mensalista usa um divisor para achar o valor da hora, que passa de 220 para 210:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Até 15/12",
+      "A partir de 16/12"
+     ],
+     "rows": [
+      [
+       "Hora normal",
+       "R$ 9,09",
+       "R$ 9,52"
+      ],
+      [
+       "Hora extra (+50%)",
+       "R$ 13,64",
+       "R$ 14,29"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O salário do mês não muda. O que sobe é o preço de cada hora, inclusive a extra."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-5x2-para-domesticas-o-que-muda-dia-16-e-como-atualizar-o-esocial-1.jpg",
+   "alt": "Homem sentado à mesa de casa organizando um caderno ao lado de uma caneca"
+  },
+  {
+   "type": "h2",
+   "text": "Passo a passo no eSocial"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Entre com a conta gov.br.",
+    "Abra **Empregados > Gestão de Empregados** e escolha a pessoa.",
+    "Clique em **Dados Contratuais** e depois em alterar.",
+    "Informe os dias de trabalho, as duas folgas e o horário de cada dia.",
+    "Confira se o total não passa de 42 horas e salve."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O prazo para registrar vai até **15 de janeiro de 2027**, mesmo que nada mude na prática. Mas a nova jornada vale desde 16 de dezembro: o prazo é só para informar."
+  },
+  {
+   "type": "h2",
+   "text": "E a diarista?"
+  },
+  {
+   "type": "p",
+   "text": "Pela Lei Complementar 150/2015, é empregado doméstico quem presta serviço na mesma casa **por mais de dois dias por semana**. A diarista autônoma, que fica abaixo disso, não entra nas novas regras de jornada."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Descontar salário porque as horas diminuíram.",
+    "Fazer o sábado como sempre, sem pagar hora extra quando ela for devida.",
+    "Deixar para anotar o horário depois.",
+    "Não ajustar o orçamento da casa caso precise contratar ajuda em outro dia."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem recebe por hora ou diária deve ver também [o novo valor para horistas](#materia-escala-5x2-para-quem-ganha-por-hora-novo-valor-e-prazo-no-esocial)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: 5x2 no trabalho doméstico",
+   "center": "Escala 5x2",
+   "branches": [
+    {
+     "label": "Jornada",
+     "items": [
+      "42h agora",
+      "40h em dez/2027"
+     ]
+    },
+    {
+     "label": "Direitos",
+     "items": [
+      "2 descansos",
+      "Sem corte",
+      "Extra +50%"
+     ]
+    },
+    {
+     "label": "eSocial",
+     "items": [
+      "Atualizar contrato",
+      "Até 15/01/2027"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Acordo escrito",
+      "Ponto diário"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre a escala 5x2 para domésticas",
+   "items": [
+    {
+     "q": "Os dois descansos precisam ser seguidos?",
+     "a": "Não obrigatoriamente. Um deles deve ser, de preferência, no domingo."
+    },
+    {
+     "q": "O salário pode cair?",
+     "a": "Não. A Emenda Constitucional 141 proíbe reduzir o salário por causa da mudança."
+    },
+    {
+     "q": "Preciso mexer no eSocial se a semana já era de 40 horas?",
+     "a": "Sim. As informações do contrato devem ser revisadas e confirmadas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Com mais um dia livre, vale organizar também o dinheiro: veja [como usar o tempo livre e planejar a semana](#materia-fim-da-escala-6x1-como-usar-o-tempo-livre-e-organizar-o-dinheiro-da-semana)."
+  }
+ ],
+ "canva_media_id": "MAHds1iC_JA"
+}
