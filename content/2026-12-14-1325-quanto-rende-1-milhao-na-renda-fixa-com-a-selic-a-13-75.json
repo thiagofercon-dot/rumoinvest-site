@@ -1,0 +1,229 @@
+{
+ "slug": "quanto-rende-1-milhao-na-renda-fixa-com-a-selic-a-13-75",
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "13:25",
+ "source_doc": "Relatório de Tendências - 14/12 - 12h20 (Drive id 1_2aHiQ6kBAJqyLFmr85U8U6Pd7PbFBeVx6iHitDQXqA) + pesquisa própria do Claude",
+ "title": "Quanto rende R$ 1 milhão na renda fixa? Veja a conta com a Selic a 13,75%",
+ "subtitle": "Com a Mega da Virada em alta, comparamos poupança, CDB e LCI em 12 meses, com o efeito do Imposto de Renda, inclusive a mudança prevista para 2027.",
+ "sentiment": "Neutro",
+ "meta": "Quanto rende R$ 1 milhão com a Selic a 13,75%: compare poupança, CDB e LCI, com e sem Imposto de Renda, em um exemplo ilustrativo.",
+ "focus_kw": "quanto rende 1 milhão",
+ "tags": [
+  "quanto rende 1 milhão",
+  "Mega da Virada",
+  "LCI e LCA",
+  "CDB 100% do CDI",
+  "poupança com Selic a 13,75%"
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Mega da Virada e renda fixa",
+  "ref": "14/12"
+ },
+ "source_topic": "Mega da Virada: quanto rende R$ 1 milhão em poupança, CDB e LCI com Selic a 13,75% e IR de 5% em LCI/LCA",
+ "sources": [
+  {
+   "t": "Caixa Notícias: prêmio da Mega da Virada 2026",
+   "url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/Premio-da-Mega-da-Virada-2026-deve-ultrapassar-R-1-bilhao.aspx"
+  },
+  {
+   "t": "Banco Central do Brasil: remuneração da poupança",
+   "url": "https://www.bcb.gov.br/pec/poupanca/poupanca.asp?frame=1"
+  },
+  {
+   "t": "Planalto: Lei 11.033/2004, tabela regressiva do IR",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"
+  },
+  {
+   "t": "Senado Notícias: ajuste fiscal vai à sanção",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+  }
+ ],
+ "image": "assets/covers/quanto-rende-1-milhao-na-renda-fixa-com-a-selic-a-13-75.jpg",
+ "image_alt": "Cofre aberto com cédulas de real e uma planta crescendo sobre a mesa",
+ "body": [
+  {
+   "type": "p",
+   "text": "Com a Mega da Virada prometendo passar de **R$ 1 bilhão**, muita gente faz a mesma pergunta: **quanto rende 1 milhão**, ou mais, parado na renda fixa? A conta ensina três coisas úteis para qualquer valor: taxa, imposto e prazo."
+  },
+  {
+   "type": "h2",
+   "text": "A conta em 12 meses"
+  },
+  {
+   "type": "p",
+   "text": "Os valores abaixo são **ilustrativos**. Usamos a poupança sem contar a TR, um CDB de 100% do CDI e uma LCI de 90% do CDI, supondo CDI de **13,65% ao ano** parado o ano todo. Na vida real, as taxas mudam."
+  },
+  {
+   "type": "table",
+   "head": [
+    "R$ 1 milhão por 12 meses",
+    "Ganho bruto",
+    "IR",
+    "Ganho líquido"
+   ],
+   "rows": [
+    [
+     "Poupança (sem TR)",
+     "R$ 61.678",
+     "isenta",
+     "R$ 61.678"
+    ],
+    [
+     "CDB 100% do CDI",
+     "R$ 136.500",
+     "17,5%",
+     "R$ 112.613"
+    ],
+    [
+     "LCI 90% do CDI emitida até 31/12/2026",
+     "R$ 122.850",
+     "isenta",
+     "R$ 122.850"
+    ],
+    [
+     "LCI 90% do CDI emitida em 2027",
+     "R$ 122.850",
+     "5%",
+     "R$ 116.708"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que a poupança fica para trás"
+  },
+  {
+   "type": "p",
+   "text": "Pela regra do Banco Central, com a meta Selic acima de 8,5% a poupança paga **0,5% ao mês mais a TR**. Com a Selic em 13,75%, o ganho não acompanha os juros. E o rendimento só é creditado no aniversário mensal do depósito."
+  },
+  {
+   "type": "h2",
+   "text": "O imposto muda o resultado"
+  },
+  {
+   "type": "p",
+   "text": "No CDB, o IR incide só sobre o ganho e cai com o prazo: **22,5%** até 180 dias, **20%** de 181 a 360, **17,5%** de 361 a 720 e **15%** acima de 720 dias."
+  },
+  {
+   "type": "p",
+   "text": "Nas LCIs e LCAs, o Congresso aprovou **IR de 5%** para títulos emitidos a partir de 2027. Os emitidos e integralizados até 31 de dezembro de 2026 continuam isentos. O texto seguiu para sanção presidencial. Como o sorteio da Mega está marcado para 1º de janeiro de 2027, um título novo comprado depois disso já cairia na regra nova, se ela for sancionada. Veja [como comparar LCI e CDB](#materia-lci-com-ir-de-5-x-cdb-como-calcular-a-taxa-equivalente-passo-a-passo)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a mesma conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo** para quem começa pequeno, em 12 meses:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Onde",
+      "R$ 100 viram"
+     ],
+     "rows": [
+      [
+       "Poupança (sem TR)",
+       "R$ 106,17"
+      ],
+      [
+       "CDB 100% do CDI",
+       "R$ 111,26"
+      ],
+      [
+       "LCI 90% emitida até 2026",
+       "R$ 112,29"
+      ],
+      [
+       "LCI 90% emitida em 2027",
+       "R$ 111,67"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A matemática é a mesma do milhão. Muda o tamanho do número."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Olhar só a taxa:** LCI e LCA podem ter carência, um período sem resgate.",
+    "**Concentrar tudo em um banco:** a cobertura do Fundo Garantidor de Créditos tem limites por CPF e por instituição.",
+    "**Contar com o prêmio:** a chance de acertar as seis dezenas em uma aposta simples é de 1 em 50.063.860. Veja [o que isso ensina](#materia-mega-sena-de-75-milhoes-qual-a-chance-de-ganhar-e-o-que-ensina-sobre-dinheiro).",
+    "**Esquecer a inflação:** o mercado projeta IPCA de 5,20% em 2026, e parte do ganho só repõe preços."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Renda fixa também não é o único caminho: ações como BBAS3 e TAEE4 e FIIs como MXRF11 e GARE11 têm preço que oscila e podem gerar perdas. Entenda a [diferença entre renda fixa e variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: quanto rende o dinheiro",
+   "center": "R$ 1 milhão",
+   "branches": [
+    {
+     "label": "Poupança",
+     "items": [
+      "0,5% ao mês + TR",
+      "Isenta de IR"
+     ]
+    },
+    {
+     "label": "CDB",
+     "items": [
+      "Percentual do CDI",
+      "IR de 22,5% a 15%"
+     ]
+    },
+    {
+     "label": "LCI e LCA",
+     "items": [
+      "Isentas até emissões de 2026",
+      "5% aprovado para 2027"
+     ]
+    },
+    {
+     "label": "Antes de aplicar",
+     "items": [
+      "Liquidez",
+      "Garantia",
+      "Inflação"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A Mega da Virada acumula?",
+     "a": "Não. Se ninguém acertar as seis dezenas, o prêmio é dividido entre os acertadores da faixa seguinte."
+    },
+    {
+     "q": "LCI e LCA já pagam 5% de IR?",
+     "a": "Não. A regra aprovada vale para títulos emitidos a partir de 2027 e, na data deste texto, aguardava sanção."
+    },
+    {
+     "q": "Poupança é sempre pior que CDB?",
+     "a": "Depende da taxa do CDB, do imposto e do prazo. Compare sempre o ganho líquido."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Antes do sonho, o básico",
+   "text": "Com pouco ou muito dinheiro, o primeiro passo é a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}

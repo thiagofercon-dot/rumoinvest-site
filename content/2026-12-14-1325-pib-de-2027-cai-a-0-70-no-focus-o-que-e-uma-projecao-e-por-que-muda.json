@@ -1,0 +1,217 @@
+{
+ "slug": "pib-de-2027-cai-a-0-70-no-focus-o-que-e-uma-projecao-e-por-que-muda",
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "13:25",
+ "source_doc": "Relatório de Tendências - 14/12 - 12h20 (Drive id 1_2aHiQ6kBAJqyLFmr85U8U6Pd7PbFBeVx6iHitDQXqA) + pesquisa própria do Claude",
+ "title": "PIB de 2027 cai a 0,70% no Focus: o que é uma projeção e por que ela muda",
+ "subtitle": "A estimativa para o crescimento da economia em 2027 caiu pela nona semana seguida. Entenda o que esse número diz, o que ele não diz e como usá-lo.",
+ "sentiment": "Alerta",
+ "meta": "PIB de 2027 projetado em 0,70% no Boletim Focus: entenda o que é PIB, como ler a mediana, por que a previsão muda e o que isso significa para você.",
+ "focus_kw": "PIB 2027",
+ "tags": [
+  "PIB 2027",
+  "Boletim Focus",
+  "o que é PIB",
+  "projeção do mercado",
+  "economia brasileira"
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Boletim Focus: PIB de 2027",
+  "ref": "14/12"
+ },
+ "source_topic": "Boletim Focus 14/12: projeção do PIB de 2027 a 0,70% (9ª queda), mediana, revisões e PIB projetado x realizado",
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Relatório Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "IBGE: o que é o Produto Interno Bruto",
+   "url": "https://www.ibge.gov.br/explica/pib.php"
+  }
+ ],
+ "image": "assets/covers/pib-de-2027-cai-a-0-70-no-focus-o-que-e-uma-projecao-e-por-que-muda.jpg",
+ "image_alt": "Porto de contêineres e área industrial ao amanhecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "A projeção para o **PIB 2027** caiu de 0,71% para **0,70%** no Boletim Focus desta segunda-feira (14). Foi a **nona semana seguida de queda**. O Focus é o relatório semanal em que o Banco Central reúne as expectativas de economistas de fora do governo."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o PIB"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o IBGE, o PIB (Produto Interno Bruto) é a soma de todos os bens e serviços **finais** produzidos por um país, em geral em um ano. O instituto dá um exemplo: se um país produz R$ 100 de trigo, R$ 200 de farinha e R$ 300 de pão, o PIB é de R$ 300, porque o trigo e a farinha já estão dentro do preço do pão."
+  },
+  {
+   "type": "p",
+   "text": "O IBGE também lembra o que o PIB **não** mostra: distribuição de renda, qualidade de vida, educação e saúde."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/pib-de-2027-cai-a-0-70-no-focus-o-que-e-uma-projecao-e-por-que-muda-1.jpg",
+   "alt": "Terminal portuário brasileiro com pilhas de minério e navios atracados"
+  },
+  {
+   "type": "h2",
+   "text": "Projeção não é resultado"
+  },
+  {
+   "type": "p",
+   "text": "O PIB **realizado** é medido pelo IBGE depois que o período passou. O número do Focus é uma **aposta informada** sobre o futuro, resumida pela **mediana**: o valor do meio quando todas as respostas são colocadas em ordem. Para ler o dado oficial, veja [como ler o resultado do PIB](#materia-pib-o-que-e-como-ler-o-resultado-do-3-trimestre-que-sai-em-2-de-dezembro)."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Projeção de 14/12",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "PIB 2026",
+     "1,70%"
+    ],
+    [
+     "PIB 2027",
+     "0,70%"
+    ],
+    [
+     "PIB 2028",
+     "1,59%"
+    ],
+    [
+     "IPCA 2026",
+     "5,20%"
+    ],
+    [
+     "IPCA 2027",
+     "5,32%"
+    ],
+    [
+     "Selic no fim de 2027",
+     "13,00% ao ano"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que a previsão muda"
+  },
+  {
+   "type": "p",
+   "text": "Cada nova informação (inflação, juros, contas públicas, cenário externo) pode levar os analistas a refazer a conta. Uma revisão de 0,01 ponto é pequena. O que chama atenção é a **direção repetida**: várias semanas seguidas para baixo indicam que o mercado está mais cauteloso com 2027. O Focus, sozinho, não diz qual notícia pesou mais."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: 0,70% em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine uma economia que produz o equivalente a R$ 100,00 em um ano."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Crescimento",
+      "No ano seguinte, produz"
+     ],
+     "rows": [
+      [
+       "0,70%",
+       "R$ 100,70"
+      ],
+      [
+       "1,70%",
+       "R$ 101,70"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença parece mínima, mas vale para o país inteiro: menos crescimento costuma significar menos espaço para vendas, lucros e empregos."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns e o que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tratar a projeção como certeza:** ela é revista toda semana.",
+    "**Achar que PIB fraco derruba todas as ações:** bancos, elétricas, varejo e exportadoras sentem a economia de formas diferentes.",
+    "**Olhar um número só:** acompanhe juntos PIB, inflação e juros.",
+    "Para quem acompanha ações abaixo de R$ 10, bancos como BBAS3, elétricas como TAEE4 ou FIIs como MXRF11 e GARE11, o útil é perguntar quanto do resultado de cada um depende do consumo, do crédito e dos juros."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A [Pesquisa Firmus](#materia-pesquisa-firmus-o-que-e-e-qual-a-diferenca-para-o-boletim-focus) mostra outro olhar, o das empresas. E o guia sobre a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) explica por que juro alto pesa na atividade."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: projeção do PIB",
+   "center": "PIB de 2027",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Bens e serviços finais",
+      "Medido pelo IBGE"
+     ]
+    },
+    {
+     "label": "Projeção",
+     "items": [
+      "Boletim Focus",
+      "Mediana semanal",
+      "0,70% para 2027"
+     ]
+    },
+    {
+     "label": "O que mexe",
+     "items": [
+      "Juros",
+      "Inflação",
+      "Cenário externo"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Não é certeza",
+      "Setores reagem diferente"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem faz o Boletim Focus?",
+     "a": "O Banco Central publica o relatório com as expectativas coletadas de instituições e analistas do mercado."
+    },
+    {
+     "q": "PIB de 0,70% significa recessão?",
+     "a": "Não. A projeção ainda é de crescimento, só que mais fraco que o estimado para 2026."
+    },
+    {
+     "q": "Devo mudar meus investimentos por causa dessa queda?",
+     "a": "Uma projeção isolada não é motivo suficiente. Considere seus objetivos, prazo e tolerância a risco. Este texto não é recomendação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comece pela base",
+   "text": "Antes de reagir a previsões, organize sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
