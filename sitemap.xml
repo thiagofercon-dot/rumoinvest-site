@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
-<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://rumoinvest.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+<url><loc>https://rumoinvest.com/secao/mercado/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/acoes/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/fiis/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://rumoinvest.com/secao/renda-fixa/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
@@ -274,4 +274,5 @@
 <url><loc>https://rumoinvest.com/materia/bitcoin-caiu-quase-30-em-um-mes-quanto-precisa-subir-para-voltar/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/carry-trade-por-que-os-juros-do-japao-podem-mexer-com-o-dolar-no-brasil/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://rumoinvest.com/materia/taxa-digital-nos-marketplaces-quem-paga-e-o-preco-pode-subir/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://rumoinvest.com/materia/abertura-14-12-focus-futuros-petroleo-e-pagamentos-de-fiis/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
 </urlset>
