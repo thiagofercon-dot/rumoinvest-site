@@ -1,0 +1,143 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-14-12-ibovespa-cai-0-98-com-vale-e-bancos-dolar-vai-a-r-5-77",
+ "title": "Ibovespa cai 0,98% com tombo da Vale e bancos; dólar vai a R$ 5,77",
+ "subtitle": "Bolsa encerra a segunda aos 163.550 pontos, na terceira queda seguida, com Wall Street no vermelho. Amanhã sai a ata do Copom.",
+ "category": "mercado",
+ "date": "2026-12-14",
+ "time": "19:00",
+ "sentiment": "Pessimista",
+ "meta": "Fechamento 14/12: Ibovespa cai 0,98% aos 163.550 pontos, dólar sobe a R$ 5,77, Vale recua 4% e ata do Copom sai nesta terça.",
+ "focus_kw": "fechamento Ibovespa hoje 14/12",
+ "tags": [
+  "Fechamento de mercado",
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "VALE3",
+  "Ata do Copom",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "U.S. Bureau of Labor Statistics: calendário do índice de preços ao produtor (PPI)",
+   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 14/12 - 18h (Drive id 1P80EYWQmU3OY7jyTzWidac68RFZhayoMgZhP9VQY1wk)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa cai 0,98%, aos 163.550 pontos; dólar sobe a R$ 5,77",
+  "VALE3 recua cerca de 4% com queda do minério na China",
+  "Ata do Copom sai nesta terça (15/12), às 8h"
+ ],
+ "image": "assets/covers/fechamento-14-12-ibovespa-cai-0-98-com-vale-e-bancos-dolar-vai-a-r-5-77.jpg",
+ "image_alt": "Pátio de minério de ferro e porto ao entardecer sob céu carregado",
+ "body": [
+  {
+   "type": "p",
+   "text": "A segunda-feira (14/12) terminou no vermelho. O **Ibovespa**, principal índice da B3, caiu **0,98%** e fechou aos **163.550 pontos**, na terceira queda seguida. No ano, a alta encolheu para **1,51%**. O **dólar** subiu **0,41%**, a **R$ 5,77**. O termômetro do dia é **Pessimista**: o investidor evitou risco aqui e lá fora."
+  },
+  {
+   "type": "h2",
+   "text": "Vale e bancos puxaram a queda"
+  },
+  {
+   "type": "p",
+   "text": "O principal peso veio da **VALE3**, que recuou cerca de **4,2%**, a **R$ 55,54**. O **minério de ferro** caiu perto de **3%** na bolsa chinesa de Dalian, com o mercado vendo oferta alta e demanda fraca. Como a Vale tem grande participação no índice, um tombo dela aparece direto no Ibovespa."
+  },
+  {
+   "type": "p",
+   "text": "Os bancos também caíram: **BBAS3** perdeu **1,50%** (R$ 15,07), **ITUB4**, **1,19%**, e **BBDC4**, **1,16%**. A **PETR4** recuou menos de 1%, com o petróleo **Brent** praticamente parado, na casa dos US$ 84,8 o barril. A maior baixa do índice foi da **HAPV3**, perto de **9%**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-14-12-ibovespa-cai-0-98-com-vale-e-bancos-dolar-vai-a-r-5-77-1.jpg",
+   "alt": "Vista aérea de torres comerciais espelhadas e avenida movimentada ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Focus e Wall Street aumentam a cautela"
+  },
+  {
+   "type": "p",
+   "text": "No **Boletim Focus**, que reúne projeções de economistas, a inflação (IPCA) esperada para 2026 subiu de **5,18%** para **5,20%**. Já o crescimento (PIB) previsto para 2027 passou de **0,71%** para **0,70%**. Entenda [como essas projeções funcionam](#materia-pib-de-2027-cai-a-0-70-no-focus-o-que-e-uma-projecao-e-por-que-muda). As dúvidas sobre as contas públicas seguiram no radar."
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, a alta da manhã não se sustentou. O **S&P 500** caiu **1,15%**, o **Dow Jones**, **1,01%**, e a **Nasdaq**, **1,18%**, com pressão sobre bancos e empresas de tecnologia."
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários resistem"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, ficou quase estável: **+0,02%**, aos **3.507 pontos**. O **MXRF11**, o mais negociado do índice, subiu **0,23%**, e o **GARE11** caiu **0,9%**. Foi dia de pagamento de rendimentos, como os de **MXRF11** (R$ 0,095 por cota) e **HGLG11** (R$ 1,17)."
+  },
+  {
+   "type": "p",
+   "text": "Com o fim do pregão, passa a valer a **incorporação do LVBI11 pelo HGLG11**: cada cota de LVBI11 equivale a cerca de **0,7316** cota de HGLG11, com a conversão marcada para a abertura de 17/12."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-14-12-ibovespa-cai-0-98-com-vale-e-bancos-dolar-vai-a-r-5-77-2.jpg",
+   "alt": "Centro comercial envidraçado iluminado ao anoitecer, com palmeiras e espelho d'água"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que a queda significa em R$",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: **R$ 100** que acompanhassem exatamente o Ibovespa hoje terminariam o dia valendo **R$ 99,02**. Os mesmos R$ 100 aplicados só em uma ação que caiu 4,22%, como a VALE3, valeriam **R$ 95,78**."
+    },
+    {
+     "type": "p",
+     "text": "A diferença mostra por que não concentrar o dinheiro em um único ativo costuma suavizar os tombos, embora não impeça perdas."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar agora"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Hoje, 23h",
+     "Produção industrial da China",
+     "Pode mexer com o minério e a Vale"
+    ],
+    [
+     "Terça, 8h",
+     "Ata do Copom e IGP-10",
+     "Sinais sobre a Selic, hoje em 13,75% ao ano, e a inflação"
+    ],
+    [
+     "Terça, 10h30",
+     "Inflação ao produtor nos EUA (PPI)",
+     "Pesa nas apostas para os juros americanos"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Veja [o que procurar na ata e como ela pode afetar Tesouro e CDB](#materia-ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb). Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ],
+ "canva_media_id": "MAHdvq5Vwt4"
+}
