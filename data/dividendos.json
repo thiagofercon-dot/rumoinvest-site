@@ -1,5 +1,5 @@
 {
- "updated": "11/12/2026 07:40",
+ "updated": "14/12/2026 07:33",
  "itens": [
   {
    "t": "GARE11",
@@ -959,6 +959,17 @@
    "f": "xpdez"
   },
   {
+   "t": "VULC3",
+   "n": "Vulcabras",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1,
+   "com": "2026-12-16",
+   "pg": "2026-12-29",
+   "st": "anunciado",
+   "f": "sm_vulc"
+  },
+  {
    "t": "ABEV3",
    "n": "Ambev",
    "k": "acao",
@@ -1056,6 +1067,28 @@
    "pg": "2026-12-30",
    "st": "anunciado",
    "f": "infomoney"
+  },
+  {
+   "t": "TOTS3",
+   "n": "TOTVS",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.16,
+   "com": "2026-12-16",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "vn_tots"
+  },
+  {
+   "t": "BMOB3",
+   "n": "Bemobi",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.28767439,
+   "com": "2026-12-16",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "vn_bmob"
   },
   {
    "t": "ABEV3",
@@ -1311,6 +1344,17 @@
    "f": "inv10"
   },
   {
+   "t": "EGIE3",
+   "n": "Engie Brasil",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.07236751,
+   "com": "2026-12-17",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "vn_egie"
+  },
+  {
    "t": "KNCR11",
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
@@ -1485,6 +1529,17 @@
    "pg": "2027-02-01",
    "st": "anunciado",
    "f": "avnews"
+  },
+  {
+   "t": "EGIE3",
+   "n": "Engie Brasil",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.54420747,
+   "com": "2026-08-20",
+   "pg": "2027-02-05",
+   "st": "anunciado",
+   "f": "vn_egie"
   },
   {
    "t": "GARE11",
@@ -1674,6 +1729,17 @@
    "f": "inv10"
   },
   {
+   "t": "PSSA3",
+   "n": "Porto",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.53083206,
+   "com": "2026-12-16",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "av_pssa"
+  },
+  {
    "t": "EMBJ3",
    "n": "Embraer",
    "k": "acao",
@@ -1683,6 +1749,28 @@
    "pg": "2027-05-24",
    "st": "anunciado",
    "f": "sm_embj"
+  },
+  {
+   "t": "RADL3",
+   "n": "Raia Drogasil",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.094822169,
+   "com": "2026-12-09",
+   "pg": "2027-05-25",
+   "st": "anunciado",
+   "f": "av_radl"
+  },
+  {
+   "t": "LEVE3",
+   "n": "Mahle Metal Leve",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2431,
+   "com": "2026-12-16",
+   "pg": "2027-05-26",
+   "st": "anunciado",
+   "f": "sm_leve"
   },
   {
    "t": "VBBR3",
@@ -1771,6 +1859,17 @@
    "pg": "2027-12-30",
    "st": "anunciado",
    "f": "sm_cmig"
+  },
+  {
+   "t": "HYPE3",
+   "n": "Hypera",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.26304,
+   "com": "2026-12-28",
+   "pg": "2027-12-31",
+   "st": "anunciado",
+   "f": "isd_hype"
   }
  ],
  "fontes": {
@@ -1853,6 +1952,38 @@
   "sm_cmig": [
    "SpaceMoney — JCP da Cemig",
    "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/cemig-cmig4-jcp-data-com-2026-12-22"
+  ],
+  "vn_tots": [
+   "Visno Invest — JCP da TOTVS",
+   "https://visnoinvest.com.br/news/17066/totvs-tots3-aprova-jcp-de-r-016-por-acao-data-com-em-16-12"
+  ],
+  "sm_vulc": [
+   "SpaceMoney — JCP da Vulcabras",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/vulcabras-vulc3-jcp-data-com-2026-12-16"
+  ],
+  "sm_leve": [
+   "SpaceMoney — JCP da Mahle Metal Leve",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/mahle-metal-leve-leve3-jcp-data-com-2026-12-16"
+  ],
+  "av_radl": [
+   "AVNews — JCP da Raia Drogasil",
+   "https://www.ativovirtual.com.br/avnews/artigos/raia-drogasil-aprova-novo-jcp-de-r-165-8-milhoes"
+  ],
+  "av_pssa": [
+   "AVNews — JCP da Porto",
+   "https://www.ativovirtual.com.br/avnews/artigos/porto-seguro-aprova-novo-jcp-de-r-339-946-milhoes"
+  ],
+  "vn_egie": [
+   "Visno Invest — JCP e dividendos da Engie Brasil",
+   "https://visnoinvest.com.br/news/17067/engie-brasil-egie3-aprova-jcp-de-r-00724-por-acao-data-com-em-17-12"
+  ],
+  "vn_bmob": [
+   "Visno Invest — JCP da Bemobi",
+   "https://visnoinvest.com.br/news/17077/bemobi-bmob3-aprova-jcp-de-r-02877-por-acao-data-com-em-16-12"
+  ],
+  "isd_hype": [
+   "IstoÉ Dinheiro — JCP da Hypera",
+   "https://istoedinheiro.com.br/hypera-hype3-jcp-185-milhoes-dezembro-2026"
   ]
  }
 }
