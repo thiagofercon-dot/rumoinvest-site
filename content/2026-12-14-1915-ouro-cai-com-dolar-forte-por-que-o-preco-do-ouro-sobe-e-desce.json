@@ -1,0 +1,185 @@
+{
+ "slug": "ouro-cai-com-dolar-forte-por-que-o-preco-do-ouro-sobe-e-desce",
+ "title": "Ouro em queda: por que dólar forte e juros altos derrubam o metal",
+ "subtitle": "O ouro recuou 1,45% nesta segunda, e a prata caiu 3,6%. Entenda por que um ativo visto como proteção também perde valor.",
+ "sentiment": "Alerta",
+ "meta": "Ouro em queda: entenda como juros nos EUA e dólar forte mexem com o preço do metal e veja quanto isso representa em reais num exemplo simples.",
+ "focus_kw": "ouro em queda",
+ "tags": [
+  "ouro em queda",
+  "preço do ouro hoje",
+  "como investir em ouro",
+  "juros nos EUA",
+  "dólar hoje"
+ ],
+ "sources": [
+  {
+   "t": "Federal Reserve (EUA): calendário e decisões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Queda do ouro",
+  "ref": "14/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório de tendências novo no Drive em 14/12 19:15)",
+ "source_topic": "Ouro em queda com dólar forte e juros nos EUA",
+ "image": "assets/covers/ouro-cai-com-dolar-forte-por-que-o-preco-do-ouro-sobe-e-desce.jpg",
+ "image_alt": "Barras de ouro sobre mesa escura com gráfico em queda ao fundo",
+ "canva_media_id": "MAHdvqTIpX0",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **ouro em queda** chamou atenção nesta segunda (14/12): o contrato para fevereiro na bolsa de Nova York recuou **1,45%**, a US$ 3.689,60 por onça-troy (cerca de 31 gramas). A prata para março caiu 3,6%."
+  },
+  {
+   "type": "h2",
+   "text": "Os dois motivos do dia"
+  },
+  {
+   "type": "p",
+   "text": "**Juros nos EUA.** O Federal Reserve subiu a taxa em 9/12, para a faixa de 4% a 4,25% ao ano, e o mercado espera novas altas. O ouro não paga juros nem dividendos. Quando os títulos americanos pagam mais, guardar o metal fica menos atraente."
+  },
+  {
+   "type": "p",
+   "text": "**Dólar forte.** O ouro é cotado em dólar. Com a moeda americana no maior nível em 21 meses, o metal fica mais caro para quem usa outras moedas, o que tende a esfriar a procura. Entenda o sinal do Fed no [gráfico de pontos](#materia-grafico-de-pontos-do-fed-o-que-e-o-dot-plot-e-por-que-mexe-com-as-bolsas)."
+  },
+  {
+   "type": "h2",
+   "text": "E o preço em reais?"
+  },
+  {
+   "type": "p",
+   "text": "Para o brasileiro, pesam duas variações ao mesmo tempo: a do ouro em dólar e a do dólar em reais. Nesta segunda, o dólar subiu 0,41%, para cerca de R$ 5,77, o que amorteceu parte da queda."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em ouro",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo e simplificado**, sem taxas, impostos ou diferença de horário entre as cotações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Resultado sobre R$ 100"
+     ],
+     "rows": [
+      [
+       "Só a queda do ouro (1,45%)",
+       "R$ 98,55"
+      ],
+      [
+       "Só a alta do dólar (0,41%)",
+       "R$ 100,41"
+      ],
+      [
+       "As duas juntas",
+       "cerca de R$ 98,95"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Proteção não é garantia"
+  },
+  {
+   "type": "p",
+   "text": "O ouro costuma ser procurado em momentos de medo, mas não sobe em toda crise. Ele oscila, pode passar longos períodos parado ou em queda e não gera renda. É diferente de ativos que distribuem proventos, como ações pagadoras de dividendos (BBAS3, TAEE4) ou fundos imobiliários (MXRF11, GARE11), que também têm risco."
+  },
+  {
+   "type": "h2",
+   "text": "Como se chega ao ouro"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fundos e ETFs que acompanham o metal, com taxas próprias.",
+    "Ouro físico, que envolve custo de guarda, segurança e diferença entre preço de compra e de venda.",
+    "Em todos os casos, confira custos, imposto, liquidez e se a instituição é autorizada."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar o ouro como reserva de emergência: para isso há opções de menor oscilação ([veja quais](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)).",
+    "Comprar só porque subiu ou vender no susto porque caiu.",
+    "Esquecer o efeito do câmbio."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nesta terça saem nos EUA os preços ao produtor (PPI), outro dado que pode mexer com as apostas de juros. Rentabilidade passada não garante resultados futuros, e este texto não é recomendação de investimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: preço do ouro",
+   "center": "Ouro",
+   "branches": [
+    {
+     "label": "Juros nos EUA",
+     "items": [
+      "Títulos pagam mais",
+      "Ouro não rende juros"
+     ]
+    },
+    {
+     "label": "Dólar",
+     "items": [
+      "Cotação em dólar",
+      "Efeito em reais"
+     ]
+    },
+    {
+     "label": "Acesso",
+     "items": [
+      "ETFs e fundos",
+      "Metal físico"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Oscilação",
+      "Custos e liquidez"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Por que o ouro cai quando os juros sobem?",
+     "a": "Porque ele não paga juros. Com títulos rendendo mais, parte dos investidores prefere os títulos."
+    },
+    {
+     "q": "Dólar mais alto sempre protege quem tem ouro no Brasil?",
+     "a": "Não. Ele pode compensar parte da queda em dólar, mas as duas variações também podem ir na mesma direção."
+    },
+    {
+     "q": "O ouro é investimento seguro?",
+     "a": "Nenhum ativo é livre de risco. O preço do ouro oscila e pode gerar perda."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como o dólar alto afeta o seu bolso](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos) e [por que o dólar do banco difere da PTAX](#materia-ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente)."
+  }
+ ],
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "19:15"
+}

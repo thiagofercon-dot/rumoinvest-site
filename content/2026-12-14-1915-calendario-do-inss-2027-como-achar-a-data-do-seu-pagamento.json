@@ -1,0 +1,272 @@
+{
+ "slug": "calendario-do-inss-2027-como-achar-a-data-do-seu-pagamento",
+ "title": "Calendário do INSS 2027: como achar a data do seu pagamento passo a passo",
+ "subtitle": "O primeiro pagamento da folha de 2027 começa em 25 de janeiro. Veja as datas pelo final do benefício e como se organizar até lá.",
+ "sentiment": "Neutro",
+ "meta": "Calendário do INSS 2027: veja as datas de janeiro pelo final do benefício, como consultar no Meu INSS ou no 135 e como organizar o orçamento.",
+ "focus_kw": "calendário do INSS 2027",
+ "tags": [
+  "calendário INSS 2027",
+  "pagamento INSS janeiro",
+  "Meu INSS",
+  "aposentadoria",
+  "salário mínimo 2027"
+ ],
+ "sources": [
+  {
+   "t": "INSS: calendário de pagamentos de 2027",
+   "url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Calendário do INSS 2027",
+  "ref": "14/12"
+ },
+ "source_doc": "Pesquisa própria do Claude (sem relatório de tendências novo no Drive em 14/12 19:15)",
+ "source_topic": "Calendário de pagamentos do INSS de 2027",
+ "image": "assets/covers/calendario-do-inss-2027-como-achar-a-data-do-seu-pagamento.jpg",
+ "image_alt": "Casal de aposentados conferindo o celular e anotando em um caderno na cozinha",
+ "canva_media_id": "MAHdvrNoGeI",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **calendário do INSS 2027** já foi divulgado e vale para cerca de 35 milhões de beneficiários. A regra para achar a sua data é simples, mas um detalhe confunde muita gente: o número que conta."
+  },
+  {
+   "type": "h2",
+   "text": "Qual número olhar"
+  },
+  {
+   "type": "p",
+   "text": "Vale o **último número do benefício antes do traço**. O dígito verificador, que vem depois do traço, não conta, e o CPF também não. No número fictício 123.456.789-0, o final considerado é o **9**."
+  },
+  {
+   "type": "h2",
+   "text": "Datas de janeiro de 2027"
+  },
+  {
+   "type": "p",
+   "text": "**Quem recebe até um salário mínimo:**"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Final",
+    "Data"
+   ],
+   "rows": [
+    [
+     "1",
+     "25/01"
+    ],
+    [
+     "2",
+     "26/01"
+    ],
+    [
+     "3",
+     "27/01"
+    ],
+    [
+     "4",
+     "28/01"
+    ],
+    [
+     "5",
+     "29/01"
+    ],
+    [
+     "6",
+     "01/02"
+    ],
+    [
+     "7",
+     "02/02"
+    ],
+    [
+     "8",
+     "03/02"
+    ],
+    [
+     "9",
+     "04/02"
+    ],
+    [
+     "0",
+     "05/02"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Quem recebe acima de um salário mínimo:**"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Final",
+    "Data"
+   ],
+   "rows": [
+    [
+     "1 e 6",
+     "01/02"
+    ],
+    [
+     "2 e 7",
+     "02/02"
+    ],
+    [
+     "3 e 8",
+     "03/02"
+    ],
+    [
+     "4 e 9",
+     "04/02"
+    ],
+    [
+     "5 e 0",
+     "05/02"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Atenção: os depósitos do começo de janeiro (de 4 a 8/1) ainda são da folha de **dezembro de 2026**. O valor reajustado aparece nos pagamentos do fim de janeiro e início de fevereiro. O piso [deve ir a R$ 1.743](#materia-salario-minimo-2027-de-r-1-743-como-a-conta-fechou-e-o-que-muda), valor que depende do decreto."
+  },
+  {
+   "type": "h2",
+   "text": "Como consultar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Aplicativo ou site **Meu INSS**, com a conta Gov.br: procure o \"Extrato de Pagamento\".",
+    "Telefone **135**, de segunda a sábado, das 7h às 22h, com o CPF em mãos.",
+    "Desconfie de mensagens pedindo senha, código ou taxa para \"liberar\" o pagamento."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Organize o intervalo"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o dinheiro até o próximo depósito",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo.** Um benefício de R$ 1.743 precisa durar quatro semanas. Separando primeiro as contas fixas, o resto vira um limite semanal."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Benefício",
+       "R$ 1.743,00"
+      ],
+      [
+       "Contas fixas (hipótese)",
+       "R$ 1.100,00"
+      ],
+      [
+       "Sobra para o mês",
+       "R$ 643,00"
+      ],
+      [
+       "Limite por semana",
+       "R$ 160,75"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Anote o vencimento das contas perto da sua data. Se o boleto vence antes do depósito, peça a mudança da data ao credor. Vale também medir o [comprometimento de renda](#materia-comprometimento-de-renda-o-que-e-e-como-calcular-o-seu)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Usar o dígito depois do traço para achar a data.",
+    "Contar com o reajuste nos depósitos do começo de janeiro.",
+    "Antecipar o dinheiro com crédito sem olhar os juros."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Se sobrar alguma quantia, comece pela [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro), antes de pensar em ações ou fundos imobiliários. Este texto não é recomendação de investimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: calendário do INSS 2027",
+   "center": "INSS 2027",
+   "branches": [
+    {
+     "label": "Sua data",
+     "items": [
+      "Final antes do traço",
+      "Faixa do benefício"
+     ]
+    },
+    {
+     "label": "Janeiro",
+     "items": [
+      "Começa em 25/01",
+      "Vai até 05/02"
+     ]
+    },
+    {
+     "label": "Consulta",
+     "items": [
+      "Meu INSS",
+      "Telefone 135"
+     ]
+    },
+    {
+     "label": "Orçamento",
+     "items": [
+      "Contas fixas",
+      "Limite semanal",
+      "Reserva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando começa o pagamento da folha de janeiro de 2027?",
+     "a": "Em 25 de janeiro, para quem recebe até um salário mínimo. Acima do piso, em 1º de fevereiro."
+    },
+    {
+     "q": "O final do CPF define a data?",
+     "a": "Não. O que vale é o final do número do benefício, sem o dígito verificador."
+    },
+    {
+     "q": "Como confirmo a minha data?",
+     "a": "Pelo Meu INSS ou pelo telefone 135. Confira sempre no canal oficial."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a [conta do salário mínimo de 2027](#materia-salario-minimo-2027-de-r-1-743-como-a-conta-fechou-e-o-que-muda) e [quanto guardar na reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "category": "educacao",
+ "date": "2026-12-14",
+ "time": "19:15"
+}
