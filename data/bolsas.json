@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "11/12/2026 19:45",
+ "updated": "14/12/2026 06:07",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -49,33 +49,48 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "57.564,61",
-     "v": -3.76
+     "p": "58.683,56",
+     "v": 1.94
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.227,41",
-     "v": -0.88
+     "p": "22.332,37",
+     "v": 0.47
     },
     {
      "t": "Xangai Composto",
-     "p": "3.629,10",
-     "v": -0.65
+     "p": "3.632,59",
+     "v": 0.1
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.064,32",
-     "v": -5.36
+     "p": "5.131,25",
+     "v": 1.32
     }
    ],
-   "fechamento": "11/12/2026"
+   "fechamento": "14/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Diário do Grande ABC (Dow Jones Newswires): Bolsas da Ásia fecham em forte queda, pressionadas por ações de tecnologia e juros nos EUA",
-   "url": "https://www.dgabc.com.br/Noticia/4373693/bolsas-da-asia-fecham-em-forte-queda-pressionadas-por-acoes-de-tecnologia-e-juros-nos-eua",
-   "data": "11/12/2026"
+   "title": "Executive Digest (Lusa): Bolsa de Tóquio fecha com Nikkei a ganhar 1,94%",
+   "url": "https://executivedigest.sapo.pt/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-194/",
+   "data": "14/12/2026"
+  },
+  {
+   "title": "HK MoneyClub (TradingKey): Japan, South Korea Stocks Close Higher",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-close-higher-kospi-gains-1-32-nikkei-225-rises-nearly-2-softbank-jumps-nearly-6/",
+   "data": "14/12/2026"
+  },
+  {
+   "title": "Longbridge (Zhitong): HK Stocks Close (Dec 14)",
+   "url": "https://longbridge.com/en/news/308644329",
+   "data": "14/12/2026"
+  },
+  {
+   "title": "FX168: fechamento dos índices da China em 14/12",
+   "url": "https://www.fx168news.com/express/fastnews/1485391",
+   "data": "14/12/2026"
   },
   {
    "title": "Tribuna de Petrópolis (Estadão Conteúdo/Dow Jones Newswires): Bolsas da Europa fecham em queda com temores sobre juros e IA e tombo do petróleo",
