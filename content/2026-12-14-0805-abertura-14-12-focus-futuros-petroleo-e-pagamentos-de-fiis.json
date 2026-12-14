@@ -1,0 +1,143 @@
+{
+ "capa": "dia",
+ "slug": "abertura-14-12-focus-futuros-petroleo-e-pagamentos-de-fiis",
+ "title": "Bolsa reabre com exterior em alta, petróleo em recuperação e FIIs pagando nesta segunda",
+ "subtitle": "Depois de cair 3% na semana passada, o mercado começa a segunda-feira à espera do Boletim Focus e da ata do Copom, que sai amanhã.",
+ "category": "mercado",
+ "date": "2026-12-14",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 14/12: futuros dos EUA e petróleo sobem, Boletim Focus no radar, ata do Copom na terça e pagamento de rendimentos de FIIs.",
+ "focus_kw": "abertura do mercado hoje 14/12",
+ "tags": [
+  "Abertura de mercado",
+  "Boletim Focus",
+  "Ata do Copom",
+  "Petróleo hoje",
+  "Ibovespa",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 14/12 - 07h (Drive id 1JNhCwNF3s3YNzioo9eqYQGoZRfF8dKYtvWl8yyZBC_E)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Futuros dos EUA e petróleo sobem na manhã desta segunda",
+  "Ibovespa parte dos 165.174 pontos, após cair 3% na semana",
+  "MXRF11, HGLG11 e outros FIIs pagam rendimentos hoje"
+ ],
+ "image": "assets/covers/abertura-14-12-focus-futuros-petroleo-e-pagamentos-de-fiis.jpg",
+ "image_alt": "Xícara de café e jornal dobrado junto a uma janela com vista para prédios ao amanhecer",
+ "canva_media_id": "MAHds36jj_k",
+ "body": [
+  {
+   "type": "p",
+   "text": "A segunda-feira (14/12) começa com um alívio vindo de fora. Na manhã de hoje, os **futuros das bolsas americanas** (contratos que indicam a direção antes da abertura) subiam, e o **petróleo** se recuperava da queda forte de sexta. Por aqui, o termômetro segue em **Alerta**: há cautela com as contas públicas e uma semana decisiva para os juros."
+  },
+  {
+   "type": "h2",
+   "text": "De onde a Bolsa parte"
+  },
+  {
+   "type": "p",
+   "text": "O **Ibovespa**, principal índice da B3, fechou sexta-feira (11/12) aos **165.174 pontos**, queda de **0,24%** no dia e de **3%** na semana. No ano, ainda acumula alta de **2,51%**. O **dólar** encerrou a **R$ 5,75**. O mercado à vista abre às 10h."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo respira"
+  },
+  {
+   "type": "p",
+   "text": "O **Brent**, referência internacional, subia cerca de **1%** cedo, na casa dos **US$ 85** o barril, depois de cair perto de **6%** na sexta. Isso interessa a quem acompanha **PETR4**, **PETR3** e **PRIO3**, ações que costumam reagir ao preço do barril. Uma melhora de manhã, porém, não garante como o dia vai terminar."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-14-12-focus-futuros-petroleo-e-pagamentos-de-fiis-1.jpg",
+   "alt": "Avenida arborizada com torres comerciais espelhadas ao nascer do sol"
+  },
+  {
+   "type": "h2",
+   "text": "Agenda: Focus hoje, ata amanhã"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Hoje, por volta das 8h25",
+     "Boletim Focus",
+     "Projeções do mercado para inflação, juros e câmbio"
+    ],
+    [
+     "Hoje, 23h",
+     "Produção industrial da China",
+     "Pode mexer com minério de ferro e exportadoras"
+    ],
+    [
+     "Terça, 15/12",
+     "Ata do Copom",
+     "Explica a decisão sobre a Selic, hoje em 13,75% ao ano"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **ata do Copom** é o documento em que o comitê de juros do Banco Central detalha sua decisão. Entenda [o que ela pode mudar no Tesouro e no CDB](#materia-ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "Dia de rendimento para fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "Hoje pagam rendimentos os FIIs **MXRF11** (R$ 0,095 por cota), **HGLG11** (R$ 1,17), **KNRI11** (R$ 1,10), **VISC11** (R$ 0,84) e **XPLG11** (R$ 0,82). Só recebe quem tinha as cotas na data-com, **30/11**: comprar hoje não dá direito a esse pagamento. Esta segunda também é a data marcada para a incorporação do **LVBI11** pelo **HGLG11**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-14-12-focus-futuros-petroleo-e-pagamentos-de-fiis-2.jpg",
+   "alt": "Galpão logístico com docas e caminhões ao amanhecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto cai na conta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: pela cotação de sexta (**R$ 8,53**), **11 cotas de MXRF11** valem **R$ 93,83**, menos de R$ 100. Quem já tinha essas 11 cotas na data-com recebe hoje cerca de **R$ 1,05** (11 x R$ 0,095)."
+    },
+    {
+     "type": "p",
+     "text": "O valor do rendimento pode mudar de um mês para outro, e o preço da cota sobe e desce na Bolsa. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar ao longo do dia"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "As projeções de inflação e Selic no Focus",
+    "Se o petróleo mantém a recuperação",
+    "A reação das ações ligadas a commodities na abertura"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
