@@ -1,0 +1,202 @@
+{
+ "slug": "prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem",
+ "capa": "dia",
+ "title": "Prefixado ou IPCA+? A inflação que faz os dois empatarem hoje",
+ "subtitle": "Com o Prefixado 2032 a 14,32% e o IPCA+ 2032 a inflação mais 7,54%, a conta vira perto de 6,3% ao ano. Veja o que isso significa para R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-14",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Prefixado ou IPCA+? Com as taxas do Tesouro de 14/12, a inflação de equilíbrio fica perto de 6,3% ao ano. Entenda com exemplo em R$ 100.",
+ "focus_kw": "prefixado ou IPCA+",
+ "tags": [
+  "Prefixado ou IPCA+",
+  "Tesouro Direto hoje",
+  "Tesouro IPCA+",
+  "Tesouro Prefixado",
+  "Inflação implícita",
+  "Boletim Focus"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Direto: preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  },
+  {
+   "t": "Banco Central do Brasil: Relatório Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: metas para a inflação",
+   "url": "https://www.bcb.gov.br/controleinflacao/metainflacao"
+  },
+  {
+   "t": "IBGE: IPCA fica em 0,36% em novembro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda na renda fixa)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "1-8wtNLVICvVQJQwN90NrBpB4QfjMAGmJe-F72xAbR_s",
+ "source_topic": "Prefixado 2032 x IPCA+ 2032 em 14/12: inflação de equilíbrio de ~6,3% e Focus de 14/12 (IPCA 2026 a 5,20%)",
+ "image": "assets/covers/prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem.jpg",
+ "image_alt": "Balança de dois pratos com moedas empilhadas de um lado e uma sacola de compras com frutas e verduras do outro",
+ "canva_media_id": "MAHduKvzhSk",
+ "resumo": [
+  "O IPCA+ 2032 e o Prefixado 2032 empatam com inflação perto de 6,3% ao ano",
+  "O mercado projeta IPCA de 5,20% em 2026 e 5,32% em 2027, segundo o Focus",
+  "Acima do ponto de empate, o IPCA+ rende mais; abaixo, o prefixado"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Prefixado ou IPCA+?** A resposta depende de uma conta que dá para fazer em casa: qual inflação faz os dois renderem o mesmo. Na manhã desta segunda (14/12), o **Tesouro Prefixado 2032** pagava **14,32% ao ano** e o **Tesouro IPCA+ 2032**, a inflação mais **7,54% ao ano**. Com essas taxas, o empate fica perto de **6,3% de inflação ao ano**."
+  },
+  {
+   "type": "p",
+   "text": "Foi o primeiro pregão depois da aprovação do pacote fiscal no Congresso, e as taxas mexeram poucos centésimos em relação a sexta. Elas mudam ao longo do dia."
+  },
+  {
+   "type": "h2",
+   "text": "O que cada um promete"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prefixado:** você já sabe a taxa em reais na compra. Se a inflação disparar, seu ganho acima dela encolhe.",
+    "**IPCA+:** paga a inflação oficial (IPCA) mais uma taxa fixa. Você não sabe o total em reais, mas protege o poder de compra se levar até o vencimento."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Onde entra o Boletim Focus"
+  },
+  {
+   "type": "p",
+   "text": "O Focus, pesquisa semanal do Banco Central com o mercado, divulgada hoje, elevou a previsão do IPCA de 2026 pela quarta semana seguida, para **5,20%**. Para 2027, a mediana é de **5,32%** e, para 2028, de **4,02%**. São números abaixo do ponto de empate, mas são previsões e podem mudar. A meta de inflação é de 3%, com teto de 4,5%; em 12 meses até novembro, o IPCA somou **4,82%**."
+  },
+  {
+   "type": "p",
+   "text": "O humor é de **Alerta**: a diferença até os 6,3% não significa que o prefixado seja melhor. Parte dela é o prêmio que o investidor cobra pelo risco de a inflação surpreender."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem-1.jpg",
+   "alt": "Pedestres atravessam uma avenida cercada de prédios espelhados e árvores em São Paulo, em um dia de sol"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um ano, taxas constantes, antes do Imposto de Renda e de outras cobranças. No prefixado, R$ 100 viram **R$ 114,32**. No IPCA+, depende da inflação:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Inflação no ano",
+      "R$ 100 no IPCA+",
+      "Quem rende mais"
+     ],
+     "rows": [
+      [
+       "4,0%",
+       "R$ 111,84",
+       "Prefixado"
+      ],
+      [
+       "5,2%",
+       "R$ 113,13",
+       "Prefixado"
+      ],
+      [
+       "6,3%",
+       "R$ 114,32",
+       "Empate"
+      ],
+      [
+       "8,0%",
+       "R$ 116,14",
+       "IPCA+"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A conta do IPCA+ multiplica, não soma: (1 + inflação) x (1 + 7,54%). O Imposto de Renda vai de 22,5% a 15% sobre o ganho, conforme o prazo, e incide também sobre a parte que só repôs a inflação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cuidados antes de decidir"
+  },
+  {
+   "type": "p",
+   "text": "Os vencimentos não são iguais (janeiro de 2032 no prefixado e agosto de 2032 no IPCA+), por isso o empate é uma aproximação. Nos dois casos, a taxa contratada só vale para quem fica até o fim. Vendendo antes, o preço segue a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo) e pode dar perda. Por isso, a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) pede um título de liquidez e pouca oscilação. Rentabilidade passada não garante resultados futuros, e este texto não é recomendação de investimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: prefixado ou IPCA+",
+   "center": "Empate em 6,3%",
+   "branches": [
+    {
+     "label": "Prefixado 2032",
+     "items": [
+      "14,32% ao ano",
+      "Taxa conhecida",
+      "Sofre com inflação alta"
+     ]
+    },
+    {
+     "label": "IPCA+ 2032",
+     "items": [
+      "IPCA + 7,54%",
+      "Protege o poder de compra"
+     ]
+    },
+    {
+     "label": "Focus",
+     "items": [
+      "2026: 5,20%",
+      "2027: 5,32%"
+     ]
+    },
+    {
+     "label": "Antes de comprar",
+     "items": [
+      "Prazo do dinheiro",
+      "Imposto de Renda",
+      "Venda antecipada"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a inflação de equilíbrio?",
+     "a": "É a inflação que faz um título prefixado e um IPCA+ de prazo parecido renderem o mesmo. O mercado também chama de inflação implícita."
+    },
+    {
+     "q": "Se o Focus prevê menos que 6,3%, o prefixado é certo?",
+     "a": "Não. Previsões mudam, e a inflação de um prazo longo pode ficar acima do esperado hoje."
+    },
+    {
+     "q": "Posso ter os dois?",
+     "a": "Sim, há quem divida o dinheiro para não depender de um único cenário. A escolha depende do seu prazo e da sua tolerância a oscilações."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a [marcação a mercado](#materia-prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo) e veja [onde deixar a reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
