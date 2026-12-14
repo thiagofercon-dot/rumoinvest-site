@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "14/12/2026 06:07",
+ "updated": "14/12/2026 14:44",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,21 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.790,92",
-     "v": -0.79
+     "p": "10.757,71",
+     "v": -0.31
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.268,49",
-     "v": -1.31
+     "p": "25.358,32",
+     "v": 0.17
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.230,29",
-     "v": -0.37
+     "p": "8.216,08",
+     "v": -0.17
     }
    ],
-   "fechamento": "11/12/2026"
+   "fechamento": "14/12/2026"
   },
   {
    "nome": "Ásia",
@@ -93,9 +93,19 @@
    "data": "14/12/2026"
   },
   {
-   "title": "Tribuna de Petrópolis (Estadão Conteúdo/Dow Jones Newswires): Bolsas da Europa fecham em queda com temores sobre juros e IA e tombo do petróleo",
-   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-europa-fecham-em-queda-com-temores-sobre-juros-e-ia-e-tombo-do-petroleo/",
-   "data": "11/12/2026"
+   "title": "finanzen.at: LSE-Handel, FTSE 100 schlussendlich schwächer",
+   "url": "https://www.finanzen.at/nachrichten/aktien/lse-handel-ftse-100-schlussendlich-schwacher-1036841085",
+   "data": "14/12/2026"
+  },
+  {
+   "title": "ARIVA.DE (dpa-AFX): Aktien Frankfurt Schluss, Dax nur wenig erholt vor Zinsentscheidungen",
+   "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903",
+   "data": "14/12/2026"
+  },
+  {
+   "title": "aktiencheck.de: CAC-40-Analyse des Tages",
+   "url": "https://aktiencheck.de/artikel/cac-40-analyse-des-tages-2026-12-14",
+   "data": "14/12/2026"
   },
   {
    "title": "Money Times (Estadão Conteúdo): Bolsas de NY fecham sem direção única, com queda do petróleo e alívio no setor de tecnologia",
