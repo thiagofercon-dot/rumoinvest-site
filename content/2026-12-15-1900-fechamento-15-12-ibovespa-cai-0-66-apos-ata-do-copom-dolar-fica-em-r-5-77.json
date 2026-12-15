@@ -1,0 +1,142 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-15-12-ibovespa-cai-0-66-apos-ata-do-copom-dolar-fica-em-r-5-77",
+ "title": "Ibovespa cai 0,66% após ata do Copom e fecha no menor nível desde janeiro; dólar fica em R$ 5,77",
+ "subtitle": "Bolsa tem o quarto pregão seguido de perdas, aos 162.465 pontos, com juros altos por mais tempo no Brasil e Wall Street no vermelho. Amanhã tem prévia dos PMIs e vendas no varejo dos EUA.",
+ "category": "mercado",
+ "date": "2026-12-15",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Fechamento 15/12: Ibovespa cai 0,66% aos 162.465 pontos, dólar a R$ 5,77 após a ata do Copom; Data-Com de BTLG11 e XPML11 e agenda de amanhã.",
+ "focus_kw": "fechamento de mercado 15/12",
+ "tags": [
+  "Fechamento de mercado",
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Ata do Copom",
+  "BTLG11",
+  "XPML11",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "U.S. Bureau of Labor Statistics: calendário do índice de preços ao produtor (PPI)",
+   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 15/12 - 18h (Drive id 1TJo8OwbJ8wejw0fuzTP0zAcfFeIT4bYWArW0o261a_A)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa cai 0,66%, aos 162.465 pontos, o menor nível desde janeiro",
+  "Dólar fica em R$ 5,77, quase estável, depois de tocar R$ 5,808",
+  "BTLG11 e XPML11 tiveram a Data-Com hoje; pagamento em 22/12"
+ ],
+ "image": "assets/covers/fechamento-15-12-ibovespa-cai-0-66-apos-ata-do-copom-dolar-fica-em-r-5-77.jpg",
+ "image_alt": "Mesa de operações com telas de gráficos de mercado ao entardecer",
+ "canva_media_id": "MAHd1hF1_BI",
+ "body": [
+  {
+   "type": "p",
+   "text": "A terça-feira (15/12) foi de cautela na B3. O **Ibovespa**, principal índice da bolsa, caiu **0,66%** e fechou aos **162.465 pontos**, o menor nível desde 13 de janeiro e o quarto pregão seguido de perdas. O **dólar** terminou quase estável, em leve queda de **0,03%**, a **R$ 5,77**, depois de tocar **R$ 5,808** na máxima do dia. O termômetro do dia é **Alerta**."
+  },
+  {
+   "type": "h2",
+   "text": "Ata do Copom e inflação nos EUA pesaram"
+  },
+  {
+   "type": "p",
+   "text": "O mercado reagiu à **ata do Copom**, o documento que detalha a decisão do Banco Central sobre os juros. O tom foi lido como sinal de **juros elevados por mais tempo** e de atenção ao quadro fiscal. A Selic está em **13,75% ao ano**. Entenda [o que a ata sinaliza para o Tesouro e o CDB](#materia-ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "p",
+   "text": "Lá fora, o índice de preços ao produtor (**PPI**) dos Estados Unidos mostrou queda de **0,1%** no mês e alta de **5,7%** em 12 meses, com o núcleo ainda aquecido. Em Nova York, segundo os balanços do fim do pregão, o **S&P 500** recuou cerca de **1,3%**, o **Dow Jones**, **1,6%**, e a **Nasdaq**, **0,9%**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-15-12-ibovespa-cai-0-66-apos-ata-do-copom-dolar-fica-em-r-5-77-1.jpg",
+   "alt": "Vista aérea do distrito financeiro de São Paulo ao pôr do sol, com a ponte estaiada e edifícios espelhados"
+  },
+  {
+   "type": "p",
+   "text": "Na prática, o dia mostrou como o mercado reage ao que ainda não está decidido: quando os juros devem ficar altos por mais tempo, ativos de risco, como ações, tendem a perder atrativo frente à renda fixa, e o fôlego da bolsa diminui. Por isso, o investidor iniciante costuma acompanhar a **Selic**, o dólar e o noticiário externo antes de olhar a cotação de cada papel. Oscilações de um dia raramente contam a história completa, e comparar com a tendência dos últimos meses ajuda a não decidir no calor do momento."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo e bancos"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** operou perto da mínima de quatro meses, na casa dos US$ 83 o barril, com projeções de excesso de oferta global em 2027. A **PETR4** perdeu **1,29%**, a **R$ 39,04**. O **ouro** avançou cerca de 0,6% como proteção. No cripto, o **Bitcoin** ficou perto de **R$ 261,9 mil**, queda de cerca de 1% em 24 horas."
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários: Data-Com de BTLG11 e XPML11"
+  },
+  {
+   "type": "p",
+   "text": "Hoje foi a **Data-Com** de dois grandes fundos imobiliários: quem tinha cotas até o fim do pregão recebe o rendimento. O **BTLG11** declarou **R$ 0,78 por cota** e o **XPML11**, **R$ 0,92 por cota**, ambos com pagamento em **22/12**. Veja [como funciona a Data-Com](#materia-data-com-de-fiis-como-funciona-o-prazo-para-receber-o-rendimento-de-btlg11-e-xpml11). Também sai em 17/12 a conversão operacional do **LVBI11** no **HGLG11**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-15-12-ibovespa-cai-0-66-apos-ata-do-copom-dolar-fica-em-r-5-77-2.jpg",
+   "alt": "Torre de vidro cercada por palmeiras e jardins ao entardecer"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que a queda significa em R$",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem custos: **R$ 100** que acompanhassem exatamente o Ibovespa hoje terminariam o dia valendo cerca de **R$ 99,34**. Já a Data-Com de um fundo como o XPML11, com rendimento de R$ 0,92 por cota, significa que **uma cota** dá direito a R$ 0,92 em 22/12, independentemente do preço da cota no dia. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar a partir de amanhã"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Quarta (16/12), 8h",
+     "IPC-S da 2ª quadrissemana de dezembro",
+     "Mostra o ritmo da inflação"
+    ],
+    [
+     "Quarta, 9h",
+     "Questionário Pré-Copom",
+     "Expectativas para os juros"
+    ],
+    [
+     "Quarta, 10h30",
+     "Vendas no varejo dos EUA (novembro)",
+     "Mexe com juros e dólar"
+    ],
+    [
+     "Quarta, 11h45",
+     "Prévias dos PMIs dos EUA",
+     "Termômetro da atividade"
+    ],
+    [
+     "Quarta e quinta",
+     "Data-Com de PSSA3 e TOTS3 (16/12); ABEV3, EGIE3 e YDUQ3 (17/12)",
+     "Quem tem as ações até a data recebe os proventos"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
