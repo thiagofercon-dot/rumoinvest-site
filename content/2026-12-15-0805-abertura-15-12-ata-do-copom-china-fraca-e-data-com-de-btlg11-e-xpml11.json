@@ -1,0 +1,147 @@
+{
+ "capa": "dia",
+ "slug": "abertura-15-12-ata-do-copom-china-fraca-e-data-com-de-btlg11-e-xpml11",
+ "title": "Bolsa abre com ata do Copom, China fraca e Data-Com de BTLG11 e XPML11",
+ "subtitle": "Depois de perder os 164 mil pontos, o Ibovespa começa a terça-feira entre o documento do Banco Central, dados de atividade da China e o corte do dividendo de dois FIIs.",
+ "category": "mercado",
+ "date": "2026-12-15",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 15/12: ata do Copom às 8h, dados fracos da China, PPI dos EUA às 10h30 e Data-Com hoje de BTLG11 e XPML11 com pagamento em 22/12.",
+ "focus_kw": "abertura de mercado 15/12 ata do Copom",
+ "tags": [
+  "Ata do Copom",
+  "Ibovespa hoje",
+  "Abertura de mercado",
+  "BTLG11",
+  "XPML11",
+  "Dados da China"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Departamento do Trabalho dos EUA (BLS): índice de preços ao produtor (PPI)",
+   "url": "https://www.bls.gov/ppi/"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 15/12 - 07h (Drive id 1jmSRBq_nlvzYdssrO09O2lsQcmSmBofTdq-zY7TJ-4U)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa parte de 163.550 pontos, após cair 0,98% na segunda",
+  "Ata do Copom sai às 8h e PPI dos EUA, às 10h30",
+  "BTLG11 e XPML11: hoje é a Data-Com, com pagamento em 22/12"
+ ],
+ "image": "assets/covers/abertura-15-12-ata-do-copom-china-fraca-e-data-com-de-btlg11-e-xpml11.jpg",
+ "image_alt": "Mesa de analista com tablet, café e notas de real ao amanhecer",
+ "canva_media_id": "MAHdy4u2Bzs",
+ "body": [
+  {
+   "type": "p",
+   "text": "A terça-feira (15/12) começa com **três assuntos** na mesa do investidor: a **ata do Copom**, divulgada às 8h, os **números fracos de atividade da China** e a **Data-Com** de dois fundos imobiliários. O termômetro segue em **Alerta**."
+  },
+  {
+   "type": "h2",
+   "text": "De onde a Bolsa parte"
+  },
+  {
+   "type": "p",
+   "text": "O **Ibovespa**, principal índice da B3, fechou segunda-feira (14/12) aos **163.550 pontos**, queda de **0,98%**, e perdeu o patamar de 164 mil. O **dólar** encerrou a **R$ 5,77**. Em Nova York, o **S&P 500** recuou **1,15%**, o **Dow Jones**, **1,01%**, e o **Nasdaq**, **1,18%**. A Selic está em **13,75% ao ano**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-15-12-ata-do-copom-china-fraca-e-data-com-de-btlg11-e-xpml11-1.jpg",
+   "alt": "Torres comerciais de São Paulo ao amanhecer, com névoa e o rio ao fundo"
+  },
+  {
+   "type": "h2",
+   "text": "Ata do Copom: o que é e por que importa"
+  },
+  {
+   "type": "p",
+   "text": "A **ata do Copom** é o documento em que o comitê de juros do Banco Central detalha a decisão tomada na reunião, com os argumentos dos diretores e a avaliação do cenário. O mercado lê o texto em busca de pistas sobre os próximos passos da Selic, o que influencia o preço dos títulos do Tesouro e dos fundos de renda fixa. Veja [o que a ata pode mudar no Tesouro e no CDB](#materia-ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "China: atividade abaixo do esperado"
+  },
+  {
+   "type": "p",
+   "text": "Na madrugada, a China divulgou os dados de novembro. A **produção industrial** subiu **4,6%** em 12 meses, abaixo dos 4,8% de outubro. As **vendas no varejo** avançaram só **0,5%**, abaixo do que o mercado previa. O **investimento em imóveis** acumula queda de **22,1%** no ano. Como a China é grande compradora de minério de ferro, o resultado mantém a cautela com empresas como **VALE3**, que caiu forte na segunda."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo e agenda do dia"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "8h",
+     "Ata do Copom",
+     "Detalha a decisão sobre a Selic, hoje em 13,75% ao ano"
+    ],
+    [
+     "10h",
+     "Abertura da B3",
+     "Início do pregão regular"
+    ],
+    [
+     "10h30",
+     "PPI dos EUA",
+     "Mede preços no atacado e pode mexer com juros e dólar"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** operava na casa dos **US$ 85** o barril, quase estável, entre a tensão no Oriente Médio e a expectativa de oferta maior em 2027. Isso interessa a quem acompanha **PETR4** e **PRIO3**."
+  },
+  {
+   "type": "h2",
+   "text": "Data-Com hoje: BTLG11 e XPML11"
+  },
+  {
+   "type": "p",
+   "text": "Hoje é a **Data-Com** dos fundos imobiliários **BTLG11** (logística) e **XPML11** (shoppings). Data-Com é o último dia para ter as cotas e ter direito ao rendimento: o **BTLG11** distribui **R$ 0,78 por cota** e o **XPML11**, **R$ 0,92 por cota**, ambos pagos em **22/12**. Quem comprar a partir de amanhã não recebe esse rendimento. Também está no radar a conversão das cotas do **LVBI11** em **HGLG11**, prevista para **17/12**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto cai na conta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: quem tem **100 cotas de XPML11** na Data-Com recebe, em 22/12, cerca de **R$ 92,00** (100 x R$ 0,92), antes de qualquer variação. Com **100 cotas de BTLG11**, seriam **R$ 78,00** (100 x R$ 0,78). Rendimentos de FIIs costumam ser isentos de Imposto de Renda para pessoa física, nas condições da lei."
+    },
+    {
+     "type": "p",
+     "text": "O valor muda de mês para mês, e o preço da cota sobe e desce na Bolsa, geralmente caindo um pouco após a Data-Com. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar ao longo do dia"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O tom da ata do Copom sobre inflação e juros",
+    "A reação de VALE3 e das exportadoras aos dados da China",
+    "O PPI dos EUA, às 10h30, e o efeito no dólar",
+    "Se o Ibovespa recupera os 164 mil pontos"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
