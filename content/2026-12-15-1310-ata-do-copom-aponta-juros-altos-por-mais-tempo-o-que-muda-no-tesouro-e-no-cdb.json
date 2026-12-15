@@ -1,0 +1,174 @@
+{
+ "slug": "ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb",
+ "capa": "dia",
+ "title": "Ata do Copom aponta juros altos por mais tempo: o que muda no Tesouro e no CDB",
+ "subtitle": "O texto divulgado nesta terça (15/12) reforça a Selic em 13,75% ao ano. Veja o que isso significa para R$ 100 na renda fixa.",
+ "category": "renda-fixa",
+ "date": "2026-12-15",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Ata do Copom de 15/12 indica juros altos por mais tempo. Entenda o efeito no Tesouro Selic e no CDB com exemplo em R$ 100.",
+ "focus_kw": "ata do Copom",
+ "tags": [
+  "Ata do Copom",
+  "Selic 13,75%",
+  "Tesouro Selic",
+  "CDB hoje",
+  "Juros futuros",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: atas do Copom",
+   "url": "https://www.bcb.gov.br/publicacoes/atascopom"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (Imposto de Renda na renda fixa)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "pesquisa-web-renda-fixa",
+ "source_topic": "Ata do Copom de 15/12 (reunião de 8 e 9/12): juros altos por mais tempo e efeito no Tesouro Selic e no CDB",
+ "image": "assets/covers/ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb.jpg",
+ "image_alt": "Mesa com pilhas de notas de real, calculadora e relógio de areia sobre superfície azul-marinho",
+ "canva_media_id": "MAHd0FkLuHs",
+ "resumo": [
+  "A ata do Copom, divulgada em 15/12, reforça a Selic em 13,75% ao ano por mais tempo, segundo a imprensa",
+  "Os juros futuros subiram um pouco após o texto, o que mostra que o mercado não aposta em queda rápida",
+  "Com a Selic alta, o Tesouro Selic e o CDB seguem pagando mais, mas a taxa de hoje não é garantia do futuro"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "A **ata do Copom** foi divulgada às 8h desta terça-feira (15/12) e, segundo a imprensa econômica, o recado é de **juros altos por mais tempo**. O comitê do Banco Central manteve a **Selic em 13,75% ao ano** na reunião de 8 e 9 de dezembro, e o documento detalha como os diretores enxergam o cenário. Para quem investe em renda fixa, a pergunta é simples: o que muda?"
+  },
+  {
+   "type": "h2",
+   "text": "O que a ata sinalizou"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Economia esfriando:** o texto reconhece perda de força da atividade, segundo os veículos que leram o documento.",
+    "**Inflação ainda pressionada:** o comitê cita choques como o clima (El Niño) e o fim da escala 6x1 entre os fatores de pressão sobre os preços.",
+    "**Sem pista de corte:** o tom é de manter a Selic elevada por um período prolongado, sem indicar data para queda."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Esses pontos vêm de reportagens sobre a ata. O texto completo está na página de [atas do Copom](https://www.bcb.gov.br/publicacoes/atascopom), no site do Banco Central. Antes da leitura, nossa [prévia da ata](#materia-ata-do-copom-sai-terca-o-que-muda-no-tesouro-e-no-cdb) explicava o que procurar."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb-1.jpg",
+   "alt": "Vista aérea de avenida arborizada em São Paulo, cercada por prédios de vidro em dia de sol"
+  },
+  {
+   "type": "h2",
+   "text": "Como o mercado reagiu"
+  },
+  {
+   "type": "p",
+   "text": "Os **juros futuros**, que mostram a aposta do mercado para a Selic nos próximos anos, subiram um pouco. No meio do dia, o contrato para janeiro de 2028 estava em **13,585%** (ajuste anterior: 13,605%) e o de janeiro de 2031 em **13,95%** (anterior: 13,94%). Segundo as cotações de mercado, os vencimentos mais longos subiram. Esses números mudam o dia todo. O sinal é que o mercado não espera queda rápida da Selic."
+  },
+  {
+   "type": "h2",
+   "text": "O que isso muda no Tesouro e no CDB"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro Selic e CDB atrelado ao CDI:** acompanham a taxa básica. Enquanto a Selic fica em 13,75%, o rendimento fica alto. Se um dia ela cair, eles passam a render menos.",
+    "**Prefixados:** travam uma taxa na compra. Com juros futuros subindo, os preços desses títulos tendem a cair antes do vencimento, o que pesa para quem vende antes do prazo.",
+    "**Liquidez primeiro:** para a reserva de emergência, o critério continua sendo poder resgatar sem susto. Veja o guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 com a Selic em 13,75%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: uma aplicação que renda exatamente 13,75% ao ano por um ano, sem tarifas e com a taxa constante, o que não é garantido. Os números são arredondados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "R$ 100 aplicados",
+       "R$ 100,00"
+      ],
+      [
+       "Ganho bruto em um ano",
+       "R$ 13,75"
+      ],
+      [
+       "Imposto de Renda (17,5% para prazo de 361 a 720 dias)",
+       "R$ 2,41"
+      ],
+      [
+       "Valor líquido ao final",
+       "R$ 111,34"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A alíquota do Imposto de Renda cai com o prazo, de 22,5% (até 180 dias) a 15% (acima de 720 dias), conforme a [Lei 11.033/2004](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm). Se a Selic mudar, o resultado muda."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cuidados antes de decidir"
+  },
+  {
+   "type": "p",
+   "text": "Taxa alta não é o mesmo que ganho real: a inflação corrói parte do retorno, como mostramos em [prefixado ou IPCA+](#materia-prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem). Compare sempre prazo, liquidez e imposto. Rentabilidade passada não garante resultados futuros, e este texto é informativo, não recomendação de investimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: ata do Copom e renda fixa",
+   "center": "Ata de 15/12",
+   "branches": [
+    {
+     "label": "O que disse",
+     "items": [
+      "Selic em 13,75%",
+      "Juros altos por mais tempo"
+     ]
+    },
+    {
+     "label": "Mercado",
+     "items": [
+      "Juros futuros em leve alta",
+      "Vértices longos sobem"
+     ]
+    },
+    {
+     "label": "Tesouro e CDB",
+     "items": [
+      "Selic e CDI seguem altos",
+      "Prefixado oscila antes do prazo"
+     ]
+    },
+    {
+     "label": "Antes de aplicar",
+     "items": [
+      "Prazo e liquidez",
+      "Imposto de Renda",
+      "Inflação"
+     ]
+    }
+   ]
+  }
+ ]
+}
