@@ -1,0 +1,195 @@
+{
+ "slug": "data-com-de-fiis-como-funciona-o-prazo-para-receber-o-rendimento-de-btlg11-e-xpml11",
+ "title": "Data-Com de FIIs: como funciona o prazo para receber o rendimento de BTLG11 e XPML11",
+ "subtitle": "Hoje (15/12) é a data-com dos dois fundos, com pagamento em 22/12. Entenda o que isso significa antes de olhar para o rendimento.",
+ "sentiment": "Neutro",
+ "meta": "Data-Com de FIIs: entenda o que é, como contar o prazo para receber o rendimento de BTLG11 e XPML11 em 22/12 e os erros comuns, com exemplo em reais.",
+ "focus_kw": "data-com de FIIs",
+ "tags": [
+  "Data-Com FIIs",
+  "BTLG11",
+  "XPML11",
+  "Rendimento de fundos imobiliários",
+  "Como investir em FIIs"
+ ],
+ "sources": [
+  {
+   "t": "B3 — Fundos de Investimento Imobiliário (FII)",
+   "url": "https://www.b3.com.br"
+  },
+  {
+   "t": "CVM — Comissão de Valores Mobiliários",
+   "url": "https://www.gov.br/cvm"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Data-Com de BTLG11 e XPML11",
+  "ref": "15/12"
+ },
+ "source_topic": "Data-Com hoje (15/12) em BTLG11 e XPML11 após fusão HGLG11 + LVBI11",
+ "image": "assets/covers/data-com-de-fiis-como-funciona-o-prazo-para-receber-o-rendimento-de-btlg11-e-xpml11.jpg",
+ "image_alt": "Vista aérea de galpão logístico moderno ao lado de shopping center ao entardecer",
+ "category": "educacao",
+ "date": "2026-12-15",
+ "time": "08:20",
+ "source_doc": "1XgoXXZcCMO3Hh2PM13v1B_O38knaelun8-wEOHBNOps (Relatório de Tendências - 15/12 - 07h20)",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **data-com de FIIs** é o último dia em que quem tem as cotas na carteira garante o direito ao rendimento anunciado. Nesta terça (15/12) é a data-com de **BTLG11** (logística), com R$ 0,78 por cota, e de **XPML11** (shoppings), com R$ 0,92 por cota, ambos com pagamento em **22/12**. Se você leu este texto depois do pregão de hoje, a data já passou; o mesmo raciocínio vale para o próximo rendimento."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a data-com, na prática"
+  },
+  {
+   "type": "p",
+   "text": "Todo mês o fundo imobiliário divulga um comunicado com o valor por cota, a data-com e a data de pagamento. Quem estava com a cota na carteira ao fim do pregão da data-com tem direito. No dia seguinte começa a data **ex**: quem compra a partir dali já compra sem o direito àquele rendimento."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/data-com-de-fiis-como-funciona-1.jpg",
+   "alt": "Átrio interno de shopping center com teto de vidro e palmeiras"
+  },
+  {
+   "type": "h2",
+   "text": "Como o valor chega à sua conta"
+  },
+  {
+   "type": "p",
+   "text": "O pagamento cai na corretora na data informada, nesse caso 22/12, proporcional ao número de cotas. Para quem é pessoa física, a regra geral é de rendimento isento de imposto de renda, desde que o fundo cumpra as condições da lei. Está em debate uma nova cobrança de 5% sobre alguns ganhos **dentro** do fundo, tema explicado em [IR de 5% nos FIIs](#materia-ir-de-5-nos-fiis-como-funciona-a-cobranca-dentro-do-fundo)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do rendimento",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo.** Quem tem 100 cotas de XPML11 recebe 100 × R$ 0,92 = R$ 92,00. Com 100 cotas de BTLG11, recebe 100 × R$ 0,78 = R$ 78,00. Os valores variam todo mês e não são garantidos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fundo",
+      "Rendimento por cota",
+      "100 cotas",
+      "Pagamento"
+     ],
+     "rows": [
+      [
+       "BTLG11",
+       "R$ 0,78",
+       "R$ 78,00",
+       "22/12"
+      ],
+      [
+       "XPML11",
+       "R$ 0,92",
+       "R$ 92,00",
+       "22/12"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que muda no preço da cota"
+  },
+  {
+   "type": "p",
+   "text": "Na data ex, o preço da cota tende a ajustar para baixo perto do valor do rendimento, porque ele já saiu do patrimônio a ser pago. Por isso, comprar só \"para pegar o rendimento\" não cria lucro automático. O que pesa é o fundo (imóveis, inquilinos, vacância) e o preço pago pela cota. A mesma lógica aparece em [dividendos, data-com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  },
+  {
+   "type": "h2",
+   "text": "Atenção ao HGLG11 e ao LVBI11"
+  },
+  {
+   "type": "p",
+   "text": "O HGLG11 incorporou o LVBI11 e prevê a conversão das cotas em **17/12**. Em fusões, o cotista deve acompanhar os comunicados oficiais do fundo e da corretora para entender a relação de troca de cotas. Os fatos oficiais ficam nos sites da B3 e da CVM."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que a data-com é a data do pagamento (são datas diferentes).",
+    "Esquecer que o rendimento não é garantido e muda a cada mês.",
+    "Escolher fundo só pelo percentual de rendimento, sem olhar a qualidade dos imóveis.",
+    "Ignorar o efeito da Selic, que também mexe com os FIIs (veja [Selic e rendimentos](#materia-selic-e-rendimentos-entenda-o-impacto-nos-fundos-imobiliarios-mxrf11-e-gare11))."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Rentabilidade passada não garante resultados futuros, e este texto é educativo, sem recomendação de compra ou venda. Para quem está começando, MXRF11 e GARE11 também são estudados por cotas abaixo de R$ 10, mas o preço baixo não torna o fundo melhor."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: data-com de FIIs",
+   "center": "Data-com",
+   "branches": [
+    {
+     "label": "Datas",
+     "items": [
+      "Data-com",
+      "Data ex",
+      "Pagamento"
+     ]
+    },
+    {
+     "label": "Cálculo",
+     "items": [
+      "Valor por cota",
+      "Quantidade de cotas"
+     ]
+    },
+    {
+     "label": "Preço",
+     "items": [
+      "Ajuste na data ex",
+      "Sem lucro automático"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Rendimento varia",
+      "Ler comunicados",
+      "Fusões e conversões"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é data-com?",
+     "a": "É o último dia para ter a cota na carteira e garantir o direito ao rendimento anunciado."
+    },
+    {
+     "q": "Qual a diferença entre data-com e data ex?",
+     "a": "A data ex é o dia seguinte. Quem compra a partir dela não recebe aquele rendimento."
+    },
+    {
+     "q": "O rendimento dos FIIs é garantido?",
+     "a": "Não. Ele depende do resultado do fundo e muda de mês para mês."
+    },
+    {
+     "q": "Quando o dinheiro cai na conta?",
+     "a": "Na data de pagamento informada no comunicado, que no caso de BTLG11 e XPML11 é 22/12."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como a Selic afeta os FIIs](#materia-selic-e-rendimentos-entenda-o-impacto-nos-fundos-imobiliarios-mxrf11-e-gare11) e [como funcionam dividendos e data-com](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  }
+ ],
+ "canva_media_id": "MAHdy6YGnJ0"
+}
