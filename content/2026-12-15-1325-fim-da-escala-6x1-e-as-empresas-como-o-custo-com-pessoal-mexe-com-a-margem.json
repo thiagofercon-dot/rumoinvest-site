@@ -1,0 +1,210 @@
+{
+ "slug": "fim-da-escala-6x1-e-as-empresas-como-o-custo-com-pessoal-mexe-com-a-margem",
+ "title": "Fim da escala 6x1 e as empresas: como o custo com pessoal mexe com a margem",
+ "subtitle": "Com a jornada de 42 horas e sem corte de salário, a folha de pagamento ganha peso nas contas de empresas da B3. Entenda a margem Ebitda e o que olhar nos balanços.",
+ "category": "educacao",
+ "date": "2026-12-15",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Fim da escala 6x1 e empresas da B3: entenda como o custo com pessoal afeta a margem Ebitda, com exemplo em reais e o que observar nos balanços.",
+ "focus_kw": "fim da escala 6x1 empresas b3",
+ "tags": [
+  "Fim da escala 6x1",
+  "Margem Ebitda",
+  "Custo com pessoal",
+  "Ações B3",
+  "Análise fundamentalista"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Emenda Constitucional nº 141/2026",
+   "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: escala 5x2, o que o empregador deve fazer",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/perguntas-frequentes/escala-5x2/o-que-o-empregador-deve"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Fim da escala 6x1 e impacto em empresas listadas na B3",
+  "ref": "15/12"
+ },
+ "source_doc": "Relatório de Tendências - 15/12 - 12h20 (Drive id 1i4LXMtM7iulobfQLasL99Pk20HqZifwwTLZmZHfHjgA)",
+ "source_topic": "Fim da escala 6x1 e impacto em empresas listadas na B3: custo com pessoal, margem Ebitda e o que observar nos balanços",
+ "image": "assets/covers/fim-da-escala-6x1-e-as-empresas-como-o-custo-com-pessoal-mexe-com-a-margem.jpg",
+ "image_alt": "Equipe de profissionais de jaleco trabalhando em um laboratório de análises moderno e iluminado",
+ "canva_media_id": "MAHd0H1Fmgo",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **fim da escala 6x1** passou a aparecer também nas análises de bancos sobre empresas da B3. A conta é simples de entender: se a jornada cai de 44 para 42 horas semanais **sem redução de salário**, o custo de cada hora trabalhada sobe, e isso pode pesar no lucro de empresas que dependem de muita gente. Neste guia você vê como esse efeito entra na **margem** e o que olhar nos balanços."
+  },
+  {
+   "type": "h2",
+   "text": "O que mudou para as empresas"
+  },
+  {
+   "type": "p",
+   "text": "A Emenda Constitucional 141 reduziu a jornada máxima e proibiu cortar salário por causa disso. Para empresas de serviços, como laboratórios, varejo e saúde, a folha de pagamento é uma parte grande das despesas. Quando o mesmo trabalho precisa ser cumprido em menos horas, a empresa pode contratar mais, reorganizar turnos ou pagar mais horas extras. Qualquer caminho tende a elevar o custo, ao menos no começo."
+  },
+  {
+   "type": "p",
+   "text": "Foi esse raciocínio que apareceu em um relatório público do Itaú BBA, divulgado pela imprensa em 15/12, sobre a Fleury (FLRY3): o banco passou a incluir o aumento dos custos com pessoal nas projeções e estimou que a **margem Ebitda ajustada** cairia de 25,7% (2026) para 23,9% (2028). É uma estimativa de analista, não um fato consumado, e não é recomendação de compra ou venda."
+  },
+  {
+   "type": "h2",
+   "text": "O que é margem Ebitda, sem economês"
+  },
+  {
+   "type": "p",
+   "text": "O **Ebitda** é, de forma simplificada, o resultado operacional da empresa antes de juros, impostos, depreciação e amortização. A **margem Ebitda** é esse resultado dividido pela receita. Ela mostra quanto sobra de cada real vendido depois de pagar o custo de operar o negócio, incluindo salários."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que 1,8 ponto de margem significa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma empresa que vende R$ 100 e tem margem Ebitda de 25,7% fica com R$ 25,70 de resultado operacional. Se a margem cair para 23,9%, ficam R$ 23,90."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Margem Ebitda",
+      "Sobra de cada R$ 100 vendidos"
+     ],
+     "rows": [
+      [
+       "25,7%",
+       "R$ 25,70"
+      ],
+      [
+       "23,9%",
+       "R$ 23,90"
+      ],
+      [
+       "Diferença",
+       "R$ 1,80 (1,8 ponto percentual)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Parece pouco, mas vale sobre toda a receita da empresa, todos os anos. Os números são apenas didáticos."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fim-da-escala-6x1-e-as-empresas-como-o-custo-com-pessoal-mexe-com-a-margem-1.jpg",
+   "alt": "Profissionais caminhando no átrio envidraçado de um edifício corporativo em São Paulo, em dia de sol"
+  },
+  {
+   "type": "h2",
+   "text": "Por que nem toda empresa sente do mesmo jeito"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Peso da folha:** quanto maior a parcela dos custos com pessoal, maior o efeito.",
+    "**Capacidade de repassar preço:** empresas com mais poder de reajuste absorvem melhor.",
+    "**Automação e escala:** operações mais automatizadas dependem menos de horas de trabalho.",
+    "**Contratos:** quem tem receita fixa por contrato tem menos flexibilidade para repassar custo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar nos balanços"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Linha de **despesas com pessoal** em relação à receita, trimestre a trimestre.",
+    "A **margem Ebitda** e se a empresa explica mudanças por custo de pessoal.",
+    "Comentários da administração sobre escala, contratações e reajustes.",
+    "Se a política de **dividendos** foi mantida, já que o lucro é a base do pagamento."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para quem segue a tese de ações baratas (abaixo de R$ 10) e de dividendos, como BBAS3 e TAEE4, custo com pessoal é só um dos fatores: preço, dívida e geração de caixa também contam. Veja o [dividend yield](#materia-dividend-yield-o-que-e-como-calcular-e-por-que-yield-alto-nem-sempre-e-bom-sinal) para entender por que yield alto nem sempre é bom sinal."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que a notícia de um banco equivale a uma ordem de compra ou venda.",
+    "Tratar uma projeção de margem para 2028 como resultado garantido.",
+    "Ignorar que o efeito varia muito entre setores e entre empresas do mesmo setor."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para entender a regra em si, leia [escala 6x1 no STF](#materia-escala-6x1-no-stf-o-que-e-uma-adi-e-o-que-esta-em-jogo-no-julgamento-de-14-12) e o que muda [no salário e nos custos das empresas](#materia-escala-5x2-antecipada-no-varejo-o-que-muda-no-salario-e-nos-custos)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: escala 6x1 e margem das empresas",
+   "center": "Custo com pessoal",
+   "branches": [
+    {
+     "label": "Regra",
+     "items": [
+      "42 h semanais",
+      "Sem corte de salário"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Mais contratação",
+      "Mais hora extra",
+      "Custo maior"
+     ]
+    },
+    {
+     "label": "Margem",
+     "items": [
+      "Ebitda ÷ receita",
+      "Cai se o custo sobe"
+     ]
+    },
+    {
+     "label": "Onde olhar",
+     "items": [
+      "Despesa com pessoal",
+      "Comentário da gestão",
+      "Dividendos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O fim da escala 6x1 reduz o lucro de todas as empresas?",
+     "a": "Não necessariamente. O efeito depende do peso da folha, da capacidade de repassar preços e da organização do trabalho em cada empresa."
+    },
+    {
+     "q": "O que é margem Ebitda?",
+     "a": "É o resultado operacional (antes de juros, impostos, depreciação e amortização) dividido pela receita. Mostra quanto sobra de cada real vendido."
+    },
+    {
+     "q": "Mudança de recomendação de um banco é sinal para comprar ou vender?",
+     "a": "Não. É a opinião de um analista, com premissas próprias, e serve como informação. Decisões de investimento dependem do seu perfil e objetivos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de analisar empresas, garanta a base: monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
