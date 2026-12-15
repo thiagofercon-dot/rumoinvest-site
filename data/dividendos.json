@@ -1,5 +1,5 @@
 {
- "updated": "14/12/2026 07:33",
+ "updated": "15/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -1870,6 +1870,116 @@
    "pg": "2027-12-31",
    "st": "anunciado",
    "f": "isd_hype"
+  },
+  {
+   "t": "CGAS3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.84942082,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "CGAS3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.72,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "CGAS5",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.9343629,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "CGAS5",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.89,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "PETR3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.59366387,
+   "com": "2026-12-21",
+   "pg": "2027-02-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.23172427,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.3619396,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.59366387,
+   "com": "2026-12-21",
+   "pg": "2027-02-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.23172427,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR4",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.3619396,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
   }
  ],
  "fontes": {
@@ -1984,6 +2094,14 @@
   "isd_hype": [
    "IstoÉ Dinheiro — JCP da Hypera",
    "https://istoedinheiro.com.br/hypera-hype3-jcp-185-milhoes-dezembro-2026"
+  ],
+  "md_cgas": [
+   "Meus Dividendos — proventos da Comgás",
+   "https://www.meusdividendos.com/news/cgas3-anuncia-r3476-mi-em-proventos-dividendos-e-jcp-com-pagamento-em-2812"
+  ],
+  "vn_petr": [
+   "Visno Invest — Petrobras: proventos do 3T26",
+   "https://visnoinvest.com.br/news/17030/petrobras-petr4-paga-r-11873-por-acao-em-jcp-e-dividendos-do-3t26"
   ]
  }
 }
