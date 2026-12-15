@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "15/12/2026 14:45",
+ "updated": "15/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "6.984,58",
-     "v": -1.15
+     "p": "6.893,46",
+     "v": -1.3
     },
     {
      "t": "Dow Jones",
-     "p": "48.499,55",
-     "v": -1.01
+     "p": "47.713,51",
+     "v": -1.62
     },
     {
      "t": "Nasdaq",
-     "p": "23.308,75",
-     "v": -1.18
+     "p": "23.106,43",
+     "v": -0.87
     }
    ],
-   "fechamento": "14/12/2026"
+   "fechamento": "15/12/2026"
   },
   {
    "nome": "Europa",
@@ -93,9 +93,14 @@
    "data": "15/12/2026"
   },
   {
-   "title": "AP (Yahoo Finance): How major US stock indexes fared Monday 12/14/2026",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
-   "data": "14/12/2026"
+   "title": "AP (Yahoo Finance): How major US stock indexes fared Tuesday 12/15/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+   "data": "15/12/2026"
+  },
+  {
+   "title": "The Company Chronicle: Stocks close lower: Dow drops 786 points",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
+   "data": "15/12/2026"
   }
  ]
 }
