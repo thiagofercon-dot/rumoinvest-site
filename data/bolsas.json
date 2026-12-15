@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "14/12/2026 19:36",
+ "updated": "15/12/2026 06:15",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -49,48 +49,43 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "58.683,56",
-     "v": 1.94
+     "p": "58.198,21",
+     "v": -0.83
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.332,37",
-     "v": 0.47
+     "p": "22.126,36",
+     "v": -0.92
     },
     {
      "t": "Xangai Composto",
-     "p": "3.632,59",
-     "v": 0.1
+     "p": "3.627,56",
+     "v": -0.14
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.131,25",
-     "v": 1.32
+     "p": "5.010,04",
+     "v": -2.36
     }
    ],
-   "fechamento": "14/12/2026"
+   "fechamento": "15/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Executive Digest (Lusa): Bolsa de Tóquio fecha com Nikkei a ganhar 1,94%",
-   "url": "https://executivedigest.sapo.pt/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-194/",
-   "data": "14/12/2026"
+   "title": "Agência Estado (Diário do Grande ABC): Bolsas da Ásia fecham em baixa, pressionadas por ações de IA e juros nos EUA",
+   "url": "https://www.dgabc.com.br/Noticia/4374369/bolsas-da-asia-fecham-em-baixa-pressionadas-por-acoes-de-ia-e-juros-nos-eua",
+   "data": "15/12/2026"
   },
   {
-   "title": "HK MoneyClub (TradingKey): Japan, South Korea Stocks Close Higher",
-   "url": "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-close-higher-kospi-gains-1-32-nikkei-225-rises-nearly-2-softbank-jumps-nearly-6/",
-   "data": "14/12/2026"
+   "title": "HK MoneyClub (TradingKey): Japan, South Korea Stocks Close Lower as Kospi Falls 2.36%",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/15/japan-south-korea-stocks-close-lower-as-kospi-falls-2-36-sk-hynix-drops-over-3/",
+   "data": "15/12/2026"
   },
   {
-   "title": "Longbridge (Zhitong): HK Stocks Close (Dec 14)",
-   "url": "https://longbridge.com/en/news/308644329",
-   "data": "14/12/2026"
-  },
-  {
-   "title": "FX168: fechamento dos índices da China em 14/12",
-   "url": "https://www.fx168news.com/express/fastnews/1485391",
-   "data": "14/12/2026"
+   "title": "Longbridge (Zhitong): HK Stocks Close (Dec 15)",
+   "url": "https://longbridge.com/en/news/308774057",
+   "data": "15/12/2026"
   },
   {
    "title": "finanzen.at: LSE-Handel, FTSE 100 schlussendlich schwächer",
