@@ -1,5 +1,5 @@
 {
- "updated": "15/12/2026 07:40",
+ "updated": "16/12/2026 07:45",
  "itens": [
   {
    "t": "GARE11",
@@ -1980,6 +1980,39 @@
    "pg": "2027-03-22",
    "st": "anunciado",
    "f": "vn_petr"
+  },
+  {
+   "t": "RDOR3",
+   "n": "Rede D'Or",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.18457182064,
+   "com": "2026-12-17",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "im_1512"
+  },
+  {
+   "t": "FRAS3",
+   "n": "Frasle Mobility",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.27494,
+   "com": "2026-12-17",
+   "pg": "2027-01-25",
+   "st": "anunciado",
+   "f": "im_1512"
+  },
+  {
+   "t": "BTLG11",
+   "n": "BTG Pactual Logística",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.81,
+   "com": "2026-12-15",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "inv10fii"
   }
  ],
  "fontes": {
@@ -2102,6 +2135,14 @@
   "vn_petr": [
    "Visno Invest — Petrobras: proventos do 3T26",
    "https://visnoinvest.com.br/news/17030/petrobras-petr4-paga-r-11873-por-acao-em-jcp-e-dividendos-do-3t26"
+  ],
+  "im_1512": [
+   "InfoMoney — Tim, Vivo, Cemig, BradSaúde, Rede D’Or e mais empresas anunciam proventos (15/12/2026)",
+   "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/"
+  ],
+  "inv10fii": [
+   "Investidor10 — agenda de dividendos de FIIs, dezembro de 2026",
+   "https://investidor10.com.br/fiis/dividendos/2026/dezembro/"
   ]
  }
 }
