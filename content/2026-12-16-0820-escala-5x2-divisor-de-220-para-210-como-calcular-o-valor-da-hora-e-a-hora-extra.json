@@ -1,0 +1,206 @@
+{
+ "slug": "escala-5x2-divisor-de-220-para-210-como-calcular-o-valor-da-hora-e-a-hora-extra",
+ "title": "Escala 5x2: divisor de 220 para 210, como calcular o valor da hora e a hora extra",
+ "subtitle": "Com a jornada de 42 horas em vigor desde 16/12, o valor da sua hora de trabalho sobe sem mexer no salário mensal. Veja a conta passo a passo, com exemplo em reais.",
+ "category": "educacao",
+ "date": "2026-12-16",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Escala 5x2 em vigor: entenda o divisor 210, como calcular o valor da hora e da hora extra com exemplo em reais, passo a passo e sem economês.",
+ "focus_kw": "escala 5x2 divisor 210",
+ "tags": [
+  "Escala 5x2",
+  "Divisor 210",
+  "Valor da hora",
+  "Hora extra",
+  "Jornada de 42 horas",
+  "Como calcular hora extra"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Emenda Constitucional nº 141/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: escala 5x2",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/escala-5x2"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Escala 5x2 e redução da jornada para 42 horas",
+  "ref": "16/12"
+ },
+ "source_doc": "Relatório de Tendências - 16/12 - 07h20 (Drive id 1VOEHl345-4-lBC8IXyq_xFrA36nQNaYxm8jfi546ahE)",
+ "source_topic": "Escala 5x2 e jornada de 42 horas: divisor do salário-hora (220 para 210), cálculo do valor da hora e da hora extra",
+ "image": "assets/covers/escala-5x2-divisor-de-220-para-210-como-calcular-o-valor-da-hora-e-a-hora-extra.jpg",
+ "image_alt": "Relógio de parede e xícara de café sobre mesa de escritório com janela ao fundo",
+ "canva_media_id": "MAHd42CjEsU",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **escala 5x2** começou a valer em 16/12 com jornada máxima de 42 horas semanais, duas folgas na semana e **sem corte de salário**. Se você é mensalista, o contracheque continua igual, mas o **valor da sua hora** muda, e é ele que entra no cálculo da hora extra. Neste guia você aprende a conta em poucos passos."
+  },
+  {
+   "type": "h2",
+   "text": "O que mudou desde 16/12"
+  },
+  {
+   "type": "p",
+   "text": "A Emenda Constitucional 141/2026 reduz a jornada semanal máxima de 44 para 42 horas na primeira etapa. Segundo o calendário divulgado pelo governo e pela imprensa, a segunda etapa leva a jornada a 40 horas em 16/12/2027. A regra proíbe reduzir o salário por causa da mudança: você trabalha menos horas pelo mesmo valor mensal."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o divisor e por que ele muda"
+  },
+  {
+   "type": "p",
+   "text": "O **divisor** é o número pelo qual se divide o salário mensal para chegar ao valor de uma hora de trabalho. Ele acompanha a jornada: com 44 horas semanais o divisor era **220**; com 42 horas passa a ser **210**; com 40 horas será **200**. Em termos simples, é a jornada semanal multiplicada por 5."
+  },
+  {
+   "type": "p",
+   "text": "Como o salário mensal é o mesmo e o divisor diminui, a hora de trabalho fica mais cara. É uma consequência matemática da regra, não um aumento de salário."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta da hora e da hora extra",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** salário mensal de R$ 3.000. A hora é o salário dividido pelo divisor. A hora extra, no mínimo, tem adicional de 50% sobre o valor da hora."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Jornada",
+      "Divisor",
+      "Valor da hora",
+      "Hora extra (+50%)"
+     ],
+     "rows": [
+      [
+       "44 horas (até 15/12)",
+       "220",
+       "R$ 13,64",
+       "R$ 20,45"
+      ],
+      [
+       "42 horas (desde 16/12)",
+       "210",
+       "R$ 14,29",
+       "R$ 21,43"
+      ],
+      [
+       "40 horas (16/12/2027)",
+       "200",
+       "R$ 15,00",
+       "R$ 22,50"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Passo a passo: R$ 3.000 ÷ 210 = R$ 14,29 (valores arredondados). Multiplicando por 1,5, a hora extra fica em R$ 21,43. Os números são apenas didáticos; convenções coletivas podem prever percentuais maiores."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-5x2-divisor-de-220-para-210-como-calcular-o-valor-da-hora-e-a-hora-extra-1.jpg",
+   "alt": "Trabalhadores caminhando por avenida arborizada do centro financeiro de São Paulo sob luz clara da manhã"
+  },
+  {
+   "type": "h2",
+   "text": "Quem ganha por hora ou por tarefa"
+  },
+  {
+   "type": "p",
+   "text": "Para quem recebe por hora, dia ou tarefa, o valor unitário também precisa ser ajustado para que a renda do mês não caia. Veja os detalhes em [escala 5x2 para quem ganha por hora](#materia-escala-5x2-para-quem-ganha-por-hora-novo-valor-e-prazo-no-esocial)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns na hora de calcular"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Usar o divisor antigo (220) depois de 16/12: o valor da hora fica menor do que o correto.",
+    "Achar que o salário mensal sobe: o que muda é o valor da hora, não o contracheque base.",
+    "Esquecer que convenção coletiva mais favorável continua valendo.",
+    "Misturar horas extras com horas da jornada compensada por acordo."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para quem investe"
+  },
+  {
+   "type": "p",
+   "text": "Quando a hora fica mais cara, empresas que dependem de muita mão de obra podem ter custos maiores, e analistas já incluem isso nas projeções. Entenda esse efeito em [como o custo com pessoal mexe com a margem das empresas](#materia-fim-da-escala-6x1-e-as-empresas-como-o-custo-com-pessoal-mexe-com-a-margem). Isso é informação, não recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: escala 5x2 e valor da hora",
+   "center": "Escala 5x2",
+   "branches": [
+    {
+     "label": "Regra",
+     "items": [
+      "42 horas semanais",
+      "Duas folgas",
+      "Sem corte de salário"
+     ]
+    },
+    {
+     "label": "Divisor",
+     "items": [
+      "220 antes",
+      "210 agora",
+      "200 em 2027"
+     ]
+    },
+    {
+     "label": "Conta",
+     "items": [
+      "Salário ÷ divisor",
+      "Hora extra +50%"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Horistas ajustam o valor",
+      "Acordo coletivo pode ser melhor"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o valor da hora",
+   "items": [
+    {
+     "q": "Meu salário mensal aumenta com o divisor 210?",
+     "a": "Não. O salário mensal é mantido. O divisor menor apenas faz o valor da hora, usado em horas extras, ficar maior."
+    },
+    {
+     "q": "Como calculo o valor da hora?",
+     "a": "Divida o salário mensal pelo divisor da jornada: 220 para 44 horas, 210 para 42 horas e 200 para 40 horas."
+    },
+    {
+     "q": "Qual é o adicional mínimo da hora extra?",
+     "a": "A Constituição prevê adicional de, no mínimo, 50% sobre o valor da hora normal. Acordos coletivos podem prever mais."
+    },
+    {
+     "q": "A jornada de 42 horas vale para todos?",
+     "a": "A regra vale para trabalhadores com carteira assinada, com particularidades para alguns regimes especiais. Consulte o Ministério do Trabalho e seu sindicato em caso de dúvida."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Com a conta em mãos, organize o orçamento e monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}

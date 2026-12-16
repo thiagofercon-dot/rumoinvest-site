@@ -1,0 +1,186 @@
+{
+ "slug": "aumento-de-capital-e-diluicao-o-que-muda-para-o-acionista-minoritario-caso-raizen",
+ "title": "Aumento de capital e diluição: o que muda para o acionista minoritário (caso Raízen)",
+ "subtitle": "A Raízen converteu dívida em ações e emitiu bilhões de papéis novos. Entenda o que é diluição, por que ela pesa sobre quem já era dono e o que observar em ações baratas.",
+ "category": "educacao",
+ "date": "2026-12-16",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Aumento de capital e diluição: entenda, com o caso Raízen e exemplo em reais, o que muda para o acionista minoritário e o cuidado com ações baratas.",
+ "focus_kw": "aumento de capital diluição",
+ "tags": [
+  "Aumento de capital",
+  "Diluição acionária",
+  "Raízen",
+  "Ações abaixo de R$ 10",
+  "Acionista minoritário",
+  "Conversão de dívida"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 2,
+  "term": "Homologação do aumento de capital da Raízen",
+  "ref": "16/12"
+ },
+ "source_doc": "Relatório de Tendências - 16/12 - 07h20 (Drive id 1VOEHl345-4-lBC8IXyq_xFrA36nQNaYxm8jfi546ahE)",
+ "source_topic": "Aumento de capital da Raízen: diluição do acionista minoritário, conversão de dívida em ações e cuidados com ações abaixo de R$ 10",
+ "image": "assets/covers/aumento-de-capital-e-diluicao-o-que-muda-para-o-acionista-minoritario-caso-raizen.jpg",
+ "image_alt": "Pizza dividida em fatias sobre uma mesa com prédios ao fundo, representando a divisão da participação",
+ "canva_media_id": "MAHd4772RFk",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **aumento de capital** da Raízen virou assunto em alta porque trocou dívida por ações e multiplicou a quantidade de papéis da empresa. Para quem já era acionista, o efeito é a **diluição**: a fatia de cada um encolhe. Entender essa mecânica ajuda a ler qualquer notícia parecida, inclusive em ações baratas."
+  },
+  {
+   "type": "h2",
+   "text": "O que aconteceu na Raízen"
+  },
+  {
+   "type": "p",
+   "text": "Segundo a imprensa econômica, o resultado preliminar do aumento de capital, divulgado em 10/12, somou cerca de **R$ 32,38 bilhões**. A maior parte, R$ 28,72 bilhões, veio da conversão de dívida em ações; a Shell colocou R$ 3,5 bilhões em dinheiro. As ações novas foram emitidas a R$ 0,25 cada, e a quantidade total de ações passou de cerca de 10,35 bilhões para perto de 140 bilhões. A homologação pelo conselho estava prevista para 16/12; até a publicação, os números finais podem mudar."
+  },
+  {
+   "type": "p",
+   "text": "Na prática, quem emprestava dinheiro à empresa virou sócio, e a participação da Cosan, antes majoritária, caiu para cerca de 3,2%. Nos dias anteriores, os papéis da companhia tiveram forte oscilação, com queda de 12,73% em um pregão."
+  },
+  {
+   "type": "h2",
+   "text": "O que é diluição, sem economês"
+  },
+  {
+   "type": "p",
+   "text": "Cada ação é um pedaço da empresa. Quando a empresa emite ações novas e você não compra mais, o total de pedaços aumenta e o seu pedaço passa a valer **uma fração menor** do todo. A empresa pode ficar mais saudável por causa da dívida menor, mas a sua participação percentual cai."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta da diluição",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma empresa tem 1.000 ações e você tem 10 (1% da empresa). Ela emite 9.000 ações novas para credores e você não participa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Total de ações",
+      "Suas ações",
+      "Sua participação"
+     ],
+     "rows": [
+      [
+       "Antes",
+       "1.000",
+       "10",
+       "1%"
+      ],
+      [
+       "Depois",
+       "10.000",
+       "10",
+       "0,1%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sua fatia caiu de 1% para 0,1%. Se a dívida cortada fizer a empresa valer mais, o valor total pode subir, mas o seu pedaço do bolo é bem menor. Números didáticos, sem relação com qualquer empresa."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/aumento-de-capital-e-diluicao-o-que-muda-para-o-acionista-minoritario-caso-raizen-1.jpg",
+   "alt": "Usina de biocombustível cercada por canaviais verdes sob luz dourada do amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Preço baixo não é sinônimo de barato"
+  },
+  {
+   "type": "p",
+   "text": "Ações abaixo de R$ 10 chamam atenção, mas o preço por ação não diz quanto a empresa vale. O que conta é o **valor de mercado** (preço × total de ações) e a saúde financeira. Uma emissão grande de ações novas pode derrubar o preço unitário sem que a empresa tenha ficado mais barata. Releia também [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) para lembrar do risco de cada classe."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar em notícias de aumento de capital"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quantas ações novas serão emitidas em relação às existentes.",
+    "Preço de emissão comparado ao preço de mercado.",
+    "Se o acionista antigo tem direito de preferência para comprar ações novas.",
+    "Quem são os novos sócios e como fica o controle.",
+    "Para que o dinheiro será usado: pagar dívida, investir ou cobrir prejuízo."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Este conteúdo é educativo e não é recomendação de compra ou venda de nenhum papel. Empresas em reestruturação envolvem risco elevado, e rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: aumento de capital e diluição",
+   "center": "Aumento de capital",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Emissão de ações novas",
+      "Dinheiro ou dívida convertida"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Mais ações no total",
+      "Fatia do antigo sócio cai"
+     ]
+    },
+    {
+     "label": "Proteções",
+     "items": [
+      "Direito de preferência",
+      "Comunicados da empresa"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preço baixo não é barato",
+      "Ler o valor de mercado"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre diluição",
+   "items": [
+    {
+     "q": "Diluição sempre faz a ação cair?",
+     "a": "Não necessariamente. Se o dinheiro ou o corte de dívida melhorar a empresa, o valor total pode subir. Mas a participação de quem não acompanhou a emissão diminui."
+    },
+    {
+     "q": "O que é direito de preferência?",
+     "a": "É a chance que o acionista atual tem de comprar ações novas antes de outras pessoas, na proporção do que já possui, para manter a participação."
+    },
+    {
+     "q": "Converter dívida em ações é bom para a empresa?",
+     "a": "Reduz a dívida e as despesas com juros, o que tende a aliviar o caixa. O custo recai sobre os acionistas antigos, que dividem a empresa com os novos sócios."
+    },
+    {
+     "q": "Ação de centavos é mais barata?",
+     "a": "Não. O preço unitário não mostra o valor da empresa; compare o valor de mercado, a dívida e os resultados."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de olhar ações de empresas em reestruturação, veja o básico em [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}

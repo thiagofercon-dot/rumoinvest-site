@@ -1,0 +1,178 @@
+{
+ "slug": "ibovespa-na-minima-desde-janeiro-por-que-juros-altos-pesam-sobre-a-bolsa",
+ "title": "Ibovespa na mínima desde janeiro: por que juros altos pesam sobre a bolsa",
+ "subtitle": "Com a Selic em 13,75% e o dólar perto de R$ 5,77, a bolsa acumulou perdas. Entenda, com exemplo em reais, como os juros altos competem com as ações.",
+ "category": "educacao",
+ "date": "2026-12-16",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Ibovespa na mínima desde janeiro: entenda por que juros altos, com a Selic em 13,75%, pesam sobre a bolsa e o que observar, com exemplo em reais.",
+ "focus_kw": "ibovespa na mínima juros altos",
+ "tags": [
+  "Ibovespa",
+  "Selic 13,75%",
+  "Juros altos e bolsa",
+  "Dólar hoje",
+  "Renda fixa x ações",
+  "Ata do Copom"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das taxas de juros (Copom/Selic)",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Ibovespa na mínima e dólar a R$ 5,77",
+  "ref": "16/12"
+ },
+ "source_doc": "Relatório de Tendências - 16/12 - 07h20 (Drive id 1VOEHl345-4-lBC8IXyq_xFrA36nQNaYxm8jfi546ahE)",
+ "source_topic": "Ibovespa na mínima desde janeiro e dólar a R$ 5,77: como a Selic em 13,75% compete com a renda variável",
+ "image": "assets/covers/ibovespa-na-minima-desde-janeiro-por-que-juros-altos-pesam-sobre-a-bolsa.jpg",
+ "image_alt": "Arranha-céus do centro financeiro ao amanhecer nublado com notas de real sobre uma mesa em primeiro plano",
+ "canva_media_id": "MAHd4xgfJD0",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Ibovespa na mínima** desde janeiro é o assunto do momento: o índice fechou em 15/12 aos 162.465,66 pontos, queda de 0,66%, e o dólar ficou perto de R$ 5,77. Entre os motivos citados está a Selic em 13,75% ao ano, que torna a renda fixa mais atraente e as ações menos. Veja a lógica por trás disso."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Ibovespa e o que significa mínima"
+  },
+  {
+   "type": "p",
+   "text": "O **Ibovespa** é o principal índice da bolsa brasileira: uma cesta com as ações mais negociadas da B3. Quando ele cai, na média essas ações perderam valor. Dizer que está na **mínima desde janeiro** significa que o nível atual é o mais baixo em quase um ano, e não que a bolsa chegou ao fundo."
+  },
+  {
+   "type": "h2",
+   "text": "Como juros altos competem com as ações"
+  },
+  {
+   "type": "p",
+   "text": "Com a Selic alta, títulos como o Tesouro Selic e CDBs pagam bem e têm risco menor. Para valer a pena, uma ação precisa prometer retorno maior que a renda fixa, e como isso é incerto, os investidores exigem preços mais baixos. Além disso, juros altos encarecem o crédito das empresas e reduzem lucros futuros."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: renda fixa contra ações",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** R$ 1.000 aplicados a uma taxa de 13,75% ao ano rendem cerca de R$ 137,50 em um ano, valor bruto, antes de imposto e taxas. A ação precisa compensar o risco de variar para cima ou para baixo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aplicação",
+      "Risco",
+      "O que esperar"
+     ],
+     "rows": [
+      [
+       "Renda fixa (ex.: Tesouro Selic)",
+       "Menor",
+       "Rendimento próximo da Selic, bruto"
+      ],
+      [
+       "Ações",
+       "Maior",
+       "Pode ganhar mais, mas também perder"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os números são didáticos. A taxa vigente pode mudar a cada reunião do Copom."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O papel do dólar"
+  },
+  {
+   "type": "p",
+   "text": "Quando o investidor estrangeiro prefere ativos mais seguros no exterior, o dólar sobe e a bolsa local sofre. A queda recente em Nova York, onde o S&P 500 recuou 1,30% em 15/12, reforçou esse movimento. Releia o [guia sobre a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja como a [ata do Copom](#materia-ata-do-copom-o-que-e-e-como-ler-o-documento-que-mexe-com-juros-e-bancos) orienta as expectativas de juros."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar sem se deixar levar pelo susto"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Se a queda é de poucos dias ou uma tendência longa.",
+    "A próxima decisão do Copom e o tom da comunicação do Banco Central.",
+    "Dividendos e resultados das empresas que você acompanha.",
+    "Se o seu objetivo é de curto ou de longo prazo."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Bolsa cai e sobe, e rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juros altos e bolsa",
+   "center": "Ibovespa na mínima",
+   "branches": [
+    {
+     "label": "Juros",
+     "items": [
+      "Selic em 13,75%",
+      "Renda fixa atraente"
+     ]
+    },
+    {
+     "label": "Empresas",
+     "items": [
+      "Crédito mais caro",
+      "Lucro futuro menor"
+     ]
+    },
+    {
+     "label": "Dólar",
+     "items": [
+      "Fuga de risco",
+      "Pressão na bolsa"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Olhar o longo prazo",
+      "Reserva antes de ações"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre juros e bolsa",
+   "items": [
+    {
+     "q": "Por que a bolsa cai quando os juros sobem?",
+     "a": "Porque a renda fixa passa a pagar mais com menos risco, e o crédito fica mais caro para as empresas, o que reduz lucros esperados."
+    },
+    {
+     "q": "O que é a mínima do ano?",
+     "a": "É o menor nível do índice em um período. Ela mostra onde o preço está, mas não prevê o que vem depois."
+    },
+    {
+     "q": "Quando a bolsa cai é hora de vender?",
+     "a": "Não há regra única. A decisão depende do seu perfil, dos seus objetivos e do prazo, e este conteúdo não é recomendação."
+    },
+    {
+     "q": "Como o dólar entra nessa conta?",
+     "a": "Dólar alto costuma refletir busca por segurança lá fora, o que pode retirar dinheiro da bolsa brasileira."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de investir em ações, veja o básico em [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
