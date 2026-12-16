@@ -1,0 +1,171 @@
+{
+ "slug": "dolar-descola-do-exterior-o-que-e-o-dxy-e-por-que-o-real-pode-andar-na-contramao",
+ "title": "Dólar descola do exterior: o que é o DXY e por que o real pode andar na contramão",
+ "subtitle": "Em 16/12 o dólar recuou a cerca de R$ 5,76 enquanto o índice global subia. Entenda a diferença, com exemplo em reais e sem economês.",
+ "category": "educacao",
+ "date": "2026-12-16",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Dólar hoje: entenda o que é o DXY e por que o real pode cair mesmo com o dólar forte no mundo. Exemplo em reais e passo a passo para iniciantes.",
+ "focus_kw": "dólar hoje DXY",
+ "tags": [
+  "Dólar hoje",
+  "DXY",
+  "Câmbio",
+  "Vendas no varejo dos EUA",
+  "Como funciona o dólar",
+  "Investir para iniciantes"
+ ],
+ "sources": [
+  {
+   "t": "U.S. Census Bureau: Monthly Retail Trade (vendas no varejo)",
+   "url": "https://www.census.gov/retail/sales.html"
+  },
+  {
+   "t": "Banco Central do Brasil: cotações e boletins",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Dólar hoje: real descola do exterior",
+  "ref": "16/12"
+ },
+ "source_doc": "Relatório de Tendências - 16/12 - 12h20 (Drive id 1lJ-QP3lWRDKrulvCAK_Xc-EO5tP0j_4R7GOLavMal18)",
+ "source_topic": "Dólar hoje descola do exterior (DXY em alta, dólar comercial em queda) e vendas no varejo dos EUA",
+ "image": "assets/covers/dolar-descola-do-exterior-o-que-e-o-dxy-e-por-que-o-real-pode-andar-na-contramao.jpg",
+ "image_alt": "Notas de real brasileiro ao lado de um globo terrestre sobre uma mesa de escritório",
+ "canva_media_id": "MAHd6HLyqsg",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **dólar hoje** nem sempre anda junto com o resto do mundo. Em 16/12, o dólar comercial abriu a R$ 5,79 (alta de 0,4%) e, no fim da manhã, recuava para a faixa de R$ 5,76 (queda de 0,24%), enquanto a moeda americana ganhava força lá fora: o **DXY**, índice que mede o dólar contra outras moedas, subia 0,65%, a 106,409 pontos. Vamos entender por que isso acontece, sem economês."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o DXY e o que ele mostra"
+  },
+  {
+   "type": "p",
+   "text": "O **DXY** (índice do dólar) compara o dólar com uma cesta de moedas de países desenvolvidos, como euro, iene e libra. Quando ele sobe, o dólar está se fortalecendo **no mundo**. Mas o real não faz parte dessa cesta: o câmbio daqui também depende de fatores locais, como juros, contas públicas e fluxo de dinheiro estrangeiro. Por isso é possível ver o DXY subindo e o dólar em reais caindo no mesmo dia."
+  },
+  {
+   "type": "h2",
+   "text": "Por que os EUA divulgam dados que mexem com o câmbio"
+  },
+  {
+   "type": "p",
+   "text": "Nesta quarta, o mercado acompanhava a divulgação das **vendas no varejo dos EUA** (10h30 de Brasília). O indicador, calculado pelo [Census Bureau](https://www.census.gov/retail/sales.html), mede quanto os americanos gastam no comércio. Vendas fortes sugerem economia aquecida e podem reduzir a expectativa de cortes de juros nos EUA; juros altos lá tendem a atrair dinheiro para o dólar. Vendas fracas costumam ter o efeito contrário. Para conhecer outro indicador americano que também mexe com a moeda, leia sobre o [CPI dos EUA](#materia-cpi-dos-eua-o-que-e-a-inflacao-americana-e-por-que-mexe-com-o-dolar)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto uma oscilação muda no seu bolso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo** com os valores do dia: com o dólar a R$ 5,79, uma compra de US$ 100 custa R$ 579,00. Com o dólar a R$ 5,76, a mesma compra custa R$ 576,00, ou seja, R$ 3,00 a menos."
+    },
+    {
+     "type": "p",
+     "text": "Invertendo a conta: R$ 1.000 compram cerca de US$ 172,71 a R$ 5,79 e cerca de US$ 173,61 a R$ 5,76. A diferença parece pequena num dia, mas se acumula quando o câmbio se move por semanas."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/dolar-descola-do-exterior-o-que-e-o-dxy-e-por-que-o-real-pode-andar-na-contramao-1.jpg",
+   "alt": "Pilhas de moedas ao lado de uma ampulheta sobre uma superfície de pedra escura. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Como o dólar chega ao seu dia a dia e à bolsa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Preços:** produtos importados e insumos cotados em dólar ficam mais caros quando a moeda sobe.",
+    "**Juros:** câmbio pressionado pode influenciar a inflação e, por consequência, as decisões do Banco Central sobre a Selic. Veja como a taxa funciona em [O que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes).",
+    "**Empresas:** exportadoras costumam receber em dólar; empresas com dívida em dólar sentem o efeito oposto. É um dos motivos pelos quais ações reagem de forma diferente ao câmbio.",
+    "**Bolsa:** o movimento do dólar e do Ibovespa nem sempre é inverso. Entenda em [por que Ibovespa e dólar andam em sentidos opostos](#materia-bolsa-cai-e-dolar-sobe-por-que-ibovespa-e-dolar-andam-em-sentidos-opostos)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao olhar o câmbio"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que o dólar sobe e cai igual ao DXY: o real tem fatores próprios.",
+    "Tirar conclusões de um único dia: o câmbio oscila durante o pregão e o que vale é a tendência.",
+    "Confundir o dólar comercial com o dólar turismo e com a [PTAX](#materia-ptax-o-que-e-e-por-que-o-dolar-do-banco-e-diferente), que são taxas diferentes.",
+    "Decidir investimentos só pelo câmbio do dia. Este conteúdo é educativo e não é recomendação de compra ou venda."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dólar e DXY",
+   "center": "Dólar hoje",
+   "branches": [
+    {
+     "label": "DXY",
+     "items": [
+      "Dólar contra cesta de moedas",
+      "Mede força global"
+     ]
+    },
+    {
+     "label": "Fatores locais",
+     "items": [
+      "Juros e Selic",
+      "Contas públicas",
+      "Fluxo estrangeiro"
+     ]
+    },
+    {
+     "label": "Dados dos EUA",
+     "items": [
+      "Vendas no varejo",
+      "Inflação (CPI)",
+      "Juros americanos"
+     ]
+    },
+    {
+     "label": "Seu bolso",
+     "items": [
+      "Preço de importados",
+      "Inflação",
+      "Empresas e bolsa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o dólar",
+   "items": [
+    {
+     "q": "O que é o DXY?",
+     "a": "É o índice que compara o dólar com uma cesta de moedas de países desenvolvidos. Ele mostra a força do dólar no mundo, não apenas frente ao real."
+    },
+    {
+     "q": "Por que o dólar pode cair aqui mesmo com o DXY em alta?",
+     "a": "Porque o real depende também de fatores locais, como juros, contas públicas e entrada ou saída de capital estrangeiro. Em 16/12 o dólar comercial recuava no fim da manhã enquanto o DXY subia 0,65%."
+    },
+    {
+     "q": "O que são as vendas no varejo dos EUA?",
+     "a": "É um indicador divulgado pelo Census Bureau que mostra quanto os consumidores americanos gastam no comércio. O mercado usa o dado para avaliar o ritmo da economia e dos juros dos EUA."
+    },
+    {
+     "q": "O dólar do dia vale para investir?",
+     "a": "Uma oscilação diária não define estratégia. Rentabilidade passada não garante resultados futuros; avalie seu perfil e seus objetivos antes de decidir."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda por que o dólar sobe em momentos de aversão a risco em [dólar a R$ 5,77: por que ele sobe quando o mundo foge do risco](#materia-dolar-a-r-5-77-por-que-o-dolar-sobe-quando-o-mundo-foge-do-risco) e veja como o câmbio afeta [preços, juros e investimentos](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+  }
+ ]
+}
