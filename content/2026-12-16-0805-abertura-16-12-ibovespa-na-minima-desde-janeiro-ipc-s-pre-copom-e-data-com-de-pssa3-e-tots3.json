@@ -1,0 +1,143 @@
+{
+ "capa": "dia",
+ "slug": "abertura-16-12-ibovespa-na-minima-desde-janeiro-ipc-s-pre-copom-e-data-com-de-pssa3-e-tots3",
+ "title": "Bolsa abre na mínima desde janeiro: IPC-S, Pré-Copom e Data-Com de PSSA3 e TOTS3",
+ "subtitle": "Depois de quatro quedas seguidas, o Ibovespa encara inflação, expectativas para o Copom e dados do varejo dos EUA, com Selic em 13,75%.",
+ "category": "mercado",
+ "date": "2026-12-16",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 16/12: Ibovespa em 162.465 pts após quatro baixas, dólar a R$ 5,77, IPC-S, Pré-Copom e Data-Com hoje de PSSA3 e TOTS3.",
+ "focus_kw": "abertura de mercado 16/12",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Selic 13,75%",
+  "Dividendos B3",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 16/12 - 07h (Drive id 1QxdIPkjof2SVOIi5A0nnXL_6U26NhnBlD8DOTOnPA4w)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou a 162.465,66 pontos (-0,66%), menor nível desde janeiro",
+  "Hoje: IPC-S às 8h, Pré-Copom às 9h e varejo dos EUA às 10h30",
+  "Data-Com de PSSA3 e TOTS3 hoje, com JCP"
+ ],
+ "image": "assets/covers/abertura-16-12-ibovespa-na-minima-desde-janeiro-ipc-s-pre-copom-e-data-com-de-pssa3-e-tots3.jpg",
+ "image_alt": "Mesa de analista com tablet mostrando gráfico em queda, café e notas de real ao amanhecer",
+ "canva_media_id": "MAHd43Z5aZs",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quarta-feira (16/12) começa com o **Ibovespa** tentando reagir depois de **quatro quedas seguidas**. O termômetro segue em **Alerta**: o índice está no menor nível de fechamento desde janeiro e o investidor tem uma agenda cheia de dados no Brasil e nos Estados Unidos."
+  },
+  {
+   "type": "h2",
+   "text": "De onde a Bolsa parte"
+  },
+  {
+   "type": "p",
+   "text": "O Ibovespa fechou terça-feira (15/12) aos **162.465,66 pontos**, queda de **0,66%**, com volume de **R$ 24,6 bilhões**. O **dólar** terminou a **R$ 5,77**, praticamente estável. Em Nova York, o **S&P 500** caiu **1,30%** (6.893,46 pontos), o **Dow Jones**, **1,62%**, e o **Nasdaq**, **0,87%**. Bancos e petroleiras pesaram: a **PETR4** fechou a **R$ 39,04** (-1,29%) e o **BBAS3**, a **R$ 14,93** (-0,93%)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-16-12-ibovespa-na-minima-desde-janeiro-ipc-s-pre-copom-e-data-com-de-pssa3-e-tots3-1.jpg",
+   "alt": "Vista de São Paulo ao amanhecer, com ponte estaiada, prédios comerciais e névoa sobre o rio"
+  },
+  {
+   "type": "h2",
+   "text": "Juros: Selic em 13,75% e ata em foco"
+  },
+  {
+   "type": "p",
+   "text": "A **Selic**, taxa básica de juros, está em **13,75% ao ano**, e a ata do Copom divulgada na véspera foi lida pelo mercado como cautelosa. Na renda fixa, os títulos do Tesouro refletiram esse tom: o **Tesouro Prefixado 2029** foi negociado entre **13,70% e 13,74% ao ano** e o **Tesouro IPCA+ 2032**, a **IPCA + 7,51% a 7,53%**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que a Selic de 13,75% faz com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: R$ 100 aplicados por um ano em um CDB que paga 100% do CDI (taxa próxima à Selic) chegariam a cerca de **R$ 113,75 brutos**. Com o Imposto de Renda de **17,5%** para prazos de 361 a 720 dias, o resgate líquido ficaria perto de **R$ 111,34**. É a taxa de comparação para qualquer outro investimento. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Agenda do dia"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Horário",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "8h",
+     "IPC-S",
+     "Prévia semanal da inflação ao consumidor"
+    ],
+    [
+     "9h",
+     "Questionário Pré-Copom",
+     "Expectativas do mercado para a próxima reunião do comitê"
+    ],
+    [
+     "10h30",
+     "Vendas no varejo dos EUA",
+     "Mostra a força do consumo e pode mexer com juros e dólar"
+    ],
+    [
+     "11h45",
+     "PMIs preliminares dos EUA",
+     "Indicadores de atividade da indústria e dos serviços"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No Brasil, o Supremo também acompanha a pauta da transição para a **escala 5x2**, tema que mexe com o custo de pessoal das empresas."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos: Data-Com de PSSA3 e TOTS3"
+  },
+  {
+   "type": "p",
+   "text": "Hoje é a **Data-Com** (último dia para ter a ação e ter direito ao provento) de **PSSA3**, com JCP de **R$ 0,530832 por ação**, e de **TOTS3**, com JCP de **R$ 0,16 por ação**. Amanhã (17/12) é a vez de **ABEV3**, **EGIE3** e **YDUQ3**. Exemplo **ilustrativo**: quem tem 100 ações de TOTS3 na Data-Com teria direito a R$ 16,00 de JCP, antes do imposto, pago em 30/12."
+  },
+  {
+   "type": "h2",
+   "text": "FIIs e ações abaixo de R$ 10"
+  },
+  {
+   "type": "p",
+   "text": "**BTLG11** (R$ 95,77) e **XPML11** (R$ 86,04) pagam rendimentos de **R$ 0,78** e **R$ 0,92 por cota** em 22/12. O **GARE11** fechou a R$ 7,75. Entre as ações abaixo de R$ 10, **MGLU3** (R$ 8,81) subiu 3,89%, **CEAB3** (R$ 7,71) ganhou 3,07%, **NATU3** (R$ 3,98) recuou 2,21% e **CSNA3** (R$ 2,54) caiu 5,93%."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Se o Ibovespa segura os 162 mil pontos ou renova a mínima do ano",
+    "A reação do dólar aos dados de varejo dos EUA",
+    "A leitura do mercado sobre o próximo passo da Selic no Pré-Copom",
+    "O desempenho de bancos e petroleiras, que pesaram na véspera"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
