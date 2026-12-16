@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "16/12/2026 06:10",
+ "updated": "16/12/2026 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,21 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.604,86",
-     "v": -1.42
+     "p": "10.496,61",
+     "v": -1.02
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.163,53",
-     "v": -0.77
+     "p": "24.797,21",
+     "v": -1.37
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.124,02",
-     "v": -1.12
+     "p": "8.012,95",
+     "v": -1.37
     }
    ],
-   "fechamento": "15/12/2026"
+   "fechamento": "16/12/2026"
   },
   {
    "nome": "Ásia",
@@ -78,9 +78,9 @@
    "data": "16/12/2026"
   },
   {
-   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em queda com cautela antes de decisões de juros e pressão de bancos",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/15/bolsas-da-europa-fecham-em-queda-com-cautela-antes-de-decisoes-de-juros-e-pressao-de-bancos.html",
-   "data": "15/12/2026"
+   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em queda e estendem perdas com expectativas de apertos pelo BCE e BoE",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/16/bolsas-da-europa-fecham-em-queda-e-estendem-perdas-com-expectativas-de-apertos-pelo-bce-e-boe.html",
+   "data": "16/12/2026"
   },
   {
    "title": "AP (Yahoo Finance): How major US stock indexes fared Tuesday 12/15/2026",
