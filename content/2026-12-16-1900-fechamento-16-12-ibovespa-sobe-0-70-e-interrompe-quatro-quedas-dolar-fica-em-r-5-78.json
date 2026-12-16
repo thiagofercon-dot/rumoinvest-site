@@ -1,0 +1,160 @@
+{
+ "capa": "noite",
+ "slug": "fechamento-16-12-ibovespa-sobe-0-70-e-interrompe-quatro-quedas-dolar-fica-em-r-5-78",
+ "title": "Ibovespa sobe 0,70% e interrompe quatro quedas, aos 163.610 pontos; dólar fecha a R$ 5,78",
+ "subtitle": "Bancos e a recuperação de Wall Street dão fôlego à bolsa, que vinha de mínima desde janeiro; petróleo sobe e Vale recua. Amanhã tem decisões de juros na Europa e Orçamento de 2027 na pauta.",
+ "category": "mercado",
+ "date": "2026-12-16",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "Fechamento 16/12: Ibovespa sobe 0,70% aos 163.610 pontos e interrompe quatro quedas; dólar a R$ 5,776. Veja FIIs, dividendos e a agenda de amanhã.",
+ "focus_kw": "fechamento Ibovespa 16/12",
+ "tags": [
+  "Fechamento de mercado",
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Dividendos",
+  "HGLG11",
+  "LVBI11",
+  "Fundos imobiliários"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 16/12 - 18h (Drive id 16LFT8XZd5TGp3ZMK7Z3AWlur_jMFs1yZQHDnlKU_tT0)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa sobe 0,70%, aos 163.610 pontos, e encerra quatro quedas seguidas",
+  "Dólar fecha a R$ 5,776, alta de 0,08%, com o dólar forte no exterior",
+  "LVBI11 vira HGLG11 amanhã (17/12); PSSA3 e TOTS3 tiveram a Data-Com hoje"
+ ],
+ "image": "assets/covers/fechamento-16-12-ibovespa-sobe-0-70-e-interrompe-quatro-quedas-dolar-fica-em-r-5-78.jpg",
+ "image_alt": "Painel com gráfico em recuperação diante de uma cidade ao entardecer",
+ "canva_media_id": "MAHd7rlkfLs",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quarta-feira (16/12) trouxe alívio técnico à B3. O **Ibovespa**, principal índice da bolsa, subiu **0,70%** e fechou aos **163.610 pontos**, interrompendo uma sequência de quatro pregões de queda. O **dólar** terminou em leve alta de **0,08%**, a **R$ 5,776**, depois de oscilar entre R$ 5,749 e R$ 5,802. O termômetro do dia é **Neutro**. Se você investisse **R$ 100** em algo que acompanhasse o índice, o dia teria somado cerca de R$ 0,70 (exemplo ilustrativo, sem custos)."
+  },
+  {
+   "type": "h2",
+   "text": "O que puxou a bolsa"
+  },
+  {
+   "type": "p",
+   "text": "Os grandes **bancos** subiram e ajudaram o índice, que ainda tem a **Selic em 13,75% ao ano** como pano de fundo (veja [o que a ata do Copom sinaliza](#materia-ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb)). Em Nova York, a recuperação ajudou: **Nasdaq** +1,48%, **S&P 500** +1,16% e **Dow Jones** +0,42%, depois das perdas da véspera. A **Vale (VALE3)** foi na contramão e caiu **1,20%**, a **R$ 54,54**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-16-12-ibovespa-sobe-0-70-e-interrompe-quatro-quedas-dolar-fica-em-r-5-78-1.jpg",
+   "alt": "Porto com guindastes e prédios de uma cidade ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Dólar, petróleo e cripto"
+  },
+  {
+   "type": "p",
+   "text": "O dólar subiu no Brasil acompanhando o avanço da moeda americana no mundo: o **índice DXY**, que mede o dólar frente a uma cesta de moedas, avançou mais de 0,8%, perto de 106,6 pontos. O **petróleo Brent** subiu e passou de **US$ 86 o barril**, com preocupação sobre o transporte marítimo no Golfo. No cripto, o **Bitcoin** rondava **R$ 252 mil** no fim da tarde, em queda, em dia de **US$ 237 milhões em saídas líquidas** de ETFs de criptoativos."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos e fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "Hoje foi o último dia para ter as ações com direito aos **juros sobre capital próprio (JCP)** de **PSSA3** (R$ 0,53 por ação) e **TOTS3** (R$ 0,16 por ação, pagamento em 30/12). A **ALOS3** tem a primeira **Data-Com** em **18/12**, com R$ 0,2919 por ação. Entre os fundos, amanhã (**17/12**) os cotistas do **LVBI11** passam a receber cotas do **HGLG11**: a cada 100 cotas do LVBI11, 73 cotas inteiras do HGLG11 mais uma fração (0,1552), que é vendida em leilão. Já o **KNCR11** informou redução de 9,1% no dividendo. Veja [como funciona a Data-Com](#materia-data-com-de-fiis-como-funciona-o-prazo-para-receber-o-rendimento-de-btlg11-e-xpml11)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-16-12-ibovespa-sobe-0-70-e-interrompe-quatro-quedas-dolar-fica-em-r-5-78-2.jpg",
+   "alt": "Edifícios corporativos iluminados ao anoitecer"
+  },
+  {
+   "type": "table",
+   "head": [
+    "FII",
+    "Cota no fechamento",
+    "Rendimento mais recente"
+   ],
+   "rows": [
+    [
+     "HGLG11",
+     "R$ 142,56",
+     "R$ 1,17 por cota (pago em 14/12)"
+    ],
+    [
+     "XPML11",
+     "R$ 86,04",
+     "R$ 0,92 por cota (pagamento em 22/12)"
+    ],
+    [
+     "BTLG11",
+     "R$ 95,01",
+     "R$ 0,78 por cota (pagamento em 22/12)"
+    ],
+    [
+     "MXRF11",
+     "R$ 8,53",
+     "R$ 0,095 por cota (pago em 14/12)"
+    ],
+    [
+     "GARE11",
+     "R$ 7,75",
+     "R$ 0,083 por cota (pago em 07/12)"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: troca de cotas em R$",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: quem tinha **100 cotas** do LVBI11 passa a ter **73 cotas** do HGLG11. A fração restante, de 0,1552 cota, é vendida em leilão e o valor vem em dinheiro. A troca não é lucro nem prejuízo por si só: o fundo é outro, e o valor de cada cota muda. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar amanhã (17/12)"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "8h",
+     "Relatório de Política Monetária do Banco Central",
+     "Mostra a visão do BC sobre inflação e juros"
+    ],
+    [
+     "9h",
+     "Reunião do CMN e Orçamento de 2027 na CMO",
+     "Pauta fiscal que mexe com juros e dólar"
+    ],
+    [
+     "Manhã",
+     "Decisões de juros do Banco da Inglaterra e do BCE",
+     "Influenciam o dólar e as bolsas"
+    ],
+    [
+     "10h30",
+     "Pedidos de seguro-desemprego nos EUA",
+     "Termômetro do emprego americano"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para o investidor iniciante, o recado é olhar a tendência, e não só o dia: uma alta depois de quatro quedas ainda não muda o quadro de juros altos. Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
