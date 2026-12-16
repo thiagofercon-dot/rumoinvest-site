@@ -1,0 +1,177 @@
+{
+ "slug": "tesouro-selic-mais-0-11-o-que-significa-esse-mais-e-quanto-rendem-r-100",
+ "capa": "dia",
+ "title": "Tesouro Selic paga \"Selic + 0,1096%\": o que significa esse \"mais\" e quanto rendem R$ 100",
+ "subtitle": "A taxa do Tesouro Selic 2031 em 14/12 foi Selic + 0,1096%. Entenda o que é esse acréscimo, como o imposto age e faça a conta ilustrativa com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-16",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Selic 2031 a Selic + 0,1096%: o que é esse acréscimo, como o IR regressivo age e quanto rendem R$ 100 (exemplo ilustrativo).",
+ "focus_kw": "Tesouro Selic",
+ "tags": [
+  "Tesouro Selic",
+  "Selic + 0,1096%",
+  "Renda fixa",
+  "Tesouro Direto",
+  "Imposto de renda renda fixa",
+  "Selic 13,75%"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Tesouro Nacional: Tesouro Transparente, dados do Tesouro Direto",
+   "url": "https://www.tesourotransparente.gov.br/"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (tabela regressiva do Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (relatório de 16/12 12h do Drive sem seção de renda fixa)",
+ "source_topic": "Tesouro Selic 2031 a Selic + 0,1096% (taxa de 14/12): o que é o acréscimo (spread) e conta com R$ 100",
+ "image": "assets/covers/tesouro-selic-mais-0-11-o-que-significa-esse-mais-e-quanto-rendem-r-100.jpg",
+ "image_alt": "Mesa com notas de real, calculadora, caderno aberto e um pequeno cofre sob luz suave",
+ "canva_media_id": "MAHd6E54d0w",
+ "resumo": [
+  "O Tesouro Selic 2031 foi ofertado a Selic + 0,1096% em 14/12, segundo dados do Tesouro Nacional divulgados pela imprensa",
+  "Esse \"mais\" é um pequeno acréscimo sobre a Selic: com a meta em 13,75% ao ano, o título acompanha a taxa básica",
+  "O Imposto de Renda regressivo reduz o ganho: quanto mais tempo parado, menor a alíquota (de 22,5% a 15%)"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Quem abre o Tesouro Direto vê a taxa do **Tesouro Selic** escrita de um jeito estranho: \"Selic + 0,1096%\". Em 14/12/2026, o Tesouro Selic 2031 (vencimento em 01/03/2031) saiu a esse valor, segundo as taxas do Tesouro Nacional publicadas pela imprensa. Mas o que é esse \"mais\"? E quanto isso muda no seu bolso?"
+  },
+  {
+   "type": "h2",
+   "text": "O que é o \"+ 0,1096%\""
+  },
+  {
+   "type": "p",
+   "text": "O Tesouro Selic é um título **pós-fixado**: ele acompanha a **Selic**, a taxa básica de juros do país, hoje em **13,75% ao ano** (meta mantida pelo Copom, conforme o histórico do [Banco Central](https://www.bcb.gov.br/controleinflacao/historicocopom)). O \"+ 0,1096%\" é um pequeno acréscimo (o *spread*) que o Tesouro paga por cima da Selic, e ele muda de um dia para o outro conforme a procura pelos títulos."
+  },
+  {
+   "type": "callout",
+   "text": "**Ponto de atenção:** o acréscimo é pequeno. Quem manda no rendimento do Tesouro Selic é a própria Selic. Se o Copom baixar a taxa no futuro, o título passa a render menos; se subir, rende mais."
+  },
+  {
+   "type": "h2",
+   "text": "A conta com R$ 100 (exemplo ilustrativo)"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no Tesouro Selic por 12 meses",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**: imagine que o título renda 13,75% ao ano durante 12 meses, sem variação. Não é previsão: a Selic pode mudar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Conta",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Ganho bruto",
+       "R$ 100 x 13,75%",
+       "R$ 13,75"
+      ],
+      [
+       "Imposto de Renda (prazo de 361 a 720 dias: 17,5%)",
+       "R$ 13,75 x 17,5%",
+       "R$ 2,41"
+      ],
+      [
+       "Ganho líquido",
+       "R$ 13,75 - R$ 2,41",
+       "R$ 11,34"
+      ],
+      [
+       "Total após 12 meses",
+       "R$ 100 + R$ 11,34",
+       "R$ 111,34"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ficaram de fora a taxa de custódia da B3 e eventuais tarifas da corretora, que reduzem um pouco o resultado. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como o Imposto de Renda age"
+  },
+  {
+   "type": "p",
+   "text": "A [Lei 11.033/2004](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm) define a tabela **regressiva** do IR sobre o ganho na renda fixa: **22,5%** até 180 dias, **20%** de 181 a 360 dias, **17,5%** de 361 a 720 dias e **15%** acima de 720 dias. O imposto é cobrado só sobre o lucro, na hora do resgate ou do vencimento. Por isso, deixar o dinheiro parado por mais tempo reduz a alíquota."
+  },
+  {
+   "type": "h2",
+   "text": "Quando o Tesouro Selic costuma fazer sentido"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Para **reserva de emergência**, porque o preço oscila pouco e o resgate é rápido (D+1 em dias úteis, conforme as regras do Tesouro Direto).",
+    "Para quem quer **entender a Selic** na prática, sem escolher entre prefixado e inflação.",
+    "Para comparar com o CDB: veja [Tesouro Selic ou CDB 100% do CDI](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quer entender por que a Selic está nesse patamar? Leia [Ata do Copom aponta juros altos por mais tempo](#materia-ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb). Para comparar com títulos que travam a taxa, veja [Prefixado ou IPCA+](#materia-prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem). Na mesma data (14/12), o Prefixado 2032 estava em 14,32% ao ano e o IPCA+ 2032 em IPCA + 7,54%, segundo as taxas do Tesouro Nacional publicadas pela imprensa: são títulos com outro tipo de risco, porque o preço deles oscila antes do vencimento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Selic",
+   "center": "Tesouro Selic",
+   "branches": [
+    {
+     "label": "Como rende",
+     "items": [
+      "Acompanha a Selic",
+      "Acréscimo pequeno (+ 0,1096%)",
+      "Meta em 13,75% ao ano"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "Só sobre o lucro",
+      "22,5% até 180 dias",
+      "15% acima de 720 dias"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Selic pode cair",
+      "Custódia da B3 reduz o ganho",
+      "Não é garantia de retorno"
+     ]
+    },
+    {
+     "label": "Para quem",
+     "items": [
+      "Reserva de emergência",
+      "Quem quer simplicidade",
+      "Comparar com CDB"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e informativo, sem recomendação de compra ou venda. Os valores em R$ são exemplos ilustrativos; confira a taxa do dia no Tesouro Direto antes de qualquer decisão."
+  }
+ ]
+}
