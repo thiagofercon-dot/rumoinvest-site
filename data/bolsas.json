@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "16/12/2026 19:38",
+ "updated": "17/12/2026 06:15",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -49,33 +49,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "58.033,11",
-     "v": -0.28
+     "p": "59.765,96",
+     "v": 2.99
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "21.956,81",
-     "v": -0.77
+     "p": "21.872,67",
+     "v": -0.38
     },
     {
      "t": "Xangai Composto",
-     "p": "3.622,14",
-     "v": -0.15
+     "p": "3.616,04",
+     "v": -0.17
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.039,69",
-     "v": 0.59
+     "p": "5.153,66",
+     "v": 2.26
     }
    ],
-   "fechamento": "16/12/2026"
+   "fechamento": "17/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Agência Estado (O Povo): Bolsas da Ásia fecham sem direção única, com ações de tecnologia em alta",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/16/bolsas-da-asia-fecham-sem-direcao-unica-com-acoes-de-tecnologia-em-alta.html",
-   "data": "16/12/2026"
+   "title": "Diário do Grande ABC (com informações da Associated Press): Bolsas da Ásia fecham majoritariamente em alta, puxadas por ações de tecnologia",
+   "url": "https://www.dgabc.com.br/Noticia/4374871/bolsas-da-asia-fecham-majoritariamente-em-alta-puxadas-por-acoes-de-tecnologia",
+   "data": "17/12/2026"
   },
   {
    "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em queda e estendem perdas com expectativas de apertos pelo BCE e BoE",
