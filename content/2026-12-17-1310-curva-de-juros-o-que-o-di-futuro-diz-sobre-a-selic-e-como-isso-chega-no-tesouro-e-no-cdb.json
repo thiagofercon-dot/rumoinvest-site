@@ -1,0 +1,249 @@
+{
+ "slug": "curva-de-juros-o-que-o-di-futuro-diz-sobre-a-selic-e-como-isso-chega-no-tesouro-e-no-cdb",
+ "capa": "dia",
+ "title": "Curva de juros: o que o DI futuro diz sobre a Selic e como isso chega no Tesouro e no CDB",
+ "subtitle": "Em 17/12, o DI para janeiro de 2027 estava em 13,654% e o de janeiro de 2035 em 14,165%. Entenda o que essa curva mostra e faça a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-17",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Curva de juros e DI futuro: o que as taxas de 13,65% a 14,17% dizem sobre a Selic e como afetam Tesouro e CDB. Exemplo com R$ 100 (ilustrativo).",
+ "focus_kw": "curva de juros",
+ "tags": [
+  "Curva de juros",
+  "DI futuro",
+  "Selic 13,75%",
+  "Tesouro Direto",
+  "CDB",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (tabela regressiva do Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (relatório de 17/12 12h do Drive sem seção de renda fixa; taxas do DI do próprio relatório)",
+ "source_topic": "Curva de juros (DI futuro) em 17/12: DI jan/27 13,654% a DI jan/35 14,165% e efeito no Tesouro e no CDB",
+ "image": "assets/covers/curva-de-juros-o-que-o-di-futuro-diz-sobre-a-selic-e-como-isso-chega-no-tesouro-e-no-cdb.jpg",
+ "image_alt": "Mesa com pilhas de notas de real, ampulheta de vidro e caderno aberto em branco com caneta",
+ "canva_media_id": "MAHeAJUK_w4",
+ "resumo": [
+  "Na manhã de 17/12, o DI para janeiro de 2027 estava em 13,654% e o de janeiro de 2035 em 14,165%, segundo a curva divulgada pelo InfoMoney às 11h22",
+  "A curva é a aposta do mercado para os juros futuros: com a Selic em 13,75%, ela fica em torno desse nível e sobe um pouco nos prazos longos",
+  "Ela influencia o preço do Tesouro prefixado e as taxas de CDB, mas não é garantia de rendimento: tudo pode mudar"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Você já ouviu que \"a **curva de juros** subiu\" ou que \"o DI abriu em alta\"? Em 17/12/2026, com a Selic em **13,75% ao ano**, o mercado também olhava o Relatório de Política Monetária do Banco Central, que trouxe projeção de inflação de 5,1% para 2026 e de PIB de 0,7% para 2027, segundo o relatório de mercado do dia. Essas expectativas aparecem de forma bem concreta nas taxas do DI futuro."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o DI futuro e a curva de juros"
+  },
+  {
+   "type": "p",
+   "text": "O **DI futuro** é um contrato negociado na B3 em que o mercado \"aposta\" qual será a taxa média de juros (o CDI, que anda colado na Selic) até uma data futura. Cada vencimento tem uma taxa. Ao colocar todas lado a lado, do mais curto ao mais longo, você desenha a **curva de juros**: um retrato do que o mercado espera para os próximos anos. Para entender a base, veja [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [o que é o CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi)."
+  },
+  {
+   "type": "h2",
+   "text": "A curva de 17/12, vértice por vértice"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Vencimento do DI",
+    "Taxa ao ano (manhã de 17/12)"
+   ],
+   "rows": [
+    [
+     "Janeiro de 2027",
+     "13,654%"
+    ],
+    [
+     "Janeiro de 2028",
+     "13,635%"
+    ],
+    [
+     "Janeiro de 2029",
+     "13,645%"
+    ],
+    [
+     "Janeiro de 2030",
+     "13,805%"
+    ],
+    [
+     "Janeiro de 2031",
+     "13,910%"
+    ],
+    [
+     "Janeiro de 2033",
+     "14,100%"
+    ],
+    [
+     "Janeiro de 2035",
+     "14,165%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os números são da curva divulgada pelo InfoMoney às 11h22, reunida no relatório de mercado do dia. Repare no desenho: nos primeiros anos a taxa fica perto de **13,6%**, próxima da Selic de 13,75%, e só sobe nos prazos mais longos, passando de **14%** a partir de 2033. Em linguagem simples: o mercado não enxergava, naquela manhã, uma queda forte dos juros no curto prazo, e cobrava um pouco mais para os prazos longos."
+  },
+  {
+   "type": "callout",
+   "text": "**Ponto de atenção:** a curva muda ao longo do dia, conforme dados de inflação, decisões de bancos centrais e notícias fiscais. Ela mostra expectativa do mercado, não uma previsão do que vai acontecer."
+  },
+  {
+   "type": "h2",
+   "text": "Como a curva chega no seu bolso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tesouro prefixado:** a taxa do título costuma andar junto com a curva. Se a curva sobe, o preço do título que você já tem cai; se desce, o preço sobe. Só no vencimento você recebe a taxa contratada.",
+    "**Tesouro Selic e CDB pós-fixado:** rendem conforme a Selic e o CDI de cada dia. A curva é só uma pista do que o mercado espera para eles.",
+    "**CDB prefixado:** os bancos olham a curva ao definir a taxa que oferecem. Compare sempre com o que o Tesouro está pagando, como mostramos em [Tesouro Selic ou CDB 100% do CDI](#materia-tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano)."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em duas taxas da curva",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**: imagine que um investimento rendesse, por 12 meses, a taxa do DI de janeiro de 2027 (13,654% ao ano) ou a de janeiro de 2035 (14,165%). Não é uma oferta real nem previsão: produtos de verdade têm taxas, custos e prazos próprios."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "13,654% ao ano",
+      "14,165% ao ano"
+     ],
+     "rows": [
+      [
+       "Ganho bruto sobre R$ 100",
+       "R$ 13,65",
+       "R$ 14,17"
+      ],
+      [
+       "Imposto de Renda (361 a 720 dias: 17,5%)",
+       "R$ 2,39",
+       "R$ 2,48"
+      ],
+      [
+       "Ganho líquido",
+       "R$ 11,26",
+       "R$ 11,69"
+      ],
+      [
+       "Total após 12 meses",
+       "R$ 111,26",
+       "R$ 111,69"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença entre as duas taxas é de poucos centavos por R$ 100 em um ano. O que pesa mais na decisão costuma ser o prazo, o risco de oscilar de preço e a liquidez. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como o Imposto de Renda entra na conta"
+  },
+  {
+   "type": "p",
+   "text": "A [Lei 11.033/2004](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm) define a tabela regressiva do IR na renda fixa: **22,5%** até 180 dias, **20%** de 181 a 360 dias, **17,5%** de 361 a 720 dias e **15%** acima de 720 dias, cobrados só sobre o ganho. Por isso, o prazo muda o resultado líquido mesmo com a mesma taxa."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao olhar a curva"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar a curva como **promessa** de que a Selic vai cair ou subir.",
+    "Comparar uma taxa **bruta** com outra **líquida** de imposto.",
+    "Esquecer que títulos prefixados **oscilam de preço** antes do vencimento."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para ver como a Selic chegou a esse patamar, leia [Ata do Copom aponta juros altos por mais tempo](#materia-ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb) e, para o título pós-fixado, [Tesouro Selic paga Selic + 0,1096%](#materia-tesouro-selic-mais-0-11-o-que-significa-esse-mais-e-quanto-rendem-r-100)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: curva de juros",
+   "center": "Curva de juros (DI)",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Taxas do DI por vencimento",
+      "Aposta do mercado",
+      "Perto da Selic de 13,75%"
+     ]
+    },
+    {
+     "label": "Em 17/12",
+     "items": [
+      "Jan/27: 13,654%",
+      "Jan/31: 13,910%",
+      "Jan/35: 14,165%"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Preço do prefixado",
+      "Taxas de CDB",
+      "Pós-fixados seguem a Selic"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Muda todo dia",
+      "Imposto regressivo",
+      "Não é garantia"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Curva de juros subindo é ruim para quem investe?",
+     "a": "Depende do título. Quem já tem prefixado vê o preço cair se a curva sobe; quem vai investir agora pode encontrar taxas maiores. Quem tem Tesouro Selic é afetado de forma bem menor."
+    },
+    {
+     "q": "O DI futuro é a mesma coisa que a Selic?",
+     "a": "Não. A Selic é a taxa básica definida pelo Copom. O DI futuro mostra o que o mercado espera para o CDI, que anda perto da Selic, em datas futuras."
+    },
+    {
+     "q": "A curva de 17/12 vale para sempre?",
+     "a": "Não. As taxas mudam durante o dia e de um dia para o outro. Os números desta matéria são de 17/12, pela manhã."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quer montar a base antes de olhar taxas?",
+   "text": "Leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e informativo, sem recomendação de compra ou venda. Os valores em R$ são exemplos ilustrativos."
+  }
+ ]
+}
