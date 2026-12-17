@@ -1,5 +1,5 @@
 {
- "updated": "16/12/2026 07:45",
+ "updated": "17/12/2026 07:45",
  "itens": [
   {
    "t": "GARE11",
@@ -2013,6 +2013,61 @@
    "pg": "2026-12-23",
    "st": "anunciado",
    "f": "inv10fii"
+  },
+  {
+   "t": "XPML11",
+   "n": "XP Malls",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.8,
+   "com": "2026-12-16",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "inv10fii"
+  },
+  {
+   "t": "SAUD3",
+   "n": "Bradsaúde",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.068218433,
+   "com": "2026-12-17",
+   "pg": "2027-07-30",
+   "st": "anunciado",
+   "f": "tb_saud"
+  },
+  {
+   "t": "ALOS3",
+   "n": "Allos",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.291922806,
+   "com": "2026-12-18",
+   "pg": "2027-01-05",
+   "st": "anunciado",
+   "f": "sd_alos"
+  },
+  {
+   "t": "ALOS3",
+   "n": "Allos",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.291922806,
+   "com": "2027-01-21",
+   "pg": "2027-02-02",
+   "st": "anunciado",
+   "f": "sd_alos"
+  },
+  {
+   "t": "ALOS3",
+   "n": "Allos",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.291922806,
+   "com": "2027-02-18",
+   "pg": "2027-03-02",
+   "st": "anunciado",
+   "f": "sd_alos"
   }
  ],
  "fontes": {
@@ -2143,6 +2198,14 @@
   "inv10fii": [
    "Investidor10 — agenda de dividendos de FIIs, dezembro de 2026",
    "https://investidor10.com.br/fiis/dividendos/2026/dezembro/"
+  ],
+  "sd_alos": [
+   "Seu Dinheiro — Allos (ALOS3): dividendos em três parcelas (15/12/2026)",
+   "https://www.seudinheiro.com/2026/empresas/tres-empresas-da-bolsa-anunciam-mais-de-r-13-bilhao-em-dividendos-e-jcp-veja-quem-recebe/"
+  ],
+  "tb_saud": [
+   "Times Brasil — JCP de Bradsaúde, Frasle, Rede D’Or e outras (15/12/2026)",
+   "https://timesbrasil.com.br/empresas-e-negocios/jcp-empresas-pagam-tim-telefonica-rede-dor-bradsaude-frasle-multiplan-cemig/"
   ]
  }
 }
