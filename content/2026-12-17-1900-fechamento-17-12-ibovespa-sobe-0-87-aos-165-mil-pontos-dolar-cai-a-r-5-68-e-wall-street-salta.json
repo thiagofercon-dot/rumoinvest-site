@@ -1,0 +1,114 @@
+{
+ "slug": "fechamento-17-12-ibovespa-sobe-0-87-aos-165-mil-pontos-dolar-cai-a-r-5-68-e-wall-street-salta",
+ "capa": "noite",
+ "title": "Ibovespa sobe 0,87%, aos 165 mil pontos; dólar cai a R$ 5,68 e Wall Street salta",
+ "subtitle": "Bolsa emenda a segunda alta com o exterior positivo e a queda dos juros futuros; petróleo sobe perto de US$ 90 e o BCE eleva a taxa para 2,75%.",
+ "category": "mercado",
+ "date": "2026-12-17",
+ "time": "19:00",
+ "sentiment": "Otimista",
+ "meta": "Fechamento 17/12: Ibovespa sobe 0,87% aos 165.026 pontos, dólar cai a R$ 5,68, petróleo passa de US$ 89 e Wall Street dispara. Veja a agenda de amanhã.",
+ "focus_kw": "fechamento Ibovespa 17/12",
+ "tags": [
+  "Fechamento de mercado",
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Petróleo Brent",
+  "Juros futuros",
+  "Wall Street"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 17/12 - 18h (Drive id 1AlpJE35MFOhkgc7rBMoYcpeKTrAuP9VBombf3W4uTFc)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa sobe 0,87%, aos 165.026 pontos, na segunda alta seguida",
+  "Dólar cai a R$ 5,68; Brent sobe perto de US$ 90 e Wall Street salta mais de 3%",
+  "Amanhã: Banco do Japão, PNAD (IBGE) e vencimento de opções nos EUA"
+ ],
+ "image": "assets/covers/fechamento-17-12-ibovespa-sobe-0-87-aos-165-mil-pontos-dolar-cai-a-r-5-68-e-wall-street-salta.jpg",
+ "image_alt": "Painel com gráfico verde em alta, prédios de uma cidade ao entardecer e notas de real sobre a mesa",
+ "canva_media_id": "MAHeBtnv7XU",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quinta-feira (17/12) foi de alívio para a B3. O **Ibovespa**, principal índice da bolsa, subiu **0,87%** e fechou aos **165.026 pontos**, a segunda alta seguida, com o apetite por risco no exterior e a queda dos juros futuros. O **dólar comercial** recuou cerca de **1,7%** e terminou o dia a **R$ 5,68** (R$ 5,677, na casa de milésimos)."
+  },
+  {
+   "type": "h2",
+   "text": "O que movimentou o mercado"
+  },
+  {
+   "type": "p",
+   "text": "Lá fora, **Wall Street disparou**: o S&P 500 avançou cerca de **3,2%** e o Nasdaq, mais de **4%**, com as ações de tecnologia e chips puxando o movimento. Com mais disposição a assumir risco, o dólar perdeu força frente a várias moedas, e o **índice DXY** (que mede o dólar contra uma cesta de moedas) caiu mais de 0,5%."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-17-12-ibovespa-sobe-0-87-aos-165-mil-pontos-dolar-cai-a-r-5-68-e-wall-street-salta-1.jpg",
+   "alt": "Horizonte de uma cidade com arranha-céus iluminados e navios no porto ao entardecer"
+  },
+  {
+   "type": "p",
+   "text": "Aqui dentro, o **Relatório de Política Monetária do Banco Central** trouxe a revisão da projeção de crescimento (PIB) de 2027, de 1,4% para **0,7%**, e inflação estimada em 5,5% para 2026 e 5,1% para 2027. Os **juros futuros** recuaram, o que costuma ajudar setores sensíveis ao crédito. A **Selic segue em 13,75% ao ano**; para entender o que isso significa, leia [o que a curva de juros diz sobre a Selic](#materia-curva-de-juros-o-que-o-di-futuro-diz-sobre-a-selic-e-como-isso-chega-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo, juros lá fora e ações em destaque"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** subiu cerca de **4%**, para perto de **US$ 90 o barril**, com a preocupação com ataques a embarcações no Golfo Pérsico. A alta ajudou as petroleiras: **PETR4** avançou perto de 3%. Entre as maiores altas do dia, **YDUQ3** subiu 7,75% e as construtoras, como **DIRR3** e **TEND3**, também avançaram com o recuo dos juros futuros. Na ponta oposta, **SUZB3** caiu cerca de 2,5%, pois a empresa exporta e o dólar mais barato reduz sua receita em reais."
+  },
+  {
+   "type": "p",
+   "text": "Na Europa, o **Banco Central Europeu** elevou os juros em 0,25 ponto percentual, para **2,75% ao ano**, e o **Banco da Inglaterra** manteve a taxa em **4,00%**. Entenda o movimento em [BCE sobe juros e BoE mantém: por que importa ao Brasil](#materia-bce-sobe-juros-a-2-75-e-boe-mantem-4-o-que-e-taxa-de-juros-da-europa-e-por-que-importa-ao-brasil)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que o dólar caindo ajuda umas ações e pressiona outras",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: imagine que você dividiu **R$ 100** em duas empresas, **R$ 50** em uma exportadora (que vende em dólar) e **R$ 50** em uma empresa voltada ao mercado interno. Se o dólar cai, a exportadora passa a receber menos reais pelo mesmo produto, e sua ação tende a sofrer. Já a empresa doméstica pode se beneficiar se os juros também recuam. A lição é que **diversificar setores** evita depender de um único cenário de câmbio ou de juros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar amanhã (18/12)"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Quando",
+    "O que sai",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Madrugada",
+     "Decisão de juros do Banco do Japão",
+     "Influencia o apetite por risco global"
+    ],
+    [
+     "9h",
+     "PNAD Contínua (IBGE)",
+     "Mostra como está o desemprego no país"
+    ],
+    [
+     "Dia todo",
+     "Vencimento de opções e futuros nos EUA",
+     "Pode aumentar o volume e a oscilação em Nova York"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para o investidor iniciante, o recado é olhar a tendência, e não só o dia: duas altas seguidas ajudam, mas a bolsa ainda convive com juros altos e muita volatilidade. Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
