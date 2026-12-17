@@ -1,0 +1,147 @@
+{
+ "capa": "dia",
+ "slug": "abertura-17-12-ibovespa-reage-ao-exterior-com-bce-e-boe-na-agenda",
+ "title": "Bolsa abre com ajuda de fora: Ibovespa em 163,6 mil pontos encara BCE, BoE e Data-Com de ABEV3",
+ "subtitle": "Depois de subir 0,70% e interromper quatro quedas, o Ibovespa conta com Europa e tecnologia em alta, mas o dia tem decisões de juros e o Relatório de Política Monetária do BC.",
+ "category": "mercado",
+ "date": "2026-12-17",
+ "time": "08:05",
+ "sentiment": "Neutro",
+ "meta": "Abertura 17/12: Ibovespa em 163.610 pts, dólar a R$ 5,78, BCE e BoE decidem juros e hoje é Data-Com de ABEV3, EGIE3, RDOR3 e YDUQ3.",
+ "focus_kw": "abertura de mercado 17/12",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Selic 13,75%",
+  "Data-Com hoje",
+  "HGLG11 LVBI11"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 17/12 - 07h (Drive id 1nsaidXWw7Egwv82qLs8svh6KtL64d9b7veaQrrCSRWM)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou a 163.610 pontos (+0,70%), puxado por bancos",
+  "Hoje: Relatório de Política Monetária do BC, BoE (9h) e BCE (10h15)",
+  "Data-Com de ABEV3, EGIE3, RDOR3 e YDUQ3 e troca de cotas LVBI11 por HGLG11"
+ ],
+ "image": "assets/covers/abertura-17-12-ibovespa-reage-ao-exterior-com-bce-e-boe-na-agenda.jpg",
+ "image_alt": "Porto com guindastes e contêineres diante de um centro financeiro ao amanhecer",
+ "canva_media_id": "MAHd-4KLK6U",
+ "body": [
+  {
+   "type": "p",
+   "text": "A quinta-feira (17/12) começa com o investidor olhando para fora e para dentro. O **Ibovespa** fechou a quarta (16/12) em **163.610 pontos**, alta de **0,70%**, e interrompeu quatro quedas seguidas. Hoje, as bolsas da Europa abrem em alta, com o **Stoxx 600** subindo cerca de **0,8%**, depois da recuperação das ações de tecnologia em Nova York e na Ásia. O termômetro fica em **Neutro**: há alívio externo, mas a agenda de juros pede cautela."
+  },
+  {
+   "type": "h2",
+   "text": "De onde a Bolsa parte"
+  },
+  {
+   "type": "p",
+   "text": "Na quarta, o índice oscilou entre **162.382** e **164.439 pontos**, com volume de **R$ 64,3 bilhões**, número inflado pelo vencimento de opções sobre o índice. Os bancos lideraram: **BBAS3** subiu **2,55%**, **BBDC4**, **2,37%**, **BPAC11**, **1,56%**, e **ITUB4**, **0,96%**. O **dólar** terminou perto de **R$ 5,78**, com leve alta de cerca de **0,1%**, enquanto o índice do dólar no exterior (DXY) avançou **0,74%**, a **106,59 pontos**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-17-12-ibovespa-reage-ao-exterior-com-bce-e-boe-na-agenda-1.jpg",
+   "alt": "Porto com navios e guindastes ao lado de um centro financeiro iluminado pelo amanhecer"
+  },
+  {
+   "type": "p",
+   "text": "Em Wall Street, o **S&P 500** fechou em alta de **1,17%** (6.974 pontos), o **Nasdaq** subiu **1,48%** e o **Dow Jones**, **0,43%**, com alívio no setor de tecnologia e semicondutores."
+  },
+  {
+   "type": "h2",
+   "text": "Juros: o dia tem BC, BoE e BCE"
+  },
+  {
+   "type": "p",
+   "text": "A **Selic**, taxa básica de juros, segue em **13,75% ao ano**. Os contratos de **DI** (que mostram a aposta do mercado para os juros) fecharam a **13,654%** para janeiro de 2027 e a **13,760%** para janeiro de 2030. Hoje o Banco Central divulga o **Relatório de Política Monetária**, às 8h; às 9h, o **Banco da Inglaterra** anuncia sua decisão e, às 10h15, o **Banco Central Europeu**. Também há reunião do CMN e votação do Orçamento de 2027 na comissão do Congresso."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que decisão de juros lá fora mexe com a Bolsa aqui",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Quando os juros sobem em grandes economias, o dinheiro tende a procurar mais segurança e o dólar pode se fortalecer, o que pesa sobre moedas e ações de países emergentes. Exemplo **ilustrativo**: se uma aplicação segura lá fora passa a pagar mais, parte dos investidores pode preferir ficar com ela em vez de comprar ações no Brasil."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Commodities em foco"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Item",
+    "Referência",
+    "Movimento"
+   ],
+   "rows": [
+    [
+     "Petróleo Brent",
+     "acima de US$ 85 o barril",
+     "fechou terça a US$ 83,17"
+    ],
+    [
+     "Petróleo WTI (jan/27)",
+     "US$ 77,85",
+     "+2,33%"
+    ],
+    [
+     "Minério de ferro (Dalian)",
+     "624 iuanes por tonelada",
+     "+0,32%"
+    ],
+    [
+     "Ouro",
+     "US$ 3.681,76 a onça",
+     "+0,56% na madrugada"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Mesmo com o Brent forte, a **PETR4** recuou **0,33%** na quarta (R$ 38,91), e a **VALE3** caiu **1,11%** (R$ 54,59)."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos: hoje é Data-Com"
+  },
+  {
+   "type": "p",
+   "text": "**Data-Com** é o último dia para ter a ação na carteira e ter direito ao provento. Hoje vale para **ABEV3** (dividendo de **R$ 0,1881** e JCP de **R$ 0,2270 por ação**, pagos em 30/12), **EGIE3** (JCP de R$ 0,0724, pago em 12/01/2027), **RDOR3** (JCP de R$ 0,1846, pago em 30/12) e **YDUQ3** (dividendo de R$ 0,7461, pago em 30/12). Exemplo **ilustrativo**: quem tem 100 ações de ABEV3 na Data-Com teria direito a R$ 18,81 de dividendo e R$ 22,70 de JCP, sendo que o JCP tem imposto retido na fonte. Amanhã (18/12) é a vez de **ALOS3** e **WEGE3**."
+  },
+  {
+   "type": "h2",
+   "text": "FIIs: LVBI11 vira HGLG11"
+  },
+  {
+   "type": "p",
+   "text": "Hoje, na abertura, os antigos cotistas do **LVBI11** passam a ver cotas do **HGLG11** nas corretoras, na conversão da incorporação. O **HGLG11** fechou a **R$ 142,56**, com P/VP de **0,85** (a cota custa menos que o patrimônio por cota). Entre os fundos acompanhados pelo portal, **MXRF11** fechou a R$ 8,53 e **GARE11**, a R$ 7,75."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Se o Relatório de Política Monetária muda o tom sobre a Selic",
+    "A reação do dólar às decisões do BoE e do BCE",
+    "Se os bancos sustentam a alta depois do vencimento de opções",
+    "O ajuste de preço das ações com Data-Com hoje"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este conteúdo é informativo e educacional e não indica compra ou venda de ativos. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
