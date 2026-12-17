@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "17/12/2026 06:15",
+ "updated": "17/12/2026 14:50",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,21 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.496,61",
-     "v": -1.02
+     "p": "10.596,25",
+     "v": 0.95
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "24.797,21",
-     "v": -1.37
+     "p": "25.170,92",
+     "v": 1.4
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.012,95",
-     "v": -1.37
+     "p": "8.074,45",
+     "v": 0.77
     }
    ],
-   "fechamento": "16/12/2026"
+   "fechamento": "17/12/2026"
   },
   {
    "nome": "Ásia",
@@ -78,9 +78,9 @@
    "data": "17/12/2026"
   },
   {
-   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em queda e estendem perdas com expectativas de apertos pelo BCE e BoE",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/16/bolsas-da-europa-fecham-em-queda-e-estendem-perdas-com-expectativas-de-apertos-pelo-bce-e-boe.html",
-   "data": "16/12/2026"
+   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em alta com recuperação de tecnologia e decisões do BCE e BoE",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/bolsas-da-europa-fecham-em-alta-com-recuperacao-de-tecnologia-e-decisoes-do-bce-e-boe.html",
+   "data": "17/12/2026"
   },
   {
    "title": "AP (Yahoo Finance): How major US stock indexes fared Wednesday 12/16/2026",
