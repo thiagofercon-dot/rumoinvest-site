@@ -1,0 +1,161 @@
+{
+ "slug": "oferta-de-troca-de-sanb11-por-bdrs-o-que-e-opa-de-permuta-e-o-que-muda-para-o-acionista-minoritario",
+ "title": "Oferta de troca de SANB11 por BDRs: o que é OPA de permuta e o que muda para o acionista minoritário",
+ "subtitle": "O Santander avançou na oferta para trocar ações do Brasil por BDRs da matriz espanhola. Veja como funciona, o que é free float e por que a liquidez entra na conversa.",
+ "category": "educacao",
+ "date": "2026-12-17",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Santander SANB11 OPA BDRs: entenda a oferta de permuta, o que é BDR e free float, e o que muda para o acionista minoritário, com exemplo em reais.",
+ "focus_kw": "Santander SANB11 OPA BDRs",
+ "tags": [
+  "SANB11",
+  "Santander Brasil",
+  "OPA de permuta",
+  "BDR",
+  "Free float",
+  "Acionista minoritário"
+ ],
+ "sources": [
+  {
+   "t": "Comissão de Valores Mobiliários (CVM)",
+   "url": "https://www.gov.br/cvm"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Santander (SANB11): OPA de permuta por BDRs",
+  "ref": "17/12"
+ },
+ "source_doc": "Relatório de Tendências - 17/12 - 07h20 (Drive id 1Ef-dYvTBQTycrwGJxaekExeIHPNmwwn7Obrh9riNNjc)",
+ "source_topic": "Santander (SANB11): OPA de permuta por BDRs e o minoritário",
+ "image": "assets/covers/oferta-de-troca-de-sanb11-por-bdrs-o-que-e-opa-de-permuta-e-o-que-muda-para-o-acionista-minoritario.jpg",
+ "image_alt": "Balança com notas de um lado e certificados do outro entre prédios bancários, em tons de azul e verde",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **OPA de permuta do Santander (SANB11)** é assunto em alta porque, segundo a imprensa, a CVM registrou a matriz espanhola como emissora estrangeira e a assembleia dela aprovou aumentos de capital para lastrear os BDRs. A oferta, porém, **ainda não foi aberta**. Veja o que cada termo significa."
+  },
+  {
+   "type": "h2",
+   "text": "O que é OPA de permuta e o que é BDR"
+  },
+  {
+   "type": "p",
+   "text": "**OPA** é uma oferta pública de aquisição de ações. Na **permuta**, em vez de dinheiro, o ofertante entrega outro papel em troca. Aqui, esse papel seria um **BDR**: um recibo, negociado na B3, que representa ações de uma empresa estrangeira. Segundo a imprensa, os acionistas do Santander Brasil poderiam trocar suas ações por BDRs lastreados em ações da matriz na Espanha."
+  },
+  {
+   "type": "h2",
+   "text": "O que a imprensa informa sobre a oferta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O objetivo é adquirir cerca de **10%** do capital, a parte em poder dos minoritários.",
+    "A adesão é **voluntária**, sem participação mínima exigida.",
+    "Não há fechamento de capital: quem não aderir segue acionista e o banco continua listado na B3.",
+    "Faltam registros na CVM e na B3 e a eficácia do formulário na SEC, o regulador dos EUA."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é free float",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Free float** é a parcela das ações que circula livremente no mercado. **Exemplo ilustrativo:** se uma empresa tem 100 ações e 10 estão em circulação, o free float é 10%. Se metade dessas 10 for trocada por BDRs, sobram 5 ações negociando: o papel tende a ter **menos liquidez**, o que pode alargar a diferença entre compra e venda. Quem precisa vender rápido pode sentir isso."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/oferta-de-troca-de-sanb11-por-bdrs-o-que-e-opa-de-permuta-e-o-que-muda-para-o-acionista-minoritario-1.jpg",
+   "alt": "Executivo de terno caminhando diante de prédios de vidro em avenida movimentada ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "O que muda para quem é minoritário"
+  },
+  {
+   "type": "p",
+   "text": "Quem aderir passa a ter exposição à empresa espanhola e ao câmbio. Quem ficar continua com a operação brasileira, mas num papel que pode ficar menos líquido. Nenhuma das opções é \"certa\": depende do seu objetivo, prazo e tolerância a risco. E detalhe importante: a oferta ainda tem etapas pendentes e prazos que podem mudar."
+  },
+  {
+   "type": "h2",
+   "text": "Cuidados e erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Decidir por manchete: leia o fato relevante e os comunicados oficiais no site da CVM.",
+    "Ignorar a liquidez: papel com pouco volume pode ser difícil de vender no preço desejado.",
+    "Esquecer o câmbio: BDR de empresa estrangeira acompanha também a moeda.",
+    "Confundir preço baixo com oportunidade: veja a base em [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra, venda ou adesão à oferta. Verifique os documentos oficiais. Imagem ilustrativa."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: OPA de permuta por BDRs",
+   "center": "OPA de permuta",
+   "branches": [
+    {
+     "label": "Conceitos",
+     "items": [
+      "OPA",
+      "BDR",
+      "Permuta"
+     ]
+    },
+    {
+     "label": "Como está",
+     "items": [
+      "Oferta ainda não aberta",
+      "Etapas na CVM, B3 e SEC"
+     ]
+    },
+    {
+     "label": "Minoritário",
+     "items": [
+      "Adesão voluntária",
+      "Quem fica segue na B3"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Menos liquidez",
+      "Câmbio nos BDRs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Preciso fazer algo agora?",
+     "a": "Pelas informações divulgadas, a oferta ainda não abriu e não há ação imediata; acompanhe os comunicados oficiais."
+    },
+    {
+     "q": "O banco sai da bolsa?",
+     "a": "Segundo a imprensa, não há fechamento de capital e a listagem na B3 continua."
+    },
+    {
+     "q": "O que é BDR?",
+     "a": "Um recibo negociado na B3 que representa ações de empresa estrangeira."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda a base para comparar investimentos em [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "canva_media_id": "MAHd-4CktrU"
+}
