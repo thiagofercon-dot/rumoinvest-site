@@ -1,0 +1,224 @@
+{
+ "slug": "tesouro-renda-mais-o-que-e-e-como-funciona-a-taxa-de-ipca-mais-7-22-com-r-100",
+ "capa": "dia",
+ "title": "Tesouro Renda+ paga IPCA + 7,22%: o que é e como funciona, com a conta de R$ 100",
+ "subtitle": "Em 15/12, o Renda+ 2065 pagava IPCA + 7,22% ao ano. Entenda o que é o título que vira renda mensal no futuro e faça a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-18",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Renda+ IPCA + 7,22%: o que é, como funciona a renda mensal, imposto e riscos. Exemplo com R$ 100 (ilustrativo) e Selic em 13,75%.",
+ "focus_kw": "Tesouro Renda+",
+ "tags": [
+  "Tesouro Renda+",
+  "Tesouro Direto",
+  "IPCA+",
+  "Renda fixa",
+  "Selic 13,75%",
+  "Aposentadoria"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, títulos e taxas",
+   "url": "https://www.tesourodireto.com.br/"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (tabela regressiva do Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (Relatório de Mercado de 18/12 12h do Drive sem seção de renda fixa; taxas do Tesouro de 15/12 publicadas pela imprensa)",
+ "source_topic": "Tesouro Renda+ 2065 a IPCA + 7,22% (taxa de 15/12): o que é e conta com R$ 100",
+ "image": "assets/covers/tesouro-renda-mais-o-que-e-e-como-funciona-a-taxa-de-ipca-mais-7-22-com-r-100.jpg",
+ "image_alt": "Mesa de madeira com notas de real, xícara de café e óculos de leitura à luz do amanhecer",
+ "canva_media_id": "MAHeGPkstRw",
+ "resumo": [
+  "Em 15/12, o Tesouro Renda+ 2065 pagava IPCA + 7,22% ao ano, segundo taxas do Tesouro Nacional divulgadas pela imprensa",
+  "O Renda+ tem fase de acumulação e depois paga renda mensal corrigida pelo IPCA, por 20 anos",
+  "O preço oscila antes do vencimento e o IR segue a tabela regressiva: não serve como reserva de emergência"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro Renda+** é o título do Tesouro Direto pensado para quem quer montar uma renda mensal no futuro. Em 15/12/2026, segundo as taxas do Tesouro Nacional divulgadas pela imprensa, o Renda+ 2065 pagava **IPCA + 7,22% ao ano** e o Renda+ 2030, **IPCA + 7,28%**. Com a Selic em **13,75% ao ano**, vale entender o que essa taxa quer dizer e o que muda em relação a títulos como o [Tesouro Selic](#materia-tesouro-selic-mais-0-11-o-que-significa-esse-mais-e-quanto-rendem-r-100)."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Tesouro Renda+"
+  },
+  {
+   "type": "p",
+   "text": "O Renda+ (chamado pelo Tesouro de \"Aposentadoria Extra\") tem duas fases. Na **fase de acumulação**, você compra o título e deixa o dinheiro render até o ano escolhido, que é o nome do título (2030, 2035, 2065 etc.). Na **fase de renda**, o Tesouro passa a pagar parcelas mensais, corrigidas pela inflação (IPCA), por um período de 20 anos, conforme as regras divulgadas pelo Tesouro Direto. Há também o Tesouro Educa+, com a mesma ideia voltada a despesas de educação, em um prazo menor de pagamentos."
+  },
+  {
+   "type": "h2",
+   "text": "O que significa \"IPCA + 7,22%\""
+  },
+  {
+   "type": "p",
+   "text": "É uma taxa **híbrida**: uma parte acompanha a inflação do período (o IPCA, medido pelo IBGE) e a outra é um ganho fixo acima dela, de 7,22% ao ano. O objetivo é preservar o poder de compra e ainda render acima da inflação. Mas atenção: o valor exato que você recebe depende do IPCA que acontecer, que ninguém sabe de antemão. Para comparar com títulos que travam a taxa, veja [Prefixado ou IPCA+](#materia-prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem)."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título (15/12/2026)",
+    "Taxa ao ano"
+   ],
+   "rows": [
+    [
+     "Renda+ 2030",
+     "IPCA + 7,28%"
+    ],
+    [
+     "Renda+ 2035",
+     "IPCA + 7,21%"
+    ],
+    [
+     "Renda+ 2045",
+     "IPCA + 7,18%"
+    ],
+    [
+     "Renda+ 2065",
+     "IPCA + 7,22%"
+    ],
+    [
+     "Educa+ 2030",
+     "IPCA + 7,50%"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Ponto de atenção:** essas são as taxas de um dia, publicadas pela imprensa a partir de dados do Tesouro Nacional. Elas mudam diariamente; confira a taxa atual no Tesouro Direto antes de qualquer decisão."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em IPCA + 7,22%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**, só para mostrar a conta: imagine que o IPCA de um ano fosse de 4,5% (número escolhido apenas para o exemplo, não é previsão) e a taxa fosse IPCA + 7,22%."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor sobre R$ 100"
+     ],
+     "rows": [
+      [
+       "Correção pelo IPCA hipotético (4,5%)",
+       "R$ 104,50"
+      ],
+      [
+       "Mais a taxa de 7,22% sobre esse valor",
+       "R$ 112,04"
+      ],
+      [
+       "Ganho bruto no ano",
+       "R$ 12,04"
+      ],
+      [
+       "Imposto de Renda (17,5% sobre o ganho, para prazos de 361 a 720 dias)",
+       "R$ 2,11"
+      ],
+      [
+       "Ganho líquido ilustrativo",
+       "R$ 9,93"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na vida real, o Renda+ é feito para prazos longos: o preço do título sobe e desce antes do vencimento, e quem resgata antes pode receber menos do que aplicou. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Imposto de Renda e riscos"
+  },
+  {
+   "type": "p",
+   "text": "O Imposto de Renda incide só sobre o ganho e segue a tabela **regressiva** da [Lei 11.033/2004](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm): 22,5% até 180 dias, 20% de 181 a 360 dias, 17,5% de 361 a 720 dias e 15% acima de 720 dias. Os principais riscos são a **oscilação de preço** antes do vencimento (a marcação a mercado), o prazo muito longo e a própria incerteza sobre a inflação futura."
+  },
+  {
+   "type": "h2",
+   "text": "Para quem o Renda+ costuma fazer sentido"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Para quem tem **objetivo de longo prazo**, como complementar a renda lá na frente, e não precisa do dinheiro antes.",
+    "Não para a **reserva de emergência**: ela precisa de liquidez e pouca oscilação, como explicamos em [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheir).",
+    "Para quem quer entender a diferença entre pós-fixado (Selic), prefixado e híbrido (IPCA+) antes de escolher."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Renda+",
+   "center": "Tesouro Renda+",
+   "branches": [
+    {
+     "label": "Como funciona",
+     "items": [
+      "Fase de acumulação",
+      "Fase de renda mensal",
+      "Parcelas corrigidas pelo IPCA"
+     ]
+    },
+    {
+     "label": "Taxa IPCA + 7,22%",
+     "items": [
+      "Parte segue a inflação",
+      "Parte é ganho fixo",
+      "Muda todo dia"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "Só sobre o ganho",
+      "Tabela regressiva",
+      "15% acima de 720 dias"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Preço oscila",
+      "Prazo longo",
+      "Inflação incerta"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre o Tesouro Renda+",
+   "items": [
+    {
+     "q": "O Tesouro Renda+ é garantido?",
+     "a": "O título é emitido pelo Tesouro Nacional, mas o valor de resgate antes do vencimento oscila com o mercado, então não há garantia de retorno no curto prazo."
+    },
+    {
+     "q": "O Renda+ serve como reserva de emergência?",
+     "a": "Em geral não: o preço varia e o prazo é longo. Para reserva, o foco é liquidez e baixa oscilação."
+    },
+    {
+     "q": "O que é o Educa+?",
+     "a": "É um título com a mesma lógica, voltado a pagar despesas de educação no futuro, com parcelas mensais por um prazo menor."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja como o Banco Central pensa os juros em [Ata do Copom aponta juros altos por mais tempo](#materia-ata-do-copom-aponta-juros-altos-por-mais-tempo-o-que-muda-no-tesouro-e-no-cdb). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ]
+}
