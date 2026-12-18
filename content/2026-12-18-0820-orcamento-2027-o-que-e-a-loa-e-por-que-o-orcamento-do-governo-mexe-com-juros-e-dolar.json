@@ -1,0 +1,154 @@
+{
+ "slug": "orcamento-2027-o-que-e-a-loa-e-por-que-o-orcamento-do-governo-mexe-com-juros-e-dolar",
+ "title": "Orçamento 2027: o que é a LOA e por que o orçamento do governo mexe com juros e dólar",
+ "subtitle": "A tramitação do Orçamento de 2027 no Congresso está entre os assuntos em alta. Entenda em 5 minutos o que é a LOA, o que são emendas e como as contas públicas chegam ao seu bolso.",
+ "category": "educacao",
+ "date": "2026-12-18",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Orçamento 2027: entenda o que é a LOA, o que são emendas e meta fiscal, e como as contas públicas influenciam juros, dólar, Tesouro Direto e bolsa.",
+ "focus_kw": "Orçamento 2027",
+ "tags": [
+  "Orçamento 2027",
+  "O que é LOA",
+  "Emendas parlamentares",
+  "Contas públicas",
+  "Meta fiscal",
+  "Juros e dólar"
+ ],
+ "sources": [
+  {
+   "t": "Ministério do Planejamento e Orçamento — Orçamento Federal",
+   "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento"
+  },
+  {
+   "t": "Presidência da República — Constituição Federal (arts. 165 a 169, orçamento)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Orçamento 2027",
+  "ref": "18/12"
+ },
+ "source_doc": "Relatório de Tendências - 18/12 - 07h20 (Drive id 1bKmRhNEgdCj7jJsu0D0seOoI-GbS9eWB3pgE7o008sU)",
+ "source_topic": "Orçamento 2027: o que é a LOA e como as contas públicas afetam juros e dólar",
+ "image": "assets/covers/orcamento-2027-o-que-e-a-loa-e-por-que-o-orcamento-do-governo-mexe-com-juros-e-dolar.jpg",
+ "image_alt": "Fachada de prédio público modernista em Brasília ao amanhecer com céu claro e espelho d'água",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Orçamento 2027** é um dos assuntos em alta desta sexta-feira (18/12), com a tramitação da proposta no Congresso. Mas o que é esse documento, e por que investidores, que nem votam nele, acompanham cada detalhe?"
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Orçamento e a LOA"
+  },
+  {
+   "type": "p",
+   "text": "A **LOA (Lei Orçamentária Anual)** é a lei que estima quanto o governo federal espera arrecadar em um ano e autoriza quanto pode gastar, em áreas como saúde, educação, previdência e investimentos. O Executivo envia a proposta ao Congresso (em regra, até 31 de agosto); deputados e senadores discutem, alteram e votam, e o presidente sanciona. Ela segue as regras da **LDO (Lei de Diretrizes Orçamentárias)** e do **PPA (Plano Plurianual)**."
+  },
+  {
+   "type": "h2",
+   "text": "Emendas e meta fiscal: dois termos que aparecem sempre"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Emendas parlamentares:** parte do orçamento que deputados e senadores indicam para obras e programas em suas bases.",
+    "**Meta fiscal (resultado primário):** a diferença entre receitas e despesas do governo, sem contar juros da dívida. Superávit significa arrecadar mais do que gasta; déficit, o contrário.",
+    "**Despesas obrigatórias:** gastos previstos em lei, como benefícios previdenciários e salários, que deixam pouco espaço para escolher onde cortar."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como as contas públicas chegam ao seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "Quando o mercado acredita que o governo consegue **equilibrar receitas e despesas**, tende a cobrar menos para emprestar dinheiro a ele. Quando surgem dúvidas sobre as contas, os investidores pedem juros maiores e o **dólar** costuma ficar mais pressionado. Esse efeito aparece nas taxas do Tesouro Direto, no CDB e até no preço das ações. Hoje a **Selic** está em 13,75% ao ano, e entender o papel dela ajuda: veja [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [como o dólar alto afeta preços e investimentos](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o orçamento da casa e o do governo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** uma família ganha R$ 5.000 por mês e gasta R$ 5.500. Para fechar a conta, precisa se endividar, e quanto maior a dívida, mais caro fica o próximo empréstimo. Com o governo é parecido: se as despesas superam a arrecadação, ele emite mais títulos, e o mercado passa a cobrar mais juros por eles. O orçamento é o plano que mostra para que lado a balança pende. Prever o efeito exato no dólar ou na bolsa não é possível."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao ler as notícias"
+  },
+  {
+   "type": "p",
+   "text": "O primeiro é achar que o orçamento aprovado é o gasto final: ao longo do ano o governo pode bloquear ou liberar recursos. O segundo é reagir a uma manchete isolada. Para quem estuda ações abaixo de R$ 10, dividendistas como BBAS3 e TAEE4 ou FIIs como MXRF11 e GARE11, o ambiente fiscal influencia os juros e o humor do mercado, mas cada ativo responde de forma diferente. Para organizar a base, veja [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Para os números oficiais do Orçamento, consulte o site do Ministério do Planejamento e Orçamento."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Orçamento 2027",
+   "center": "Orçamento (LOA)",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Receitas e despesas do ano",
+      "Proposta do Executivo, voto no Congresso"
+     ]
+    },
+    {
+     "label": "Termos-chave",
+     "items": [
+      "Emendas",
+      "Meta fiscal",
+      "Despesas obrigatórias"
+     ]
+    },
+    {
+     "label": "Elo com o mercado",
+     "items": [
+      "Confiança nas contas",
+      "Juros e dólar"
+     ]
+    },
+    {
+     "label": "No seu bolso",
+     "items": [
+      "Tesouro e CDB",
+      "Bolsa e FIIs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual a diferença entre LOA e LDO?",
+     "a": "A LDO fixa as diretrizes e metas para o orçamento do ano seguinte; a LOA é a lei que de fato estima as receitas e autoriza as despesas."
+    },
+    {
+     "q": "O que são emendas parlamentares?",
+     "a": "São indicações de deputados e senadores para destinar parte do orçamento a obras e programas."
+    },
+    {
+     "q": "O orçamento muda a Selic?",
+     "a": "Não diretamente. A Selic é decidida pelo Copom, mas a situação das contas públicas faz parte do cenário que o Banco Central observa."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Quer entender melhor a base dos juros? Leia [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "canva_media_id": "MAHeEwB4zs8"
+}

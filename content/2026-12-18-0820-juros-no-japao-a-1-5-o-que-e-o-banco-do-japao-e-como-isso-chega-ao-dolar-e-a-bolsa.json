@@ -1,0 +1,160 @@
+{
+ "slug": "juros-no-japao-a-1-5-o-que-e-o-banco-do-japao-e-como-isso-chega-ao-dolar-e-a-bolsa",
+ "title": "Juros no Japão a 1,5%: o que muda no mundo e como isso chega ao dólar e à bolsa",
+ "subtitle": "O Banco do Japão elevou a taxa ao maior nível em 31 anos. Entenda em 5 minutos por que juros de um país tão distante podem balançar o dólar, as bolsas e o seu investimento.",
+ "category": "educacao",
+ "date": "2026-12-18",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Juros no Japão a 1,5%: entenda o que é o Banco do Japão, o carry trade e como a alta de juros asiática pode influenciar dólar, bolsa e renda fixa no Brasil.",
+ "focus_kw": "Juros no Japão",
+ "tags": [
+  "Juros no Japão",
+  "Banco do Japão",
+  "Carry trade",
+  "Dólar hoje",
+  "Ibovespa hoje",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil — histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Bank of Japan — política monetária (site oficial)",
+   "url": "https://www.boj.or.jp/en/"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Juros no Japão (BoJ em 1,5%)",
+  "ref": "18/12"
+ },
+ "source_doc": "Relatório de Tendências - 18/12 - 07h20 (Drive id 1bKmRhNEgdCj7jJsu0D0seOoI-GbS9eWB3pgE7o008sU)",
+ "source_topic": "Juros no Japão a 1,5%: Banco do Japão, carry trade e efeitos no dólar e na bolsa",
+ "image": "assets/covers/juros-no-japao-a-1-5-o-que-e-o-banco-do-japao-e-como-isso-chega-ao-dolar-e-a-bolsa.jpg",
+ "image_alt": "Edifícios de escritórios de uma grande cidade asiática à beira de um rio ao entardecer nublado",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **juros no Japão** são o assunto em alta desta sexta-feira (18/12): o **Banco do Japão (BoJ)** aumentou a taxa básica em 0,25 ponto percentual, para **1,5% ao ano**, o maior patamar desde 1995, e sinalizou que novas altas são possíveis. Parece pouco perto dos 13,75% da Selic, mas o movimento importa para o mundo todo."
+  },
+  {
+   "type": "h2",
+   "text": "Por que os juros japoneses importam"
+  },
+  {
+   "type": "p",
+   "text": "Por décadas, o Japão manteve juros próximos de zero. Isso fez do **iene** uma das moedas mais baratas para se pegar dinheiro emprestado. Quando o Banco do Japão sobe a taxa, esse dinheiro barato fica um pouco menos barato, e investidores no mundo inteiro reavaliam suas posições."
+  },
+  {
+   "type": "h2",
+   "text": "O que é carry trade"
+  },
+  {
+   "type": "p",
+   "text": "**Carry trade** é a estratégia de pegar dinheiro emprestado onde os juros são baixos (como o Japão) e aplicar onde são mais altos, ganhando a diferença. Se os juros japoneses sobem, essa diferença diminui, o iene tende a se valorizar e alguns investidores desfazem posições, o que pode causar **oscilações fortes** em bolsas, moedas e criptomoedas."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a diferença de juros em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** com juros de 1,5% ao ano, R$ 100 renderiam R$ 1,50 brutos em 12 meses; com 13,75%, renderiam R$ 13,75, antes de impostos. Essa diferença é grande, mas vem com riscos diferentes (moeda, país, prazo), por isso não é possível comparar os dois como se fossem iguais. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/juros-no-japao-a-1-5-o-que-e-o-banco-do-japao-e-como-isso-chega-ao-dolar-e-a-bolsa-1.jpg",
+   "alt": "Prédios de vidro de uma grande cidade asiática à beira de um rio ao entardecer nublado"
+  },
+  {
+   "type": "h2",
+   "text": "E o Brasil com isso?"
+  },
+  {
+   "type": "p",
+   "text": "O efeito chega por três caminhos: o **dólar** (quando o mercado fica mais cauteloso, o dólar costuma ganhar força frente a moedas emergentes), a **bolsa** (o Ibovespa fechou a quinta, 17/12, em 165.026 pontos, e pode oscilar com o humor global) e os **juros futuros**. Hoje o dia teve ainda um motivo extra de volatilidade em Nova York. Para ver como decisões de bancos centrais no exterior chegam ao Brasil, leia [BCE e BoE: juros da Europa](#materia-bce-sobe-juros-a-2-75-e-boe-mantem-4-o-que-e-taxa-de-juros-da-europa-e-por-que-importa-ao-brasil) e [dólar alto: o que muda](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar sem se assustar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tom do banco central:** sinalizações de novas altas pesam mais do que a alta isolada.",
+    "**Reação do iene e do dólar:** movimentos bruscos podem indicar desmonte de carry trade.",
+    "**Seu prazo:** para quem investe a longo prazo, oscilações de um dia pesam menos.",
+    "**Diversificação:** ações abaixo de R$ 10, BBAS3 e TAEE4 ou MXRF11 e GARE11 reagem de formas diferentes, e [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) têm riscos distintos."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Imagem ilustrativa."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juros no Japão",
+   "center": "BoJ a 1,5%",
+   "branches": [
+    {
+     "label": "O fato",
+     "items": [
+      "Alta de 0,25 p.p.",
+      "Maior nível desde 1995"
+     ]
+    },
+    {
+     "label": "Carry trade",
+     "items": [
+      "Empréstimo barato em iene",
+      "Diferença de juros diminui"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Iene mais forte",
+      "Volatilidade nas bolsas"
+     ]
+    },
+    {
+     "label": "No Brasil",
+     "items": [
+      "Dólar",
+      "Ibovespa",
+      "Juros futuros"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O Banco do Japão decide a Selic?",
+     "a": "Não. A Selic é decidida pelo Copom, do Banco Central do Brasil. A decisão japonesa influencia o cenário global."
+    },
+    {
+     "q": "Juros mais altos no Japão derrubam a bolsa?",
+     "a": "Não necessariamente. Pode haver oscilação por causa do carry trade, mas o efeito depende de vários fatores e muda de dia para dia."
+    },
+    {
+     "q": "Preciso mudar meus investimentos por causa disso?",
+     "a": "Esta matéria é educativa e não é recomendação. O ideal é revisar seu plano conforme seu objetivo, prazo e perfil de risco."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Quer entender a base dos juros no Brasil? Leia [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "canva_media_id": "MAHeE-wdbho"
+}
