@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "18/12/2026 14:45",
+ "updated": "18/12/2026 19:36",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.196,84",
-     "v": 3.19
+     "p": "7.301,33",
+     "v": 1.46
     },
     {
      "t": "Dow Jones",
-     "p": "48.974,59",
-     "v": 2.21
+     "p": "49.574,63",
+     "v": 1.23
     },
     {
      "t": "Nasdaq",
-     "p": "24.420,18",
-     "v": 4.14
+     "p": "24.888,18",
+     "v": 1.92
     }
    ],
-   "fechamento": "17/12/2026"
+   "fechamento": "18/12/2026"
   },
   {
    "nome": "Europa",
@@ -93,9 +93,14 @@
    "data": "18/12/2026"
   },
   {
-   "title": "Reuters (CNN Brasil): Bolsas dos EUA sobem forte com avanço de ações de tecnologia",
-   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-eua-17-dezembro-2026/",
-   "data": "17/12/2026"
+   "title": "Associated Press (WRAL): How major US stock indexes fared Friday 12/18/2026",
+   "url": "https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/",
+   "data": "18/12/2026"
+  },
+  {
+   "title": "TheStreet: Stock Market Today, December 18, 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+   "data": "18/12/2026"
   }
  ]
 }
