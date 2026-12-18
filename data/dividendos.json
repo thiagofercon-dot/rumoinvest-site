@@ -1,5 +1,5 @@
 {
- "updated": "17/12/2026 07:45",
+ "updated": "18/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -882,6 +882,17 @@
    "f": "sago"
   },
   {
+   "t": "BTLG11",
+   "n": "BTG Pactual Logística",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.81,
+   "com": "2026-12-15",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "inv10fii"
+  },
+  {
    "t": "CPLE3",
    "n": "Copel",
    "k": "acao",
@@ -948,6 +959,61 @@
    "f": "sec"
   },
   {
+   "t": "XPML11",
+   "n": "XP Malls",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.8,
+   "com": "2026-12-16",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "inv10fii"
+  },
+  {
+   "t": "CGAS3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.84942082,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "CGAS3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.72,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "CGAS5",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.9343629,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
+   "t": "CGAS5",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.89,
+   "com": "2026-12-15",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "md_cgas"
+  },
+  {
    "t": "JSLG3",
    "n": "JSL",
    "k": "acao",
@@ -990,6 +1056,17 @@
    "pg": "2026-12-30",
    "st": "anunciado",
    "f": "sm_abev"
+  },
+  {
+   "t": "BMOB3",
+   "n": "Bemobi",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.28767439,
+   "com": "2026-12-16",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "vn_bmob"
   },
   {
    "t": "CMIG3",
@@ -1058,6 +1135,17 @@
    "f": "inv10"
   },
   {
+   "t": "RDOR3",
+   "n": "Rede D'Or",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.18457182064,
+   "com": "2026-12-17",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "im_1512"
+  },
+  {
    "t": "TEND3",
    "n": "Tenda",
    "k": "acao",
@@ -1078,17 +1166,6 @@
    "pg": "2026-12-30",
    "st": "anunciado",
    "f": "vn_tots"
-  },
-  {
-   "t": "BMOB3",
-   "n": "Bemobi",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.28767439,
-   "com": "2026-12-16",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "vn_bmob"
   },
   {
    "t": "ABEV3",
@@ -1322,6 +1399,17 @@
    "f": "ri"
   },
   {
+   "t": "ALOS3",
+   "n": "Allos",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.291922806,
+   "com": "2026-12-18",
+   "pg": "2027-01-05",
+   "st": "anunciado",
+   "f": "sd_alos"
+  },
+  {
    "t": "GARE11",
    "n": "",
    "k": "fii",
@@ -1331,6 +1419,28 @@
    "pg": "2027-01-08",
    "st": "projecao",
    "f": "padrao"
+  },
+  {
+   "t": "DIRR3",
+   "n": "Direcional",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.5,
+   "com": "2026-12-28",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "sd_1712"
+  },
+  {
+   "t": "EGIE3",
+   "n": "Engie Brasil",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.07236751,
+   "com": "2026-12-17",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "vn_egie"
   },
   {
    "t": "SUZB3",
@@ -1344,15 +1454,26 @@
    "f": "inv10"
   },
   {
-   "t": "EGIE3",
-   "n": "Engie Brasil",
+   "t": "BMEB3",
+   "n": "Banco Mercantil",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.07236751,
-   "com": "2026-12-17",
-   "pg": "2027-01-12",
+   "v": 1.3076,
+   "com": "2026-12-22",
+   "pg": "2027-01-13",
    "st": "anunciado",
-   "f": "vn_egie"
+   "f": "vn_bmeb"
+  },
+  {
+   "t": "BMEB4",
+   "n": "Banco Mercantil",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.438359,
+   "com": "2026-12-22",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "vn_bmeb"
   },
   {
    "t": "KNCR11",
@@ -1454,6 +1575,17 @@
    "f": "inv10"
   },
   {
+   "t": "FRAS3",
+   "n": "Frasle Mobility",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.27494,
+   "com": "2026-12-17",
+   "pg": "2027-01-25",
+   "st": "anunciado",
+   "f": "im_1512"
+  },
+  {
    "t": "TAEE11",
    "n": "Taesa",
    "k": "acao",
@@ -1529,6 +1661,17 @@
    "pg": "2027-02-01",
    "st": "anunciado",
    "f": "avnews"
+  },
+  {
+   "t": "ALOS3",
+   "n": "Allos",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.291922806,
+   "com": "2027-01-21",
+   "pg": "2027-02-02",
+   "st": "anunciado",
+   "f": "sd_alos"
   },
   {
    "t": "EGIE3",
@@ -1608,6 +1751,39 @@
    "f": "padrao"
   },
   {
+   "t": "PETR3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.59366387,
+   "com": "2026-12-21",
+   "pg": "2027-02-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.59366387,
+   "com": "2026-12-21",
+   "pg": "2027-02-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "ALOS3",
+   "n": "Allos",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.291922806,
+   "com": "2027-02-18",
+   "pg": "2027-03-02",
+   "st": "anunciado",
+   "f": "sd_alos"
+  },
+  {
    "t": "WEGE3",
    "n": "WEG",
    "k": "acao",
@@ -1619,6 +1795,17 @@
    "f": "avnews"
   },
   {
+   "t": "WEGE3",
+   "n": "WEG",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0876,
+   "com": "2026-12-18",
+   "pg": "2027-03-10",
+   "st": "anunciado",
+   "f": "sm_wege"
+  },
+  {
    "t": "VBBR3",
    "n": "Vibra Energia",
    "k": "acao",
@@ -1628,6 +1815,50 @@
    "pg": "2027-03-15",
    "st": "anunciado",
    "f": "infomoney"
+  },
+  {
+   "t": "PETR3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.23172427,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.3619396,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.23172427,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
+  },
+  {
+   "t": "PETR4",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.3619396,
+   "com": "2026-12-21",
+   "pg": "2027-03-22",
+   "st": "anunciado",
+   "f": "vn_petr"
   },
   {
    "t": "FLRY3",
@@ -1718,17 +1949,6 @@
    "f": "sago2"
   },
   {
-   "t": "SBSP3",
-   "n": "Sabesp",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.75,
-   "com": "2026-11-10",
-   "pg": "2027-04-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
    "t": "PSSA3",
    "n": "Porto",
    "k": "acao",
@@ -1738,6 +1958,17 @@
    "pg": "2027-04-30",
    "st": "anunciado",
    "f": "av_pssa"
+  },
+  {
+   "t": "SBSP3",
+   "n": "Sabesp",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.75,
+   "com": "2026-11-10",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "inv10"
   },
   {
    "t": "EMBJ3",
@@ -1817,6 +2048,17 @@
    "f": "sm_cmig"
   },
   {
+   "t": "SAUD3",
+   "n": "Bradsaúde",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.068218433,
+   "com": "2026-12-17",
+   "pg": "2027-07-30",
+   "st": "anunciado",
+   "f": "tb_saud"
+  },
+  {
    "t": "VBBR3",
    "n": "Vibra Energia",
    "k": "acao",
@@ -1870,204 +2112,6 @@
    "pg": "2027-12-31",
    "st": "anunciado",
    "f": "isd_hype"
-  },
-  {
-   "t": "CGAS3",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.84942082,
-   "com": "2026-12-15",
-   "pg": "2026-12-28",
-   "st": "anunciado",
-   "f": "md_cgas"
-  },
-  {
-   "t": "CGAS3",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 1.72,
-   "com": "2026-12-15",
-   "pg": "2026-12-28",
-   "st": "anunciado",
-   "f": "md_cgas"
-  },
-  {
-   "t": "CGAS5",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.9343629,
-   "com": "2026-12-15",
-   "pg": "2026-12-28",
-   "st": "anunciado",
-   "f": "md_cgas"
-  },
-  {
-   "t": "CGAS5",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 1.89,
-   "com": "2026-12-15",
-   "pg": "2026-12-28",
-   "st": "anunciado",
-   "f": "md_cgas"
-  },
-  {
-   "t": "PETR3",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.59366387,
-   "com": "2026-12-21",
-   "pg": "2027-02-22",
-   "st": "anunciado",
-   "f": "vn_petr"
-  },
-  {
-   "t": "PETR3",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.23172427,
-   "com": "2026-12-21",
-   "pg": "2027-03-22",
-   "st": "anunciado",
-   "f": "vn_petr"
-  },
-  {
-   "t": "PETR3",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.3619396,
-   "com": "2026-12-21",
-   "pg": "2027-03-22",
-   "st": "anunciado",
-   "f": "vn_petr"
-  },
-  {
-   "t": "PETR4",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.59366387,
-   "com": "2026-12-21",
-   "pg": "2027-02-22",
-   "st": "anunciado",
-   "f": "vn_petr"
-  },
-  {
-   "t": "PETR4",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.23172427,
-   "com": "2026-12-21",
-   "pg": "2027-03-22",
-   "st": "anunciado",
-   "f": "vn_petr"
-  },
-  {
-   "t": "PETR4",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.3619396,
-   "com": "2026-12-21",
-   "pg": "2027-03-22",
-   "st": "anunciado",
-   "f": "vn_petr"
-  },
-  {
-   "t": "RDOR3",
-   "n": "Rede D'Or",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.18457182064,
-   "com": "2026-12-17",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "im_1512"
-  },
-  {
-   "t": "FRAS3",
-   "n": "Frasle Mobility",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.27494,
-   "com": "2026-12-17",
-   "pg": "2027-01-25",
-   "st": "anunciado",
-   "f": "im_1512"
-  },
-  {
-   "t": "BTLG11",
-   "n": "BTG Pactual Logística",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.81,
-   "com": "2026-12-15",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "inv10fii"
-  },
-  {
-   "t": "XPML11",
-   "n": "XP Malls",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.8,
-   "com": "2026-12-16",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "inv10fii"
-  },
-  {
-   "t": "SAUD3",
-   "n": "Bradsaúde",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.068218433,
-   "com": "2026-12-17",
-   "pg": "2027-07-30",
-   "st": "anunciado",
-   "f": "tb_saud"
-  },
-  {
-   "t": "ALOS3",
-   "n": "Allos",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.291922806,
-   "com": "2026-12-18",
-   "pg": "2027-01-05",
-   "st": "anunciado",
-   "f": "sd_alos"
-  },
-  {
-   "t": "ALOS3",
-   "n": "Allos",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.291922806,
-   "com": "2027-01-21",
-   "pg": "2027-02-02",
-   "st": "anunciado",
-   "f": "sd_alos"
-  },
-  {
-   "t": "ALOS3",
-   "n": "Allos",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.291922806,
-   "com": "2027-02-18",
-   "pg": "2027-03-02",
-   "st": "anunciado",
-   "f": "sd_alos"
   }
  ],
  "fontes": {
@@ -2206,6 +2250,18 @@
   "tb_saud": [
    "Times Brasil — JCP de Bradsaúde, Frasle, Rede D’Or e outras (15/12/2026)",
    "https://timesbrasil.com.br/empresas-e-negocios/jcp-empresas-pagam-tim-telefonica-rede-dor-bradsaude-frasle-multiplan-cemig/"
+  ],
+  "sm_wege": [
+   "SpaceMoney — WEG (WEGE3) JCP, data-com 18/12",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/weg-wege3-jcp-data-com-2026-12-18"
+  ],
+  "sd_1712": [
+   "Seu Dinheiro — proventos anunciados em 17/12",
+   "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/"
+  ],
+  "vn_bmeb": [
+   "VisnoInvest — Banco Mercantil (BMEB4) JCP, data com 22/12",
+   "https://visnoinvest.com.br/news/17231/banco-mercantil-bmeb4-aprova-jcp-de-r-14384-por-acao-data-com-em-22-12"
   ]
  }
 }
