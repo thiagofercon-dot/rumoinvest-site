@@ -1,0 +1,122 @@
+{
+ "capa": "dia",
+ "slug": "abertura-18-12-juros-no-japao-em-maxima-de-31-anos-e-vencimento-quadruplo-testam-a-bolsa",
+ "title": "Juros no Japão em máxima de 31 anos e vencimento quádruplo em Nova York testam a Bolsa na sexta (18/12)",
+ "subtitle": "Depois de o Ibovespa fechar a 165.026 pontos, o dia traz o Banco do Japão a 1,5%, o Quadruple Witching nos EUA e Data-Com de ALOS3 e WEGE3. Termômetro em Alerta.",
+ "category": "mercado",
+ "date": "2026-12-18",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Abertura 18/12: Banco do Japão eleva juros a 1,5%, Nikkei +1,20%, Brent perto de US$ 89, dólar a R$ 5,67 e Data-Com de ALOS3 e WEGE3 hoje.",
+ "focus_kw": "abertura de mercado 18 de dezembro",
+ "tags": [
+  "Abertura de mercado",
+  "Ibovespa hoje",
+  "Dividendos dezembro 2026",
+  "IFIX",
+  "Banco do Japão"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 18/12 - 07h (Drive id 1a-ofq9O0jd7BOS1EQqrGgkdepLurtDj1orSeU2LnMRc)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Banco do Japão elevou a taxa a 1,5%, maior nível em 31 anos; Nikkei subiu 1,20%",
+  "Hoje: Quadruple Witching em Wall Street e dados de contas externas no Brasil",
+  "Data-Com de ALOS3 e WEGE3; IFIX em mínima de 52 semanas"
+ ],
+ "image": "assets/covers/abertura-18-12-juros-no-japao-em-maxima-de-31-anos-e-vencimento-quadruplo-testam-a-bolsa.jpg",
+ "image_alt": "Arranha-céus de vidro de um centro financeiro iluminados pelo sol da manhã",
+ "canva_media_id": "MAHeExKzKiU",
+ "body": [
+  {
+   "type": "p",
+   "text": "A sexta-feira (18/12) começa com o investidor atento ao exterior. O **Ibovespa** fechou a quinta (17/12) em **165.026 pontos**, alta de **0,87%**, mas a manhã traz um choque de juros no Japão e a volatilidade de um dia especial em Nova York. O termômetro fica em **Alerta**."
+  },
+  {
+   "type": "h2",
+   "text": "Japão eleva juros ao maior nível em 31 anos"
+  },
+  {
+   "type": "p",
+   "text": "O **Banco do Japão** aumentou a taxa básica em 0,25 ponto percentual, para **1,5%**, o maior patamar desde 1995, e sinalizou que novas altas são possíveis diante dos riscos para o iene. Mesmo assim, o **Nikkei 225** fechou em alta de **1,20%**, aos **60.482 pontos**, com a cautela de projeções da Micron limitando os ganhos das empresas de chips."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-18-12-juros-no-japao-em-maxima-de-31-anos-e-vencimento-quadruplo-testam-a-bolsa-1.jpg",
+   "alt": "Prédios de vidro de um centro financeiro à beira de um rio ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "Agenda e números da manhã"
+  },
+  {
+   "type": "p",
+   "text": "Hoje o mercado acompanha os dados de **contas externas** do Brasil, a tramitação do **Orçamento de 2027** e o **Quadruple Witching** em Wall Street. Em Nova York, o **S&P 500** subiu cerca de 3% e o **Nasdaq**, mais de 4% na quinta. Às 7h, o **dólar** era negociado perto de **R$ 5,67**. A **Selic** segue em **13,75% ao ano**, e o contrato de **DI** para janeiro de 2027 estava em **13,654%** na quinta."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é o Quadruple Witching",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "É o dia em que vencem, ao mesmo tempo, opções e futuros sobre ações e índices nos Estados Unidos. Com tantos contratos sendo encerrados juntos, o volume de negociação costuma subir e os preços podem oscilar mais do que o normal. Exemplo **ilustrativo**: se R$ 100 mil em posições são encerradas em poucos minutos, o movimento pode empurrar o preço de uma ação mais do que um dia comum faria, sem que nada tenha mudado na empresa."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Commodities no radar"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Item",
+    "Referência",
+    "Movimento"
+   ],
+   "rows": [
+    [
+     "Petróleo Brent",
+     "US$ 89,40 o barril",
+     "-0,29% (anterior: US$ 89,66)"
+    ],
+    [
+     "Petróleo WTI",
+     "US$ 80,58 o barril",
+     "+0,16%"
+    ],
+    [
+     "Ouro",
+     "US$ 3.670,82 a onça",
+     "-0,62%"
+    ],
+    [
+     "Minério de ferro",
+     "US$ 89,55 a tonelada",
+     "perto de US$ 90, sem romper"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O petróleo caro dá sustento a **PETR4**, que fechou a **R$ 40,09** na quinta, mas também pressiona a inflação no mundo. No cripto, o **Bitcoin** estava perto de **US$ 44.266** (cerca de R$ 250,9 mil), e os fundos de Bitcoin nos EUA tiveram saída líquida de **US$ 89,35 milhões** na quinta, o sexto dia seguido de resgates."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos e FIIs"
+  },
+  {
+   "type": "p",
+   "text": "Hoje é **Data-Com** (último dia para ter o papel e receber o provento) de **ALOS3**, com dividendo de **R$ 0,2919 por ação**, pago em 05/01/2027, e de **WEGE3**, com JCP de **R$ 0,0876 por ação**, pago em 10/03/2027. Entre os fundos imobiliários, o **IFIX** fechou a quinta em **3.425,42 pontos** (-0,81%), nova mínima de 52 semanas, pressionado pelos juros altos. **MXRF11** recuou 0,95% e **GARE11**, 2,08%. Se você tivesse R$ 100 em um título que paga 100% do CDI (cerca de 14,15% ao ano, referência do relatório), o ganho bruto em 12 meses seria perto de R$ 14,15 antes do imposto. Exemplo meramente **ilustrativo**."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo. Não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
