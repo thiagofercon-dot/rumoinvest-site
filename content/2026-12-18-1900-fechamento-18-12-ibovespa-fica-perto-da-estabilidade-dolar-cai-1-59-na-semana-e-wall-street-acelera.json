@@ -1,0 +1,132 @@
+{
+ "slug": "fechamento-18-12-ibovespa-fica-perto-da-estabilidade-dolar-cai-1-59-na-semana-e-wall-street-acelera",
+ "capa": "noite",
+ "title": "Fechamento 18/12: Ibovespa fica perto da estabilidade, dólar cai 1,59% na semana e Wall Street acelera",
+ "subtitle": "Bolsa abriu em queda, recuperou à tarde com Nova York e terminou a sexta-feira perto do zero a zero; dólar fecha a R$ 5,66 e a semana de Natal traz pagamentos de proventos.",
+ "category": "mercado",
+ "date": "2026-12-18",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "Fechamento 18/12: Ibovespa recupera a queda e fica perto da estabilidade, dólar cai 1,59% na semana (R$ 5,66) e Wall Street acelera. Veja a agenda.",
+ "focus_kw": "fechamento de mercado 18 dezembro 2026",
+ "tags": [
+  "Fechamento de mercado",
+  "Ibovespa hoje",
+  "Dólar semanal",
+  "Orçamento 2027",
+  "Dividendos dezembro 2026",
+  "IFIX"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 18/12 - 18h (Drive id 1aMitxeEPXKxq-5B3ZodnfHTS_y-4C9IscXKNIYVYaZk)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa recupera a queda da manhã e fica perto da estabilidade, na casa dos 165 mil pontos",
+  "Dólar fecha a R$ 5,66 (-0,33%) e acumula queda de 1,59% na semana",
+  "Semana do Natal: PETR3 e PETR4 pagam proventos na segunda e na quarta"
+ ],
+ "image": "assets/covers/fechamento-18-12-ibovespa-fica-perto-da-estabilidade-dolar-cai-1-59-na-semana-e-wall-street-acelera.jpg",
+ "image_alt": "Painel com gráfico verde em alta, notas de real sobre a mesa e prédios de uma grande cidade ao entardecer",
+ "canva_media_id": "MAHeHqSRP0Q",
+ "body": [
+  {
+   "type": "p",
+   "text": "A sexta-feira (18/12) foi de recuperação para a B3. O **Ibovespa**, principal índice da bolsa, abriu em queda, com as ações de grandes empresas pressionadas (por volta de 163.963 pontos na manhã), mas ganhou fôlego ao longo da tarde, acompanhando Nova York. Na **parcial das 17h**, estava em **165.119,99 pontos (+0,06%)**, praticamente estável. O **dólar comercial** fechou em queda de **0,33%**, a **R$ 5,6593**, e acumulou **baixa de 1,59% na semana**."
+  },
+  {
+   "type": "h2",
+   "text": "O que movimentou o mercado"
+  },
+  {
+   "type": "p",
+   "text": "Os investidores digeriram a **aprovação do Orçamento de 2027**, com despesas de R$ 7,5 trilhões, R$ 68,7 bilhões em emendas parlamentares e salário mínimo de R$ 1.743. Também pesaram o **déficit em transações correntes** de US$ 4,375 bilhões em novembro (compensado por US$ 11,27 bilhões em investimento direto no país) e a decisão do **Banco do Japão**, que elevou os juros a **1,5%**, o maior nível em 31 anos. Entenda o efeito dos juros japoneses em [Juros no Japão a 1,5%: o que é o Banco do Japão e como isso chega ao dólar e à bolsa](#materia-juros-no-japao-a-1-5-o-que-e-o-banco-do-japao-e-como-isso-chega-ao-dolar-e-a-bolsa) e do orçamento em [Orçamento 2027: o que é a LOA](#materia-orcamento-2027-o-que-e-a-loa-e-por-que-o-orcamento-do-governo-mexe-com-juros-e-dolar)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-18-12-ibovespa-fica-perto-da-estabilidade-dolar-cai-1-59-na-semana-e-wall-street-acelera-1.jpg",
+   "alt": "Horizonte de uma grande cidade brasileira com arranha-céus iluminados e avenidas movimentadas ao pôr do sol"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, o dia teve o **Quadruple Witching**, o vencimento simultâneo de opções e futuros que costuma elevar o volume de negociação. Na tarde, os principais índices subiam com força: S&P 500 em torno de **+1,54%**, Dow Jones perto de **+1,67%** e Nasdaq por volta de **+1,49%**. Na Ásia, o Nikkei avançou **1,20%** e o Hang Seng, **0,61%**, após a decisão do Banco do Japão."
+  },
+  {
+   "type": "h2",
+   "text": "Juros, petróleo e minério"
+  },
+  {
+   "type": "p",
+   "text": "A **Selic segue em 13,75% ao ano**. Nos juros futuros, o DI para janeiro de 2027 (DI1F27) fechou a **13,654%** e o de 2033, a **14,100%**. Para ler esses números, veja [o que a curva de juros diz sobre a Selic](#materia-curva-de-juros-o-que-o-di-futuro-diz-sobre-a-selic-e-como-isso-chega-no-tesouro-e-no-cdb). Entre as commodities, o **petróleo Brent** recuou cerca de **0,59%**, para perto de **US$ 89 o barril**, ainda com a tensão no Estreito de Ormuz, e o **minério de ferro** ficou perto de **US$ 90 a tonelada**, o que mantém a cautela com a Vale (VALE3)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que significa o dólar cair na semana",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: se você tivesse **R$ 100** convertidos em dólar no início da semana, a queda de **1,59%** deixaria esse valor em cerca de **R$ 98,41**. Já **R$ 100** em uma aplicação de renda fixa a 100% do CDI (14,15% ao ano) renderiam cerca de **R$ 14,15 brutos em 12 meses**, antes do Imposto de Renda. O dólar sobe e desce no curto prazo; a renda fixa tem juros previsíveis, mas cada produto tem seus riscos e prazos. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-18-12-ibovespa-fica-perto-da-estabilidade-dolar-cai-1-59-na-semana-e-wall-street-acelera-2.jpg",
+   "alt": "Edifícios comerciais iluminados ao entardecer cercados por palmeiras e jardins"
+  },
+  {
+   "type": "h2",
+   "text": "Proventos e fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "Hoje foi o último dia com direito aos proventos de **ALOS3** (dividendo de R$ 0,2919 por ação, pago em 05/01/2027) e **WEGE3** (JCP de R$ 0,0876 por ação, pago em 10/03/2027): as ações passam a negociar **ex-dividendos na segunda-feira (21/12)**. Entre os fundos imobiliários, o **IFIX** fechou o pregão de quinta (17/12) em 3.425,42 pontos (-0,81%), com queda de **7,20% em dezembro** e de **9,27% em 2026**, em um ambiente de juros altos. **MXRF11** pagou R$ 0,095 por cota e **HGLG11**, R$ 1,17 por cota, ambos em 14/12. Entre as ações de dividendos da tese do portal, **TAEE4** tem próximo pagamento previsto para 27/01/2027 (R$ 0,35 por ação)."
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar na semana do Natal"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Data",
+    "O que acontece",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Seg (21/12)",
+     "PETR3 e PETR4 pagam R$ 0,4716 de dividendos e R$ 0,2025 de JCP; ALOS3 e WEGE3 ficam ex-dividendos",
+     "Quem tinha as ações na data-com recebe; o preço ajusta pelo provento"
+    ],
+    [
+     "Ter (22/12)",
+     "CPFE3 (R$ 0,1091), ISAE4 (R$ 0,3026) e MULT3 (R$ 0,3065)",
+     "Pagamentos de proventos de fim de ano"
+    ],
+    [
+     "Qua (23/12)",
+     "PETR3 e PETR4 (R$ 1,2104) e CPLE3 (R$ 0,1683)",
+     "Mais um pagamento da Petrobras na semana"
+    ],
+    [
+     "30 e 31/12",
+     "ABEV3, RDOR3, TOTS3, YDUQ3, TEND3 (30/12) e CMIN3 (31/12)",
+     "Últimos pagamentos do ano"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Os valores acima são proventos já anunciados pelas empresas; datas e valores podem ser conferidos nos comunicados de cada uma. Os mercados à vista ficam fechados no fim de semana."
+  },
+  {
+   "type": "p",
+   "text": "Para o investidor iniciante, o recado é olhar a tendência e não apenas o dia: o mercado terminou a semana equilibrado, mas ainda convive com juros altos e muita oscilação. Este conteúdo é informativo e educacional e não indica compra ou venda de ativos."
+  }
+ ]
+}
