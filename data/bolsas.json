@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "17/12/2026 19:45",
+ "updated": "18/12/2026 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,26 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.596,25",
-     "v": 0.95
+     "p": "10.685,21",
+     "v": 0.84
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.170,92",
-     "v": 1.4
+     "p": "25.479,01",
+     "v": 1.21
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.074,45",
-     "v": 0.77
+     "p": "8.154,31",
+     "v": 0.99
+    },
+    {
+     "t": "Stoxx 600",
+     "p": "643,73",
+     "v": 1.13
     }
    ],
-   "fechamento": "17/12/2026"
+   "fechamento": "18/12/2026"
   },
   {
    "nome": "Ásia",
@@ -78,9 +83,14 @@
    "data": "17/12/2026"
   },
   {
-   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em alta com recuperação de tecnologia e decisões do BCE e BoE",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/bolsas-da-europa-fecham-em-alta-com-recuperacao-de-tecnologia-e-decisoes-do-bce-e-boe.html",
-   "data": "17/12/2026"
+   "title": "Estadão Conteúdo (Money Times, com Dow Jones Newswires): Bolsas da Europa fecham em alta de olho na trajetória dos juros",
+   "url": "https://www.moneytimes.com.br/europa-18-12-26-davs/",
+   "data": "18/12/2026"
+  },
+  {
+   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em alta e estendem ganhos com ponderações sobre juros do BCE",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/18/bolsas-da-europa-fecham-em-alta-e-estendem-ganhos-com-ponderacoes-sobre-juros-do-bce.html",
+   "data": "18/12/2026"
   },
   {
    "title": "Reuters (CNN Brasil): Bolsas dos EUA sobem forte com avanço de ações de tecnologia",
