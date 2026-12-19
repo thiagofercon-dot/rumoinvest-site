@@ -1,0 +1,187 @@
+{
+ "slug": "cdb-100-do-cdi-o-que-significa-e-quanto-rendem-r-100-com-a-selic-a-13-75",
+ "capa": "dia",
+ "title": "CDB de 100% do CDI: o que significa e quanto rendem R$ 100 com a Selic a 13,75%",
+ "subtitle": "Entenda o que é o CDI, como funciona o percentual no CDB e faça a conta com R$ 100, já com o Imposto de Renda.",
+ "category": "renda-fixa",
+ "date": "2026-12-19",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "CDB de 100% do CDI: o que é o CDI, como o CDB rende com a Selic a 13,75%, Imposto de Renda e FGC. Exemplo com R$ 100 (ilustrativo).",
+ "focus_kw": "CDB 100% do CDI",
+ "tags": [
+  "CDB 100% do CDI",
+  "O que é CDI",
+  "CDB",
+  "Renda fixa",
+  "Selic 13,75%",
+  "Imposto de Renda renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (tabela regressiva do Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 19/12 13:10)",
+ "source_topic": "CDB de 100% do CDI: o que é CDI, pós-fixado x prefixado, liquidez, IR regressivo e R$ 100 (Selic 13,75%)",
+ "resumo": [
+  "CDB de 100% do CDI rende aproximadamente o CDI, que anda perto da Selic (13,75% ao ano)",
+  "O Imposto de Renda incide só sobre o ganho, pela tabela regressiva de 22,5% a 15%",
+  "Confira liquidez, prazo e o limite de R$ 250 mil do FGC antes de aplicar"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Quando o banco oferece um **CDB que paga 100% do CDI**, o que isso quer dizer na prática? Com a Selic mantida em **13,75% ao ano** pelo Copom na reunião de 8 e 9 de dezembro, entender esse \"percentual do CDI\" é o primeiro passo para comparar um CDB com o [Tesouro Selic](#materia-tesouro-selic-mais-0-11-o-que-significa-esse-mais-e-quanto-rendem-r-100) e saber quanto sobra no seu bolso."
+  },
+  {
+   "type": "h2",
+   "text": "O que é um CDB"
+  },
+  {
+   "type": "p",
+   "text": "O **CDB (Certificado de Depósito Bancário)** é um empréstimo que você faz ao banco: você empresta o dinheiro, o banco usa e devolve com juros na data combinada. É um título de renda fixa, ou seja, as regras de remuneração são conhecidas na hora da compra."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o CDI e o que significa \"100% do CDI\""
+  },
+  {
+   "type": "p",
+   "text": "O **CDI** é a taxa dos empréstimos de curtíssimo prazo entre os bancos e anda muito perto da Selic. Dizer que o CDB paga \"100% do CDI\" significa que ele rende, por ano, aproximadamente o mesmo que o CDI. Um CDB de 90% do CDI rende menos; um de 110% rende mais. Se a Selic cair, o CDI cai junto e o rendimento do CDB pós-fixado acompanha."
+  },
+  {
+   "type": "callout",
+   "text": "**Ponto de atenção:** o percentual do CDI e a liquidez variam de banco para banco e de prazo para prazo. Confira as condições na hora da aplicação e se há resgate antes do vencimento."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um CDB de 100% do CDI por 1 ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**, só para mostrar a conta: imagine que o CDI rendesse **13,65% ao ano** durante 12 meses (número escolhido apenas para o exemplo, perto do patamar atual da Selic, não é previsão) e que o CDB pagasse 100% dele."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor sobre R$ 100"
+     ],
+     "rows": [
+      [
+       "Rendimento bruto (13,65%)",
+       "R$ 13,65"
+      ],
+      [
+       "Imposto de Renda (17,5% para prazos de 361 a 720 dias)",
+       "R$ 2,39"
+      ],
+      [
+       "Ganho líquido ilustrativo",
+       "R$ 11,26"
+      ],
+      [
+       "Valor final ilustrativo",
+       "R$ 111,26"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O Imposto de Renda incide só sobre o ganho e segue a tabela regressiva da [Lei 11.033/2004](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm): 22,5% até 180 dias, 20% de 181 a 360 dias, 17,5% de 361 a 720 dias e 15% acima de 720 dias. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Liquidez diária ou no vencimento?"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Liquidez diária:** você pode resgatar quando quiser, mas o percentual do CDI costuma ser menor.",
+    "**No vencimento:** o dinheiro fica preso até a data combinada, em geral com percentual maior.",
+    "**Prefixado:** a taxa é travada na compra, e se a Selic subir você continua recebendo a taxa antiga."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E a segurança? O papel do FGC"
+  },
+  {
+   "type": "p",
+   "text": "O CDB é uma dívida do banco, então o principal risco é o emissor não pagar. O **FGC** protege, até o limite de R$ 250 mil por CPF e por instituição, conforme explicamos em [FGC até R$ 250 mil: o que protege em CDB, LCI e LCA](#materia-fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026). Para guardar a reserva, veja também [reserva de emergência: quanto guardar](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheir)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: CDB",
+   "center": "CDB",
+   "branches": [
+    {
+     "label": "Como rende",
+     "items": [
+      "Pós-fixado: % do CDI",
+      "Prefixado: taxa travada",
+      "Acompanha a Selic (13,75%)"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "Só sobre o lucro",
+      "22,5% até 180 dias",
+      "15% acima de 720 dias"
+     ]
+    },
+    {
+     "label": "Liquidez",
+     "items": [
+      "Diária: resgate a qualquer dia",
+      "No vencimento: dinheiro preso",
+      "Confira antes de aplicar"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Risco do banco emissor",
+      "FGC até R$ 250 mil",
+      "Selic pode cair"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes sobre CDB",
+   "items": [
+    {
+     "q": "CDB de 100% do CDI rende igual à Selic?",
+     "a": "Rende aproximadamente o CDI, que anda muito perto da Selic, antes do Imposto de Renda."
+    },
+    {
+     "q": "CDB paga Imposto de Renda?",
+     "a": "Sim, só sobre o ganho, pela tabela regressiva: de 22,5% (até 180 dias) a 15% (acima de 720 dias)."
+    },
+    {
+     "q": "O CDB tem garantia?",
+     "a": "O FGC cobre até R$ 250 mil por CPF e por instituição, mas isso não elimina o risco de perder rendimento ou de o dinheiro ficar preso até o vencimento."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a taxa que move o CDB em [O que é a taxa Selic e como ela afeta o seu dinheiro](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-pa). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ],
+ "image": "assets/covers/cdb-100-do-cdi-o-que-significa-e-quanto-rendem-r-100-com-a-selic-a-13-75.jpg",
+ "image_alt": "Mesa de madeira com notas de real, calculadora e caderneta ao amanhecer, com a formiga mascote Giga",
+ "canva_media_id": "MAHeMAnYL04"
+}
