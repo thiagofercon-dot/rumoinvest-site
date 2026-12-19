@@ -1,0 +1,94 @@
+{
+ "slug": "panorama-19-12-wall-street-brilha-na-semana-dolar-cai-a-r-5-66-e-cripto-sobe-no-sabado",
+ "capa": "dia",
+ "title": "Panorama 19/12: Wall Street brilha na semana, dólar cai a R$ 5,66 e cripto sobe no sábado",
+ "subtitle": "S&P 500 sobe 3,33% e Nasdaq, 5,51% na semana; Ibovespa fecha a sexta quase estável em 165 mil pontos e a B3 já tem as datas sem pregão no fim de ano.",
+ "category": "mercado",
+ "date": "2026-12-19",
+ "time": "08:05",
+ "sentiment": "Otimista",
+ "meta": "Panorama de sábado (19/12): Wall Street sobe na semana, dólar cai a R$ 5,66, Bitcoin passa de R$ 266 mil e a B3 não abre em 24, 25, 30 e 31/12.",
+ "focus_kw": "panorama de mercado 19 dezembro 2026",
+ "tags": [
+  "Panorama de mercado",
+  "Ibovespa hoje",
+  "Dólar hoje",
+  "Bitcoin hoje",
+  "IFIX",
+  "Feriados B3 2026"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 19/12 - 07h (Drive id 1GdVOdwAAOMQkGkJO29Eu1mNmKotfPEpFm_e4cQMK0HE)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Wall Street fecha a semana em alta: S&P 500 +3,33% e Nasdaq +5,51%",
+  "Ibovespa fica em 165.061 pontos e dólar fecha a R$ 5,66, com queda de 1,59% na semana",
+  "B3 não abre em 24, 25, 30 e 31 de dezembro"
+ ],
+ "image": "assets/covers/panorama-19-12-wall-street-brilha-na-semana-dolar-cai-a-r-5-66-e-cripto-sobe-no-sabado.jpg",
+ "image_alt": "Amanhecer sobre o distrito financeiro de uma grande cidade brasileira, com prédios espelhados e avenidas vazias",
+ "canva_media_id": "MAHeK9W0-aQ",
+ "body": [
+  {
+   "type": "p",
+   "text": "O sábado (19/12) é de **mercado à vista fechado** na B3, mas a semana deixou notícias para ler com calma. Em Nova York, as bolsas fecharam a sexta-feira (18/12) em **forte alta pelo 3º pregão seguido**: o **S&P 500** subiu **3,33% na semana**, o **Nasdaq**, **5,51%**, e o **Dow Jones**, **1,19%**. No Brasil, o **Ibovespa** terminou a sexta com leve alta de **0,02%**, aos **165.061 pontos**, e o **dólar comercial** fechou a **R$ 5,66**, com **queda de 1,59% na semana**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/panorama-19-12-wall-street-brilha-na-semana-dolar-cai-a-r-5-66-e-cripto-sobe-no-sabado-1.jpg",
+   "alt": "Amanhecer de sábado sobre um distrito financeiro brasileiro, com avenidas calmas e prédios espelhados"
+  },
+  {
+   "type": "h2",
+   "text": "Wall Street, dólar e juros"
+  },
+  {
+   "type": "p",
+   "text": "A sexta teve vencimento recorde de opções em Nova York, algo em torno de **US$ 7,6 trilhões**, segundo a Bloomberg, o que costuma aumentar o volume de negócios. Por aqui, o alívio no câmbio ajudou o clima, mas os juros seguem altos: a **Selic está em 13,75% ao ano** e o CDI de 12 meses, em **14,15%**. Nos juros futuros, o contrato para janeiro de 2027 (DI1F27) fechou a **13,653%**. Se quiser entender o que está por trás da alta dos juros lá fora, leia [Juros no Japão a 1,5%: o que é o Banco do Japão e como isso chega ao dólar e à bolsa](#materia-juros-no-japao-a-1-5-o-que-e-o-banco-do-japao-e-como-isso-chega-ao-dolar-e-a-bolsa), e para o lado fiscal, [Orçamento 2027: o que é a LOA](#materia-orcamento-2027-o-que-e-a-loa-e-por-que-o-orcamento-do-governo-mexe-com-juros-e-dolar)."
+  },
+  {
+   "type": "p",
+   "text": "Entre as commodities, o **petróleo Brent** voltou a **US$ 90,02 o barril** (cerca de 6% de alta na semana), com a tensão no Oriente Médio, o que ajudou as ações da Petrobras na sexta (PETR4 subiu 1,50%). Já o ouro caiu 1,5% no pregão, pressionado por falas de dirigentes do Fed que indicam juros altos nos EUA por mais tempo."
+  },
+  {
+   "type": "h2",
+   "text": "Cripto acelera no fim de semana"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/panorama-19-12-wall-street-brilha-na-semana-dolar-cai-a-r-5-66-e-cripto-sobe-no-sabado-2.jpg",
+   "alt": "Fichas metálicas lisas em bronze, prata e preto sobre uma bancada de mármore branco"
+  },
+  {
+   "type": "p",
+   "text": "Diferente da bolsa, o mercado de criptoativos funciona 24 horas. Na manhã de sábado, o **Bitcoin** passava de **R$ 266,7 mil** (alta de cerca de 2,82% no dia), o **Ethereum** negociava perto de **US$ 1.565** (+3,33%) e o **BNB**, perto de **US$ 447** (+4,54%). Esse tipo de ativo oscila muito, e movimentos fortes em um dia podem se desfazer no seguinte."
+  },
+  {
+   "type": "h2",
+   "text": "Fim de ano na B3 e FIIs"
+  },
+  {
+   "type": "p",
+   "text": "A sexta encerrou a última semana completa de negociações de 2026: **não haverá pregão nos dias 24, 25, 30 e 31 de dezembro**. Na semana do Natal, há pagamentos de proventos previstos para PETR3 e PETR4 (segunda e quarta), CPFE3, ISAE4 e MULT3 (terça). Entre os fundos imobiliários, o **IFIX** subiu **1,27%** na sexta, aos **3.468,77 pontos**, mas ainda fechou a semana com **queda de 1,08%**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que rendem R$ 100 a 100% do CDI",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: com o CDI a **14,15% ao ano**, **R$ 100** em uma aplicação que paga 100% do CDI renderiam cerca de **R$ 14,15 brutos em 12 meses**. Com Imposto de Renda de 17,5% (prazo de 361 a 720 dias), sobrariam aproximadamente **R$ 11,67 líquidos**. Cada produto tem prazo, liquidez e riscos próprios, e rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e informativo, sem recomendação de compra ou venda. Os números são do fechamento de 18/12 e da manhã de 19/12."
+  }
+ ]
+}
