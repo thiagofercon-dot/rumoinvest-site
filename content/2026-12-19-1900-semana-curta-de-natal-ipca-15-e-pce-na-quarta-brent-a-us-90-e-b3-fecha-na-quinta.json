@@ -1,0 +1,133 @@
+{
+ "slug": "semana-curta-de-natal-ipca-15-e-pce-na-quarta-brent-a-us-90-e-b3-fecha-na-quinta",
+ "capa": "noite",
+ "title": "Semana curta de Natal: IPCA-15 e PCE na quarta, Brent a US$ 90 e B3 fecha na quinta",
+ "subtitle": "Ibovespa fechou a sexta quase estável, dólar caiu 1,59% na semana e só haverá três pregões na B3 antes do feriado; a quarta-feira concentra a inflação no Brasil e nos EUA.",
+ "category": "mercado",
+ "date": "2026-12-19",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Semana curta de Natal na B3: só 3 pregões, IPCA-15 e PCE na quarta, Brent a US$ 90,50 e Ibovespa em 165.061 pontos. Veja a agenda e o que observar.",
+ "focus_kw": "semana de Natal B3 IPCA-15",
+ "tags": [
+  "Semana de Natal B3",
+  "IPCA-15",
+  "Ibovespa hoje",
+  "Brent",
+  "Agenda econômica",
+  "Dólar semanal"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 19/12 - 18h (Drive id 1eWkObnPy6f-AbVKvA55DJCRFSQfc0CZdzXdGt0ubaDs)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa fechou a sexta em 165.061 pontos (+0,02%) e o dólar, a R$ 5,66 (-1,59% na semana)",
+  "B3 abre só 3 dias: fecha na quinta (24/12) e na sexta (25/12)",
+  "Quarta (23/12) concentra IPCA-15 no Brasil e PCE e PIB nos EUA"
+ ],
+ "image": "assets/covers/semana-curta-de-natal-ipca-15-e-pce-na-quarta-brent-a-us-90-e-b3-fecha-na-quinta.jpg",
+ "image_alt": "Horizonte financeiro à beira d'água ao anoitecer, com prédios de vidro iluminados e céu azul-marinho com tons dourados",
+ "canva_media_id": "MAHeNrvTrh8",
+ "body": [
+  {
+   "type": "p",
+   "text": "O mercado à vista descansa neste sábado (19/12), mas a agenda da próxima semana já pesa. Na **sexta-feira (18/12)**, o **Ibovespa** fechou em **165.061 pontos (+0,02%)**, praticamente estável, e fechou a semana com **queda de 0,07%**. O **dólar comercial** terminou em **R$ 5,6603 (-0,31%)**, com **baixa de 1,59% na semana**. Já a semana que vem será curta: a **B3 abre apenas segunda, terça e quarta** e fecha na quinta (24/12, véspera de Natal) e na sexta (25/12, feriado)."
+  },
+  {
+   "type": "h2",
+   "text": "O que fechou a semana"
+  },
+  {
+   "type": "p",
+   "text": "Em Nova York, a sexta-feira foi de alta forte: o **S&P 500** subiu **1,46%**, para **7.301,33 pontos** (+3,33% na semana), e o índice de tecnologia **Nasdaq** avançou **1,54%**. No petróleo, o **Brent** fechou a **US$ 90,50 o barril** (+6% na semana), com ataques a petroleiros no Oriente Médio; **PETR4** subiu **1,50%**, a **R$ 40,69**, e **VALE3** recuou **0,15%**, a **R$ 55,02**. Entre os fundos imobiliários, o **IFIX** subiu **1,27%**, a **3.468,77 pontos**, mas ainda acumulou **queda de 1,08% na semana**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/semana-curta-de-natal-ipca-15-e-pce-na-quarta-brent-a-us-90-e-b3-fecha-na-quinta-1.jpg",
+   "alt": "Horizonte de São Paulo ao entardecer com prédios de vidro iluminados e céu azul escuro. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "A agenda da semana de Natal"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Data",
+    "O que acontece",
+    "Por que importa"
+   ],
+   "rows": [
+    [
+     "Seg (21/12)",
+     "Boletim Focus, às 08h25 (Banco Central)",
+     "Mostra o que o mercado espera para inflação e juros"
+    ],
+    [
+     "Ter (22/12)",
+     "Ata do Banco do Japão e PIB do 3º tri do Reino Unido",
+     "Juros lá fora influenciam dólar e bolsa aqui"
+    ],
+    [
+     "Qua (23/12)",
+     "IPCA-15 de dezembro, às 09h (IBGE); PCE e PIB do 3º tri dos EUA, às 10h30",
+     "Dia mais carregado: inflação no Brasil e nos EUA"
+    ],
+    [
+     "Qui (24/12)",
+     "B3 fechada; EUA com pregão reduzido",
+     "Véspera de Natal"
+    ],
+    [
+     "Sex (25/12)",
+     "Mercados fechados",
+     "Feriado de Natal"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é o IPCA-15",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O **IPCA-15** é uma prévia da inflação oficial: o IBGE mede os preços em um período um pouco menor e divulga antes do IPCA fechado do mês. Em novembro, ele marcou **+0,22%** e **4,64% em 12 meses**."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: se uma cesta de compras custava **R$ 100,00** e os preços subissem **0,22%**, ela passaria a custar **R$ 100,22**. Parece pouco, mas a inflação se acumula mês a mês. Como a **Selic segue em 13,75% ao ano**, o número ajuda a entender se o Banco Central terá espaço para mexer nos juros no futuro. Veja também [o que a curva de juros diz sobre a Selic](#materia-curva-de-juros-o-que-o-di-futuro-diz-sobre-a-selic-e-como-isso-chega-no-tesouro-e-no-cdb)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ações, fundos e Raízen"
+  },
+  {
+   "type": "p",
+   "text": "Na reestreia da **Raízen** após a recuperação extrajudicial, os papéis oscilaram muito: **RAIZ44** caiu **35,02%** e **RAIZ55** subiu **11,74%**, a **R$ 13,80**. Entre as ações abaixo de R$ 10, **MGLU3** fechou a **R$ 8,95** (+1,70%). Nos fundos imobiliários, **MXRF11** pagou **R$ 0,095 por cota** em 14/12 e **HGLG11** pagou **R$ 1,17 por cota**, valores já anunciados pelos fundos."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/semana-curta-de-natal-ipca-15-e-pce-na-quarta-brent-a-us-90-e-b3-fecha-na-quinta-2.jpg",
+   "alt": "Galpão logístico e prédio corporativo iluminados ao entardecer. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: fim de semana de recuperação, semana de saídas"
+  },
+  {
+   "type": "p",
+   "text": "O mercado de criptomoedas opera todos os dias. O **Bitcoin** subia **mais de 5%** neste sábado, perto de **US$ 47 mil**, e o **Ethereum** avançava cerca de **6%**, perto de **US$ 1,56 mil**. Ainda assim, os ETFs de criptomoedas dos EUA tiveram **saída líquida de US$ 842,6 milhões** na semana encerrada em 18/12: os de Bitcoin perderam **US$ 902,4 milhões**, enquanto os de Ethereum captaram cerca de **US$ 47,7 milhões**. O **índice de medo e ganância** estava em **12 de 100**, zona de **medo extremo**. Criptoativos são muito voláteis e podem gerar perdas."
+  },
+  {
+   "type": "callout",
+   "text": "Resumo para o investidor iniciante: a semana curta concentra os números mais importantes na quarta-feira (IPCA-15 e PCE). Preços e fluxos mudam rápido, então acompanhe os dados oficiais divulgados. Conteúdo informativo e educacional, sem indicação de compra ou venda de ativos."
+  }
+ ]
+}
