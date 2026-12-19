@@ -1,0 +1,171 @@
+{
+ "slug": "ethereum-salta-20-na-semana-o-que-sao-etfs-de-cripto-e-o-indice-de-medo-e-ganancia",
+ "title": "Ethereum salta 20% na semana: o que são ETFs de cripto e o Índice de Medo e Ganância",
+ "subtitle": "Ethereum e Bitcoin sobem mesmo com o sentimento em \"medo extremo\". Entenda em 5 minutos o que é fluxo de ETFs, o que o índice mede e quais riscos o iniciante deve conhecer.",
+ "category": "educacao",
+ "date": "2026-12-19",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Ethereum sobe 20% na semana com ETFs e Bitcoin volta a R$ 268,8 mil em medo extremo: entenda o que é ETF de cripto, o índice de medo e os riscos.",
+ "focus_kw": "Ethereum ETFs medo extremo",
+ "tags": [
+  "Ethereum hoje",
+  "Bitcoin hoje",
+  "ETFs de cripto",
+  "Índice de Medo e Ganância",
+  "Criptomoedas",
+  "Volatilidade"
+ ],
+ "sources": [
+  {
+   "t": "Comissão de Valores Mobiliários (CVM) — Portal do Investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Ethereum dispara 10% e Bitcoin volta a R$ 268,8 mil",
+  "ref": "19/12"
+ },
+ "source_doc": "Relatório de Tendências - 19/12 - 12h20 (Drive id 1XHGKgN6Y52N2vTVWVKbqvx3qqoBznvaMDO44IfjD_qU)",
+ "source_topic": "Ethereum, ETFs de cripto e Bitcoin em medo extremo (19/12 12h20)",
+ "image": "assets/covers/ethereum-salta-20-na-semana-o-que-sao-etfs-de-cripto-e-o-indice-de-medo-e-ganancia.jpg",
+ "image_alt": "Moedas metálicas genéricas sobre mesa escura diante de tela com gráfico ascendente",
+ "canva_media_id": "MAHeMDYm61E",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Ethereum** virou assunto em alta: segundo a imprensa especializada, a moeda subiu cerca de 20% desde a mínima de quarta-feira (16/12), chegando perto de US$ 1.570, enquanto o **Bitcoin** voltou a R$ 268,8 mil, tudo isso com o Índice de Medo e Ganância em apenas 12 pontos, o território de \"medo extremo\". Como pode o preço subir com todo mundo com medo? Entenda em 5 minutos."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Índice de Medo e Ganância"
+  },
+  {
+   "type": "p",
+   "text": "É um **termômetro de sentimento** muito citado no mercado de criptomoedas. Ele resume, numa nota de 0 a 100, o humor dos investidores: perto de 0 indica medo extremo; perto de 100, ganância extrema. Com 12 pontos, o humor está muito pessimista. Mas o índice mede **sentimento**, não prevê preço: o mercado pode subir mesmo com a maioria cautelosa, e cair com a maioria animada."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ethereum-salta-20-na-semana-o-que-sao-etfs-de-cripto-e-o-ind-1.jpg",
+   "alt": "Pirâmides de vidro iluminadas em tons de azul e verde sobre superfície escura. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que são ETFs de criptomoedas e o que significa \"entrada líquida\""
+  },
+  {
+   "type": "p",
+   "text": "Um **ETF** (fundo de índice negociado em bolsa) permite ao investidor ter exposição a um ativo sem comprá-lo diretamente. Nos ETFs de Ethereum, a gestora compra o ativo para o fundo conforme entra dinheiro de cotistas. Quando se diz que houve **entradas líquidas de US$ 92 milhões**, significa que, no período, entrou mais dinheiro do que saiu. Esse fluxo de compra pode dar sustentação ao preço, mas não garante que a alta continue."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o preço pode subir mesmo com medo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fluxo comprador:** entradas em ETFs aumentam a demanda por moedas.",
+    "**Derivativos:** o noticiário citou uma queda de US$ 23 bilhões nos derivativos; quando posições alavancadas diminuem, o mercado costuma ficar menos pressionado por liquidações forçadas.",
+    "**Efeito rebote:** depois de uma queda forte, uma recuperação de 20% parte de uma base baixa e não significa que o preço voltou ao patamar anterior."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: subir 20% e cair 20% não empata",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** se R$ 100 sobem 20%, viram R$ 120. Se esse valor cair 20%, vira R$ 96, ou seja, **menos** que os R$ 100 iniciais. Por isso a volatilidade pesa tanto nas criptomoedas: oscilações de dois dígitos em poucos dias são comuns, e quem precisa do dinheiro no curto prazo corre o risco de vender no momento errado. Os números são fictícios e servem só para ilustrar a conta."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns de quem está começando"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Entrar por causa da alta da semana, sem entender o risco.",
+    "Achar que o índice de medo e ganância \"avisa\" quando comprar ou vender.",
+    "Esquecer que criptoativos **não têm a garantia do FGC**, como têm CDBs e outros produtos de renda fixa, dentro dos limites do fundo.",
+    "Investir dinheiro da reserva de emergência em ativos de alta oscilação."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar"
+  },
+  {
+   "type": "p",
+   "text": "Quem acompanha o tema costuma olhar o **fluxo dos ETFs**, o tamanho das posições em derivativos e o câmbio, já que o preço em reais também depende do dólar. Para entender melhor o risco, leia [o que é volatilidade nas criptomoedas](#materia-bitcoin-sobe-8-6-em-um-dia-o-que-e-volatilidade-e-por-que-o-risco-continua) e [como funcionam os ETFs de Bitcoin](#materia-bitcoin-em-queda-o-que-e-etf-de-bitcoin-e-como-equilibrar-risco-na-carteira). Na tese do portal, a base segue sendo a organização financeira antes do risco: veja [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo e informativo, sem recomendação de compra ou venda de qualquer ativo. Criptoativos têm risco elevado e podem gerar perdas."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Ethereum, ETFs e sentimento",
+   "center": "Alta com medo extremo",
+   "branches": [
+    {
+     "label": "Sentimento",
+     "items": [
+      "Índice de Medo e Ganância",
+      "Mede humor, não prevê preço"
+     ]
+    },
+    {
+     "label": "ETFs",
+     "items": [
+      "Fundo negociado em bolsa",
+      "Entrada líquida = mais compra"
+     ]
+    },
+    {
+     "label": "Derivativos",
+     "items": [
+      "Queda de posições alavancadas",
+      "Menos liquidações forçadas"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Volatilidade alta",
+      "Sem garantia do FGC"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o Índice de Medo e Ganância?",
+     "a": "É uma nota de 0 a 100 que resume o sentimento dos investidores em criptomoedas. Valores baixos indicam medo; altos, ganância."
+    },
+    {
+     "q": "O que é um ETF de Ethereum?",
+     "a": "É um fundo negociado em bolsa que dá exposição ao preço do Ethereum sem que o investidor precise comprar e guardar a moeda diretamente."
+    },
+    {
+     "q": "Se o preço subiu 20%, a queda já passou?",
+     "a": "Não necessariamente. Uma alta de 20% depois de uma queda forte pode ser só uma recuperação parcial, e o mercado de criptomoedas oscila muito."
+    },
+    {
+     "q": "Criptomoedas têm garantia do FGC?",
+     "a": "Não. O FGC cobre produtos como CDB, LCI e LCA dentro de limites, mas não criptoativos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de olhar para ativos de alta oscilação, organize a base: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ]
+}
