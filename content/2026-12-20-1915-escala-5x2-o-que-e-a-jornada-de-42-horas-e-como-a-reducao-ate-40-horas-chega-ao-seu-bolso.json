@@ -1,0 +1,208 @@
+{
+ "slug": "escala-5x2-o-que-e-a-jornada-de-42-horas-e-como-a-reducao-ate-40-horas-chega-ao-seu-bolso",
+ "title": "Escala 5x2: o que é a jornada de 42 horas e como a redução até 40 horas chega ao seu bolso",
+ "subtitle": "A nova regra já vale desde 16/12 e muda o valor da hora de trabalho. Entenda em 5 minutos o que muda, o que não muda e como organizar o orçamento.",
+ "category": "educacao",
+ "date": "2026-12-20",
+ "time": "19:15",
+ "sentiment": "Neutro",
+ "meta": "Escala 5x2 explicada: jornada de 42 horas desde 16/12, 40 horas em 2027, salário mantido e valor da hora. Veja o que muda no seu orçamento.",
+ "focus_kw": "escala 5x2",
+ "tags": [
+  "Escala 5x2",
+  "Jornada de 42 horas",
+  "Fim da escala 6x1",
+  "Valor da hora",
+  "Hora extra",
+  "Orçamento pessoal"
+ ],
+ "sources": [
+  {
+   "t": "Senado Federal: Escala 5x2 terá transição gradual, sem redução salarial (Senado Verifica)",
+   "url": "https://www12.senado.leg.br/verifica/materias-especiais/2026/escala-5x2-tera-transicao-gradual-sem-reducao-salarial"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: Governo do Brasil regulamenta jornada de trabalho na escala 5x2",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-do-brasil-regulamenta-jornada-de-trabalho-na-escala-5x2"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Nova escala 5x2 (fim da 6x1)",
+  "ref": "20/12"
+ },
+ "source_doc": "Relatório de Tendências - 20/12 - 12h20 (Drive id 1ITlEeofkJAoecbeC2eR7nowDYVwC99AkcE8fxxdcL8c)",
+ "source_topic": "Nova escala 5x2 (fim da 6x1): jornada de 42 horas e redução até 40 horas",
+ "image": "assets/covers/escala-5x2-o-que-e-a-jornada-de-42-horas-e-como-a-reducao-ate-40-horas-chega-ao-seu-bolso.jpg",
+ "image_alt": "Família reunida à mesa no café da manhã em um dia de descanso",
+ "canva_media_id": "MAHeTslLtM8",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **escala 5x2** virou assunto em alta: desde 16/12/2026, o trabalhador com carteira assinada passa a ter cinco dias de trabalho e dois de descanso por semana, e a jornada máxima cai de 44 para 42 horas, sem redução de salário. Neste guia, você entende em 5 minutos o que mudou, o que vem a seguir e como isso aparece no seu orçamento."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a escala 5x2 e o que mudou em 16/12"
+  },
+  {
+   "type": "p",
+   "text": "A escala 5x2 significa trabalhar cinco dias e descansar dois. Ela vem da Emenda Constitucional nº 141/2026, que também prevê uma redução gradual da jornada semanal máxima, regulamentada por decreto do presidente da República. Segundo o Senado Federal e o Ministério do Trabalho e Emprego, a regra alcança empregados urbanos, rurais e domésticos, além de trabalhadores avulsos."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Período",
+    "Jornada máxima semanal",
+    "Descanso semanal"
+   ],
+   "rows": [
+    [
+     "Até 15/12/2026",
+     "44 horas",
+     "1 dia"
+    ],
+    [
+     "De 16/12/2026 a 15/12/2027",
+     "42 horas",
+     "2 dias"
+    ],
+    [
+     "A partir de 16/12/2027",
+     "40 horas",
+     "2 dias"
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/escala-5x2-o-que-e-a-jornada-de-42-horas-e-como-a-reducao-ate-40-horas-chega-ao-seu-bolso-1.jpg",
+   "alt": "Mulher descansando com uma xícara na varanda cercada de plantas, em dia de folga"
+  },
+  {
+   "type": "h2",
+   "text": "O salário diminui? E o valor da hora?"
+  },
+  {
+   "type": "p",
+   "text": "Não. A emenda proíbe a redução nominal ou proporcional do salário em razão da diminuição da jornada. O que muda é o **divisor** usado para calcular o valor da hora: de 220 para 210 na etapa de 42 horas e para 200 na de 40 horas."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o valor da hora com um exemplo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: para um salário mensal de R$ 2.640, a hora vale R$ 12,00 com o divisor 220, cerca de R$ 12,57 com 210 e R$ 13,20 com 200. O salário do mês continua o mesmo; o que sobe é o valor de cada hora trabalhada, que serve de base para a hora extra."
+    },
+    {
+     "type": "p",
+     "text": "Quem recebe salário mensal não ganha um aumento automático só por ter a segunda folga. Já quem recebe por hora, dia ou tarefa tem o valor unitário ajustado pela média dos 12 meses anteriores."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hora extra, banco de horas e jornada diária"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O limite diário normal segue em **8 horas**; jornadas maiores dependem de acordo ou convenção coletiva.",
+    "As regras da CLT para **hora extra** continuam valendo, com adicional mínimo de 50%; o que muda é o limite semanal (42 horas agora, 40 depois).",
+    "O **banco de horas** acumulado até 15/12 continua válido.",
+    "A escala **12x36** segue permitida por convenção ou acordo coletivo, e algumas categorias têm regras específicas."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E o seu bolso? Como usar o tempo e o orçamento"
+  },
+  {
+   "type": "p",
+   "text": "Mais tempo livre não muda o salário, mas pode ser um bom momento para revisar as contas. Uma ideia educativa: separar uma hora da semana para anotar gastos fixos e variáveis, montar a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entender [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo). Para as empresas, a mudança também pesa nos custos, tema que já abordamos em [como o custo com pessoal mexe com a margem](#materia-fim-da-escala-6x1-e-as-empresas-como-o-custo-com-pessoal-mexe-com-a-margem). Este conteúdo é informativo e não é recomendação de investimento."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns sobre a escala 5x2"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que a segunda folga vira aumento automático de salário.",
+    "Achar que todos os regimes especiais mudam do mesmo jeito: servidores estatutários seguem regimes próprios.",
+    "Esquecer que a redução para 40 horas só começa em 16/12/2027."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Dúvida sobre o seu caso? Consulte o acordo coletivo da sua categoria ou o Ministério do Trabalho e Emprego. Os exemplos em reais são ilustrativos."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: escala 5x2",
+   "center": "Escala 5x2",
+   "branches": [
+    {
+     "label": "Jornada",
+     "items": [
+      "44h até 15/12/2026",
+      "42h até 15/12/2027",
+      "40h a partir de 16/12/2027"
+     ]
+    },
+    {
+     "label": "Salário",
+     "items": [
+      "Sem redução",
+      "Divisor 220 → 210 → 200",
+      "Hora vale mais"
+     ]
+    },
+    {
+     "label": "Regras",
+     "items": [
+      "Hora extra: mínimo de 50%",
+      "Banco de horas mantido",
+      "12x36 por acordo coletivo"
+     ]
+    },
+    {
+     "label": "Seu orçamento",
+     "items": [
+      "Revisar gastos",
+      "Reserva de emergência",
+      "Planejar o começo do ano"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A escala 5x2 já está valendo?",
+     "a": "Sim. A jornada máxima de 42 horas com dois dias de descanso vale desde 16/12/2026, e a de 40 horas começa em 16/12/2027."
+    },
+    {
+     "q": "Meu salário vai cair?",
+     "a": "Não. A emenda proíbe a redução nominal ou proporcional do salário por causa da diminuição da jornada."
+    },
+    {
+     "q": "Quem é alcançado pela regra?",
+     "a": "Empregados urbanos, rurais e domésticos e trabalhadores avulsos. Servidores estatutários seguem regimes próprios."
+    },
+    {
+     "q": "A escala 12x36 acabou?",
+     "a": "Não. Ela segue permitida por convenção ou acordo coletivo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como calcular o valor da hora e a hora extra](#materia-escala-5x2-divisor-de-220-para-210-como-calcular-o-valor-da-hora-e-a-hora-extra) e organize suas finanças com o guia da [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
