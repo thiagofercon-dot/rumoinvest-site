@@ -1,0 +1,202 @@
+{
+ "slug": "tesouro-educa-mais-o-que-e-e-quanto-pagam-as-taxas-de-ipca-mais-7-41-com-r-100",
+ "capa": "dia",
+ "title": "Tesouro Educa+: o que é e quanto pagam as taxas de IPCA + 7,41% com R$ 100",
+ "subtitle": "Em 18/12, o título voltado à educação pagava de IPCA + 7,05% a 7,43% ao ano. Entenda o que significa e faça a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-20",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Educa+: o que é, taxas de IPCA + 7,05% a 7,43% em 18/12/2026 e quanto rendem R$ 100 no exemplo ilustrativo. Conteúdo educativo.",
+ "focus_kw": "Tesouro Educa+",
+ "tags": [
+  "Tesouro Educa+",
+  "Tesouro Direto",
+  "IPCA+",
+  "Renda fixa",
+  "Inflação"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (relatório de 20/12 12h sem seção de renda fixa)",
+ "source_topic": "Tesouro Educa+ a IPCA + 7,41% (taxas de 18/12): o que é e conta com R$ 100",
+ "resumo": [
+  "Em 18/12, o Tesouro Educa+ pagava de IPCA + 7,05% a 7,43% ao ano",
+  "A taxa acima do IPCA é fixada na compra; o preço oscila antes do vencimento",
+  "Exemplo ilustrativo: R$ 100 viram cerca de R$ 112,59 brutos em 1 ano"
+ ],
+ "image": "assets/covers/tesouro-educa-mais-o-que-e-e-quanto-pagam-as-taxas-de-ipca-mais-7-41-com-r-100.jpg",
+ "image_alt": "Mesa de madeira com notas de real, cofrinho e caderno diante de um quadro-negro",
+ "canva_media_id": "MAHeSFPweY0",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro Educa+** é um título do Tesouro Direto criado para quem quer se preparar financeiramente para despesas com educação. Em 18/12/2026, as taxas dos vinte vencimentos disponíveis iam de **IPCA + 7,05% a IPCA + 7,43% ao ano**, segundo a tabela divulgada pelo Tesouro Nacional. Mas o que significa esse \"IPCA mais\" e como fica a conta com R$ 100?"
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Tesouro Educa+"
+  },
+  {
+   "type": "p",
+   "text": "É um título **público federal indexado à inflação**: você empresta dinheiro ao governo e recebe de volta o valor corrigido pelo **IPCA** (a inflação oficial medida pelo IBGE) **mais uma taxa fixa combinada na compra**. O nome do título traz um ano (Educa+ 2030, por exemplo). Cada um tem seu vencimento, e o investimento mínimo muda de um para outro: em 18/12, ia de R$ 12,73 a R$ 40,63. As regras de uso do dinheiro seguem o regulamento do Tesouro Direto, que vale a pena ler antes de aplicar."
+  },
+  {
+   "type": "h2",
+   "text": "O que quer dizer \"IPCA + 7,41%\""
+  },
+  {
+   "type": "p",
+   "text": "Em 18/12/2026, o **Educa+ 2030** pagava **IPCA + 7,41% ao ano**, com vencimento em 15/12/2034 e investimento mínimo de R$ 32,57. A parte \"IPCA\" protege o seu dinheiro da alta dos preços; a parte \"7,41%\" é o ganho acima da inflação, fixado no dia da compra. Se você vender antes do vencimento, o preço do título pode estar acima ou abaixo do valor aplicado, porque ele varia com as taxas do mercado."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título (18/12/2026)",
+    "Taxa",
+    "Vencimento"
+   ],
+   "rows": [
+    [
+     "Educa+ 2027",
+     "IPCA + 7,05%",
+     "15/12/2031"
+    ],
+    [
+     "Educa+ 2030",
+     "IPCA + 7,41%",
+     "15/12/2034"
+    ],
+    [
+     "Educa+ 2031",
+     "IPCA + 7,43%",
+     "15/12/2035"
+    ],
+    [
+     "Educa+ 2035",
+     "IPCA + 7,27%",
+     "15/12/2039"
+    ],
+    [
+     "Educa+ 2044",
+     "IPCA + 7,10%",
+     "15/12/2048"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no Educa+ por 1 ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**: suponha que você aplique R$ 100 em um título com taxa de **IPCA + 7,41%** e que o IPCA de 12 meses seja **4,82%** (o valor acumulado até novembro/2026, usado só como referência; não é previsão para o próximo ano)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Valor aplicado",
+       "R$ 100,00"
+      ],
+      [
+       "Correção pelo IPCA (4,82%)",
+       "R$ 104,82"
+      ],
+      [
+       "Mais a taxa de 7,41% ao ano",
+       "cerca de R$ 112,59"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O resultado é **bruto**: não considera Imposto de Renda, taxas de custódia nem a variação do preço caso você venda antes do vencimento. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Educa+",
+   "center": "Tesouro Educa+",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Título do Tesouro Direto",
+      "Foco em despesas com educação"
+     ]
+    },
+    {
+     "label": "Como rende",
+     "items": [
+      "IPCA (inflação)",
+      "Mais taxa fixa na compra"
+     ]
+    },
+    {
+     "label": "Taxas em 18/12",
+     "items": [
+      "De IPCA + 7,05% a 7,43%",
+      "Vencimentos de 2031 a 2048"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preço oscila antes do vencimento",
+      "Leia o regulamento",
+      "Imposto de Renda"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como isso se compara a outros títulos"
+  },
+  {
+   "type": "p",
+   "text": "No mesmo dia, o **Tesouro IPCA+ 2032** pagava IPCA + 7,47% e o **Tesouro Prefixado 2032**, 14,01% ao ano; o **Tesouro Selic 2031** pagava a Selic mais 0,1071%, com a Selic em **13,75% ao ano**. Para entender a diferença entre taxa prefixada e atrelada à inflação, veja [Prefixado ou IPCA+?](#materia-prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem) e [Tesouro Renda+ paga IPCA + 7,22%](#materia-tesouro-renda-mais-o-que-e-e-como-funciona-a-taxa-de-ipca-mais-7-22-com-r-100)."
+  },
+  {
+   "type": "callout",
+   "text": "**Pontos de atenção:** título longo exige paciência; o preço pode cair se as taxas do mercado subirem e você precisar vender antes do vencimento. Conteúdo educativo, sem recomendação de compra. A próxima reunião do Copom está marcada para 27/01/2027."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O Tesouro Educa+ tem rentabilidade garantida?",
+     "a": "A taxa acima do IPCA é fixada na compra, mas o valor de venda antes do vencimento varia com o mercado. Rentabilidade passada não garante resultados futuros."
+    },
+    {
+     "q": "Qual o investimento mínimo?",
+     "a": "Depende do título: em 18/12/2026, ia de R$ 12,73 (Educa+ 2044) a R$ 40,63 (Educa+ 2027)."
+    },
+    {
+     "q": "Quanto rendem R$ 100?",
+     "a": "No exemplo ilustrativo, com IPCA de 4,82% e taxa de 7,41%, cerca de R$ 112,59 brutos em um ano, antes de impostos e taxas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também como funciona o [Tesouro Renda+](#materia-tesouro-renda-mais-o-que-e-e-como-funciona-a-taxa-de-ipca-mais-7-22-com-r-100)."
+  }
+ ]
+}
