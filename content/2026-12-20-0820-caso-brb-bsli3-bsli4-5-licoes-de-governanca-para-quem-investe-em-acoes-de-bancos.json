@@ -1,0 +1,165 @@
+{
+ "slug": "caso-brb-bsli3-bsli4-5-licoes-de-governanca-para-quem-investe-em-acoes-de-bancos",
+ "title": "Caso BRB (BSLI3/BSLI4): 5 lições de governança para quem investe em ações de bancos",
+ "subtitle": "A crise do Banco de Brasília é um dos assuntos em alta. Entenda em 5 minutos o que aconteceu e que sinais qualquer investidor iniciante pode checar antes de olhar um banco.",
+ "category": "educacao",
+ "date": "2026-12-20",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Caso BRB (BSLI3/BSLI4): entenda a suspensão do registro pela CVM e veja 5 lições de governança para analisar ações de bancos com mais segurança.",
+ "focus_kw": "caso BRB BSLI4 lições para investidores",
+ "tags": [
+  "BRB",
+  "BSLI4",
+  "BSLI3",
+  "governança corporativa",
+  "ações de bancos",
+  "CVM"
+ ],
+ "sources": [
+  {
+   "t": "CVM — Comissão de Valores Mobiliários (registro de companhias abertas e comunicados)",
+   "url": "https://www.gov.br/cvm/pt-br"
+  },
+  {
+   "t": "Banco Central do Brasil — Supervisão e regulação bancária",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Caso BRB (BSLI3/BSLI4)",
+  "ref": "20/12"
+ },
+ "source_doc": "Relatório de Tendências - 20/12 - 07h20 (Drive id 1I14t_l8YwX_qenAaX0JW7eHkrTkqa3qv3FfLXbGETJ0)",
+ "source_topic": "Caso BRB (BSLI3/BSLI4): lições de governança em ações de bancos",
+ "image": "assets/covers/caso-brb-bsli3-bsli4-5-licoes-de-governanca-para-quem-investe-em-acoes-de-bancos.jpg",
+ "image_alt": "Fachada de prédio institucional de concreto e vidro em Brasília sob luz de fim de tarde",
+ "canva_media_id": "MAHeQ22Z6DY",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **caso BRB** virou um dos assuntos em alta porque reúne tudo o que o investidor iniciante precisa aprender sobre risco: um banco que cresceu rápido, operações bilionárias com outra instituição, a negociação de BSLI3 e BSLI4 suspensa e uma queda de cerca de 75% em 12 meses. Segundo a imprensa, o Banco Central estimou um problema patrimonial de R$ 8,8 bilhões. Este texto é educativo: não analisa se o papel \"vai voltar\" nem recomenda qualquer decisão."
+  },
+  {
+   "type": "h2",
+   "text": "O que aconteceu, em poucas palavras"
+  },
+  {
+   "type": "p",
+   "text": "De acordo com as reportagens sobre o caso, o BRB (Banco de Brasília) fez operações de grande valor com o Banco Master. O Banco Central vetou a compra pretendida e a **CVM suspendeu o registro** da companhia em 23/11/2026, o que impede a negociação das ações na B3. Na prática, quem tinha BSLI3 ou BSLI4 ficou sem poder vender. Os números acima vêm da cobertura da imprensa; os documentos oficiais estão nos sites da CVM e do Banco Central."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/brb-governanca-bancos-1.jpg",
+   "alt": "Fachada de prédio institucional de concreto e vidro em Brasília. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que significa a CVM suspender o registro"
+  },
+  {
+   "type": "p",
+   "text": "Toda empresa de capital aberto precisa manter registro na CVM e publicar balanços e fatos relevantes no prazo. Quando isso falha, a CVM pode suspender o registro e a B3 interrompe a negociação. É como uma loja que perde o alvará: pode até continuar existindo, mas fica impedida de vender até regularizar. Para o acionista, isso significa **perder liquidez**, ou seja, a possibilidade de transformar o papel em dinheiro quando quiser."
+  },
+  {
+   "type": "h2",
+   "text": "5 lições de governança para checar em qualquer banco"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Exposição a um único parceiro:** operações muito grandes com uma só instituição concentram o risco. Procure essa informação nas notas explicativas do balanço.",
+    "**Balanços em dia:** atraso na divulgação é sinal de alerta. Confira o calendário de resultados no site de relações com investidores e no sistema da CVM.",
+    "**Conselho independente:** conselheiros sem ligação com o controlador tendem a questionar decisões arriscadas.",
+    "**Qualidade da carteira de crédito e capital:** veja se o banco tem capital suficiente para absorver perdas, indicador que o Banco Central acompanha.",
+    "**Controlador e risco de aporte:** se o banco precisa de dinheiro novo, o acionista pode sofrer diluição, isto é, ter uma fatia menor do negócio."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é perder 75%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: imagine R$ 1.000 em uma ação que cai 75%. Sobram R$ 250. Para voltar aos R$ 1.000, o papel precisaria subir 300% (R$ 250 viram R$ 1.000). Perdas grandes são muito mais difíceis de recuperar do que parecem, por isso concentrar dinheiro em um único papel eleva o risco. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bancos grandes e bancos pequenos: a comparação certa"
+  },
+  {
+   "type": "p",
+   "text": "Ao analisar bancos listados, como ITUB4, BBDC4 ou BBAS3, o investidor iniciante pode usar os mesmos cinco pontos acima e comparar. Para entender como ler resultados, veja [como analisar o balanço de um banco](#materia-banco-do-brasil-bbas3-em-baixa-por-que-a-acao-caiu-e-o-que-observar-antes-de-decidir) e o guia de [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Para quem tem CDBs, lembre que o [FGC protege até determinado limite](#materia-cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc), mas isso não vale para ações."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo. Não é recomendação de compra, venda ou manutenção de ativos. Antes de investir, consulte os documentos oficiais da companhia na CVM."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: lições do caso BRB",
+   "center": "Governança em bancos",
+   "branches": [
+    {
+     "label": "O que houve",
+     "items": [
+      "Operações bilionárias",
+      "Registro suspenso na CVM"
+     ]
+    },
+    {
+     "label": "Risco para o acionista",
+     "items": [
+      "Perda de liquidez",
+      "Queda forte do preço"
+     ]
+    },
+    {
+     "label": "O que checar",
+     "items": [
+      "Balanços em dia",
+      "Conselho independente",
+      "Capital do banco"
+     ]
+    },
+    {
+     "label": "Boa prática",
+     "items": [
+      "Diversificar",
+      "Ler documentos oficiais"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a CVM?",
+     "a": "A Comissão de Valores Mobiliários é a autarquia federal que fiscaliza o mercado de capitais e as companhias abertas no Brasil."
+    },
+    {
+     "q": "Por que não dá para vender ações de uma empresa suspensa?",
+     "a": "Com o registro suspenso, a B3 interrompe a negociação do papel até a situação ser regularizada."
+    },
+    {
+     "q": "Onde consultar os balanços de um banco?",
+     "a": "No site de relações com investidores da companhia e no sistema de divulgação da CVM."
+    },
+    {
+     "q": "Diversificar evita esse tipo de risco?",
+     "a": "Diversificar reduz o impacto de um único papel na carteira, mas não elimina riscos nem garante resultados."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Aprenda a base antes de escolher ativos: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}

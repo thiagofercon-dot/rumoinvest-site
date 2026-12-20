@@ -1,0 +1,198 @@
+{
+ "slug": "dividendos-antes-do-natal-data-com-x-data-de-pagamento-e-o-calendario-de-petr4-cple3-tend3-e-abev3",
+ "title": "Dividendos antes do Natal: data-com x data de pagamento e o calendário de PETR4, CPLE3, TEND3 e ABEV3",
+ "subtitle": "A semana do Natal concentra pagamentos de proventos e a dúvida é comum: ainda dá para receber? Entenda em 5 minutos a diferença entre data-com e data de pagamento.",
+ "category": "educacao",
+ "date": "2026-12-20",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Dividendos de dezembro: entenda data-com x data de pagamento e veja o calendário da semana de Natal de PETR4, CPLE3, TEND3 e ABEV3, com exemplo em reais.",
+ "focus_kw": "dividendos PETR4 dezembro 2026 datas",
+ "tags": [
+  "dividendos dezembro",
+  "PETR4",
+  "CPLE3",
+  "data-com",
+  "JCP",
+  "ABEV3"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República — Lei nº 6.404/1976 (Lei das S.A.), dividendos",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm"
+  },
+  {
+   "t": "Presidência da República — Lei nº 9.249/1995, art. 9º (juros sobre capital próprio)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Mega semana de dividendos antes do Natal",
+  "ref": "20/12"
+ },
+ "source_doc": "Relatório de Tendências - 20/12 - 07h20 (Drive id 1I14t_l8YwX_qenAaX0JW7eHkrTkqa3qv3FfLXbGETJ0)",
+ "source_topic": "Dividendos da semana de Natal: PETR4, CPLE3, TEND3 e ABEV3",
+ "image": "assets/covers/dividendos-antes-do-natal-data-com-x-data-de-pagamento-e-o-calendario-de-petr4-cple3-tend3-e-abev3.jpg",
+ "image_alt": "Mesa com notas de real, calculadora e calendário ao lado de uma xícara de café",
+ "canva_media_id": "MAHeQ41_Xr4",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **dividendos de dezembro** viraram assunto em alta porque a B3 funciona poucos dias na semana do Natal e vários pagamentos caem justamente nesse período. A pergunta mais comum é: \"ainda dá tempo de receber?\". A resposta depende de duas datas diferentes, e é isso que vamos explicar. Conteúdo educativo, sem recomendação de compra."
+  },
+  {
+   "type": "h2",
+   "text": "Data-com e data de pagamento: qual a diferença?"
+  },
+  {
+   "type": "p",
+   "text": "A **data-com** é o último dia em que quem possui a ação tem direito ao provento. Quem compra depois dela fica de fora daquele pagamento. Já a **data de pagamento** é o dia em que o dinheiro cai na conta da corretora. Pode haver semanas entre uma e outra. Por isso, comprar uma ação hoje para receber um provento que será pago amanhã normalmente não funciona: o direito já foi definido na data-com. Para detalhes, veja o guia de [data-com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/dividendos-semana-natal-1.jpg",
+   "alt": "Plataforma de petróleo no mar ao entardecer. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O calendário da semana, segundo os comunicados das empresas"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Empresa",
+    "Pagamento",
+    "Valor por ação"
+   ],
+   "rows": [
+    [
+     "PETR4",
+     "21/12 (segunda)",
+     "R$ 0,4716 em dividendos + R$ 0,2025 em JCP"
+    ],
+    [
+     "PETR4",
+     "23/12 (quarta)",
+     "R$ 1,2104 em dividendos"
+    ],
+    [
+     "CPLE3",
+     "23/12",
+     "R$ 0,1683 em JCP"
+    ],
+    [
+     "TEND3",
+     "30/12",
+     "R$ 0,6363"
+    ],
+    [
+     "ABEV3",
+     "31/12",
+     "R$ 0,07 + R$ 0,04"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os valores foram divulgados pelas companhias e repercutidos pela imprensa financeira. Confira sempre o comunicado oficial no site de relações com investidores de cada empresa, pois datas e valores podem ser ajustados."
+  },
+  {
+   "type": "h2",
+   "text": "Dividendo e JCP: como a tributação muda"
+  },
+  {
+   "type": "p",
+   "text": "Os **dividendos** pagos por empresas brasileiras são, pelas regras vigentes, isentos para o acionista pessoa física. Já os **JCP (juros sobre capital próprio)** têm imposto de renda retido na fonte, de 15%, conforme a Lei nº 9.249/1995. Regras tributárias podem mudar, por isso vale conferir a legislação vigente. Veja também [o que são juros sobre capital próprio](#materia-petrobras-jcp-e-plano-de-negocios-2027-2031-o-que-e-juros-sobre-capital-proprio)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto cairia na conta",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo, com 100 ações de PETR4 e os valores acima: R$ 47,16 de dividendos + R$ 20,25 de JCP (menos 15% de IR, sobram R$ 17,21) + R$ 121,04 de dividendos. Total aproximado de **R$ 185,41** na semana. É um cálculo simples, que não considera tarifas nem mudanças futuras. Proventos passados não garantem pagamentos futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns de quem começa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Comprar só pelo provento:** o preço da ação costuma ajustar após a data-com, então o dividendo não é \"dinheiro extra\".",
+    "**Confundir as datas:** o direito nasce na data-com, não na data de pagamento.",
+    "**Ignorar o risco:** empresas podem reduzir ou suspender proventos.",
+    "**Esquecer a tese de longo prazo:** observe lucro, dívida e histórico, não um único pagamento."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo. Não é recomendação de compra ou venda e não promete retorno. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dividendos de dezembro",
+   "center": "Proventos",
+   "branches": [
+    {
+     "label": "Datas",
+     "items": [
+      "Data-com: define o direito",
+      "Pagamento: dinheiro na conta"
+     ]
+    },
+    {
+     "label": "Tipos",
+     "items": [
+      "Dividendos",
+      "JCP"
+     ]
+    },
+    {
+     "label": "Impostos",
+     "items": [
+      "Dividendo isento hoje",
+      "JCP com 15% na fonte"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Não comprar só pelo provento",
+      "Conferir comunicados"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Comprar a ação hoje dá direito ao pagamento da semana?",
+     "a": "Normalmente não: o direito é de quem tinha a ação até a data-com, que já passou na maioria dos pagamentos desta semana."
+    },
+    {
+     "q": "Dividendo e JCP são a mesma coisa?",
+     "a": "Não. Ambos remuneram o acionista, mas o JCP tem imposto retido na fonte e o dividendo, pelas regras atuais, é isento."
+    },
+    {
+     "q": "O preço da ação cai depois da data-com?",
+     "a": "É comum o preço se ajustar, mas isso depende do mercado e não é regra fixa."
+    },
+    {
+     "q": "Onde confirmo valores e datas?",
+     "a": "No comunicado oficial da empresa, no site de relações com investidores e na B3."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de focar em proventos, entenda a base: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e veja o guia da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ]
+}
