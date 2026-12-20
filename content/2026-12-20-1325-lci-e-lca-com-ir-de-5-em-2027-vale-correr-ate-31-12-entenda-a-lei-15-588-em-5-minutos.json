@@ -1,0 +1,201 @@
+{
+ "slug": "lci-e-lca-com-ir-de-5-em-2027-vale-correr-ate-31-12-entenda-a-lei-15-588-em-5-minutos",
+ "title": "LCI e LCA com IR de 5% em 2027: vale correr até 31/12? Entenda a Lei 15.588 em 5 minutos",
+ "subtitle": "A lei que acaba com a isenção para novas LCIs e LCAs já está sancionada. Veja o que muda, o que continua isento e como comparar o ganho líquido com CDB e Tesouro, sem decidir na pressa.",
+ "category": "educacao",
+ "date": "2026-12-20",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Veja o que muda com o IR de 5% em novas LCIs e LCAs a partir de 2027 (Lei 15.588), como comparar com CDB e Tesouro e por que não decidir na pressa.",
+ "focus_kw": "LCI LCA imposto de renda 2027",
+ "tags": [
+  "LCI e LCA",
+  "IR LCI LCA 2027",
+  "Lei 15.588",
+  "Renda fixa 2027",
+  "CDB x LCI",
+  "Imposto de renda renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Senado Federal: Lei nº 15.588, de 15 de dezembro de 2026",
+   "url": "https://legis.senado.leg.br/norma/44661902/publicacao/44668630"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (tabela regressiva do Imposto de Renda)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Fim da isenção de IR em LCI e LCA em 2027",
+  "ref": "20/12"
+ },
+ "source_doc": "Relatório de Tendências - 20/12 - 12h20 (Drive id 1ITlEeofkJAoecbeC2eR7nowDYVwC99AkcE8fxxdcL8c)",
+ "source_topic": "Lei 15.588/2026: IR de 5% em LCI e LCA a partir de 2027, vale correr até 31/12?",
+ "image": "assets/covers/lci-e-lca-com-ir-de-5-em-2027-vale-correr-ate-31-12-entenda-a-lei-15-588-em-5-minutos.jpg",
+ "image_alt": "Mesa de madeira com notas de real, calculadora e caderno fechado ao lado de uma xícara de café",
+ "canva_media_id": "MAHeSBs_7Tk",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IR de 5% em LCI e LCA** deixou de ser projeto e virou lei. A **Lei nº 15.588, de 15 de dezembro de 2026**, muda a tributação de letras que, até agora, não pagavam Imposto de Renda para quem é pessoa física. Resultado: muita gente se pergunta se precisa correr para aplicar até 31 de dezembro. Neste guia, você vê o que a lei diz, o que continua isento e como comparar com CDB e Tesouro."
+  },
+  {
+   "type": "h2",
+   "text": "O que a Lei 15.588 mudou nas LCIs e LCAs"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Alíquota:** os rendimentos de pessoas físicas em **LCI, LCA, CRI, CRA e LIG** passam a ter **5% de IR retido na fonte**.",
+    "**Início:** a cobrança vale a partir de **1º de janeiro de 2027**.",
+    "**Base de cálculo:** o imposto incide sobre o **rendimento**, e não sobre o dinheiro que você aplicou.",
+    "**Títulos antigos:** os emitidos e integralizados **até 31/12/2026** seguem as regras de antes, inclusive se forem vendidos depois no mercado secundário."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Na prática, o que conta é a **data de emissão do título**, e não apenas o dia em que você decidiu comprar. Por isso, vale conferir com a instituição quando a letra foi emitida e integralizada. Quem tem renovação automática também deve ler as condições do produto, já que uma renovação pode gerar um título novo."
+  },
+  {
+   "type": "h2",
+   "text": "E os FIIs e Fiagros?"
+  },
+  {
+   "type": "p",
+   "text": "A lei também prevê **5% de IR na fonte, de forma definitiva**, sobre rendimentos que fundos imobiliários (FIIs) e Fiagros obtêm nesses papéis. A retenção ocorre **dentro do fundo**. Para entender o efeito sobre o que chega ao cotista, leia [IR de 5% nos FIIs: como funciona a cobrança dentro do fundo](#materia-ir-de-5-nos-fiis-como-funciona-a-cobranca-dentro-do-fundo) e confira sempre o comunicado de cada fundo, como os de MXRF11 e GARE11."
+  },
+  {
+   "type": "h2",
+   "text": "Como comparar com CDB e Tesouro (exemplo ilustrativo)"
+  },
+  {
+   "type": "p",
+   "text": "O CDB e o Tesouro Direto já pagam IR pela **tabela regressiva**: 22,5% até 180 dias, 20% de 181 a 360 dias, 17,5% de 361 a 720 dias e 15% acima de 720 dias. Com a nova regra, a letra paga um IR menor e fixo, mas isso **não torna a LCI automaticamente melhor**: o que importa é o ganho **depois do imposto**."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Exemplo ilustrativo (R$ 10.000 por 1 ano)",
+    "LCI nova a 90% do CDI",
+    "CDB a 100% do CDI"
+   ],
+   "rows": [
+    [
+     "Rendimento bruto*",
+     "R$ 900",
+     "R$ 1.000"
+    ],
+    [
+     "Imposto",
+     "5% = R$ 45",
+     "17,5% = R$ 175"
+    ],
+    [
+     "Ganho líquido",
+     "R$ 855",
+     "R$ 825"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "*Números hipotéticos, supondo que o CDI renda R$ 1.000 sobre R$ 10.000 no período. As taxas reais mudam todos os dias, e o ganho depende de prazo, emissor e liquidez. Hoje a **Selic** está em 13,75% ao ano, e o CDI anda bem perto dela."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: compare o que sobra no bolso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pense em dois recibos de pagamento: um mostra o valor bruto, o outro, o líquido. Na renda fixa é igual. Uma LCI que paga **90% do CDI** com 5% de IR rende, depois do imposto, o equivalente a **85,5% do CDI**. Um CDB de **100% do CDI** por 1 ano rende **82,5% do CDI** líquido. Se o CDB for mais longo, o imposto cai e a conta muda. Por isso, a pergunta certa é: quanto sobra no fim do prazo que eu realmente vou esperar?"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/lci-e-lca-com-ir-de-5-em-2027-vale-correr-ate-31-12-entenda-a-lei-15-588-em-5-minutos-1.jpg",
+   "alt": "Pilha de moedas douradas lisas ao lado de uma caneta de latão e uma xícara de café sobre mesa de madeira"
+  },
+  {
+   "type": "h2",
+   "text": "Vale correr até 31/12? O que observar antes"
+  },
+  {
+   "type": "p",
+   "text": "Decidir só por causa de um prazo costuma sair caro. Antes de qualquer aplicação, veja: **prazo e carência** (o dinheiro pode ficar preso), **liquidez**, **emissor** e a **cobertura do FGC** (leia [FGC até R$ 250 mil: o que protege CDB, LCI e LCA](#materia-fgc-ate-r-250-mil-o-que-protege-cdb-lci-lca-e-o-que-mudou-em-2026)). Para organizar a base, veja também [CDB, LCI e LCA: como comparar rendimento, imposto e segurança](#materia-cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc) e [o que é o CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Confirme as regras no texto oficial da lei e com a instituição financeira antes de decidir."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IR de 5% em LCI e LCA",
+   "center": "Lei 15.588/2026",
+   "branches": [
+    {
+     "label": "O que mudou",
+     "items": [
+      "5% de IR na fonte",
+      "Vale a partir de 01/01/2027"
+     ]
+    },
+    {
+     "label": "Segue como antes",
+     "items": [
+      "Emitidos até 31/12/2026",
+      "Mesmo se revendidos"
+     ]
+    },
+    {
+     "label": "Quem é afetado",
+     "items": [
+      "LCI, LCA, CRI, CRA e LIG",
+      "FIIs e Fiagros, dentro do fundo"
+     ]
+    },
+    {
+     "label": "Como decidir",
+     "items": [
+      "Ganho líquido",
+      "Prazo, liquidez e FGC",
+      "Comparar com CDB e Tesouro"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Minha LCI atual vai passar a pagar IR?",
+     "a": "Pela lei, não, se o título foi emitido e integralizado até 31/12/2026. Vale confirmar a data de emissão com a instituição."
+    },
+    {
+     "q": "O IR de 5% incide sobre o valor que apliquei?",
+     "a": "Não. A alíquota incide sobre o rendimento, ou seja, sobre o ganho."
+    },
+    {
+     "q": "A nova LCI deixa de compensar?",
+     "a": "Não necessariamente. O IR de 5% ainda pode ser menor que o do CDB, mas só a comparação do ganho líquido, no mesmo prazo, mostra a diferença."
+    },
+    {
+     "q": "A Lei 15.588 trata só de LCI e LCA?",
+     "a": "Não. Ela também alcança CRI, CRA e LIG, além de tratar de outros temas tributários."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [por que CDBs e LCIs pagam um percentual do CDI](#materia-o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi) e leia o [guia da taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ]
+}
