@@ -1,0 +1,140 @@
+{
+ "slug": "commodities-na-semana-de-natal-brent-a-us-90-50-minerio-a-us-89-51-e-soja-firme-antes-do-pregao-de-segunda",
+ "capa": "noite",
+ "title": "Commodities na semana de Natal: Brent a US$ 90,50, minério a US$ 89,51 e soja firme antes do pregão de segunda",
+ "subtitle": "Com a B3 fechada no domingo, o retrato é o de sexta (18/12): petróleo sobe 6% na semana, minério fica estável e o agro mostra altas em soja e café.",
+ "category": "mercado",
+ "date": "2026-12-20",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "Fechamento de domingo: Brent a US$ 90,50 (+6% na semana), minério a US$ 89,51, soja e café em alta e agenda da semana curta de Natal na B3.",
+ "focus_kw": "commodities semana de Natal",
+ "tags": [
+  "Commodities",
+  "Brent",
+  "Minério de ferro",
+  "Soja",
+  "Semana de Natal B3",
+  "Bitcoin hoje"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "IBGE: inflação e IPCA-15",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 20/12 - 18h (Drive id 15UHMAMC_XQ_6ni7fLXw2GWOZJMuJAChFiV8pAFWWcfw)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Brent a US$ 90,50 (+6% na semana) e minério a US$ 89,51 na sexta (18/12)",
+  "Soja e café em alta; milho e boi gordo levemente abaixo",
+  "Semana curta: Focus na segunda, IPCA-15 e PCE na quarta, B3 fechada quinta e sexta"
+ ],
+ "image": "assets/covers/commodities-na-semana-de-natal-brent-a-us-90-50-minerio-a-us-89-51-e-soja-firme-antes-do-pregao-de-segunda.jpg",
+ "image_alt": "Navio petroleiro e silos de grãos num porto ao entardecer, com céu azul-marinho e tons dourados",
+ "canva_media_id": "MAHeTmhtKqs",
+ "body": [
+  {
+   "type": "p",
+   "text": "Com a B3 e Wall Street fechadas neste domingo (20/12), o retrato mais recente do mercado tradicional é o de **sexta-feira (18/12)**. E, antes de a semana curta de Natal começar, vale olhar para as **commodities**, os produtos que o Brasil vende ao mundo e que mexem com ações, câmbio e inflação."
+  },
+  {
+   "type": "h2",
+   "text": "O que fechou a sexta"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** terminou a **US$ 90,50 o barril** (+0,94% no dia e cerca de +6% na semana), e o **WTI**, a **US$ 81,85** (+0,42%). O **minério de ferro** (62% Fe) ficou em **US$ 89,51 por tonelada** (-0,12%). Na bolsa, **PETR4** subiu **1,50%**, a **R$ 40,69**, e **VALE3** recuou **0,15%**, a **R$ 55,02**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/commodities-na-semana-de-natal-brent-a-us-90-50-minerio-a-us-89-51-e-soja-firme-antes-do-pregao-de-segunda-1.jpg",
+   "alt": "Torres de vidro do centro financeiro de São Paulo ao entardecer, com luzes acesas e céu azul-marinho com tons dourados. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Agro: soja, café, milho e boi"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Produto",
+    "Cotação (ref. 18/12)",
+    "Variação"
+   ],
+   "rows": [
+    [
+     "Soja (CBOT, jan/27)",
+     "1.271,25 centavos de dólar por bushel",
+     "+11,75 centavos"
+    ],
+    [
+     "Soja (Cepea/Paraná)",
+     "R$ 165,59 por saca",
+     "+1,48%"
+    ],
+    [
+     "Café arábica (Cepea)",
+     "R$ 1.690,16 por saca",
+     "+1,34%"
+    ],
+    [
+     "Milho (Cepea)",
+     "R$ 65,73 por saca",
+     "-0,30%"
+    ],
+    [
+     "Boi gordo (Cepea/SP)",
+     "R$ 393,55 por arroba",
+     "-0,16%"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Por que isso importa para quem está começando? O preço do petróleo influencia a **Petrobras** e, indiretamente, o custo de fretes e combustíveis; o minério pesa na **Vale**; e soja, café e carne entram na conta do supermercado e nas exportações do país. Acompanhar esses números ajuda a entender por que a bolsa e o dólar se mexem, sem que isso seja um sinal de compra ou venda de qualquer ativo."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é commodity",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Commodity** é um produto básico, negociado em larga escala e com preço de referência no mundo todo, como petróleo, minério, soja e café. Quando o preço delas sobe, as empresas que as vendem tendem a faturar mais, e quem compra paga mais caro."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: se um insumo custasse **R$ 100,00** e subisse **6%**, passaria a custar **R$ 106,00**. É por isso que alta de petróleo é acompanhada de perto: pode chegar aos combustíveis e à inflação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Semana curta pela frente"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Segunda (21/12):** Boletim Focus, às 08h25, e pagamento de proventos da Petrobras.",
+    "**Quarta (23/12):** IPCA-15, às 09h, e PCE e PIB do 3º trimestre nos EUA, às 10h30.",
+    "**Quinta (24/12) e sexta (25/12):** B3 fechada."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E o Bitcoin, que não fecha"
+  },
+  {
+   "type": "p",
+   "text": "As moedas digitais negociam todos os dias. Às 18h15 de domingo, o **Bitcoin** valia **R$ 264.802,36**, uma recuperação de **0,66%** desde as 12h30 (**R$ 263.072,79**), com o índice de medo e ganância ainda em **Medo Extremo**. Exemplo **ilustrativo**: **R$ 100,00** aplicados ao meio-dia teriam virado cerca de **R$ 100,66** no fim da tarde, mas já valeram **R$ 98,65** de manhã: um retrato da volatilidade."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Rentabilidade passada ou variações de preço não garantem resultados futuros."
+  }
+ ]
+}
