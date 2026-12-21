@@ -1,0 +1,115 @@
+{
+ "slug": "b3-abre-semana-curta-de-natal-com-focus-marco-da-ia-e-dividendos-da-petrobras",
+ "capa": "dia",
+ "title": "B3 abre semana curta de Natal: Focus, marco da IA e dividendos da Petrobras (PETR4) na agenda",
+ "subtitle": "Com três pregões antes do recesso, o Ibovespa chega a 21/12 após três semanas de perdas; Bitcoin testa US$ 45 mil e fundos imobiliários e proventos entram no radar.",
+ "category": "mercado",
+ "date": "2026-12-21",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "B3 abre a semana curta de Natal: Boletim Focus às 8h25, marco legal da IA, Petrobras paga proventos e Bitcoin testa US$ 45 mil. Veja a agenda e os números.",
+ "focus_kw": "mercado hoje 21 dezembro 2026",
+ "tags": [
+  "Mercado hoje",
+  "Ibovespa",
+  "Boletim Focus",
+  "PETR4",
+  "Semana de Natal B3",
+  "Bitcoin"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 21/12 - 07h (Drive id 1En_rV5H49SYZY5Z_bwSEK6ZOXifdK1LKNT6G7QA_03I)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa vem de três semanas de perdas e acumula queda de 7,45% em dezembro; ganho do ano está em 2,44%",
+  "Boletim Focus às 8h25; Petrobras paga proventos hoje e na quarta (23/12)",
+  "Bitcoin recua cerca de 2,5% em dólar e testa a faixa de US$ 45 mil, com sentimento de Medo Extremo"
+ ],
+ "image": "assets/covers/b3-abre-semana-curta-de-natal-com-focus-marco-da-ia-e-dividendos-da-petrobras.jpg",
+ "image_alt": "Avenida de prédios de vidro em um centro financeiro ao amanhecer, com luz dourada no fim da rua",
+ "canva_media_id": "MAHeW75qYws",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **B3 abre nesta segunda-feira (21/12)** uma semana curta: só haverá pregão hoje, terça (22/12) e quarta (23/12), com recesso na quinta e na sexta. O **Ibovespa** chega à reta final de 2026 depois de **três semanas seguidas de perdas** e fechou sexta (18/12) em **165.061 pontos (+0,02%)**. Em dezembro, a baixa acumulada é de **7,45%**, e o ganho de 2026 caiu para **+2,44%**. Os números de ações e fundos imobiliários abaixo são do fechamento de 18/12."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/b3-abre-semana-curta-de-natal-com-focus-marco-da-ia-e-dividendos-da-petrobras-1.jpg",
+   "alt": "Prédios de vidro e uma avenida arborizada de um centro financeiro brasileiro ao nascer do sol. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Agenda do dia: Focus e marco da IA"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**08h25:** divulgação do **Boletim Focus**, pesquisa do Banco Central com as projeções do mercado para IPCA, Selic, PIB e câmbio.",
+    "**Congresso:** última rodada de votações antes do recesso, com o **marco legal da inteligência artificial** entre os temas.",
+    "**Pré-abertura:** o mini-índice futuro indicava 168.005 pontos (+0,02%) e o dólar à vista valia cerca de **R$ 5,69** às 07h10, contra R$ 5,66 no fechamento de sexta."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O cenário doméstico segue de **inflação acima da meta e juros altos**: a Selic está em **13,75% ao ano**, o CDI em 12 meses em 14,15% e o IPCA em 12 meses em 4,82%. Lá fora, o dólar global forte (índice DXY em 106,44) e o rendimento dos títulos de 10 anos dos EUA em 4,98% mantêm os investidores mais seletivos."
+  },
+  {
+   "type": "h2",
+   "text": "Petrobras paga proventos e FIIs chegam ao Natal em alta"
+  },
+  {
+   "type": "p",
+   "text": "A **Petrobras (PETR4)**, que fechou a R$ 40,69 (+1,50%) na sexta, paga proventos **hoje** (R$ 0,4716 de dividendos mais R$ 0,2025 de JCP por ação) e **na quarta (23/12)**, com R$ 1,2104 de dividendos por ação. Também pagam a **Copel (CPLE3)**, em 23/12, e a **Ambev (ABEV3)**, em 31/12. **BBAS3** fechou a R$ 15,13 (-0,26%) e a próxima data-com prevista é 01/03/2027, sujeita a confirmação."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/b3-abre-semana-curta-de-natal-com-focus-marco-da-ia-e-dividendos-da-petrobras-3.jpg",
+   "alt": "Vista aérea de galpões logísticos e torres comerciais cercados por mata e névoa ao amanhecer. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "p",
+   "text": "Entre os fundos imobiliários, **XPLG11** subiu **4,08%** (R$ 81,34), **KNCR11** avançou 1,82% (R$ 101,65) e **HGLG11** ganhou 1,26% (R$ 143,75) na sexta. O **IFIX** fechou em 3.468,77 pontos (+1,27%). Os rendimentos de FIIs para pessoa física seguem isentos de IR, conforme a Lei nº 15.588/2026."
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: Bitcoin testa US$ 45 mil"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/b3-abre-semana-curta-de-natal-com-focus-marco-da-ia-e-dividendos-da-petrobras-2.jpg",
+   "alt": "Moeda dourada lisa e cilindro de aço escovado sobre uma mesa de pedra clara iluminada pela luz da manhã. Imagem ilustrativa."
+  },
+  {
+   "type": "p",
+   "text": "O **Bitcoin** operava perto de **R$ 257,5 mil (cerca de US$ 45,2 mil)**, queda de 2,52% em dólar desde a meia-noite (UTC), com o índice de medo e ganância em **Medo Extremo**. Na semana até 18/12, os ETFs de Bitcoin tiveram **saída líquida de US$ 902,4 milhões**. Criptoativos têm alta volatilidade e podem oscilar fortemente de um dia para o outro."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que R$ 100 viraram em 12 horas e em 12 meses",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** R$ 100,00 em Bitcoin no fechamento de domingo (18h15) valeriam cerca de **R$ 97,26** nesta manhã, uma queda de 2,74% em poucas horas. Já R$ 100,00 em um CDB de 100% do CDI (14,15% ao ano) renderiam, em 12 meses, cerca de **R$ 114,15 brutos** ou aproximadamente **R$ 111,67 após o IR regressivo de 17,5%** (cobertura do FGC em CDBs elegíveis, até R$ 250 mil por CPF por instituição)."
+    },
+    {
+     "type": "p",
+     "text": "A lição é sobre **risco**, não sobre qual ativo escolher: renda variável e criptoativos oscilam, e a rentabilidade passada ou a projeção de taxas não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Termômetro: Alerta.** Semana curta, juros altos, três semanas de queda no Ibovespa e Bitcoin pressionado pedem cautela. Este texto é informativo e educativo e não é recomendação de compra ou venda."
+  }
+ ]
+}
