@@ -1,0 +1,201 @@
+{
+ "slug": "juro-real-no-tesouro-o-que-o-focus-diz-sobre-ipca-mais-e-prefixado-com-r-100",
+ "capa": "dia",
+ "title": "Juro real no Tesouro: o que o Focus diz sobre IPCA+ e Prefixado, com R$ 100",
+ "subtitle": "Com Selic a 13,75% e IPCA de 2027 projetado em 5,32%, entenda a diferença entre taxa nominal e juro real e compare dois títulos com um exemplo de R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-21",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Juro real no Tesouro: veja o que a Selic a 13,75% e o IPCA de 5,32% projetado para 2027 significam para IPCA+ e Prefixado, com R$ 100. Conteúdo educativo.",
+ "focus_kw": "juro real",
+ "tags": [
+  "Juro real",
+  "Tesouro Direto",
+  "Tesouro IPCA+",
+  "Tesouro Prefixado",
+  "Boletim Focus",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus (projeções de mercado para Selic e IPCA)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa do Drive em 21/12 13:10)",
+ "source_topic": "Juro real no Tesouro: Focus de 14/12 (Selic 13% e IPCA 5,32% em 2027) e comparação IPCA+ 2032 x Prefixado 2032 (taxas de 18/12)",
+ "resumo": [
+  "Em 18/12, o Prefixado 2032 pagava 14,01% e o IPCA+ 2032, IPCA + 7,47% ao ano",
+  "Inflação implícita entre os dois: cerca de 6,1% ao ano (cálculo aproximado)",
+  "Exemplo ilustrativo: R$ 100 viram cerca de R$ 114,01 ou R$ 113,19 brutos, conforme a inflação"
+ ],
+ "image": "assets/covers/juro-real-no-tesouro-o-que-o-focus-diz-sobre-ipca-mais-e-prefixado-com-r-100.jpg",
+ "image_alt": "Mesa com notas de real, calculadora e caderno com gráfico de linhas junto à janela",
+ "canva_media_id": "MAHeYGW71pY",
+ "body": [
+  {
+   "type": "p",
+   "text": "Quando você vê um título pagando **14,01% ao ano**, parece muito. Mas o que sobra de verdade depende da inflação. É isso que o **juro real** mede: o quanto o seu dinheiro rende acima dos preços. A Selic está em **13,75% ao ano**, mantida pelo Copom em 9/12, e o mercado ainda espera inflação acima da meta em 2027."
+  },
+  {
+   "type": "h2",
+   "text": "O que o mercado espera para 2027"
+  },
+  {
+   "type": "p",
+   "text": "No Boletim Focus de 14/12/2026, a mediana das projeções apontava **IPCA de 5,32% em 2027**, acima do teto da meta (4,5%), e Selic de **13% ao ano** no fim de 2027, com 11% em 2028. São expectativas de analistas, não promessas: podem mudar a cada semana."
+  },
+  {
+   "type": "h2",
+   "text": "Taxas de 18/12: Prefixado x IPCA+"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título (taxas de 18/12/2026)",
+    "Taxa"
+   ],
+   "rows": [
+    [
+     "Tesouro Prefixado 2029",
+     "13,60% ao ano"
+    ],
+    [
+     "Tesouro Prefixado 2032",
+     "14,01% ao ano"
+    ],
+    [
+     "Tesouro IPCA+ 2032",
+     "IPCA + 7,47% ao ano"
+    ],
+    [
+     "Tesouro IPCA+ 2040",
+     "IPCA + 7,09% ao ano"
+    ],
+    [
+     "Tesouro IPCA+ 2050",
+     "IPCA + 7,11% ao ano"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O Prefixado trava a taxa nominal na compra. O IPCA+ paga a inflação do período **mais** uma taxa fixa, que é o juro real contratado. Como os dois vencem em 2032, dá para comparar: dividindo (1 + 14,01%) por (1 + 7,47%), a inflação que deixaria os dois empatados é de **cerca de 6,1% ao ano**. É uma conta aproximada, porque os vencimentos exatos diferem."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 por 1 ano em cada título",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**, valores brutos (antes do Imposto de Renda e de taxas), aplicando a taxa anual por 12 meses. Para o IPCA+, usamos o IPCA de 5,32% projetado no Focus apenas como cenário, não como previsão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Conta",
+      "Valor bruto"
+     ],
+     "rows": [
+      [
+       "Prefixado 2032 (14,01%)",
+       "R$ 100 x 1,1401",
+       "R$ 114,01"
+      ],
+      [
+       "IPCA+ 2032 com IPCA de 5,32%",
+       "R$ 100 x 1,0532 x 1,0747",
+       "R$ 113,19"
+      ],
+      [
+       "IPCA+ 2032 com IPCA de 6,1%",
+       "R$ 100 x 1,061 x 1,0747",
+       "cerca de R$ 114,0"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Se a inflação ficar abaixo de cerca de 6,1%, o Prefixado leva vantagem na conta; se ficar acima, o IPCA+ rende mais. Antes do vencimento, o preço dos dois oscila com os juros do mercado. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juro real",
+   "center": "Juro real",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Rendimento acima da inflação",
+      "Taxa nominal menos preços"
+     ]
+    },
+    {
+     "label": "Prefixado",
+     "items": [
+      "Taxa nominal travada",
+      "Inflação alta corrói o ganho"
+     ]
+    },
+    {
+     "label": "IPCA+",
+     "items": [
+      "Inflação mais taxa fixa",
+      "Juro real contratado"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preço oscila antes do vencimento",
+      "Imposto de Renda",
+      "Focus é expectativa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Pontos de atenção:** as taxas mudam todos os dias, o Focus é uma projeção e os valores acima são ilustrativos e brutos. Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é juro real?",
+     "a": "É o rendimento acima da inflação. Em títulos IPCA+, ele é a taxa fixa contratada, como os 7,47% do IPCA+ 2032 em 18/12."
+    },
+    {
+     "q": "A Selic de 13,75% é juro real?",
+     "a": "Não. É uma taxa nominal, que inclui a inflação. O juro real é o que sobra depois de descontar os preços."
+    },
+    {
+     "q": "O Focus garante a inflação de 2027?",
+     "a": "Não. É a mediana das projeções de instituições financeiras coletadas pelo Banco Central e muda semana a semana."
+    },
+    {
+     "q": "Qual título é melhor?",
+     "a": "Depende do prazo, da tolerância a oscilações de preço e da inflação que se realizar. Este texto é educativo e não recomenda nenhum título."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda como a Selic influencia as taxas em [O que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja a base da escolha em [Renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ]
+}
