@@ -1,0 +1,193 @@
+{
+ "slug": "boletim-focus-ipca-de-2027-sobe-a-5-38-e-selic-cai-a-12-75-o-que-isso-muda-para-voce",
+ "time": "13:25",
+ "title": "Boletim Focus: IPCA de 2027 sobe a 5,38% e Selic cai a 12,75% — o que isso muda para você",
+ "subtitle": "O mercado revisou as projeções de inflação e de juros para 2027. Entenda em 5 minutos como ler o Focus e o que é juro real, com exemplo em reais.",
+ "sentiment": "Alerta",
+ "meta": "Boletim Focus de 21/12: IPCA de 2027 sobe a 5,38% e Selic a 12,75%. Entenda o que é o Focus, o que é juro real e como ler as projeções, passo a passo.",
+ "focus_kw": "Boletim Focus IPCA 2027",
+ "tags": [
+  "Boletim Focus",
+  "IPCA 2027",
+  "Selic 2027",
+  "juro real",
+  "projeção de inflação",
+  "educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil — Relatório de Mercado Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil — Taxa Selic e decisões do Copom",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Boletim Focus 2027 (IPCA e dólar sobem; PIB cai)",
+  "ref": "21/12"
+ },
+ "source_topic": "Boletim Focus 2027 (IPCA e dólar sobem; PIB cai)",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Boletim Focus** divulgado em 21/12 trouxe duas mudanças que importam para quem investe: a projeção do mercado para o **IPCA de 2027** subiu de 5,32% para 5,38%, e a projeção para a **Selic no fim de 2027** caiu de 13% para 12,75% ao ano. A Selic hoje está em 13,75%. Vamos explicar, sem economês, o que é o Focus e o que essas mudanças querem dizer."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Boletim Focus"
+  },
+  {
+   "type": "p",
+   "text": "É uma pesquisa semanal do Banco Central com instituições financeiras e consultorias. Cada uma informa o que espera para inflação, juros, câmbio e PIB. O boletim mostra a **mediana** dessas respostas. Ou seja: é a **expectativa do mercado**, não uma previsão oficial nem uma promessa. Ela muda de semana em semana."
+  },
+  {
+   "type": "h2",
+   "text": "O que mudou nesta semana"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Projeção (Focus)",
+    "Semana anterior",
+    "21/12"
+   ],
+   "rows": [
+    [
+     "IPCA 2026",
+     "5,20%",
+     "5,20%"
+    ],
+    [
+     "IPCA 2027",
+     "5,32%",
+     "5,38%"
+    ],
+    [
+     "Selic no fim de 2027",
+     "13,00%",
+     "12,75%"
+    ],
+    [
+     "Dólar no fim de 2026",
+     "R$ 5,60",
+     "R$ 5,68"
+    ],
+    [
+     "PIB 2027",
+     "0,7%",
+     "0,6%"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que inflação maior e juro menor andam juntos aqui"
+  },
+  {
+   "type": "p",
+   "text": "O mercado espera que a Selic caia ao longo de 2027, mas, ao mesmo tempo, espera uma inflação um pouco maior. O resultado é uma diferença menor entre o que os juros pagam e o que os preços sobem. Essa diferença é o **juro real**, e é ela que mostra quanto o seu dinheiro realmente rende acima da inflação."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: juro real com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** se a inflação do ano for 5,38%, algo que custa R$ 100 hoje passa a custar R$ 105,38. Para o seu dinheiro apenas acompanhar os preços, ele precisa render pelo menos esses 5,38%."
+    },
+    {
+     "type": "p",
+     "text": "Comparando a Selic projetada de 12,75% com o IPCA projetado de 5,38%, o juro real fica em torno de **7% ao ano** (1,1275 ÷ 1,0538 − 1, antes de impostos). É uma conta aproximada, feita com projeções que **podem mudar**. Rentabilidade passada ou projetada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao ler o Focus"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tratar a projeção como certeza:** é a opinião do mercado hoje e pode ser revista na próxima segunda-feira.",
+    "**Olhar só uma semana:** o que importa é a direção ao longo de várias semanas.",
+    "**Esquecer o seu objetivo:** reserva de emergência pede liquidez e segurança, não aposta em projeção.",
+    "**Ignorar a Selic atual:** os 13,75% valem hoje; os 12,75% são só uma expectativa para o fim de 2027."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para quem está começando, o recado é de **planejamento**: juros altos tendem a favorecer a renda fixa, mas inflação maior corrói o ganho. Se quiser entender melhor como a Selic funciona, leia o guia [O que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja como o Tesouro se comporta nesse cenário em [Juro real no Tesouro](#materia-juro-real-no-tesouro-o-que-o-focus-diz-sobre-ipca-mais-e-prefixado-com-r-100). Para outra projeção do mesmo boletim, veja [PIB de 2027 no Focus](#materia-pib-de-2027-cai-a-0-70-no-focus-o-que-e-uma-projecao-e-por-que-muda). Este conteúdo é educativo e não recomenda compra ou venda de nenhum ativo."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Boletim Focus",
+   "center": "Focus",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Pesquisa do Banco Central",
+      "Mediana das expectativas"
+     ]
+    },
+    {
+     "label": "21/12",
+     "items": [
+      "IPCA 2027: 5,38%",
+      "Selic fim de 2027: 12,75%"
+     ]
+    },
+    {
+     "label": "Juro real",
+     "items": [
+      "Selic menos inflação",
+      "Mostra o ganho real"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "É projeção, não certeza",
+      "Muda toda semana"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o Boletim Focus?",
+     "a": "É uma pesquisa semanal do Banco Central que reúne as expectativas de instituições do mercado para inflação, juros, câmbio e PIB."
+    },
+    {
+     "q": "O Focus é uma previsão oficial do governo?",
+     "a": "Não. Ele mostra a mediana das expectativas do mercado, que pode mudar a cada semana."
+    },
+    {
+     "q": "O que é juro real?",
+     "a": "É o rendimento acima da inflação. Aproximadamente, compara o juro nominal com a alta dos preços."
+    },
+    {
+     "q": "A Selic vai cair para 12,75%?",
+     "a": "Essa é a expectativa do mercado para o fim de 2027, não uma decisão. A Selic atual é 13,75% e só o Copom define o rumo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de decidir onde colocar o dinheiro, monte a base: veja como [começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "category": "educacao",
+ "date": "2026-12-21",
+ "source_doc": "Relatório de Tendências - 21/12 - 12h20 (Drive id 13hIj4KAAzP3R5lezyv6oSGs7mPYTKJkOYFXI8nB8dCI)",
+ "image": "assets/covers/boletim-focus-ipca-de-2027-sobe-a-5-38-e-selic-cai-a-12-75-o-que-isso-muda-para-voce.jpg",
+ "image_alt": "Mesa de trabalho com calculadora, gráfico de linhas em alta e notas de real",
+ "canva_media_id": "MAHeYBJywCU"
+}

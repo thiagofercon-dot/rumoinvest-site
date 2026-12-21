@@ -1,0 +1,176 @@
+{
+ "slug": "bhia3-o-que-e-recuperacao-judicial-e-como-ler-o-prejuizo-de-r-4-5-bilhoes-da-casas-bahia",
+ "time": "13:25",
+ "title": "BHIA3: o que é recuperação judicial e como ler o prejuízo de R$ 4,5 bilhões da Casas Bahia",
+ "subtitle": "A varejista divulgou o primeiro balanço desde o pedido de recuperação judicial. Entenda o que o termo significa e como interpretar prejuízo, receita e EBITDA.",
+ "sentiment": "Alerta",
+ "meta": "BHIA3: Casas Bahia teve prejuízo de R$ 4,5 bi no 3T26 e está em recuperação judicial. Entenda o que é, como ler o EBITDA e o risco de empresas endividadas.",
+ "focus_kw": "BHIA3 prejuízo 3T26 recuperação judicial",
+ "tags": [
+  "BHIA3",
+  "Casas Bahia",
+  "recuperação judicial",
+  "prejuízo 3T26",
+  "EBITDA",
+  "ações de varejo"
+ ],
+ "sources": [
+  {
+   "t": "CVM — Comissão de Valores Mobiliários (informações de companhias abertas)",
+   "url": "https://www.gov.br/cvm/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Casas Bahia (BHIA3) — prejuízo de R$ 4,5 bi no 3T26",
+  "ref": "21/12"
+ },
+ "source_topic": "Casas Bahia (BHIA3) — prejuízo de R$ 4,5 bi no 3T26",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **Casas Bahia (BHIA3)** divulgou em 21/12 o resultado do 3º trimestre de 2026, o primeiro desde o pedido de **recuperação judicial**: prejuízo líquido de cerca de **R$ 4,5 bilhões** (R$ 4,477 bi), segundo a imprensa financeira. Para quem está começando, o balanço é uma boa aula sobre como ler números de uma empresa endividada."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bhia3-o-que-e-recuperacao-judicial-e-como-ler-o-prejuizo-de-r-4-5-bilhoes-da-casas-bahia-1.jpg",
+   "alt": "Corredor de loja de varejo com clientes e carrinhos. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Os números do trimestre"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "3T26"
+   ],
+   "rows": [
+    [
+     "Prejuízo líquido",
+     "R$ 4,477 bi (3T25: R$ 496 mi)"
+    ],
+    [
+     "Receita líquida",
+     "R$ 4,281 bi (queda de 37,7%)"
+    ],
+    [
+     "EBITDA ajustado",
+     "−R$ 1,888 bi"
+    ],
+    [
+     "Lojas fechadas no trimestre",
+     "299 (735 em operação)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Os valores vêm da divulgação da empresa repercutida pela imprensa e podem ser conferidos nos documentos enviados à CVM."
+  },
+  {
+   "type": "h2",
+   "text": "O que é recuperação judicial"
+  },
+  {
+   "type": "p",
+   "text": "É um processo legal em que uma empresa em dificuldade pede proteção da Justiça para renegociar dívidas com credores, sob supervisão judicial. A empresa apresenta um **plano de recuperação**, que precisa ser votado pelos credores e aprovado pelo juiz. Segundo a imprensa, o prazo para a Casas Bahia apresentar o plano é 24/12. Estar em recuperação **não significa o fim da empresa**, mas indica risco elevado."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é EBITDA e por que ele importa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O **EBITDA** mostra, de forma simplificada, quanto a operação gera de caixa antes de juros, impostos e depreciação. **Exemplo ilustrativo:** uma loja fictícia vende R$ 100 e gasta R$ 90 para operar; o EBITDA é R$ 10. Se gasta R$ 145, o EBITDA é negativo em R$ 45: a operação, sozinha, consome dinheiro. É o que o EBITDA ajustado negativo da Casas Bahia sinaliza."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lições para o investidor iniciante"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Preço baixo não é sinal de segurança:** ações baratas podem estar baratas por um motivo. Olhe dívida, caixa e geração de resultado, não só a cotação.",
+    "**Juros altos pesam sobre empresas endividadas:** com a Selic em 13,75%, o custo da dívida sobe, e o varejo costuma sentir cedo.",
+    "**Diversifique:** concentrar tudo em uma empresa aumenta o risco. Em renda variável, é possível perder parte ou todo o valor investido.",
+    "**Em recuperação, credores têm prioridade:** acionistas costumam ser os últimos a receber em cenários extremos."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "O noticiário do dia também mostrou queda de 4,64% do Assaí (ASAI3) no pregão, outro lembrete de como o consumo pressionado e os juros afetam o setor. Para entender o pano de fundo, veja [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e o que o Focus projeta em [PIB de 2027 no Focus](#materia-pib-de-2027-cai-a-0-70-no-focus-o-que-e-uma-projecao-e-por-que-muda). Este texto é educativo e não recomenda compra ou venda de ativos; resultados passados não garantem resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Casas Bahia (BHIA3)",
+   "center": "BHIA3 no 3T26",
+   "branches": [
+    {
+     "label": "Resultado",
+     "items": [
+      "Prejuízo de R$ 4,5 bi",
+      "Receita líquida −37,7%"
+     ]
+    },
+    {
+     "label": "Recuperação judicial",
+     "items": [
+      "Renegocia dívidas",
+      "Plano votado pelos credores"
+     ]
+    },
+    {
+     "label": "Como ler",
+     "items": [
+      "EBITDA negativo",
+      "Dívida e caixa"
+     ]
+    },
+    {
+     "label": "Lições",
+     "items": [
+      "Preço baixo não é segurança",
+      "Diversificar o risco"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é recuperação judicial?",
+     "a": "É um processo em que a empresa, sob supervisão da Justiça, renegocia dívidas com credores por meio de um plano aprovado por eles e pelo juiz."
+    },
+    {
+     "q": "Recuperação judicial é o mesmo que falência?",
+     "a": "Não. A recuperação busca evitar a falência, mas indica risco elevado para credores e acionistas."
+    },
+    {
+     "q": "O que significa EBITDA negativo?",
+     "a": "Que a operação da empresa gastou mais do que gerou de caixa, antes de juros, impostos e depreciação."
+    },
+    {
+     "q": "Ação muito barata é oportunidade?",
+     "a": "Não necessariamente. Este conteúdo não recomenda compra ou venda: preço baixo pode refletir risco alto. Avalie dívida, caixa e resultados."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de avaliar empresas individuais, entenda a base: leia [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ],
+ "category": "educacao",
+ "date": "2026-12-21",
+ "source_doc": "Relatório de Tendências - 21/12 - 12h20 (Drive id 13hIj4KAAzP3R5lezyv6oSGs7mPYTKJkOYFXI8nB8dCI)",
+ "image": "assets/covers/bhia3-o-que-e-recuperacao-judicial-e-como-ler-o-prejuizo-de-r-4-5-bilhoes-da-casas-bahia.jpg",
+ "image_alt": "Corredor de loja de eletrodomésticos com prateleiras parcialmente vazias",
+ "canva_media_id": "MAHeYPQAnwI"
+}
