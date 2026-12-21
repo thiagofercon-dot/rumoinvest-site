@@ -1,0 +1,106 @@
+{
+ "slug": "ibovespa-sobe-perto-de-167-mil-pontos-e-dolar-cai-a-r-5-65-o-que-moveu-o-fechamento-desta-segunda",
+ "capa": "noite",
+ "title": "Ibovespa sobe perto de 167 mil pontos e dólar cai a R$ 5,65: o que moveu o fechamento desta segunda",
+ "subtitle": "Com exterior positivo, alívio nos juros futuros e Petrobras, Vale e Itaú em alta, a bolsa avança na semana de Natal; Focus e reforma tributária seguem no radar.",
+ "category": "mercado",
+ "date": "2026-12-21",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "Ibovespa sobe 1,18% e fica perto de 167 mil pontos; dólar cai a R$ 5,66. Veja PETR4, VALE3, ITUB4, BBAS3, FIIs e a agenda de terça (22/12).",
+ "focus_kw": "fechamento Ibovespa 21 dezembro 2026",
+ "tags": [
+  "Ibovespa",
+  "Dólar hoje",
+  "PETR4",
+  "BBAS3",
+  "Fechamento B3",
+  "FIIs"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 21/12 - 18h (Drive id 10B5CJxyOxK9A_MLrQX2kcLWL5sma7OTWlFFtP3lsrQI)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa +1,18% perto de 167 mil pontos na reta final; dólar a R$ 5,66",
+  "PETR4, VALE3 e ITUB4 em alta; BBAS3 e MGLU3 em queda",
+  "Terça: FGV; quarta: IPCA-15 e dividendos; B3 fecha em 24 e 25/12"
+ ],
+ "image": "assets/covers/ibovespa-sobe-perto-de-167-mil-pontos-e-dolar-cai-a-r-5-65-o-que-moveu-o-fechamento-desta-segunda.jpg",
+ "image_alt": "Notas de real e moedas sobre mesa de madeira ao lado de um tablet com gráfico verde em alta, com prédios ao entardecer ao fundo",
+ "canva_media_id": "MAHeZlIsoVc",
+ "body": [
+  {
+   "type": "p",
+   "text": "A B3 teve uma segunda-feira de alta na semana curta de Natal. Na reta final do pregão (16h43), o **Ibovespa** subia **1,18%**, perto de **167 mil pontos**, ante 165.061 pontos no fechamento de sexta (18/12). O **dólar** acompanhou o enfraquecimento global da moeda americana e terminou o dia perto de **R$ 5,66** (-0,07% à vista)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ibovespa-sobe-perto-de-167-mil-pontos-e-dolar-cai-a-r-5-65-o-que-moveu-o-fechamento-desta-segunda-1.jpg",
+   "alt": "Torres de vidro e ponte estaiada em São Paulo ao entardecer, com trânsito nas marginais e céu azul-marinho com tons dourados. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que puxou a bolsa"
+  },
+  {
+   "type": "p",
+   "text": "Três fatores ajudaram. O primeiro foi o clima externo: o **S&P 500**, principal índice de Wall Street, subia cerca de **0,65%**, a **7.349 pontos**, e as bolsas europeias também avançavam. O segundo foi a recuperação de pesos-pesados: **PETR4** fechou a **R$ 41,40 (+1,74%)**, **VALE3** a **R$ 55,57 (+1,00%)** e **ITUB4** a **R$ 39,11 (+1,88%)**. O terceiro foi um alívio nos **juros futuros**: o contrato para janeiro de 2027 (DI1F27) ficou em **13,653%** e os vencimentos mais longos recuaram um pouco, como o de 2031, a **13,71%**."
+  },
+  {
+   "type": "p",
+   "text": "Outros papéis ficaram para trás: **BBAS3** caiu **0,73%**, a **R$ 15,02**, e **MGLU3** recuou **0,45%**, a **R$ 8,91**."
+  },
+  {
+   "type": "h2",
+   "text": "O que segue no radar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Inflação e crescimento:** o Boletim Focus desta segunda trouxe a projeção de IPCA para 2027 em **5,38%**, em piora em relação às leituras anteriores.",
+    "**Reforma tributária:** circula uma proposta ao STF para adiar por dois meses o início da cobrança; o impacto fiscal estimado vai de **R$ 8,8 bilhões a R$ 11,3 bilhões**.",
+    "**Agenda curta:** terça (22/12) tem confiança do consumidor da FGV às 8h; quarta (23/12) traz o IPCA-15 de dezembro; a B3 fecha em 24 e 25/12 e volta na segunda (28/12)."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que significa um índice subir 1,18%?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Um índice como o Ibovespa é uma média de preços de várias ações. Dizer que ele subiu **1,18%** significa que, em média, o valor dessas ações aumentou nessa proporção no dia. **Exemplo ilustrativo:** se R$ 100 estivessem aplicados exatamente na proporção do índice, o valor passaria a R$ 101,18. Isso não significa que cada ação subiu igual: neste pregão, houve altas fortes e também quedas."
+    },
+    {
+     "type": "p",
+     "text": "Já a variação de 0,07% do dólar mostra o contrário: quando o dólar cai, importar e viajar ficam um pouco mais baratos. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos e fundos imobiliários"
+  },
+  {
+   "type": "p",
+   "text": "A **Petrobras** pagou nesta segunda R$ 0,4716 em dividendos e R$ 0,2025 em juros sobre capital próprio (JCP) por ação, e distribui mais **R$ 1,2104 por ação em dividendos na quarta-feira (23/12)**. Dividendo é a parte do lucro repassada ao acionista; a **data-com** é o último dia para ter a ação e ter direito ao valor, e o **pagamento** acontece depois."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ibovespa-sobe-perto-de-167-mil-pontos-e-dolar-cai-a-r-5-65-o-que-moveu-o-fechamento-desta-segunda-2.jpg",
+   "alt": "Torre corporativa de vidro e galpão logístico iluminados no crepúsculo, cercados por jardins. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "p",
+   "text": "Entre os fundos imobiliários (FIIs), **XPLG11** subiu **4,15%**, a **R$ 81,34**, e **GARE11** avançou **3,85%**, a **R$ 7,83**. Na quarta (23/12), **XPML11** (R$ 0,80 por cota) e **BTLG11** (R$ 0,81 por cota) pagam rendimentos. Os valores variam todo mês e não são garantidos."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo. Os números citados são referências do dia e não constituem recomendação de compra ou venda de qualquer ativo."
+  }
+ ]
+}
