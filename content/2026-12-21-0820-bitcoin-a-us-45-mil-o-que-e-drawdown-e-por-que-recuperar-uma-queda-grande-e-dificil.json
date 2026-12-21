@@ -1,0 +1,184 @@
+{
+ "slug": "bitcoin-a-us-45-mil-o-que-e-drawdown-e-por-que-recuperar-uma-queda-grande-e-dificil",
+ "title": "Bitcoin a US$ 45 mil: o que é drawdown e por que recuperar uma queda grande é tão difícil",
+ "subtitle": "Depois de cair quase dois terços desde o recorde, o Bitcoin reacende dúvidas sobre risco. Entenda em 5 minutos o que é drawdown e como a conta da recuperação funciona.",
+ "category": "educacao",
+ "date": "2026-12-21",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Bitcoin a US$ 45 mil: entenda o que é drawdown, por que a conta da recuperação é assimétrica e quais riscos observar, com exemplo em reais.",
+ "focus_kw": "Bitcoin hoje 45 mil dólares",
+ "tags": [
+  "Bitcoin",
+  "drawdown",
+  "queda do Bitcoin",
+  "risco em criptomoedas",
+  "volatilidade",
+  "como investir"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 3,
+  "term": "Bitcoin a US$ 45 mil",
+  "ref": "21/12"
+ },
+ "source_doc": "Relatório de Tendências - 21/12 - 07h20 (Drive id 1ib74WjQPWJ1yQrTsQB3aJnDCdJtocu3Q6jN2Nudj2bE)",
+ "source_topic": "Bitcoin a US$ 45 mil",
+ "image": "assets/covers/bitcoin-a-us-45-mil-o-que-e-drawdown-e-por-que-recuperar-uma-queda-grande-e-dificil.jpg",
+ "image_alt": "Moeda dourada lisa sobre um gráfico impresso em queda, em mesa escura",
+ "canva_media_id": "MAHeW1tWQSs",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Bitcoin a US$ 45 mil** (cerca de R$ 257,5 mil na segunda-feira, 21/12) voltou ao centro do debate no fim de 2026. O ativo está bem abaixo da máxima histórica de cerca de US$ 126 mil, registrada em 6 de outubro de 2025, e chegou perto de US$ 41 mil em 5 de dezembro, uma queda de aproximadamente 68% entre o pico e a mínima, segundo balanço publicado pelo InfoMoney. Esse tipo de queda tem nome: **drawdown**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bitcoin-a-us-45-mil-o-que-e-drawdown-e-por-que-recuperar-uma-queda-grande-e-dificil-1.jpg",
+   "alt": "Moeda dourada, cilindro de metal e xícara de café sobre uma mesa clara. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que é drawdown"
+  },
+  {
+   "type": "p",
+   "text": "Drawdown é a queda percentual de um ativo desde o seu **ponto mais alto** até um ponto mais baixo posterior. Ele mostra quanto quem comprou no topo estaria perdendo no papel. Não é uma previsão: é uma medida do que já aconteceu e do tamanho do risco que o ativo já mostrou."
+  },
+  {
+   "type": "h2",
+   "text": "Por que recuperar uma queda grande é tão difícil"
+  },
+  {
+   "type": "p",
+   "text": "A conta é assimétrica: perder 50% exige ganhar 100% para voltar ao ponto de partida. Quanto maior a queda, mais desproporcional fica a subida necessária."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Queda",
+    "Alta necessária para empatar"
+   ],
+   "rows": [
+    [
+     "-10%",
+     "+11%"
+    ],
+    [
+     "-25%",
+     "+33%"
+    ],
+    [
+     "-50%",
+     "+100%"
+    ],
+    [
+     "-64%",
+     "+178%"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** se R$ 100 caem 64%, viram R$ 36. Para voltar a R$ 100, esse valor precisa crescer cerca de 178% (R$ 36 x 2,78 = R$ 100). A queda de 64% é próxima à que separa o preço de US$ 45 mil da máxima de US$ 126 mil. Os valores em reais são fictícios e servem só para ilustrar a conta, não para prever preços."
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem quiser ver outro exemplo dessa lógica pode ler [quanto o Bitcoin precisa subir para voltar](#materia-bitcoin-caiu-quase-30-em-um-mes-quanto-precisa-subir-para-voltar)."
+  },
+  {
+   "type": "h2",
+   "text": "O que costuma ser citado para explicar a pressão"
+  },
+  {
+   "type": "p",
+   "text": "Análises do mercado apontam vários fatores ao mesmo tempo: juros altos nos Estados Unidos, saídas recordes de ETFs de Bitcoin em novembro, receios de segurança ligados à computação quântica e discussões sobre o chamado ciclo de quatro anos. Também circula a explicação de venda de fim de ano para realizar prejuízo fiscal (*tax-loss harvesting*), mas não há como medir quanto isso pesa. **Nenhuma explicação é definitiva**, e o preço pode mudar muito de um dia para o outro."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar antes de qualquer decisão"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Volatilidade:** oscilações de dois dígitos em poucos dias são comuns; veja o que o [Índice de Medo e Ganância](#materia-ethereum-salta-20-na-semana-o-que-sao-etfs-de-cripto-e-o-indice-de-medo-e-ganancia) mede, e o que ele não mede.",
+    "**Garantias:** criptomoedas não têm a proteção do FGC que existe em produtos de renda fixa bancária.",
+    "**Prazo:** dinheiro que você pode precisar em breve não combina com ativos de alta oscilação; por isso a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) vem primeiro.",
+    "**Tamanho da posição:** quanto uma queda grande afetaria o seu orçamento?"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Em termos de tese do portal, o contraste é útil: dividendos de empresas como BBAS3 e TAEE4 e rendimentos de FIIs como MXRF11 e GARE11 também oscilam, mas têm fluxo de renda; já o preço de um criptoativo depende basicamente de a próxima pessoa pagar mais. Veja a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Este conteúdo é educativo e não recomenda compra ou venda; rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: queda do Bitcoin",
+   "center": "Drawdown",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Queda desde o topo",
+      "Mede risco já ocorrido"
+     ]
+    },
+    {
+     "label": "A conta",
+     "items": [
+      "-50% exige +100%",
+      "Assimetria cresce"
+     ]
+    },
+    {
+     "label": "Fatores citados",
+     "items": [
+      "Juros nos EUA",
+      "Saída de ETFs",
+      "Ciclo de quatro anos"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Sem garantia do FGC",
+      "Reserva primeiro"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que significa drawdown?",
+     "a": "É a queda percentual de um ativo desde o seu ponto mais alto até um ponto mais baixo. Ajuda a entender o risco que o ativo já mostrou."
+    },
+    {
+     "q": "Se o Bitcoin já caiu muito, é hora de comprar?",
+     "a": "Este conteúdo não recomenda compra nem venda. Preço baixo não significa que a queda acabou, e ninguém sabe quando o ativo vai subir ou cair."
+    },
+    {
+     "q": "Por que a recuperação exige uma alta maior que a queda?",
+     "a": "Porque a alta incide sobre um valor menor. Se R$ 100 caem 50%, viram R$ 50, e é preciso dobrar esse valor (+100%) para voltar a R$ 100."
+    },
+    {
+     "q": "Criptomoedas têm garantia do FGC?",
+     "a": "Não. O FGC cobre produtos como CDB, LCI e LCA, e não criptoativos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Antes de olhar para ativos de alta oscilação, organize a base: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e monte a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
