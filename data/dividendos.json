@@ -1,5 +1,5 @@
 {
- "updated": "18/12/2026 07:40",
+ "updated": "21/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -2112,6 +2112,39 @@
    "pg": "2027-12-31",
    "st": "anunciado",
    "f": "isd_hype"
+  },
+  {
+   "t": "B3SA3",
+   "n": "B3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.08566403,
+   "com": "2026-12-30",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "sd_b3sa"
+  },
+  {
+   "t": "B3SA3",
+   "n": "B3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.10078121,
+   "com": "2026-12-30",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "sd_b3sa"
+  },
+  {
+   "t": "JSLG3",
+   "n": "JSL",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.36329143086,
+   "com": "2026-12-23",
+   "pg": "2027-01-29",
+   "st": "anunciado",
+   "f": "vn_jslg"
   }
  ],
  "fontes": {
@@ -2262,6 +2295,14 @@
   "vn_bmeb": [
    "VisnoInvest — Banco Mercantil (BMEB4) JCP, data com 22/12",
    "https://visnoinvest.com.br/news/17231/banco-mercantil-bmeb4-aprova-jcp-de-r-14384-por-acao-data-com-em-22-12"
+  ],
+  "sd_b3sa": [
+   "Seu Dinheiro — B3 (B3SA3): JCP em duas parcelas (18/12/2026)",
+   "https://seudinheiro.com/2026/empresas/quase-us-1-bilhao-em-jcp-confira-os-detalhes-dos-proventos-da-b3-b3sa3"
+  ],
+  "vn_jslg": [
+   "Visno Invest — JCP da JSL (JSLG3), data com 23/12 (pagamento até 29/01/2027)",
+   "https://visnoinvest.com.br/news/17237/jsl-jslg3-aprova-jcp-de-r-03633-por-acao-data-com-em-23-12"
   ]
  }
 }
