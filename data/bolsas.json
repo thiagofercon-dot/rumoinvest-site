@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "21/12/2026 19:40",
+ "updated": "22/12/2026 06:10",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -54,33 +54,33 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "59.765,96",
-     "v": 2.99
+     "p": "61.013,60",
+     "v": -0.7
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "21.872,67",
-     "v": -0.38
+     "p": "22.230,68",
+     "v": 0.1
     },
     {
      "t": "Xangai Composto",
-     "p": "3.616,04",
-     "v": -0.17
+     "p": "3.603,06",
+     "v": -0.59
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.153,66",
-     "v": 2.26
+     "p": "5.173,41",
+     "v": -2.3
     }
    ],
-   "fechamento": "17/12/2026"
+   "fechamento": "22/12/2026"
   }
  ],
  "fontes": [
   {
-   "title": "Diário do Grande ABC (com informações da Associated Press): Bolsas da Ásia fecham majoritariamente em alta, puxadas por ações de tecnologia",
-   "url": "https://www.dgabc.com.br/Noticia/4374871/bolsas-da-asia-fecham-majoritariamente-em-alta-puxadas-por-acoes-de-tecnologia",
-   "data": "17/12/2026"
+   "title": "Estadão Conteúdo (com Dow Jones Newswires): Bolsas da Ásia fecham em queda após aval do Congresso dos EUA a maior controle a chips inovadores",
+   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-queda-apos-aval-do-congresso-dos-eua-a-maior-controle-a-chips-inovadores/",
+   "data": "22/12/2026"
   },
   {
    "title": "Estadão Conteúdo (Money Times, com Dow Jones Newswires): Bolsas da Europa fecham em alta de olho na trajetória dos juros",
