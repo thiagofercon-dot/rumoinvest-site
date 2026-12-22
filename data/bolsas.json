@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "22/12/2026 06:10",
+ "updated": "22/12/2026 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,26 +28,26 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.685,21",
-     "v": 0.84
+     "p": "10.802,32",
+     "v": 0.45
     },
     {
      "t": "DAX (Frankfurt)",
-     "p": "25.479,01",
-     "v": 1.21
+     "p": "25.939,93",
+     "v": 0.59
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.154,31",
-     "v": 0.99
+     "p": "8.267,09",
+     "v": 0.55
     },
     {
      "t": "Stoxx 600",
-     "p": "643,73",
-     "v": 1.13
+     "p": "650,54",
+     "v": 0.53
     }
    ],
-   "fechamento": "18/12/2026"
+   "fechamento": "22/12/2026"
   },
   {
    "nome": "Ásia",
@@ -83,14 +83,14 @@
    "data": "22/12/2026"
   },
   {
-   "title": "Estadão Conteúdo (Money Times, com Dow Jones Newswires): Bolsas da Europa fecham em alta de olho na trajetória dos juros",
-   "url": "https://www.moneytimes.com.br/europa-18-12-26-davs/",
-   "data": "18/12/2026"
+   "title": "Estadão Conteúdo (Money Times, com Dow Jones Newswires): Bolsas da Europa ignoram mau humor de Wall Street e fecham em alta",
+   "url": "https://www.moneytimes.com.br/europa-22-12-26-lils/",
+   "data": "22/12/2026"
   },
   {
-   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em alta e estendem ganhos com ponderações sobre juros do BCE",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/18/bolsas-da-europa-fecham-em-alta-e-estendem-ganhos-com-ponderacoes-sobre-juros-do-bce.html",
-   "data": "18/12/2026"
+   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em alta apesar da queda de semicondutores após lei de chips dos EUA",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/bolsas-da-europa-fecham-em-alta-apesar-da-queda-de-semicondutores-apos-lei-de-chips-dos-eua.html",
+   "data": "22/12/2026"
   },
   {
    "title": "Associated Press (WRAL): How major US stock indexes fared Monday 12/21/2026",
