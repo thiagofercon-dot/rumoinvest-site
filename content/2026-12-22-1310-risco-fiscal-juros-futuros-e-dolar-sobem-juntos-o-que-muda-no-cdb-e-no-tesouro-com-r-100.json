@@ -1,0 +1,172 @@
+{
+ "slug": "risco-fiscal-juros-futuros-e-dolar-sobem-juntos-o-que-muda-no-cdb-e-no-tesouro-com-r-100",
+ "capa": "dia",
+ "title": "Juros futuros e dólar sobem juntos: o que o risco fiscal muda no CDB e no Tesouro, com R$ 100",
+ "subtitle": "Com a Selic em 13,75% e o DI em leve alta nesta terça (22/12), veja por que juros e dólar andam juntos em dias de dúvida fiscal e o que isso muda em CDB, Tesouro Selic, Prefixado e IPCA+.",
+ "category": "renda-fixa",
+ "date": "2026-12-22",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Juros futuros e dólar sobem juntos com o risco fiscal? Veja o que o DI de 22/12 e a Selic a 13,75% mudam no CDB e no Tesouro, com exemplo de R$ 100.",
+ "focus_kw": "juros futuros e dólar",
+ "tags": [
+  "Juros futuros",
+  "DI futuro",
+  "Risco fiscal",
+  "Tesouro Direto",
+  "CDB",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus (projeções de mercado para Selic e IPCA)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  }
+ ],
+ "source_doc": "1jD831JfVTuKKBmAP9Cch9kO3QK0PlCoenkcKr6eSeQM (Relatório de Mercado - 22/12 - 12h)",
+ "source_topic": "Risco fiscal, DI futuro (DI1F28 13,590%, DI1F29 13,490%, DI1F31 13,680%) e dólar em 22/12: efeito em pós-fixados, prefixado e IPCA+ com R$ 100",
+ "resumo": [
+  "DI para jan/2028 em 13,590% na abertura de 22/12 (ajuste anterior: 13,574%)",
+  "Selic em 13,75% e Focus com Selic de 12,75% e IPCA de 5,38% para 2027",
+  "Exemplo ilustrativo: R$ 100 viram cerca de R$ 111,34 líquidos em um pós-fixado a 13,75%"
+ ],
+ "image": "assets/covers/risco-fiscal-juros-futuros-e-dolar-sobem-juntos-o-que-muda-no-cdb-e-no-tesouro-com-r-100.jpg",
+ "image_alt": "Bússola de latão ao lado de notas e moedas de real sobre mesa de madeira clara",
+ "canva_media_id": "MAHeeH8yebk",
+ "body": [
+  {
+   "type": "p",
+   "text": "Em dias de incerteza sobre as contas públicas, duas coisas costumam andar juntas: o **risco fiscal** puxa os **juros futuros** para cima e o dólar tende a subir. Foi o que se viu na manhã desta terça-feira (22/12), com a notícia do adiamento da Reforma Tributária (CBS, IBS e Imposto Seletivo) para março de 2027 e a semana curta de Natal. Entenda o que isso quer dizer e o que muda, na prática, para quem tem CDB ou Tesouro Direto."
+  },
+  {
+   "type": "h2",
+   "text": "O que o DI mostrou nesta manhã"
+  },
+  {
+   "type": "p",
+   "text": "Os contratos de **DI futuro** refletem a aposta do mercado para os juros dos próximos anos. Na abertura (9h20), o DI para janeiro de 2028 estava em **13,590%** (ajuste anterior: 13,574%), o de 2029 em **13,490%** (antes 13,471%) e o de 2031 em **13,680%** (antes 13,662%). Foram altas pequenas, de menos de 0,02 ponto percentual, mas na mesma direção do dólar, que passava de **R$ 5,65** ao meio-dia. A Selic segue em **13,75% ao ano** e o Boletim Focus projeta Selic de **12,75%** e IPCA de **5,38%** para 2027. São projeções, não promessas."
+  },
+  {
+   "type": "h2",
+   "text": "Por que juros e dólar sobem juntos"
+  },
+  {
+   "type": "p",
+   "text": "Quando cresce a dúvida sobre as contas do governo, quem empresta dinheiro a ele pede um **prêmio de risco** maior, e isso encarece o juro futuro. Ao mesmo tempo, parte dos investidores busca proteção em dólar. Os dois movimentos se alimentam, mas não são garantidos: dependem de notícias, do cenário externo e de dados como o IPCA-15, que sai amanhã (23/12). Mais detalhes sobre a leitura dessa curva estão em [Curva de juros: o que o DI futuro diz](#curva-de-juros-o-que-o-di-futuro-diz-sobre-a-selic-e-como-isso-chega-no-tesouro-e-no-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda para cada tipo de renda fixa"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Aplicação",
+    "Como reage a juros futuros em alta"
+   ],
+   "rows": [
+    [
+     "CDB ou Tesouro Selic (pós-fixados)",
+     "Acompanham a Selic e o CDI; o valor aplicado não oscila pela curva de juros"
+    ],
+    [
+     "Tesouro Prefixado",
+     "Taxa travada na compra; o preço antes do vencimento cai se a taxa de mercado sobe"
+    ],
+    [
+     "Tesouro IPCA+",
+     "Paga inflação mais uma taxa fixa; o preço antes do vencimento também oscila"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em dois cenários",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplos **hipotéticos e ilustrativos**, simplificados e sem custos. Primeiro, um pós-fixado rendendo 13,75% ao ano por 12 meses: R$ 100 viram **R$ 113,75 brutos**. Com Imposto de Renda de 17,5% sobre o ganho (alíquota para prazos de 361 a 720 dias), o ganho de R$ 13,75 fica em cerca de **R$ 11,34** e o total em **R$ 111,34**."
+    },
+    {
+     "type": "p",
+     "text": "Segundo, um prefixado hipotético que pagaria R$ 114 em 1 ano (14% ao ano a partir de R$ 100). Se a taxa que o mercado exige para esse prazo subisse a 15%, o preço de venda hoje seria cerca de R$ 114 ÷ 1,15 = **R$ 99,13**. Quem segura até o vencimento recebe os R$ 114 combinados; quem vende antes pode receber menos. Entenda em [marcação a mercado](#prefixados-caem-pelo-2o-dia-o-que-e-marcacao-a-mercado-e-quando-vender-o-tesouro-antes-do-prazo). Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: risco fiscal e renda fixa",
+   "center": "Risco fiscal",
+   "branches": [
+    {
+     "label": "Efeito no mercado",
+     "items": [
+      "Juros futuros (DI) sobem",
+      "Dólar tende a subir"
+     ]
+    },
+    {
+     "label": "Pós-fixados",
+     "items": [
+      "CDB e Tesouro Selic",
+      "Acompanham Selic e CDI"
+     ]
+    },
+    {
+     "label": "Prefixado e IPCA+",
+     "items": [
+      "Preço oscila antes do vencimento",
+      "Marcação a mercado"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Prazo do dinheiro",
+      "Reserva de emergência",
+      "Imposto de Renda"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Pontos de atenção:** os números do DI e do dólar são de manhã e de meio-dia e mudam ao longo do dia; Focus é projeção; exemplos são ilustrativos e brutos. Conteúdo educativo, sem recomendação de compra ou venda. Para dinheiro de emergência, veja [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o DI futuro?",
+     "a": "É um contrato negociado na B3 que reflete a expectativa do mercado para os juros (CDI) até uma data futura. Serve como termômetro das apostas para a Selic."
+    },
+    {
+     "q": "Juros futuros em alta afetam meu CDB pós-fixado?",
+     "a": "O rendimento do pós-fixado acompanha a Selic e o CDI do dia a dia. O que muda é a expectativa para os próximos anos e o preço de títulos prefixados e IPCA+ no mercado."
+    },
+    {
+     "q": "Posso perder dinheiro no Tesouro Direto?",
+     "a": "Se vender antes do vencimento, o preço de prefixados e IPCA+ pode estar abaixo do que você pagou. Mantido até o vencimento, o título paga o combinado. Este texto é educativo."
+    },
+    {
+     "q": "A Selic vai cair em 2027?",
+     "a": "O Focus projeta 12,75% para 2027, mas é uma mediana de projeções e muda semana a semana. Não há garantia."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja como a taxa básica de juros chega ao seu bolso em [O que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e a base da escolha em [Renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ]
+}
