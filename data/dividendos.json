@@ -1,5 +1,5 @@
 {
- "updated": "21/12/2026 07:40",
+ "updated": "22/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -2145,6 +2145,166 @@
    "pg": "2027-01-29",
    "st": "anunciado",
    "f": "vn_jslg"
+  },
+  {
+   "t": "AUAU3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.17,
+   "com": "2026-12-21",
+   "pg": "2027-05-17",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "EUCA3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.50886,
+   "com": "2026-12-21",
+   "pg": "2027-12-31",
+   "st": "anunciado",
+   "f": "tb_euca"
+  },
+  {
+   "t": "EUCA4",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.55976,
+   "com": "2026-12-21",
+   "pg": "2027-12-31",
+   "st": "anunciado",
+   "f": "tb_euca"
+  },
+  {
+   "t": "MOTV3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1389,
+   "com": "2026-12-21",
+   "pg": "2027-01-26",
+   "st": "anunciado",
+   "f": "vn_motv"
+  },
+  {
+   "t": "MYPK3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.25,
+   "com": "2026-12-21",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "PEAB3",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.79,
+   "com": "2026-12-21",
+   "pg": "2027-01-31",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "PEAB4",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.87,
+   "com": "2026-12-21",
+   "pg": "2027-01-31",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "PFRM3",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.57,
+   "com": "2026-12-21",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "LREN3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2485,
+   "com": "2026-12-22",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "vn_lren"
+  },
+  {
+   "t": "PGMN3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.24,
+   "com": "2026-12-22",
+   "pg": "2027-03-17",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "POMO3",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.08,
+   "com": "2026-12-22",
+   "pg": "2027-01-06",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "POMO4",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.08,
+   "com": "2026-12-22",
+   "pg": "2027-01-06",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "AFLT3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.15,
+   "com": "2026-12-23",
+   "pg": "2027-12-31",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "CEEB3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.51,
+   "com": "2026-12-23",
+   "pg": "2027-12-31",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "MOVI3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.7076,
+   "com": "2026-12-23",
+   "pg": "2027-12-31",
+   "st": "anunciado",
+   "f": "vn_movi"
+  },
+  {
+   "t": "OFSA3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.3,
+   "com": "2026-12-23",
+   "pg": "2027-05-14",
+   "st": "anunciado",
+   "f": "inv10n"
   }
  ],
  "fontes": {
@@ -2303,6 +2463,26 @@
   "vn_jslg": [
    "Visno Invest — JCP da JSL (JSLG3), data com 23/12 (pagamento até 29/01/2027)",
    "https://visnoinvest.com.br/news/17237/jsl-jslg3-aprova-jcp-de-r-03633-por-acao-data-com-em-23-12"
+  ],
+  "inv10n": [
+   "Investidor10 — datas de corte da semana do Natal (20/12/2026)",
+   "https://investidor10.com.br/noticias/petrobras-petr4-e-mais-23-empresas-tem-data-de-corte-na-semana-do-natal-veja-124597/"
+  ],
+  "tb_euca": [
+   "Times Brasil — JCP da Eucatex (16/12/2026)",
+   "https://timesbrasil.com.br/brasil/eucatex-aprova-quase-r-50-milhoes-em-jcp-e-preve-pagamento-ate-o-fim-de-2027/"
+  ],
+  "vn_lren": [
+   "Visno Invest — JCP da Lojas Renner, data com 22/12",
+   "https://visnoinvest.com.br/news/17209/lojas-renner-lren3-aprova-jcp-de-r-02485-por-acao-data-com-em-22-12"
+  ],
+  "vn_movi": [
+   "Visno Invest — JCP da Movida, data com 23/12",
+   "https://visnoinvest.com.br/news/17266/movida-movi3-aprova-jcp-de-r-07076-por-acao-data-com-em-23-12"
+  ],
+  "vn_motv": [
+   "Visno Invest — JCP da Motiva, data com 21/12",
+   "https://visnoinvest.com.br/news/17192/motiva-motv3-paga-r-01389-por-acao-em-jcp-data-com-em-21-12"
   ]
  }
 }
