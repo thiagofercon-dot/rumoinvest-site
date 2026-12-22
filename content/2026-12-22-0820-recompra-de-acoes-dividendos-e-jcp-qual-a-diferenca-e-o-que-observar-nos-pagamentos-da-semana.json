@@ -1,0 +1,201 @@
+{
+ "slug": "recompra-de-acoes-dividendos-e-jcp-qual-a-diferenca-e-o-que-observar-nos-pagamentos-da-semana",
+ "title": "Recompra de ações x dividendos x JCP: qual a diferença e o que observar nos pagamentos da semana",
+ "subtitle": "CPFE3 e ISAE4 pagam hoje e a Petrobras paga amanhã. Entenda em 5 minutos como a empresa devolve lucro ao acionista, com exemplos em reais.",
+ "category": "educacao",
+ "date": "2026-12-22",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Recompra de ações, dividendos e JCP: entenda a diferença, veja exemplos em R$ e o que observar nos pagamentos de CPFE3, ISAE4 e Petrobras nesta semana.",
+ "focus_kw": "recompra de ações e dividendos 2026",
+ "tags": [
+  "Recompra de ações",
+  "Dividendos",
+  "JCP",
+  "O que é recompra de ações",
+  "PETR4",
+  "Renda passiva"
+ ],
+ "sources": [
+  {
+   "t": "CVM — Resolução CVM nº 77 (negociação de ações de própria emissão)",
+   "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol077consolid.pdf"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Dividendos de hoje e recompra de ações",
+  "ref": "22/12"
+ },
+ "source_doc": "Relatório de Tendências - 22/12 - 07h20 (Drive id 1CybYJZYuP2bvgh7_FAWMjd8-PgyBIhDcRDaw0Uxi6GQ)",
+ "source_topic": "Dividendos de hoje (22/12) e recompra de ações",
+ "image": "assets/covers/recompra-de-acoes-dividendos-e-jcp-qual-a-diferenca-e-o-que-observar-nos-pagamentos-da-semana.jpg",
+ "image_alt": "Broto verde em vaso ao lado de pilhas de moedas douradas sobre mesa de madeira",
+ "canva_media_id": "MAHecyOKagI",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **recompra de ações** é um dos assuntos em alta no mercado nesta semana, junto com os pagamentos de proventos de **CPFE3** e **ISAE4** (hoje, 22/12) e da **Petrobras (PETR4)** (amanhã, 23/12). Mas recompra, dividendo e JCP são a mesma coisa? Não. Em 5 minutos você entende como cada um funciona e por que isso importa para quem quer renda passiva sem cair em armadilhas."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/recompra-de-acoes-dividendos-e-jcp-qual-a-diferenca-e-o-que-observar-nos-pagamentos-da-semana-1.jpg",
+   "alt": "Edifícios corporativos de vidro cercados por palmeiras e um espelho d'água ao entardecer. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Três formas de a empresa devolver lucro ao acionista"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dividendo:** parte do lucro paga em dinheiro, diretamente por ação. É o que a Petrobras paga amanhã e o que CPFE3 paga hoje (R$ 0,1091 por ação).",
+    "**JCP (juros sobre capital próprio):** também é dinheiro por ação, mas com regra própria: há imposto de renda retido na fonte. É o caso do pagamento de ISAE4 hoje (R$ 0,3026 por ação). Veja mais em [JCP e plano de negócios da Petrobras](#materia-petrobras-jcp-e-plano-de-negocios-2027-2031-o-que-e-juros-sobre-capital-proprio).",
+    "**Recompra de ações:** a empresa usa o caixa para comprar as próprias ações no mercado. Não cai dinheiro na sua conta, mas cada ação restante passa a representar uma fatia maior da empresa, se as ações compradas forem canceladas."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Exemplo em reais (ilustrativo)"
+  },
+  {
+   "type": "p",
+   "text": "**Exemplo ilustrativo:** você tem 100 ações de uma empresa fictícia que valem R$ 10 cada (R$ 1.000 no total). Se ela pagar R$ 0,50 de dividendo por ação, você recebe **R$ 50,00** em dinheiro, e o preço da ação tende a ser ajustado para baixo na data ex, porque parte do valor da empresa saiu do caixa. Entenda esse ajuste em [dividendo extraordinário e data com](#materia-dividendo-extraordinario-da-petrobras-o-que-e-data-com-e-por-que-a-cota-ajusta)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: recompra com cancelamento de ações",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** a empresa tem 1.000 ações e você tem 100 (10% do total). Ela recompra 100 ações e as cancela: sobram 900 ações. Suas 100 ações passam a ser **11,1%** da empresa (100 ÷ 900), sem você ter comprado nada. Se as ações recompradas ficarem em tesouraria, sem cancelamento, esse efeito não acontece da mesma forma. Por isso vale ler o comunicado da empresa."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dividendos x recompra: o que muda para você"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ponto",
+    "Dividendo / JCP",
+    "Recompra"
+   ],
+   "rows": [
+    [
+     "Você recebe dinheiro?",
+     "Sim, na data de pagamento",
+     "Não, só se vender ações"
+    ],
+    [
+     "Efeito principal",
+     "Renda recebida em caixa",
+     "Fatia maior por ação, se houver cancelamento"
+    ],
+    [
+     "Preço da ação",
+     "Costuma ajustar na data ex",
+     "Pode ter apoio de demanda da própria empresa, sem garantia"
+    ],
+    [
+     "O que observar",
+     "Data com, valor por ação e regra do imposto",
+     "Tamanho do programa, prazo e destino das ações"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar nos pagamentos desta semana"
+  },
+  {
+   "type": "p",
+   "text": "Hoje (22/12) **CPFE3** paga dividendo de R$ 0,1091 por ação e **ISAE4** paga JCP de R$ 0,3026 por ação. Amanhã (23/12) a **Petrobras** paga cerca de **R$ 15,6 bilhões** em dividendos intercalares, em torno de **R$ 1,21 por ação**, em parcela única. Esses valores já foram anunciados pelas empresas; proventos passados ou anunciados **não garantem** pagamentos futuros. Para aprofundar a conta do retorno, leia [dividend yield: o que é e como calcular](#materia-dividend-yield-o-que-e-como-calcular-e-por-que-yield-alto-nem-sempre-e-bom-sinal)."
+  },
+  {
+   "type": "h2",
+   "text": "Como a recompra é regulada"
+  },
+  {
+   "type": "p",
+   "text": "No Brasil, a **Comissão de Valores Mobiliários (CVM)** regula a compra de ações de própria emissão pelas companhias abertas, na Resolução CVM 77, que traz limites (como um teto de 10% das ações em circulação) e exige divulgação do programa ao mercado. Para o investidor iniciante, a lição prática é: leia o comunicado, veja o tamanho do programa em relação ao valor da empresa e não trate recompra como promessa de alta."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que dividendo alto é sempre bom sinal: pode refletir lucro pontual ou queda do preço.",
+    "Comprar só para \"pegar\" o provento: o preço costuma se ajustar depois da data com.",
+    "Ignorar que o programa de recompra pode ser anunciado e não ser executado por completo.",
+    "Concentrar tudo em um pagador: veja como diversificar na tese de dividendos com ações baratas (abaixo de R$ 10) e FIIs como MXRF11 e GARE11, sempre como estudo e não como recomendação."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: recompra, dividendos e JCP",
+   "center": "Retorno ao acionista",
+   "branches": [
+    {
+     "label": "Dividendo",
+     "items": [
+      "Dinheiro por ação",
+      "Ajuste de preço na data ex"
+     ]
+    },
+    {
+     "label": "JCP",
+     "items": [
+      "Dinheiro por ação",
+      "IR retido na fonte"
+     ]
+    },
+    {
+     "label": "Recompra",
+     "items": [
+      "Empresa compra suas ações",
+      "Cancelamento aumenta sua fatia"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Sem garantia de repetição",
+      "Leia o comunicado"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Recompra de ações é melhor que dividendo?",
+     "a": "Depende. O dividendo entrega dinheiro agora; a recompra pode aumentar a sua fatia na empresa, mas só se houver cancelamento e sem garantia de valorização. Nenhum dos dois garante retorno futuro."
+    },
+    {
+     "q": "O que é JCP?",
+     "a": "Juros sobre capital próprio: uma forma de a empresa remunerar acionistas em dinheiro, com imposto de renda retido na fonte."
+    },
+    {
+     "q": "Quem recebe o provento da Petrobras amanhã?",
+     "a": "Quem era acionista no fechamento do dia 7 de dezembro, a data-base informada, recebe em 23/12. Quem comprou depois não entra nesse pagamento."
+    },
+    {
+     "q": "Preciso fazer algo para receber dividendos?",
+     "a": "Não. Se você for acionista na data com, o valor cai na conta da corretora na data de pagamento."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Comece pelo básico: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e monte antes a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ]
+}
