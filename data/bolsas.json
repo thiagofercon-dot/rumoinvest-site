@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "22/12/2026 14:45",
+ "updated": "22/12/2026 19:37",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.349,16",
-     "v": 0.66
+     "p": "7.318,07",
+     "v": -0.42
     },
     {
      "t": "Dow Jones",
-     "p": "49.799,83",
-     "v": 0.45
+     "p": "49.781,23",
+     "v": -0.04
     },
     {
      "t": "Nasdaq",
-     "p": "25.017,28",
-     "v": 0.52
+     "p": "24.745,98",
+     "v": -1.08
     }
    ],
-   "fechamento": "21/12/2026"
+   "fechamento": "22/12/2026"
   },
   {
    "nome": "Europa",
@@ -93,9 +93,14 @@
    "data": "22/12/2026"
   },
   {
-   "title": "Associated Press (WRAL): How major US stock indexes fared Monday 12/21/2026",
-   "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/",
-   "data": "21/12/2026"
+   "title": "Jornal Económico: Wall Street fecha em baixa com pressão sobre semicondutores. Petróleo sobe",
+   "url": "https://jornaleconomico.sapo.pt/noticias/wall-street-fecha-em-baixa-com-pressao-sobre-semicondutores-petroleo-sobe/",
+   "data": "22/12/2026"
+  },
+  {
+   "title": "SpaceMoney: Wall Street fecha em queda com tombo de chips e Nvidia",
+   "url": "https://www.spacemoney.com.br/economia/exterior/bolsas-nova-york-caem-chips-ia-restricoes-china",
+   "data": "22/12/2026"
   }
  ]
 }
