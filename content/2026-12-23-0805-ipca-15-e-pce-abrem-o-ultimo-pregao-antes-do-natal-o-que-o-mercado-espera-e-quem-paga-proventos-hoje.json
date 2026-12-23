@@ -1,0 +1,181 @@
+{
+ "slug": "ipca-15-e-pce-abrem-o-ultimo-pregao-antes-do-natal-o-que-o-mercado-espera-e-quem-paga-proventos-hoje",
+ "capa": "dia",
+ "title": "IPCA-15 e PCE abrem o último pregão antes do Natal: o que o mercado espera e quem paga proventos hoje",
+ "subtitle": "Com a B3 fechada em 24 e 25/12, o investidor acompanha hoje a prévia da inflação no Brasil, a inflação preferida do Fed nos EUA e os pagamentos de Petrobras, Copel, XPML11 e BTLG11.",
+ "category": "mercado",
+ "date": "2026-12-23",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Mercado hoje 23/12: IPCA-15 às 9h, PCE nos EUA, Ibovespa em 165,9 mil pontos, dólar a R$ 5,65 e proventos de PETR4, CPLE3, XPML11 e BTLG11 pagos hoje.",
+ "focus_kw": "mercado hoje 23 dezembro 2026",
+ "tags": [
+  "Mercado hoje",
+  "IPCA-15",
+  "Ibovespa",
+  "Dólar",
+  "PCE",
+  "Dividendos de Natal"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: IPCA-15 (Índice Nacional de Preços ao Consumidor Amplo 15)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Bureau of Economic Analysis (EUA): índice de preços PCE",
+   "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 23/12 - 07h (Drive id 1MLG6Y1Elk669KHd9w8W5gGNlYB5INcPEPyDbuRij5Kg)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou terça (22/12) em 165.945 pontos (-0,86%); dólar encerrou perto de R$ 5,65",
+  "IPCA-15 de dezembro sai às 9h; nos EUA, PCE e PIB do 3º tri saem às 10h30",
+  "B3 fecha nos dias 24 e 25/12; Petrobras, Copel, XPML11 e BTLG11 pagam proventos hoje"
+ ],
+ "image": "assets/covers/ipca-15-e-pce-abrem-o-ultimo-pregao-antes-do-natal-o-que-o-mercado-espera-e-quem-paga-proventos-hoje.jpg",
+ "image_alt": "Vista aérea do centro financeiro de São Paulo ao nascer do sol, com prédios de vidro e neblina leve",
+ "body": [
+  {
+   "type": "p",
+   "text": "O mercado brasileiro abre **hoje, quarta-feira (23/12)**, o último pregão antes do Natal: a **B3 fica fechada nos dias 24 e 25** e volta na segunda-feira (28/12). Na terça, o **Ibovespa** caiu **0,86%**, aos **165.945 pontos**, e o dólar fechou praticamente estável, perto de **R$ 5,65**. O termômetro de hoje é de **alerta**: dois dados de inflação, no Brasil e nos EUA, chegam no mesmo dia."
+  },
+  {
+   "type": "h2",
+   "text": "Os números da abertura"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "Referência",
+    "Observação"
+   ],
+   "rows": [
+    [
+     "Ibovespa",
+     "165.945 pts",
+     "Fechamento de 22/12 (-0,86%)"
+    ],
+    [
+     "Dólar",
+     "R$ 5,6569 (07h12)",
+     "Fechou 22/12 entre R$ 5,6534 e R$ 5,6547"
+    ],
+    [
+     "Selic",
+     "13,75% ao ano",
+     "Meta vigente"
+    ],
+    [
+     "DI para janeiro de 2027",
+     "13,663%",
+     "Referência de 22/12"
+    ],
+    [
+     "S&P 500",
+     "7.318,10 pts",
+     "Fechamento de 22/12 (-0,42%)"
+    ],
+    [
+     "Petróleo Brent",
+     "US$ 89,35 a US$ 92,78",
+     "Recua cerca de 1,2% após cinco altas seguidas"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Agenda: inflação no Brasil e nos EUA"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**09h:** IPCA-15 de dezembro, no Brasil. A leitura anterior foi de +0,22% no mês e +4,64% em 12 meses.",
+    "**10h30:** PCE de novembro, nos EUA (anterior: +0,3% no mês e +3,8% em 12 meses), PIB do 3º trimestre (projeção de +4,3% anualizado) e pedidos de auxílio-desemprego.",
+    "**12h:** vendas de casas novas nos EUA. **15h:** sondas da Baker Hughes."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é o IPCA-15?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O **IPCA-15** é uma prévia da inflação oficial, medida pelo IBGE em um período um pouco mais curto que o IPCA tradicional. Ele ajuda a mostrar para onde os preços caminham antes do número fechado do mês."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: se o IPCA-15 fosse de 0,40% no mês, algo que custava R$ 100,00 passaria a custar cerca de R$ 100,40. Inflação alta pesa no bolso e influencia as decisões do Banco Central sobre a Selic."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo e Brasil"
+  },
+  {
+   "type": "p",
+   "text": "O petróleo Brent recua na manhã de hoje, depois de declarações de Donald Trump descartando um ataque imediato ao Irã, o que interrompeu cinco sessões de alta. Esse movimento costuma ser acompanhado de perto por quem observa a **Petrobras (PETR4)**. O **minério de ferro** segue perto de mínimas em mais de quatro anos, ponto de atenção para a **Vale (VALE3)**, que caiu 1,45% na terça."
+  },
+  {
+   "type": "h2",
+   "text": "Proventos pagos hoje"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Empresa",
+    "Tipo e valor por ação ou cota"
+   ],
+   "rows": [
+    [
+     "Petrobras (PETR4/PETR3)",
+     "Dividendo extraordinário de R$ 1,210359"
+    ],
+    [
+     "Copel (CPLE3)",
+     "JCP de R$ 0,1683 (IR de 15% na fonte)"
+    ],
+    [
+     "Dexxos (DEXP3/DEXP4)",
+     "Dividendo de R$ 0,1671 (ON) e R$ 0,1678 (PN)"
+    ],
+    [
+     "Mitre Realty (MTRE3)",
+     "Dividendo de R$ 0,0380"
+    ],
+    [
+     "XPML11",
+     "Rendimento de R$ 0,80 por cota"
+    ],
+    [
+     "BTLG11",
+     "Rendimento de R$ 0,81 por cota"
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ipca-15-e-pce-abrem-o-ultimo-pregao-antes-do-natal-o-que-o-mercado-espera-e-quem-paga-proventos-hoje-1.jpg",
+   "alt": "Edifício corporativo de vidro ao lado de um galpão logístico moderno ao amanhecer. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "p",
+   "text": "Exemplo **ilustrativo**: quem tivesse 100 ações de uma empresa que paga R$ 0,1683 por ação em JCP receberia R$ 16,83 brutos e, com a retenção de 15%, cerca de R$ 14,31 líquidos. Já o dividendo, nas regras atuais, chega sem retenção na fonte. **Proventos passados não garantem pagamentos futuros.**"
+  },
+  {
+   "type": "p",
+   "text": "Entre os nomes da tese do portal, a **Vamos (VAMO3)**, negociada abaixo de R$ 10 (referência de R$ 2,82), anunciou R$ 240 milhões em JCP. O **Banco do Brasil (BBAS3)** fechou a terça a R$ 14,55 (-2,55%) e reduziu o payout de 30% para 25% em 2026/2027."
+  },
+  {
+   "type": "callout",
+   "text": "Semana curta, liquidez baixa: com a B3 fechada em 24 e 25/12, movimentos podem ser mais bruscos. Este conteúdo é informativo e educativo e não é recomendação de compra ou venda."
+  }
+ ]
+}
