@@ -1,0 +1,212 @@
+{
+ "slug": "ipca-15-de-5-08-quanto-sobram-r-100-na-renda-fixa-depois-da-inflacao",
+ "capa": "dia",
+ "title": "IPCA-15 a 5,08%: quanto sobram dos R$ 100 na renda fixa depois da inflação",
+ "subtitle": "Com a prévia da inflação acima do teto da meta e a Selic em 13,75%, veja como calcular o ganho real de CDB, Tesouro Selic, Prefixado e IPCA+, com exemplo de R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-23",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "IPCA-15 de dezembro sobe 0,67% e chega a 5,08% no ano. Veja quanto sobram de R$ 100 na renda fixa com a Selic a 13,75% depois do IR e da inflação.",
+ "focus_kw": "IPCA-15 renda fixa",
+ "tags": [
+  "IPCA-15",
+  "Ganho real",
+  "Renda fixa",
+  "Tesouro Direto",
+  "CDB",
+  "Selic 13,75%"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: IPCA-15, Índice Nacional de Preços ao Consumidor Amplo 15",
+   "url": "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17137-extended-national-consumer-price-index-15.html"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, preços e taxas dos títulos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  }
+ ],
+ "source_doc": "1rfBgQEkGYUu7tJ8o0TjGSnfCTUCWVIYfqCe6DnW8vsA (Relatório de Mercado - 23/12 - 12h)",
+ "source_topic": "IPCA-15 de dezembro (0,67%; 5,08% em 2026) e ganho real de R$ 100 em renda fixa com Selic a 13,75%",
+ "resumo": [
+  "IPCA-15 de dezembro: +0,67% no mês e 5,08% na prévia de 2026",
+  "Selic em 13,75%; meta de inflação de 3% com teto de 4,5%",
+  "Exemplo ilustrativo: R$ 100 viram cerca de R$ 111,34 líquidos e o ganho real fica perto de 6%"
+ ],
+ "image": "assets/covers/ipca-15-de-5-08-quanto-sobram-r-100-na-renda-fixa-depois-da-inflacao.jpg",
+ "image_alt": "Cesta de supermercado com pão, frutas e legumes ao lado de notas e moedas de real sobre bancada de madeira clara",
+ "canva_media_id": "MAHekH6Mlzk",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IPCA-15** de dezembro subiu **0,67%** e a prévia da inflação chegou a **5,08% em 2026**, acima do teto de 4,5% da meta (3% com tolerância de 1,5 ponto), segundo as notícias do dia com dados do IBGE. Com a **Selic em 13,75% ao ano**, a pergunta de quem investe em renda fixa é simples: depois do Imposto de Renda e da inflação, quanto sobra dos meus R$ 100?"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ipca-15-de-5-08-quanto-sobram-r-100-na-renda-fixa-depois-da-inflacao-1.jpg",
+   "alt": "Fachada curva de vidro de um edifício corporativo refletindo prédios de uma grande cidade ao amanhecer, com um rio e um navio ao fundo. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que o IPCA-15 diz sobre o seu dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "O IPCA-15 é a **prévia da inflação oficial**: ele mede os preços de meados de um mês a meados do outro (em dezembro, a coleta foi de 17/11 a 15/12). Quando ele vem alto, o poder de compra do dinheiro parado encolhe mais rápido. Por isso o investidor compara o rendimento da aplicação com a inflação, e não só com a taxa que aparece na propaganda. Entenda a diferença em [IPCA-15 e PCE: o que são](#ipca-15-e-pce-o-que-sao-e-por-que-esses-indices-de-inflacao-mexem-com-juros-e-investimentos)."
+  },
+  {
+   "type": "callout",
+   "text": "**Atenção ao número:** 5,08% é a prévia acumulada de 2026, divulgada pelo IBGE em dezembro. O IPCA fechado do ano só sai em janeiro e pode ser diferente. Os exemplos abaixo são **ilustrativos**."
+  },
+  {
+   "type": "h2",
+   "text": "Rendimento nominal x rendimento real"
+  },
+  {
+   "type": "p",
+   "text": "O **rendimento nominal** é o que a aplicação paga em reais. O **rendimento real** é o que sobra depois de descontar a inflação, ou seja, quanto o seu poder de compra de fato cresceu. A conta é: (1 + rendimento líquido) ÷ (1 + inflação) − 1."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 por 12 meses a 13,75% ao ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **hipotético e ilustrativo**, simplificado e sem taxas: um pós-fixado que rende 13,75% ao ano por 12 meses transforma R$ 100 em **R$ 113,75 brutos**. Para prazos de 361 a 720 dias, o Imposto de Renda é de 17,5% sobre o ganho: sobram cerca de **R$ 11,34** de lucro e o saldo fica em **R$ 111,34**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário de inflação",
+      "Saldo líquido de R$ 100",
+      "Ganho real aproximado"
+     ],
+     "rows": [
+      [
+       "5,08% (prévia 2026)",
+       "R$ 111,34",
+       "cerca de 5,96%, ou R$ 5,96 de poder de compra"
+      ],
+      [
+       "4,50% (teto da meta)",
+       "R$ 111,34",
+       "cerca de 6,55%, ou R$ 6,55 de poder de compra"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quanto maior a inflação, menor o ganho real, mesmo que o saldo em reais seja o mesmo. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como cada título reage à inflação"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Aplicação",
+    "Relação com a inflação"
+   ],
+   "rows": [
+    [
+     "CDB e Tesouro Selic (pós-fixados)",
+     "Acompanham a Selic e o CDI. A inflação entra indiretamente: o Banco Central tende a manter os juros altos quando ela fica acima da meta"
+    ],
+    [
+     "Tesouro Prefixado",
+     "Taxa travada na compra (13,59% ao ano no Prefixado 2029, taxa de 21/12). Se a inflação ficar acima do esperado, o ganho real encolhe"
+    ],
+    [
+     "Tesouro IPCA+",
+     "Paga a inflação mais uma taxa fixa (IPCA + 7,47% ao ano no vencimento 2032 e IPCA + 7,20% no de 2040, taxas de 21/12). O ganho real vem da taxa fixa"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As taxas do Tesouro Direto mudam todos os dias e as citadas acima são as divulgadas em **21/12**, com base na tabela do Tesouro Nacional. Confira a taxa do dia no site oficial antes de qualquer decisão. Detalhes em [Tesouro Direto com Selic a 13,75%](#tesouro-direto-com-selic-a-13-75-entenda-tesouro-selic-prefixado-e-ipca)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: inflação e renda fixa",
+   "center": "IPCA-15 a 5,08%",
+   "branches": [
+    {
+     "label": "O índice",
+     "items": [
+      "Prévia da inflação",
+      "Meta de 3% com teto de 4,5%"
+     ]
+    },
+    {
+     "label": "Rendimento real",
+     "items": [
+      "Líquido de IR",
+      "Dividido pela inflação"
+     ]
+    },
+    {
+     "label": "Pós-fixados",
+     "items": [
+      "CDB e Tesouro Selic",
+      "Seguem Selic e CDI"
+     ]
+    },
+    {
+     "label": "Prefixado e IPCA+",
+     "items": [
+      "Prefixado trava a taxa",
+      "IPCA+ soma inflação e taxa fixa"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Prazo do dinheiro",
+      "Reserva de emergência",
+      "Imposto de Renda"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Pontos de atenção:** exemplos ilustrativos e simplificados; as taxas mudam diariamente; a alíquota do Imposto de Renda depende do prazo; títulos prefixados e IPCA+ podem oscilar de preço antes do vencimento. Conteúdo educativo, sem recomendação de compra ou venda. Para dinheiro de emergência, veja [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o IPCA-15?",
+     "a": "É a prévia do IPCA, a inflação oficial do Brasil, medida pelo IBGE em um período que vai de meados de um mês a meados do mês seguinte."
+    },
+    {
+     "q": "O que é ganho real?",
+     "a": "É o rendimento que sobra depois de descontar a inflação. Se a aplicação rende 11% líquidos e a inflação é de 5%, o ganho real é de cerca de 5,7%, e não 6%."
+    },
+    {
+     "q": "A Selic de 13,75% garante ganho real?",
+     "a": "A taxa básica está bem acima da inflação prévia, mas o ganho depende do Imposto de Renda, do prazo, da taxa contratada e da inflação futura, que ninguém controla."
+    },
+    {
+     "q": "Qual título protege da inflação?",
+     "a": "O Tesouro IPCA+ paga a variação do IPCA mais uma taxa fixa, mas oscila de preço antes do vencimento. Cada título tem riscos e prazos próprios."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja como a taxa básica chega ao seu bolso em [O que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e compare as opções em [CDB, LCI e LCA](#cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc)."
+  }
+ ]
+}
