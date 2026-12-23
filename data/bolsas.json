@@ -1,96 +1,91 @@
 {
- "fechamento": "27/11/2026",
- "updated": "23/12/2026 14:50",
- "regioes": [
-  {
-   "nome": "Estados Unidos",
-   "itens": [
+  "fechamento": "27/11/2026",
+  "updated": "23/12/2026 19:50",
+  "regioes": [
     {
-     "t": "S&P 500",
-     "p": "7.318,07",
-     "v": -0.42
+      "nome": "Estados Unidos",
+      "itens": [
+        {
+          "t": "S&P 500",
+          "p": "7.378,44",
+          "v": 0.82
+        },
+        {
+          "t": "Dow Jones",
+          "p": "50.106,46",
+          "v": 0.65
+        },
+        {
+          "t": "Nasdaq",
+          "p": "25.028,96",
+          "v": 1.14
+        }
+      ],
+      "fechamento": "23/12/2026"
     },
     {
-     "t": "Dow Jones",
-     "p": "49.781,23",
-     "v": -0.04
+      "nome": "Europa",
+      "itens": [
+        {
+          "t": "FTSE 100 (Londres)",
+          "p": "10.907,42",
+          "v": 0.97
+        },
+        {
+          "t": "CAC 40 (Paris)",
+          "p": "8.355,68",
+          "v": 1.07
+        }
+      ],
+      "fechamento": "23/12/2026"
     },
     {
-     "t": "Nasdaq",
-     "p": "24.745,98",
-     "v": -1.08
+      "nome": "Ásia",
+      "itens": [
+        {
+          "t": "Nikkei 225 (Tóquio)",
+          "p": "61.013,60",
+          "v": -0.7
+        },
+        {
+          "t": "Hang Seng (Hong Kong)",
+          "p": "22.230,68",
+          "v": 0.1
+        },
+        {
+          "t": "Xangai Composto",
+          "p": "3.603,06",
+          "v": -0.59
+        },
+        {
+          "t": "Kospi (Seul)",
+          "p": "5.173,41",
+          "v": -2.3
+        }
+      ],
+      "fechamento": "22/12/2026"
     }
-   ],
-   "fechamento": "22/12/2026"
-  },
-  {
-   "nome": "Europa",
-   "itens": [
+  ],
+  "fontes": [
     {
-     "t": "FTSE 100 (Londres)",
-     "p": "10.907,42",
-     "v": 0.97
+      "title": "Estadão Conteúdo (com Dow Jones Newswires): Bolsas da Ásia fecham em queda após aval do Congresso dos EUA a maior controle a chips inovadores",
+      "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-queda-apos-aval-do-congresso-dos-eua-a-maior-controle-a-chips-inovadores/",
+      "data": "22/12/2026"
     },
     {
-     "t": "CAC 40 (Paris)",
-     "p": "8.355,68",
-     "v": 1.07
+      "title": "Estadão Conteúdo (via Jornale): Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
+      "url": "https://www.jornale.com.br/post/bolsas-da-europa-fecham-em-alta-pela-5%C2%AA-sess%C3%A3o-consecutiva-com-al%C3%ADvio-do-petr%C3%B3leo",
+      "data": "23/12/2026"
+    },
+    {
+      "title": "Boursorama: Le CAC 40 reçu 5 sur 5",
+      "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed",
+      "data": "23/12/2026"
+    },
+    {
+      "title": "AP (via BNN Bloomberg): US stocks rise in their last full day of trading for the week",
+      "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week",
+      "data": "23/12/2026"
     }
-   ],
-   "fechamento": "23/12/2026"
-  },
-  {
-   "nome": "Ásia",
-   "itens": [
-    {
-     "t": "Nikkei 225 (Tóquio)",
-     "p": "61.013,60",
-     "v": -0.7
-    },
-    {
-     "t": "Hang Seng (Hong Kong)",
-     "p": "22.230,68",
-     "v": 0.1
-    },
-    {
-     "t": "Xangai Composto",
-     "p": "3.603,06",
-     "v": -0.59
-    },
-    {
-     "t": "Kospi (Seul)",
-     "p": "5.173,41",
-     "v": -2.3
-    }
-   ],
-   "fechamento": "22/12/2026"
-  }
- ],
- "fontes": [
-  {
-   "title": "Estadão Conteúdo (com Dow Jones Newswires): Bolsas da Ásia fecham em queda após aval do Congresso dos EUA a maior controle a chips inovadores",
-   "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-queda-apos-aval-do-congresso-dos-eua-a-maior-controle-a-chips-inovadores/",
-   "data": "22/12/2026"
-  },
-  {
-   "title": "Jornal Económico: Wall Street fecha em baixa com pressão sobre semicondutores. Petróleo sobe",
-   "url": "https://jornaleconomico.sapo.pt/noticias/wall-street-fecha-em-baixa-com-pressao-sobre-semicondutores-petroleo-sobe/",
-   "data": "22/12/2026"
-  },
-  {
-   "title": "SpaceMoney: Wall Street fecha em queda com tombo de chips e Nvidia",
-   "url": "https://www.spacemoney.com.br/economia/exterior/bolsas-nova-york-caem-chips-ia-restricoes-china",
-   "data": "22/12/2026"
-  },
-  {
-   "title": "Estadão Conteúdo (via Jornale): Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
-   "url": "https://www.jornale.com.br/post/bolsas-da-europa-fecham-em-alta-pela-5%C2%AA-sess%C3%A3o-consecutiva-com-al%C3%ADvio-do-petr%C3%B3leo",
-   "data": "23/12/2026"
-  },
-  {
-   "title": "Boursorama: Le CAC 40 reçu 5 sur 5",
-   "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed",
-   "data": "23/12/2026"
-  }
- ]
+  ]
 }
