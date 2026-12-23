@@ -1,0 +1,144 @@
+{
+ "slug": "bbas3-indice-de-basileia-de-10-8-o-que-e-capital-de-banco-e-por-que-os-gestores-estao-atentos",
+ "time": "13:25",
+ "title": "BBAS3 e índice de Basileia de 10,8%: o que é capital de banco e por que ele importa ao investidor",
+ "subtitle": "Gestores alertam para capital e crédito no Banco do Brasil. Entenda o índice de Basileia e o que significa um banco precisar reforçar capital.",
+ "sentiment": "Alerta",
+ "meta": "BBAS3 e índice de Basileia de 10,8%: entenda o que é capital de banco, o que muda se for preciso captar e o que observar nos balanços, com exemplo em R$.",
+ "focus_kw": "BBAS3 índice de Basileia",
+ "tags": [
+  "BBAS3",
+  "Banco do Brasil",
+  "índice de Basileia",
+  "capital de banco",
+  "ações de bancos",
+  "dividendos"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil — Basileia III e requerimentos de capital",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/basileia"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Banco do Brasil (BBAS3): alerta de gestores sobre capital e possível troca de gestão em 2027",
+  "ref": "23/12"
+ },
+ "source_topic": "Banco do Brasil (BBAS3): alerta de gestores sobre capital e possível troca de gestão em 2027",
+ "category": "educacao",
+ "date": "2026-12-23",
+ "source_doc": "Relatório de Tendências - 23/12 - 12h20 (Drive id 1JuyDqUDPLfHkNpBXoJw4ynOKe7uUvvac6IgT9z5xc6E)",
+ "image": "assets/covers/bbas3-indice-de-basileia-de-10-8-o-que-e-capital-de-banco-e-por-que-os-gestores-estao-atentos.jpg",
+ "image_alt": "Agência bancária moderna com fachada de vidro e pedra à luz do meio-dia",
+ "canva_media_id": "MAHekLj7CVg",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **índice de Basileia** do Banco do Brasil (BBAS3) entrou no radar: segundo a imprensa financeira, gestores apontam deterioração da carteira de crédito e um índice de **10,8%**, próximo da meta de **10,5%** para 2027, e analistas estimam uma eventual necessidade de reforço de capital entre **R$ 30 bilhões e R$ 50 bilhões**. São estimativas de mercado, não anúncios do banco. Este texto é educativo e não recomenda compra ou venda."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o índice de Basileia"
+  },
+  {
+   "type": "p",
+   "text": "É uma medida de solidez usada em bancos do mundo todo: compara o **capital** do banco (dinheiro próprio, que absorve perdas) com seus **ativos ponderados pelo risco** (principalmente os empréstimos). Quanto maior o índice, maior a \"almofada\" para perdas. No Brasil, as regras de capital são definidas pelo Banco Central."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bbas3-indice-de-basileia-capital-1.jpg",
+   "alt": "Blocos de cobre e granito dispostos em escada sobre piso claro. Imagem ilustrativa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: Basileia com exemplo em reais",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (números fictícios):** um banco tem R$ 1.000 em empréstimos considerados de risco e R$ 108 de capital próprio. O índice é 108 ÷ 1.000 = **10,8%**. Se parte dos empréstimos não for paga e o banco perder R$ 30, o capital cai para R$ 78 e o índice para **7,8%**, se nada mais mudar. Para recompor, o banco pode **reter lucros** (pagar menos dividendos), **captar capital novo** ou **reduzir empréstimos de maior risco**."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso interessa a quem busca dividendos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dividendos e capital caminham juntos:** quando o banco precisa fortalecer o capital, pode distribuir menos lucro. Proventos passados não garantem os futuros.",
+    "**Nova emissão de ações dilui:** se o banco captar com novas ações, a fatia de cada acionista atual diminui.",
+    "**Qualidade do crédito importa:** inadimplência maior consome capital. Acompanhe os balanços e os comunicados na CVM.",
+    "**BBAS3 é um dos ativos citados na tese do portal**, mas isso não é recomendação: avalie riscos e diversifique."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Com a Selic em 13,75%, o crédito fica mais caro e a inadimplência tende a pesar mais nos bancos. Entenda o pano de fundo em [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e compare perfis de risco em [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: capital de banco",
+   "center": "Índice de Basileia",
+   "branches": [
+    {
+     "label": "O que mede",
+     "items": [
+      "Capital sobre ativos de risco",
+      "Almofada para perdas"
+     ]
+    },
+    {
+     "label": "BBAS3 no noticiário",
+     "items": [
+      "Índice de 10,8% (imprensa)",
+      "Meta de 10,5% para 2027"
+     ]
+    },
+    {
+     "label": "Caminhos",
+     "items": [
+      "Reter lucros",
+      "Captar capital",
+      "Reduzir risco"
+     ]
+    },
+    {
+     "label": "Efeito no acionista",
+     "items": [
+      "Menos dividendos",
+      "Possível diluição"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o índice de Basileia?",
+     "a": "É a relação entre o capital do banco e seus ativos ponderados pelo risco; indica a capacidade de absorver perdas."
+    },
+    {
+     "q": "Índice de 10,8% significa que o banco está quebrado?",
+     "a": "Não. Significa menor folga em relação a metas; a avaliação completa exige os documentos oficiais do banco e do Banco Central."
+    },
+    {
+     "q": "O banco precisa levantar R$ 30 a R$ 50 bilhões?",
+     "a": "É uma estimativa de analistas citada pela imprensa, não um anúncio do banco."
+    },
+    {
+     "q": "Isso afeta os dividendos?",
+     "a": "Pode afetar: bancos com necessidade de capital às vezes distribuem menos. Proventos passados não garantem os futuros."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Comece pela base: veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
