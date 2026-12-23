@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "22/12/2026 19:37",
+ "updated": "23/12/2026 14:50",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,26 +28,16 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.802,32",
-     "v": 0.45
-    },
-    {
-     "t": "DAX (Frankfurt)",
-     "p": "25.939,93",
-     "v": 0.59
+     "p": "10.907,42",
+     "v": 0.97
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.267,09",
-     "v": 0.55
-    },
-    {
-     "t": "Stoxx 600",
-     "p": "650,54",
-     "v": 0.53
+     "p": "8.355,68",
+     "v": 1.07
     }
    ],
-   "fechamento": "22/12/2026"
+   "fechamento": "23/12/2026"
   },
   {
    "nome": "Ásia",
@@ -83,16 +73,6 @@
    "data": "22/12/2026"
   },
   {
-   "title": "Estadão Conteúdo (Money Times, com Dow Jones Newswires): Bolsas da Europa ignoram mau humor de Wall Street e fecham em alta",
-   "url": "https://www.moneytimes.com.br/europa-22-12-26-lils/",
-   "data": "22/12/2026"
-  },
-  {
-   "title": "Agência Estado (O Povo, com Dow Jones Newswires): Bolsas da Europa fecham em alta apesar da queda de semicondutores após lei de chips dos EUA",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/bolsas-da-europa-fecham-em-alta-apesar-da-queda-de-semicondutores-apos-lei-de-chips-dos-eua.html",
-   "data": "22/12/2026"
-  },
-  {
    "title": "Jornal Económico: Wall Street fecha em baixa com pressão sobre semicondutores. Petróleo sobe",
    "url": "https://jornaleconomico.sapo.pt/noticias/wall-street-fecha-em-baixa-com-pressao-sobre-semicondutores-petroleo-sobe/",
    "data": "22/12/2026"
@@ -101,6 +81,16 @@
    "title": "SpaceMoney: Wall Street fecha em queda com tombo de chips e Nvidia",
    "url": "https://www.spacemoney.com.br/economia/exterior/bolsas-nova-york-caem-chips-ia-restricoes-china",
    "data": "22/12/2026"
+  },
+  {
+   "title": "Estadão Conteúdo (via Jornale): Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
+   "url": "https://www.jornale.com.br/post/bolsas-da-europa-fecham-em-alta-pela-5%C2%AA-sess%C3%A3o-consecutiva-com-al%C3%ADvio-do-petr%C3%B3leo",
+   "data": "23/12/2026"
+  },
+  {
+   "title": "Boursorama: Le CAC 40 reçu 5 sur 5",
+   "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed",
+   "data": "23/12/2026"
   }
  ]
 }
