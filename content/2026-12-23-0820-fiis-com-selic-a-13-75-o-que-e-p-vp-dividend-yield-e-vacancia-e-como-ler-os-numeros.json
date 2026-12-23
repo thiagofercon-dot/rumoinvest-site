@@ -1,0 +1,188 @@
+{
+ "category": "educacao",
+ "date": "2026-12-23",
+ "time": "08:20",
+ "source_doc": "Relatório de Tendências - 23/12 - 07h20 (Drive id 151XNmRCvZ2nCH24NOmlUFjkUYa96iqW3zV0kWnlbK54)",
+ "slug": "fiis-com-selic-a-13-75-o-que-e-p-vp-dividend-yield-e-vacancia-e-como-ler-os-numeros",
+ "title": "FIIs com Selic a 13,75%: o que são P/VP, dividend yield e vacância e como ler os números",
+ "subtitle": "O risco fiscal e os juros altos preocupam gestores, mas os fundos continuam pagando. Entenda em 5 minutos os três indicadores que todo iniciante precisa saber, com exemplos em reais.",
+ "sentiment": "Neutro",
+ "meta": "FIIs com Selic a 13,75%: entenda P/VP, dividend yield e vacância, veja exemplos em R$ e como ler MXRF11, GARE11, BTLG11 e XPML11 sem cair em armadilhas.",
+ "focus_kw": "FIIs com Selic alta",
+ "tags": [
+  "FIIs",
+  "P/VP",
+  "Dividend yield",
+  "Vacância",
+  "IFIX",
+  "MXRF11",
+  "GARE11"
+ ],
+ "sources": [],
+ "trend": {
+  "rank": 2,
+  "term": "FIIs, risco fiscal e Selic a 13,75%",
+  "ref": "23/12"
+ },
+ "source_topic": "FIIs, risco fiscal e Selic a 13,75% (preocupações dos gestores para 2027)",
+ "image_alt": "Fachada moderna de vidro de um complexo comercial com pátio e espelhos d'água ao entardecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **FIIs** (fundos de investimento imobiliário) voltaram aos assuntos em alta: com o **risco fiscal** no radar e a **Selic em 13,75% ao ano**, gestores consultados em pesquisas de mercado citam essas duas preocupações para 2027, e ainda assim vários fundos seguem distribuindo rendimentos todo mês. Para ler essa conversa sem se perder, três indicadores resolvem boa parte do trabalho: **P/VP**, **dividend yield** e **vacância**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fiis-com-selic-a-13-75-o-que-e-p-vp-dividend-yield-e-vacancia-e-como-ler-os-numeros-1.jpg",
+   "alt": "Fachada moderna de vidro de um complexo comercial com pátio e espelhos d'água. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Por que a Selic alta pesa sobre os FIIs"
+  },
+  {
+   "type": "p",
+   "text": "Com a Selic alta, a renda fixa paga bem com baixo risco, e isso faz o investidor exigir mais dos fundos para compensar a oscilação das cotas. Além disso, juros altos encarecem o crédito de quem aluga e compra imóveis. Veja o raciocínio completo em [Selic e FIIs como MXRF11 e GARE11](#materia-selic-e-rendimentos-entenda-o-impacto-nos-fundos-imobiliarios-mxrf11-e-gare11) e a base em [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "P/VP: o preço da cota contra o valor do patrimônio"
+  },
+  {
+   "type": "p",
+   "text": "O **P/VP** compara o preço da cota na bolsa com o valor patrimonial por cota. Abaixo de 1,0, a cota negocia com desconto sobre o patrimônio; acima, com ágio. **Exemplo ilustrativo:** se o patrimônio por cota é R$ 100,00 e a cota custa R$ 90,00, o P/VP é **0,90**. Mas desconto não é garantia de oportunidade: pode refletir risco nos imóveis ou nos inquilinos. Para referência, dados recentes divulgados indicam MXRF11 com P/VP de 0,92 e KNRI11 com 0,94."
+  },
+  {
+   "type": "h2",
+   "text": "Dividend yield: o rendimento em relação ao preço"
+  },
+  {
+   "type": "p",
+   "text": "O **dividend yield** é o quanto o fundo distribuiu em relação ao preço da cota. **Exemplo ilustrativo:** uma cota de R$ 84,90 que pague R$ 0,80 no mês distribui cerca de **0,94%** naquele mês (0,80 ÷ 84,90). Não dá para multiplicar por 12 e prometer o ano: o rendimento varia mês a mês e proventos passados não garantem os futuros. Hoje, 23/12, BTLG11 (R$ 0,81 por cota) e XPML11 (R$ 0,80 por cota) pagam rendimentos, segundo a agenda divulgada."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: yield alto pode ser armadilha",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Um yield muito acima dos demais pode vir de queda forte no preço da cota ou de um rendimento pontual. **Exemplo ilustrativo:** se uma cota cai de R$ 10,00 para R$ 8,00 e continua pagando R$ 0,10 por mês, o yield sobe de 1,0% para 1,25% ao mês, mas o investidor viu o patrimônio cair 20%. Por isso olhe yield, P/VP e vacância juntos."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Vacância: quanto do imóvel está vazio"
+  },
+  {
+   "type": "p",
+   "text": "A **vacância** mostra a parcela dos imóveis sem inquilino; quanto maior, menos aluguel entra e menos o fundo tem a distribuir. Os dados mais recentes divulgados mencionam vacância física de 0,159% no KNRI11 e de 0% no GARE11, que trabalha com contratos atípicos. Cada fundo publica o seu relatório gerencial: é lá que você confirma o número."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "O que mostra",
+    "Cuidado"
+   ],
+   "rows": [
+    [
+     "P/VP",
+     "Preço da cota x patrimônio",
+     "Desconto pode ter motivo"
+    ],
+    [
+     "Dividend yield",
+     "Rendimento x preço",
+     "Varia e não é garantido"
+    ],
+    [
+     "Vacância",
+     "Imóveis sem inquilino",
+     "Veja a tendência, não só o dia"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Escolher fundo só pelo maior yield do mês.",
+    "Ignorar o tipo do fundo: tijolo (imóveis) e papel (dívidas) reagem de forma diferente aos juros.",
+    "Esquecer que a cota oscila: FII não é renda fixa.",
+    "Não diversificar: veja [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e comece por [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Este conteúdo é educativo e não recomenda a compra ou a venda de nenhum fundo. Confira sempre os relatórios oficiais de cada FII."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: lendo FIIs com Selic alta",
+   "center": "FIIs",
+   "branches": [
+    {
+     "label": "P/VP",
+     "items": [
+      "Preço x patrimônio",
+      "Desconto não é garantia"
+     ]
+    },
+    {
+     "label": "Dividend yield",
+     "items": [
+      "Rendimento x preço",
+      "Varia mês a mês"
+     ]
+    },
+    {
+     "label": "Vacância",
+     "items": [
+      "Imóveis vazios",
+      "Veja o relatório gerencial"
+     ]
+    },
+    {
+     "label": "Juros altos",
+     "items": [
+      "Renda fixa compete",
+      "Risco fiscal no radar"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é P/VP em um FII?",
+     "a": "É a relação entre o preço da cota na bolsa e o valor patrimonial por cota. Abaixo de 1,0 há desconto; acima, ágio."
+    },
+    {
+     "q": "Dividend yield de FII é fixo?",
+     "a": "Não. Depende dos aluguéis e dos juros recebidos em cada mês, e pode variar."
+    },
+    {
+     "q": "A Selic alta derruba todos os FIIs?",
+     "a": "Não necessariamente. Ela pesa sobre os preços em geral, mas o efeito depende do tipo de fundo, dos contratos e da vacância."
+    },
+    {
+     "q": "Onde vejo a vacância de um fundo?",
+     "a": "No relatório gerencial mensal que cada fundo publica, e nos documentos disponíveis na B3 e na CVM."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda melhor o impacto dos juros em [Selic e FIIs como MXRF11 e GARE11](#materia-selic-e-rendimentos-entenda-o-impacto-nos-fundos-imobiliarios-mxrf11-e-gare11) e monte antes a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ],
+ "image": "assets/covers/fiis-com-selic-a-13-75-o-que-e-p-vp-dividend-yield-e-vacancia-e-como-ler-os-numeros.jpg",
+ "canva_media_id": "MAHei4BzcnY"
+}

@@ -1,0 +1,167 @@
+{
+ "category": "educacao",
+ "date": "2026-12-23",
+ "time": "08:20",
+ "source_doc": "Relatório de Tendências - 23/12 - 07h20 (Drive id 151XNmRCvZ2nCH24NOmlUFjkUYa96iqW3zV0kWnlbK54)",
+ "slug": "jcp-da-vamo3-o-que-sao-valor-bruto-liquido-e-data-com-com-exemplo-em-reais",
+ "title": "JCP da VAMO3: o que são valor bruto, líquido e data-com, com exemplo em reais",
+ "subtitle": "A Vamos aprovou R$ 240 milhões em JCP. Entenda em 5 minutos a diferença entre o valor bruto e o líquido, a data-com de 28/12 e por que ação barata não quer dizer ação boa.",
+ "sentiment": "Neutro",
+ "meta": "JCP da VAMO3: entenda valor bruto x líquido, o imposto de 17,5%, a data-com de 28/12 e o pagamento em 01/04/2027, com exemplo em reais e cuidados.",
+ "focus_kw": "JCP VAMO3 dezembro 2026",
+ "tags": [
+  "VAMO3",
+  "JCP",
+  "Data-com",
+  "Ações abaixo de R$ 10",
+  "Dividendos",
+  "Juros sobre capital próprio"
+ ],
+ "sources": [
+  {
+   "t": "Receita Federal — Nota Cetad/Coest nº 009/2026 (Lei Complementar nº 224/2025, JCP)",
+   "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nota-cetad-coest-no-009-2026"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Dividendos de Natal e JCP da VAMO3",
+  "ref": "23/12"
+ },
+ "source_topic": "Dividendos de Natal pagos hoje (23/12) e JCP de VAMO3",
+ "image_alt": "Cilindros de latão fosco e blocos de ardósia escura sobre mesa de carvalho",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **JCP da VAMO3** é um dos assuntos em alta nesta semana de Natal: a **Vamos** aprovou **R$ 240 milhões** em juros sobre capital próprio, com **data-com em 28/12/2026** e pagamento em **01/04/2027**, conforme divulgado. Junto com os proventos pagos hoje por grandes pagadoras, o tema levanta uma dúvida comum: o que significam valor bruto, valor líquido e data-com? Em 5 minutos você entende."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/jcp-da-vamo3-o-que-sao-valor-bruto-liquido-e-data-com-com-exemplo-em-reais-1.jpg",
+   "alt": "Cilindros de latão fosco e blocos de ardósia escura sobre mesa de carvalho. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que é JCP"
+  },
+  {
+   "type": "p",
+   "text": "JCP (juros sobre capital próprio) é uma forma de a empresa remunerar o acionista em dinheiro, parecida com o dividendo, mas com **imposto de renda retido na fonte**. Veja a comparação em [recompra, dividendos e JCP](#materia-recompra-de-acoes-dividendos-e-jcp-qual-a-diferenca-e-o-que-observar-nos-pagamentos-da-semana) e um exemplo grande em [JCP e Petrobras](#materia-petrobras-jcp-e-plano-de-negocios-2027-2031-o-que-e-juros-sobre-capital-proprio)."
+  },
+  {
+   "type": "h2",
+   "text": "Bruto x líquido: onde entra o imposto"
+  },
+  {
+   "type": "p",
+   "text": "O valor **bruto** é o anunciado pela empresa; o **líquido** é o que cai na conta depois do imposto. Segundo a Receita Federal, a Lei Complementar nº 224/2025 fixou em **17,5%** a alíquota do imposto de renda na fonte sobre JCP, que antes era de 15%. No caso da VAMO3, o valor bruto divulgado é de **R$ 0,196427 por ação**, e o líquido, de cerca de **R$ 0,1621**."
+  },
+  {
+   "type": "h2",
+   "text": "Exemplo em reais (ilustrativo)"
+  },
+  {
+   "type": "p",
+   "text": "**Exemplo ilustrativo** com o valor divulgado: quem tivesse **1.000 ações** na data-com receberia R$ 196,43 brutos. O imposto de 17,5% seria de cerca de R$ 34,37, restando **R$ 162,05 líquidos**, pagos só em abril de 2027. Valores aproximados, sem considerar situações especiais de tributação."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: data-com",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A **data-com** é o último dia em que comprar a ação ainda dá direito ao provento. No pregão seguinte a ação passa a ser negociada \"ex\", sem o direito, e o preço costuma se ajustar. **Exemplo ilustrativo:** quem tem a ação no fim do dia 28/12 entra na lista; quem compra depois, não. Entenda mais em [dividendos: data com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ação abaixo de R$ 10: barata ou só com preço baixo?"
+  },
+  {
+   "type": "p",
+   "text": "A VAMO3 estava na faixa de **R$ 2,82** na referência mais recente. Preço baixo por ação não significa empresa barata: o que conta é o valor da empresa e seus resultados. Com 1.000 ações, o investimento seria de R$ 2.820, mas isso não diz nada sobre qualidade. Avalie lucro, dívida e histórico de proventos, que podem não se repetir."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que o valor bruto é o que cai na conta.",
+    "Comprar só pelo provento: o preço se ajusta depois da data-com.",
+    "Esquecer que o pagamento é só em abril, bem depois da data-com.",
+    "Confundir preço baixo com ação barata."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Para começar do zero, leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: JCP da VAMO3",
+   "center": "JCP",
+   "branches": [
+    {
+     "label": "Valores",
+     "items": [
+      "Bruto: R$ 0,196427",
+      "Líquido: ~R$ 0,1621"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "17,5% na fonte",
+      "Lei Complementar 224/2025"
+     ]
+    },
+    {
+     "label": "Datas",
+     "items": [
+      "Data-com 28/12/2026",
+      "Pagamento 01/04/2027"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preço baixo não é barato",
+      "Sem garantia de repetição"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é JCP?",
+     "a": "Juros sobre capital próprio: remuneração em dinheiro ao acionista, com imposto de renda retido na fonte."
+    },
+    {
+     "q": "Qual a diferença entre bruto e líquido?",
+     "a": "Bruto é o valor anunciado; líquido é o que sobra depois do imposto retido."
+    },
+    {
+     "q": "Preciso ter a ação em 28/12?",
+     "a": "Quem tem a ação ao final do dia da data-com, 28/12/2026, tem direito ao provento anunciado."
+    },
+    {
+     "q": "O provento é garantido todo ano?",
+     "a": "Não. Proventos passados ou anunciados não garantem pagamentos futuros."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Veja como funciona na prática em [dividendos: data com e pagamento](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas) e monte antes a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ],
+ "image": "assets/covers/jcp-da-vamo3-o-que-sao-valor-bruto-liquido-e-data-com-com-exemplo-em-reais.jpg",
+ "canva_media_id": "MAHei5y0CrA"
+}

@@ -1,0 +1,167 @@
+{
+ "category": "educacao",
+ "date": "2026-12-23",
+ "time": "08:20",
+ "source_doc": "Relatório de Tendências - 23/12 - 07h20 (Drive id 151XNmRCvZ2nCH24NOmlUFjkUYa96iqW3zV0kWnlbK54)",
+ "slug": "ipca-15-e-pce-o-que-sao-e-por-que-esses-indices-de-inflacao-mexem-com-juros-e-investimentos",
+ "title": "IPCA-15 e PCE: o que são e por que esses índices de inflação mexem com juros e investimentos",
+ "subtitle": "Hoje saem os dois números no último pregão antes do Natal. Entenda em 5 minutos o que cada um mede e o que isso muda para quem investe, com exemplos em reais.",
+ "sentiment": "Alerta",
+ "meta": "IPCA-15 e PCE: entenda o que cada índice de inflação mede, por que saem hoje (23/12) e como podem influenciar juros, Tesouro Direto e seus investimentos.",
+ "focus_kw": "IPCA-15 e PCE o que é",
+ "tags": [
+  "IPCA-15",
+  "PCE",
+  "O que é inflação",
+  "Juros",
+  "Tesouro Direto",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "IBGE — IPCA-15 (Índice Nacional de Preços ao Consumidor Amplo 15)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "IPCA-15 de dezembro e PCE dos EUA",
+  "ref": "23/12"
+ },
+ "source_topic": "IPCA-15 de dezembro e PCE dos EUA (último pregão pré-Natal)",
+ "image_alt": "Mesa de trabalho com calculadora, caderno e xícara de café sob luz da manhã",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IPCA-15** e o **PCE** são dois termômetros de inflação que estão entre os assuntos em alta hoje, 23/12, o último pregão da B3 antes do recesso de Natal. O IPCA-15 de dezembro sai às **9h**, no Brasil, e o PCE dos Estados Unidos às **10h30**. Mas o que cada um mede e por que o mercado presta tanta atenção? Em 5 minutos você entende."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o IPCA-15"
+  },
+  {
+   "type": "p",
+   "text": "O IPCA-15 é calculado pelo **IBGE** e funciona como uma **prévia do IPCA**, a inflação oficial do país. Ele mede a variação dos preços ao consumidor em um período de coleta que termina mais ou menos na metade do mês, por isso o \"15\" no nome. Como sai antes do IPCA fechado do mês, ajuda a antecipar para onde a inflação caminha. O resultado anterior, de acordo com a agenda do dia, foi de **+0,22% no mês** e **+4,64% em 12 meses**."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o PCE dos EUA"
+  },
+  {
+   "type": "p",
+   "text": "O **PCE** (gasto com consumo pessoal) é o indicador de inflação que o banco central americano, o Fed, acompanha de perto. Ele mede a variação dos preços do que as famílias americanas consomem. O dado anterior foi de **+0,3% no mês** e **+3,8% em 12 meses**. Como os juros dos EUA influenciam o dólar e o fluxo de dinheiro para o Brasil, o PCE acaba entrando na conta de quem investe aqui."
+  },
+  {
+   "type": "h2",
+   "text": "Por que a inflação mexe com juros e investimentos"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Juros:** inflação mais alta do que o esperado tende a atrasar cortes de juros; mais baixa, a abrir espaço para eles. Entenda a base no guia [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes).",
+    "**Renda fixa:** títulos atrelados ao IPCA pagam a inflação mais uma taxa; o prefixado trava a taxa. Veja a conta em [juro real e quanto rende R$ 100 no CDB](#materia-selic-a-13-75-e-ipca-de-4-63-o-que-e-juro-real-e-quanto-rende-r-100-no-cdb).",
+    "**Ações e FIIs:** juros altos deixam a renda fixa mais competitiva e costumam pesar sobre ativos de renda variável, sem regra fixa."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Exemplo em reais (ilustrativo)"
+  },
+  {
+   "type": "p",
+   "text": "**Exemplo ilustrativo:** se a inflação de 12 meses fosse de **4,64%**, o que custava **R$ 100,00** passaria a custar **R$ 104,64**. Um investimento que rendesse menos do que isso no período perderia poder de compra, mesmo mostrando saldo maior. É por isso que se compara rendimento com inflação. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o número que importa é a surpresa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O mercado não reage só ao número, mas à **diferença entre o resultado e o que se esperava**. **Exemplo ilustrativo:** se a expectativa era de 0,30% e o índice sai em 0,20%, pode haver alívio; se sai em 0,40%, o efeito tende a ser o contrário. Por isso, um dia de dados costuma ter mais oscilação do que o normal. Para quem investe no longo prazo, uma única leitura raramente muda a estratégia."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tomar decisão de investimento com base em um único índice do dia.",
+    "Confundir IPCA-15 (prévia) com o IPCA fechado do mês.",
+    "Ignorar a inflação ao comparar rendimentos: o que importa é o ganho acima dela (juro real).",
+    "Esquecer que, sem a B3 aberta em 24 e 25/12, o efeito dos dados pode aparecer só nos pregões seguintes."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quer entender o que o mercado projeta para os próximos meses? Leia o [Boletim Focus](#materia-boletim-focus-o-que-o-mercado-espera-para-selic-e-inflacao) e, se está começando, veja antes [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e monte a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IPCA-15 e PCE",
+   "center": "Inflação",
+   "branches": [
+    {
+     "label": "IPCA-15",
+     "items": [
+      "Prévia do IPCA",
+      "Calculado pelo IBGE",
+      "Sai às 9h hoje"
+     ]
+    },
+    {
+     "label": "PCE (EUA)",
+     "items": [
+      "Inflação que o Fed acompanha",
+      "Sai às 10h30 hoje"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Expectativa de juros",
+      "Renda fixa e dólar"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Olhe a surpresa, não só o número",
+      "Não decida por um índice"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O IPCA-15 é a inflação oficial?",
+     "a": "Não. A inflação oficial é o IPCA. O IPCA-15 é uma prévia calculada pelo IBGE, com período de coleta diferente."
+    },
+    {
+     "q": "O que é o PCE?",
+     "a": "É o índice de preços dos gastos de consumo das famílias nos Estados Unidos, muito observado pelo banco central americano."
+    },
+    {
+     "q": "A inflação alta é ruim para a renda fixa?",
+     "a": "Depende do tipo de título. Os atrelados ao IPCA acompanham a inflação; os prefixados e pós-fixados reagem de outras formas. Compare sempre com a inflação."
+    },
+    {
+     "q": "A bolsa funciona amanhã?",
+     "a": "Não. A B3 não opera em 24 e 25/12 e retoma na segunda-feira, 28/12."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Aprenda a comparar rendimento com inflação em [juro real e quanto rende R$ 100 no CDB](#materia-selic-a-13-75-e-ipca-de-4-63-o-que-e-juro-real-e-quanto-rende-r-100-no-cdb) e entenda a base de tudo em [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação."
+  }
+ ],
+ "image": "assets/covers/ipca-15-e-pce-o-que-sao-e-por-que-esses-indices-de-inflacao-mexem-com-juros-e-investimentos.jpg",
+ "canva_media_id": "MAHei81Nhuw"
+}
