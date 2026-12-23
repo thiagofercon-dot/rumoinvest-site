@@ -1,5 +1,5 @@
 {
- "updated": "22/12/2026 07:40",
+ "updated": "23/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -2305,6 +2305,78 @@
    "pg": "2027-05-14",
    "st": "anunciado",
    "f": "inv10n"
+  },
+  {
+   "t": "WIZC3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.0549218942,
+   "com": "2026-12-22",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "vn_wizc",
+   "n": "Wiz Co"
+  },
+  {
+   "t": "ALLD3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.46893788778,
+   "com": "2027-01-08",
+   "pg": "2027-04-15",
+   "st": "anunciado",
+   "f": "im_1812",
+   "n": "Allied"
+  },
+  {
+   "t": "KNRI11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.1,
+   "com": "2026-11-30",
+   "pg": "2026-12-14",
+   "st": "anunciado",
+   "f": "fiis_knri"
+  },
+  {
+   "t": "SNCI11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2026-12-15",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
+   "t": "BPML11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.92,
+   "com": "2026-12-16",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
+   "t": "SNEL11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.1,
+   "com": "2026-12-15",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
+   "t": "ALZR11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.085,
+   "com": "2026-12-16",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
   }
  ],
  "fontes": {
@@ -2483,6 +2555,22 @@
   "vn_motv": [
    "Visno Invest — JCP da Motiva, data com 21/12",
    "https://visnoinvest.com.br/news/17192/motiva-motv3-paga-r-01389-por-acao-em-jcp-data-com-em-21-12"
+  ],
+  "vn_wizc": [
+   "Visno Invest — JCP da Wiz Co, data com 22/12",
+   "https://visnoinvest.com.br/news/17323/wiz-co-wizc3-aprova-jcp-de-r-10549-por-acao-em-2026-data-com-hoje"
+  ],
+  "im_1812": [
+   "InfoMoney — Direcional, Renner, Sanepar, C&A e mais anunciam proventos (18/12/2026)",
+   "https://www.infomoney.com.br/mercados/direcional-renner-sanepar-ca-e-mais-empresas-anunciam-proventos-veja-valores/"
+  ],
+  "gazfii": [
+   "Gazeta Mercantil — FIIs pagam rendimentos antes do Natal",
+   "https://gazetamercantil.com/dividendos-fiis-semana-natal-dezembro-2026"
+  ],
+  "fiis_knri": [
+   "Fiis.com.br — dividendos do KNRI11 (dezembro de 2026)",
+   "https://fiis.com.br/noticias/fundo-knri11-dividendos-dezembro-2026/"
   ]
  }
 }
