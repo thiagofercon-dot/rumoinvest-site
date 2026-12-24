@@ -1,0 +1,155 @@
+{
+ "slug": "bolsas-globais-sobem-na-vespera-de-natal-com-trega-eua-china-e-b3-volta-dia-28",
+ "capa": "dia",
+ "title": "Bolsas globais sobem na véspera de Natal com trégua EUA-China; B3 só volta a operar dia 28",
+ "subtitle": "Europa e Ásia avançam, o petróleo recua pelo segundo dia e o Ibovespa fechou quarta a 166.987 pontos, com o dólar a R$ 5,65. A B3 tem apenas três pregões até o fim de 2026.",
+ "category": "mercado",
+ "date": "2026-12-24",
+ "time": "08:05",
+ "sentiment": "Otimista",
+ "meta": "Mercado hoje 24/12: B3 fechada, bolsas globais sobem com trégua EUA-China, Ibovespa fechou a 166,9 mil pontos, dólar a R$ 5,65. B3 volta dia 28.",
+ "focus_kw": "mercado hoje 24 dezembro 2026",
+ "tags": [
+  "Mercado hoje",
+  "Ibovespa",
+  "Dólar",
+  "IFIX",
+  "Véspera de Natal",
+  "Trégua EUA-China"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: IPCA-15 (Índice Nacional de Preços ao Consumidor Amplo 15)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 24/12 - 07h (Drive id 1uRXCzH_Beaq0OF2NWoVhCBd9vxj7ieE-_PLfBXTiw4U)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Ibovespa fechou quarta (23/12) em 166.987 pontos (+0,63%); dólar a R$ 5,648 (-0,10%)",
+  "Europa e Ásia sobem com a prorrogação da trégua comercial EUA-China; petróleo Brent cai pelo 2º dia",
+  "B3 fecha em 24 e 25/12 e retoma em 28/12; IFIX acumula +4,56% na semana"
+ ],
+ "image": "assets/covers/bolsas-globais-sobem-na-vespera-de-natal-com-trega-eua-china-e-b3-volta-dia-28.jpg",
+ "image_alt": "Praça com árvore de Natal iluminada diante de prédios comerciais de vidro ao amanhecer",
+ "canva_media_id": "MAHeo8Z8SLc",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **B3 está fechada hoje (quinta, 24/12) e amanhã (25/12)** e só volta a operar na **segunda-feira, 28/12**, para os três últimos pregões de 2026. Lá fora, o dia é de alta: as bolsas da **Europa** caminham para as máximas de um mês e a **Ásia** fechou no azul, com a prorrogação da trégua comercial entre Estados Unidos e China. O termômetro de hoje é **otimista, mas cauteloso**."
+  },
+  {
+   "type": "h2",
+   "text": "Os números da abertura"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Indicador",
+    "Referência",
+    "Observação"
+   ],
+   "rows": [
+    [
+     "Ibovespa",
+     "166.987,43 pts",
+     "Fechamento de 23/12 (+0,63%)"
+    ],
+    [
+     "Dólar comercial",
+     "R$ 5,6480",
+     "Fechamento de 23/12 (-0,10%)"
+    ],
+    [
+     "IFIX",
+     "3.626,87 pts",
+     "+1,85% em 23/12; +4,56% na semana"
+    ],
+    [
+     "Selic",
+     "13,75% ao ano",
+     "Meta vigente"
+    ],
+    [
+     "S&P 500",
+     "7.388,90 pts",
+     "Referência de hoje, em alta"
+    ],
+    [
+     "Petróleo Brent",
+     "US$ 87,94 a US$ 88,18",
+     "Segundo dia de queda"
+    ],
+    [
+     "Ouro",
+     "US$ 3.666,65 a onça",
+     "+1,57% na madrugada"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que movimentou o mercado na quarta"
+  },
+  {
+   "type": "p",
+   "text": "O pregão de 23/12 começou pressionado pelo **IPCA-15** de dezembro (+0,67% no mês e +5,08% em 12 meses, acima do teto da meta de 4,5%) e por dados de inflação e atividade nos EUA. Ao longo da tarde, o humor melhorou com a divulgação dos nomes da equipe econômica do futuro ministro da Fazenda, **Luiz Carlos Trabuco**: o dólar passou a cair e o Ibovespa fechou em alta."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bolsas-globais-sobem-na-vespera-de-natal-com-trega-eua-china-e-b3-volta-dia-28-1.jpg",
+   "alt": "Edifícios comerciais de vidro à beira-mar ao amanhecer, com portos ao fundo. Imagem ilustrativa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que a B3 fechada não para o mundo?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada bolsa segue o seu calendário. Quando a B3 fecha por feriado, as bolsas de outros países continuam negociando, e o preço de dólar, petróleo e ouro continua mudando. Por isso o mercado costuma \"acumular\" o que aconteceu lá fora e reagir na reabertura."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: se uma ação brasileira que vale R$ 10,00 estivesse ligada a um produto que sobe 2% no exterior enquanto a B3 está fechada, o efeito só apareceria no preço dela quando o pregão voltasse, e não necessariamente na mesma proporção."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Commodities e o que observar na volta"
+  },
+  {
+   "type": "p",
+   "text": "O **petróleo Brent** recua após a queda de 3,46% de quarta, com estoques maiores nos EUA e alívio na tensão entre EUA e Irã. A **Petrobras (PETR4)** fechou a R$ 41,04 (+0,59%) e a **Vale (VALE3)** a R$ 55,10 (+0,29%); o minério de ferro segue em US$ 89,00 por tonelada, pressionado por estoques altos e pela oferta de Simandou."
+  },
+  {
+   "type": "p",
+   "text": "Entre as ações abaixo de R$ 10, a **Magazine Luiza (MGLU3)** subiu 3,23%, a R$ 8,96, após alongar R$ 2 bilhões em debêntures até 2030. A **Vamos (VAMO3)**, na faixa de R$ 2,82 a R$ 2,94, tem data-com de JCP em 28/12 (bruto de R$ 0,196427 por ação)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bolsas-globais-sobem-na-vespera-de-natal-com-trega-eua-china-e-b3-volta-dia-28-2.jpg",
+   "alt": "Edifício corporativo de vidro ao lado de um galpão logístico moderno ao amanhecer. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "h2",
+   "text": "FIIs: IFIX sobe 4,56% na semana"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, avançou 1,85% na quarta e acumulou **+4,56% na semana do Natal**, aos 3.626,87 pontos. O **GARE11** (R$ 7,83) aprovou a 8ª emissão de cotas e anunciou a compra de quatro imóveis de renda urbana por R$ 317 milhões. O **MXRF11** negociou entre R$ 8,44 e R$ 8,59, com último rendimento de R$ 0,095 por cota."
+  },
+  {
+   "type": "p",
+   "text": "Exemplo **ilustrativo**: um rendimento de R$ 0,095 por cota, em 100 cotas, equivale a R$ 9,50 no mês. Rendimentos variam todos os meses e **rentabilidade passada não garante resultados futuros**."
+  },
+  {
+   "type": "callout",
+   "text": "**Agenda:** B3 fechada em 24 e 25/12; NYSE e Nasdaq operam até as 15h (Brasília) hoje. A B3 retoma os pregões de 28 a 30/12 (sem pregão em 31/12). Próximos gatilhos: Payroll dos EUA em 08/01 e IPCA de dezembro em 12/01."
+  }
+ ]
+}
