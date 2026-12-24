@@ -1,101 +1,101 @@
 {
-  "fechamento": "27/11/2026",
-  "updated": "24/12/2026 06:15",
-  "regioes": [
+ "fechamento": "27/11/2026",
+ "updated": "24/12/2026 14:45",
+ "regioes": [
+  {
+   "nome": "Estados Unidos",
+   "itens": [
     {
-      "nome": "Estados Unidos",
-      "itens": [
-        {
-          "t": "S&P 500",
-          "p": "7.378,44",
-          "v": 0.82
-        },
-        {
-          "t": "Dow Jones",
-          "p": "50.106,46",
-          "v": 0.65
-        },
-        {
-          "t": "Nasdaq",
-          "p": "25.028,96",
-          "v": 1.14
-        }
-      ],
-      "fechamento": "23/12/2026"
+     "t": "S&P 500",
+     "p": "7.378,44",
+     "v": 0.82
     },
     {
-      "nome": "Europa",
-      "itens": [
-        {
-          "t": "FTSE 100 (Londres)",
-          "p": "10.907,42",
-          "v": 0.97
-        },
-        {
-          "t": "CAC 40 (Paris)",
-          "p": "8.355,68",
-          "v": 1.07
-        }
-      ],
-      "fechamento": "23/12/2026"
+     "t": "Dow Jones",
+     "p": "50.106,46",
+     "v": 0.65
     },
     {
-      "nome": "Ásia",
-      "itens": [
-        {
-          "t": "Nikkei 225 (Tóquio)",
-          "p": "60.615,39",
-          "v": 0.7
-        },
-        {
-          "t": "Hang Seng (Hong Kong)",
-          "p": "22.697,41",
-          "v": 0.46
-        },
-        {
-          "t": "Xangai Composto",
-          "p": "3.583,72",
-          "v": 0.14
-        },
-        {
-          "t": "Kospi (Seul)",
-          "p": "5.246,43",
-          "v": 0.44
-        }
-      ],
-      "fechamento": "24/12/2026"
+     "t": "Nasdaq",
+     "p": "25.028,96",
+     "v": 1.14
     }
-  ],
-  "fontes": [
+   ],
+   "fechamento": "23/12/2026"
+  },
+  {
+   "nome": "Europa",
+   "itens": [
     {
-      "title": "Bolsamania: Asia cierra al alza animada por la prórroga de la tregua comercial entre EEUU y China",
-      "url": "https://www.bolsamania.com/noticias/mercados/asia-cierra-alza-animada-prorroga-tregua-comercial-eeuu-china--24504134.html",
-      "data": "24/12/2026"
+     "t": "FTSE 100 (Londres)",
+     "p": "10.946,32",
+     "v": 0.36
     },
     {
-      "title": "AP (via KSAT): Shares advance on US-China trade truce extension and a rally by US stocks",
-      "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-      "data": "24/12/2026"
-    },
-    {
-      "title": "Minkabu: Xangai Composto fecha em 3.583,72 (+0,14%)",
-      "url": "https://fx.minkabu.jp/news/388054",
-      "data": "24/12/2026"
-    },
-    {
-      "title": "Estadão Conteúdo (via Jornale): Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
-      "url": "https://www.jornale.com.br/post/bolsas-da-europa-fecham-em-alta-pela-5%C2%AA-sess%C3%A3o-consecutiva-com-al%C3%ADvio-do-petr%C3%B3leo",
-      "data": "23/12/2026"
-    },
-    {
-      "title": "Boursorama: Le CAC 40 reçu 5 sur 5",
-      "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed",
-      "data": "23/12/2026"
-    },
-    {
-      "title": "AP (via BNN Bloomberg): US stocks rise in their last full day of trading for the week",
-      "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week",
-      "data": "23/12/2026"
+     "t": "CAC 40 (Paris)",
+     "p": "8.382,20",
+     "v": 0.32
     }
-  ]
+   ],
+   "fechamento": "24/12/2026"
+  },
+  {
+   "nome": "Ásia",
+   "itens": [
+    {
+     "t": "Nikkei 225 (Tóquio)",
+     "p": "60.615,39",
+     "v": 0.7
+    },
+    {
+     "t": "Hang Seng (Hong Kong)",
+     "p": "22.697,41",
+     "v": 0.46
+    },
+    {
+     "t": "Xangai Composto",
+     "p": "3.583,72",
+     "v": 0.14
+    },
+    {
+     "t": "Kospi (Seul)",
+     "p": "5.246,43",
+     "v": 0.44
+    }
+   ],
+   "fechamento": "24/12/2026"
+  }
+ ],
+ "fontes": [
+  {
+   "title": "Bolsamania: Asia cierra al alza animada por la prórroga de la tregua comercial entre EEUU y China",
+   "url": "https://www.bolsamania.com/noticias/mercados/asia-cierra-alza-animada-prorroga-tregua-comercial-eeuu-china--24504134.html",
+   "data": "24/12/2026"
+  },
+  {
+   "title": "AP (via KSAT): Shares advance on US-China trade truce extension and a rally by US stocks",
+   "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "data": "24/12/2026"
+  },
+  {
+   "title": "Minkabu: Xangai Composto fecha em 3.583,72 (+0,14%)",
+   "url": "https://fx.minkabu.jp/news/388054",
+   "data": "24/12/2026"
+  },
+  {
+   "title": "AP (via BNN Bloomberg): US stocks rise in their last full day of trading for the week",
+   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week",
+   "data": "23/12/2026"
+  },
+  {
+   "title": "InfoMoney (Estadão Conteúdo/Dow Jones): Europa, bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal",
+   "url": "https://www.infomoney.com.br/mercados/europa-bolsas-fecham-em-alta-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
+   "data": "24/12/2026"
+  },
+  {
+   "title": "Times Brasil: Bolsas da Europa fecham em alta na véspera de Natal",
+   "url": "https://timesbrasil.com.br/investimentos/bolsa/bolsas-da-europa-fecham-em-alta-com-bancos-e-tecnologia-na-vespera-de-natal/",
+   "data": "24/12/2026"
+  }
+ ]
 }
