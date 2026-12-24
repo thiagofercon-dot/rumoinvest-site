@@ -1,6 +1,6 @@
 {
   "fechamento": "27/11/2026",
-  "updated": "23/12/2026 19:50",
+  "updated": "24/12/2026 06:15",
   "regioes": [
     {
       "nome": "Estados Unidos",
@@ -44,33 +44,43 @@
       "itens": [
         {
           "t": "Nikkei 225 (Tóquio)",
-          "p": "61.013,60",
-          "v": -0.7
+          "p": "60.615,39",
+          "v": 0.7
         },
         {
           "t": "Hang Seng (Hong Kong)",
-          "p": "22.230,68",
-          "v": 0.1
+          "p": "22.697,41",
+          "v": 0.46
         },
         {
           "t": "Xangai Composto",
-          "p": "3.603,06",
-          "v": -0.59
+          "p": "3.583,72",
+          "v": 0.14
         },
         {
           "t": "Kospi (Seul)",
-          "p": "5.173,41",
-          "v": -2.3
+          "p": "5.246,43",
+          "v": 0.44
         }
       ],
-      "fechamento": "22/12/2026"
+      "fechamento": "24/12/2026"
     }
   ],
   "fontes": [
     {
-      "title": "Estadão Conteúdo (com Dow Jones Newswires): Bolsas da Ásia fecham em queda após aval do Congresso dos EUA a maior controle a chips inovadores",
-      "url": "https://tribunadepetropolis.com.br/noticias/bolsas-da-asia-fecham-em-queda-apos-aval-do-congresso-dos-eua-a-maior-controle-a-chips-inovadores/",
-      "data": "22/12/2026"
+      "title": "Bolsamania: Asia cierra al alza animada por la prórroga de la tregua comercial entre EEUU y China",
+      "url": "https://www.bolsamania.com/noticias/mercados/asia-cierra-alza-animada-prorroga-tregua-comercial-eeuu-china--24504134.html",
+      "data": "24/12/2026"
+    },
+    {
+      "title": "AP (via KSAT): Shares advance on US-China trade truce extension and a rally by US stocks",
+      "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+      "data": "24/12/2026"
+    },
+    {
+      "title": "Minkabu: Xangai Composto fecha em 3.583,72 (+0,14%)",
+      "url": "https://fx.minkabu.jp/news/388054",
+      "data": "24/12/2026"
     },
     {
       "title": "Estadão Conteúdo (via Jornale): Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
