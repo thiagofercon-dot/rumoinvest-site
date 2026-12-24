@@ -1,5 +1,5 @@
 {
- "updated": "23/12/2026 07:40",
+ "updated": "24/12/2026 07:40",
  "itens": [
   {
    "t": "GARE11",
@@ -2377,6 +2377,17 @@
    "pg": "2026-12-23",
    "st": "anunciado",
    "f": "gazfii"
+  },
+  {
+   "t": "SMRE11",
+   "n": "Smart Real Estate",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2026-12-30",
+   "pg": "2027-01-10",
+   "st": "anunciado",
+   "f": "inv10fii"
   }
  ],
  "fontes": {
