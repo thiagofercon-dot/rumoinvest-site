@@ -1,0 +1,186 @@
+{
+ "slug": "concurso-da-receita-federal-146-vagas-o-que-o-edital-ensina-sobre-salario-bruto-liquido-e-planejamento",
+ "time": "13:25",
+ "title": "Concurso da Receita Federal: 146 vagas e o que o edital ensina sobre salário bruto, líquido e planejamento",
+ "subtitle": "Inscrições abertas para Auditor-Fiscal e Analista-Tributário. Entenda em 5 minutos como ler a remuneração e planejar o orçamento de quem vai estudar.",
+ "sentiment": "Neutro",
+ "meta": "Concurso da Receita Federal com 146 vagas: entenda salário bruto e líquido, taxa de inscrição e como planejar o orçamento de estudo, com exemplo em R$.",
+ "focus_kw": "concurso Receita Federal 146 vagas",
+ "tags": [
+  "Concurso Receita Federal",
+  "Salário bruto e líquido",
+  "Planejamento financeiro",
+  "Auditor-Fiscal",
+  "Analista-Tributário",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Receita Federal: concurso público 2026 (termo de referência)",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/servidores/concurso-publico-2026/termo-de-referencia-082_2026.pdf"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Concurso da Receita Federal aberto (146 vagas)",
+  "ref": "24/12"
+ },
+ "source_topic": "Concurso da Receita Federal aberto (146 vagas)",
+ "image_alt": "Mesa de estudos de madeira junto à janela com livros, caneta e folha em branco",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **concurso da Receita Federal** é um dos assuntos em alta: o edital oferece **146 vagas**, sendo **30 para Auditor-Fiscal** e **116 para Analista-Tributário**, com banca FGV. As inscrições, segundo a imprensa, vão até **4 de fevereiro de 2027** e a prova está marcada para **21 de março de 2027**."
+  },
+  {
+   "type": "h2",
+   "text": "Como ler os números do edital"
+  },
+  {
+   "type": "p",
+   "text": "A imprensa divulgou remuneração inicial de **R$ 22.921,71** para Auditor-Fiscal e **R$ 12.735,99** para Analista-Tributário. Alguns veículos somam um auxílio-alimentação de R$ 1.192, e por isso aparecem manchetes com \"até R$ 24 mil\" e outras com \"R$ 22,9 mil\". A diferença é de conta, não de dados. Confirme sempre o que entra na remuneração no edital oficial."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/concurso-da-receita-federal-146-vagas-o-que-o-edital-ensina-sobre-salario-bruto-liquido-e-planejamento-1.jpg",
+   "alt": "Mesa de madeira junto à janela com pilha de livros, caneta dourada, folha em branco e copo d'água"
+  },
+  {
+   "type": "h2",
+   "text": "Bruto não é o que cai na conta"
+  },
+  {
+   "type": "p",
+   "text": "Todo salário divulgado em edital é **bruto**: antes de descontos como Imposto de Renda e contribuição previdenciária. O valor **líquido** é o que sobra depois deles. Planejar o orçamento com o bruto é um erro clássico. Use o líquido, que você confirma no contracheque ou em simuladores oficiais."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: orçamento de quem vai estudar (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios):** suponha que a pessoa reserve R$ 200 por mês durante 6 meses para estudar. São R$ 1.200 no total, que podem cobrir a taxa de inscrição (R$ 230 para Auditor-Fiscal ou R$ 130 para Analista-Tributário, segundo a imprensa), material e simulados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item (ilustrativo)",
+      "Valor",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Taxa de inscrição (Analista)",
+       "R$ 130",
+       "Conforme noticiado"
+      ],
+      [
+       "Material e simulados",
+       "R$ 600",
+       "Estimativa fictícia"
+      ],
+      [
+       "Folga para imprevistos",
+       "R$ 470",
+       "Parte da reserva"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Valores apenas para estudo, sem recomendação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que a Receita tem a ver com o seu dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "A Receita Federal administra tributos como o Imposto de Renda, que incide sobre salário e sobre alguns investimentos. Entender impostos é parte da educação financeira: veja, por exemplo, como funciona a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Quem estuda por meses também precisa de uma [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) para não depender de renda incerta."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Contar com o salário bruto como se fosse o líquido.",
+    "Gastar com cursos caros antes de definir um orçamento de estudo.",
+    "Deixar o prazo de inscrição e o pagamento da taxa para o último dia."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: concurso da Receita Federal",
+   "center": "Concurso RFB",
+   "branches": [
+    {
+     "label": "Vagas",
+     "items": [
+      "146 no total",
+      "30 Auditor-Fiscal",
+      "116 Analista-Tributário"
+     ]
+    },
+    {
+     "label": "Datas",
+     "items": [
+      "Inscrição até 04/02/2027",
+      "Prova em 21/03/2027"
+     ]
+    },
+    {
+     "label": "Dinheiro",
+     "items": [
+      "Bruto x líquido",
+      "Taxa de inscrição",
+      "Orçamento de estudo"
+     ]
+    },
+    {
+     "label": "Planejamento",
+     "items": [
+      "Reserva",
+      "Metas mensais",
+      "Educação financeira"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quantas vagas tem o concurso?",
+     "a": "146, sendo 30 de Auditor-Fiscal e 116 de Analista-Tributário, segundo a imprensa."
+    },
+    {
+     "q": "Quem organiza a seleção?",
+     "a": "A FGV, conforme noticiado."
+    },
+    {
+     "q": "Salário bruto é o que recebo?",
+     "a": "Não. O líquido é o que sobra após descontos como Imposto de Renda e previdência."
+    },
+    {
+     "q": "Onde confirmo prazos e valores?",
+     "a": "No edital oficial e no site da banca."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Aprenda a organizar o orçamento com [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ],
+ "category": "educacao",
+ "date": "2026-12-24",
+ "source_doc": "Relatório de Tendências - 24/12 - 12h20 (Drive id 1THE_B0rXpkGP7aGM6ucOwFdcpSo82KpLdqxocXZ_V5A)",
+ "image": "assets/covers/concurso-da-receita-federal-146-vagas-o-que-o-edital-ensina-sobre-salario-bruto-liquido-e-planejamento.jpg",
+ "canva_media_id": "MAHeqM8dIaI"
+}

@@ -1,0 +1,180 @@
+{
+ "slug": "dividendos-em-2027-por-que-so-12-das-51-acoes-do-idiv-pagaram-mais-em-2026-e-o-que-observar",
+ "time": "13:25",
+ "title": "Dividendos em 2027: por que só 12 das 51 ações do IDIV pagaram mais em 2026 e o que observar",
+ "subtitle": "Um levantamento divulgado hoje mostra um ano mais seletivo para proventos. Entenda em 5 minutos o que é o IDIV e o efeito da antecipação de pagamentos.",
+ "sentiment": "Neutro",
+ "meta": "Dividendos em 2027: só 12 de 51 ações do IDIV aumentaram proventos em 2026. Entenda a antecipação fiscal e o calendário de pagamentos, com exemplo em R$.",
+ "focus_kw": "dividendos 2027 IDIV",
+ "tags": [
+  "Dividendos 2027",
+  "IDIV",
+  "Ações de dividendos",
+  "JCP",
+  "Calendário de proventos",
+  "Data-com"
+ ],
+ "sources": [
+  {
+   "t": "CVM: Portal do Investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Estudo da B3: dividendos em 2027 prometem ano mais seletivo",
+  "ref": "24/12"
+ },
+ "source_topic": "Estudo da B3: dividendos em 2027 prometem ano mais seletivo",
+ "image_alt": "Torres corporativas de vidro em avenida arborizada, simbolizando empresas e dividendos na B3",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **dividendos em 2027** viraram assunto em alta depois de um levantamento da Elos Ayta Consultoria, divulgado hoje no Bora Investir, da B3. O estudo aponta que, das **51 ações do Índice de Dividendos (IDIV)**, apenas **12** elevaram os proventos por papel em 2026 na comparação com 2025, enquanto **39** reduziram."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o IDIV"
+  },
+  {
+   "type": "p",
+   "text": "O IDIV é um índice da B3 que reúne ações de empresas conhecidas por distribuir proventos aos acionistas. Ele serve de termômetro para quem acompanha **dividendos** (parte do lucro repassada aos sócios) e **JCP**, os juros sobre capital próprio. Para entender data-com e pagamento, veja [dividendos: como funcionam](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/dividendos-em-2027-por-que-so-12-das-51-acoes-do-idiv-pagaram-mais-em-2026-e-o-que-observar-1.jpg",
+   "alt": "Torres corporativas de vidro em avenida arborizada do centro financeiro sob céu azul"
+  },
+  {
+   "type": "h2",
+   "text": "Por que 2026 pagou menos: o efeito da antecipação"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o levantamento, parte da queda vem da **antecipação de pagamentos em 2025**, diante da tributação dos dividendos. Quando muitas empresas adiantam o que pagariam depois, o ano seguinte parece mais fraco na comparação, mesmo sem piora do lucro. Ou seja: queda no provento por ação nem sempre significa empresa em dificuldade."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como a antecipação distorce a comparação (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios):** uma empresa paga R$ 1,00 por ação em 2025, incluindo valores adiantados, e R$ 0,80 em 2026. A queda é de 20%. Quem tinha 100 ações receberia R$ 100 em 2025 e R$ 80 em 2026. Se R$ 0,30 de 2026 já tivessem sido pagos antes, em 2025, o fluxo total ao longo dos dois anos seria o mesmo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ano",
+      "Provento por ação (ilustrativo)",
+      "100 ações"
+     ],
+     "rows": [
+      [
+       "2025",
+       "R$ 1,00",
+       "R$ 100"
+      ],
+      [
+       "2026",
+       "R$ 0,80",
+       "R$ 80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Números apenas para estudo, sem recomendação. Proventos passados não garantem pagamentos futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que os analistas projetam para 2027"
+  },
+  {
+   "type": "p",
+   "text": "De acordo com a matéria, analistas esperam pagamentos maiores em 2027 do que em 2026, porém **mais concentrados** em empresas geradoras consistentes de caixa. Na prática, o ano tende a ser mais seletivo: olhar apenas o dividend yield do passado pode enganar. Observe também o lucro recorrente, a dívida e a política de proventos de cada empresa. A tese do portal acompanha ações de dividendos como BBAS3 e TAEE4, sem recomendação de compra."
+  },
+  {
+   "type": "h2",
+   "text": "Calendário já noticiado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Banco Mercantil (BMEB3/BMEB4):** JCP aprovado, com pagamento previsto para 13/01/2027, segundo a imprensa.",
+    "**CXSE3:** data-com em 04/01/2027, segundo a imprensa.",
+    "Para entender o líquido do JCP, leia [JCP da VAMO3 com exemplo em reais](#materia-jcp-da-vamo3-o-que-sao-valor-bruto-liquido-e-data-com-com-exemplo-em-reais)."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: dividendos em 2027",
+   "center": "Dividendos 2027",
+   "branches": [
+    {
+     "label": "Levantamento",
+     "items": [
+      "51 ações do IDIV",
+      "12 pagaram mais",
+      "39 pagaram menos"
+     ]
+    },
+    {
+     "label": "Causa",
+     "items": [
+      "Antecipação em 2025",
+      "Tributação dos dividendos"
+     ]
+    },
+    {
+     "label": "Projeção",
+     "items": [
+      "Pagamentos maiores",
+      "Mais concentrados"
+     ]
+    },
+    {
+     "label": "O que observar",
+     "items": [
+      "Lucro recorrente",
+      "Dívida",
+      "Calendário de proventos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o IDIV?",
+     "a": "Índice da B3 com ações de empresas que costumam distribuir proventos."
+    },
+    {
+     "q": "Queda de dividendos significa lucro menor?",
+     "a": "Não necessariamente. Antecipações de pagamento podem distorcer a comparação entre anos."
+    },
+    {
+     "q": "Dividendo e JCP são a mesma coisa?",
+     "a": "Não. Ambos remuneram o acionista, mas têm regras de tributação diferentes."
+    },
+    {
+     "q": "Dividendo alto garante retorno?",
+     "a": "Não. Proventos passados não garantem resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Monte a base com [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja o guia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ],
+ "category": "educacao",
+ "date": "2026-12-24",
+ "source_doc": "Relatório de Tendências - 24/12 - 12h20 (Drive id 1THE_B0rXpkGP7aGM6ucOwFdcpSo82KpLdqxocXZ_V5A)",
+ "image": "assets/covers/dividendos-em-2027-por-que-so-12-das-51-acoes-do-idiv-pagaram-mais-em-2026-e-o-que-observar.jpg",
+ "canva_media_id": "MAHeqLWHSYA"
+}
