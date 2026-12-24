@@ -1,0 +1,154 @@
+{
+ "slug": "lci-e-lca-com-ir-de-5-a-partir-de-2027-o-que-muda-e-quanto-sobra-de-r-100",
+ "capa": "dia",
+ "title": "LCI e LCA com IR de 5% a partir de 2027: o que muda e quanto sobra de R$ 100",
+ "subtitle": "A isenção continua para títulos emitidos e pagos até 31/12/2026; para os emitidos depois, a nova regra prevê 5% de Imposto de Renda sobre o rendimento. Veja a conta com R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-24",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "LCI e LCA passam a ter IR de 5% para títulos emitidos a partir de 2027. Veja o que muda, o que fica isento e quanto sobra de R$ 100 com a Selic a 13,75%.",
+ "focus_kw": "LCI e LCA IR 5%",
+ "tags": [
+  "LCI",
+  "LCA",
+  "Imposto de Renda",
+  "Renda fixa",
+  "Selic 13,75%",
+  "Isenção"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  }
+ ],
+ "source_doc": "1t1NgrJEq74eA_uqvXf-w6xqnJFGI7thxTmI4sK16pD0 (Relatório de Mercado - 24/12 - 12h; sem seção de renda fixa, tema complementado com pesquisa própria)",
+ "source_topic": "LCI e LCA: IR de 5% sobre títulos emitidos a partir de 2027 (Lei 15.588/2026) e R$ 100 ilustrativos",
+ "resumo": [
+  "Lei 15.588/2026, sancionada em 15/12 e publicada em 16/12, cria IR de 5% sobre rendimentos de LCI, LCA, CRI, CRA e LIG",
+  "Vale para títulos emitidos a partir de 01/01/2027; os emitidos e pagos até 31/12/2026 seguem isentos até o vencimento",
+  "Exemplo ilustrativo: de R$ 10 de rendimento, sobram R$ 9,50 na LCI nova, contra R$ 8,25 num CDB de 12 meses"
+ ],
+ "image": "assets/covers/lci-e-lca-com-ir-de-5-a-partir-de-2027-o-que-muda-e-quanto-sobra-de-r-100.jpg",
+ "image_alt": "Mesa com caderno aberto, calculadora, cofrinho e notas de real brasileiro sobre fundo azul",
+ "canva_media_id": "MAHeqL8hMlU",
+ "body": [
+  {
+   "type": "p",
+   "text": "Quem investe em **LCI e LCA** está acostumado a um benefício: o rendimento é isento de Imposto de Renda para pessoa física. Segundo a imprensa especializada, a **Lei 15.588/2026**, sancionada em 15/12 e publicada no Diário Oficial em 16/12, muda isso para os títulos novos: haverá **IR de 5% sobre o rendimento**, a partir de 1º de janeiro de 2027. O Copom manteve a Selic em **13,75% ao ano** na reunião de 8 e 9/12, o que mantém os juros em patamar alto."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda e o que continua igual"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Alíquota:** 5% sobre os rendimentos (não sobre o valor aplicado), retida na fonte.",
+    "**Quais títulos:** LCI, LCA, CRI, CRA e LIG, segundo as reportagens sobre a lei.",
+    "**Quando vale:** para títulos **emitidos** a partir de 01/01/2027.",
+    "**Quem já tem:** títulos emitidos e integralmente pagos até 31/12/2026 mantêm a isenção até o vencimento.",
+    "**Seguem isentos:** LCD e debêntures incentivadas, de acordo com a imprensa."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Atenção ao prazo:** o que conta é a emissão e o pagamento (integralização) do título até 31/12/2026, e não só a data em que você decidiu aplicar. Aplicações feitas nos últimos dias úteis podem liquidar em janeiro. Confira as datas com a instituição e guarde os comprovantes. Renovação automática e novas séries ainda aguardam esclarecimento, segundo advogados ouvidos pela imprensa."
+  },
+  {
+   "type": "h2",
+   "text": "A conta com R$ 100 (ilustrativa)"
+  },
+  {
+   "type": "p",
+   "text": "Imagine que **R$ 100** rendam **R$ 10 brutos em 12 meses** em três cenários. O exemplo é **hipotético e ilustrativo**, sem taxas e sem prever o retorno de nenhum produto."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cenário",
+    "IR sobre R$ 10",
+    "Rendimento líquido",
+    "Saldo final"
+   ],
+   "rows": [
+    [
+     "LCI/LCA isenta (emitida até 2026)",
+     "R$ 0,00",
+     "R$ 10,00",
+     "R$ 110,00"
+    ],
+    [
+     "LCI/LCA nova (5%)",
+     "R$ 0,50",
+     "R$ 9,50",
+     "R$ 109,50"
+    ],
+    [
+     "CDB de 12 meses (17,5%)",
+     "R$ 1,75",
+     "R$ 8,25",
+     "R$ 108,25"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A nova LCI rende um pouco menos que a antiga, mas continua à frente do CDB de mesmo rendimento bruto, porque a alíquota da tabela regressiva é maior (veja o [CDB de 100% do CDI](#cdb-100-do-cdi-o-que-significa-e-quanto-rendem-r-100-com-a-selic-a-13-75)). Para ver o ganho depois da inflação, leia também [quanto sobram os R$ 100 depois do IPCA](#ipca-15-de-5-08-quanto-sobram-r-100-na-renda-fixa-depois-da-inflacao)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como comparar LCI e CDB",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Para comparar, calcule o **rendimento líquido**. Num prazo de 12 meses, uma LCI nova (IR de 5%) que pague **90% do CDI** equivale, de forma aproximada, a um CDB que pague cerca de **103,6% do CDI** (90 × 0,95 ÷ 0,825). Isso muda conforme o prazo, porque o IR do CDB cai com o tempo: 22,5% até 180 dias, 20% de 181 a 360, 17,5% de 361 a 720 e 15% acima disso. Exemplo ilustrativo, não é recomendação."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IR sobre LCI e LCA",
+   "center": "LCI e LCA em 2027",
+   "branches": [
+    {
+     "label": "Regra nova",
+     "items": [
+      "IR de 5% sobre o rendimento",
+      "Vale para emissões de 2027 em diante"
+     ]
+    },
+    {
+     "label": "Quem fica isento",
+     "items": [
+      "Títulos emitidos e pagos até 31/12/2026",
+      "LCD e debêntures incentivadas"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Data de liquidação do título",
+      "Renovação automática ainda sem regra clara"
+     ]
+    },
+    {
+     "label": "Como comparar",
+     "items": [
+      "Olhe o rendimento líquido",
+      "Compare com CDB e Tesouro no mesmo prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui para frente"
+  },
+  {
+   "type": "p",
+   "text": "Com o IR de 5%, os emissores podem ajustar as taxas oferecidas nos títulos novos. Vale acompanhar o rendimento líquido, o prazo, a liquidez e a cobertura do **FGC** (limite por CPF e por instituição). Rentabilidade passada não garante resultados futuros, e o conteúdo é educativo, sem recomendação de compra ou venda."
+  }
+ ]
+}
