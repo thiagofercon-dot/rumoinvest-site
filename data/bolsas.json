@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "24/12/2026 14:45",
+ "updated": "24/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.378,44",
-     "v": 0.82
+     "p": "7.430,93",
+     "v": 0.71
     },
     {
      "t": "Dow Jones",
-     "p": "50.106,46",
-     "v": 0.65
+     "p": "50.539,15",
+     "v": 0.86
     },
     {
      "t": "Nasdaq",
-     "p": "25.028,96",
-     "v": 1.14
+     "p": "25.187,15",
+     "v": 0.63
     }
    ],
-   "fechamento": "23/12/2026"
+   "fechamento": "24/12/2026"
   },
   {
    "nome": "Europa",
@@ -83,11 +83,6 @@
    "data": "24/12/2026"
   },
   {
-   "title": "AP (via BNN Bloomberg): US stocks rise in their last full day of trading for the week",
-   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week",
-   "data": "23/12/2026"
-  },
-  {
    "title": "InfoMoney (Estadão Conteúdo/Dow Jones): Europa, bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal",
    "url": "https://www.infomoney.com.br/mercados/europa-bolsas-fecham-em-alta-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
    "data": "24/12/2026"
@@ -95,6 +90,16 @@
   {
    "title": "Times Brasil: Bolsas da Europa fecham em alta na véspera de Natal",
    "url": "https://timesbrasil.com.br/investimentos/bolsa/bolsas-da-europa-fecham-em-alta-com-bancos-e-tecnologia-na-vespera-de-natal/",
+   "data": "24/12/2026"
+  },
+  {
+   "title": "AP (via Yahoo Finance): How major US stock indexes fared Thursday 12/24/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
+   "data": "24/12/2026"
+  },
+  {
+   "title": "Kalkine: S&P 500 sobe 0,71% para 7.430,93 na sessão de meio período da véspera de Natal",
+   "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-rise-071-to-743093-in-the-christmas-eve-half-day-session",
    "data": "24/12/2026"
   }
  ]
