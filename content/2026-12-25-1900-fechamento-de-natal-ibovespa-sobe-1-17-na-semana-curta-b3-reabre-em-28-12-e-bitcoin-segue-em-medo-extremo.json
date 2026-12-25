@@ -1,0 +1,108 @@
+{
+ "slug": "fechamento-de-natal-ibovespa-sobe-1-17-na-semana-curta-b3-reabre-em-28-12-e-bitcoin-segue-em-medo-extremo",
+ "capa": "noite",
+ "title": "Fechamento de Natal: Ibovespa sobe 1,17% na semana curta, B3 reabre em 28/12 e bitcoin segue em medo extremo",
+ "subtitle": "Com a bolsa fechada no feriado, o balanço é o da semana de três pregões; na segunda-feira, o mercado olha o último Boletim Focus de 2026 e a Data-Com de VAMO3.",
+ "category": "mercado",
+ "date": "2026-12-25",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "B3 fechada no Natal. Ibovespa fechou a semana em 166.987 pontos (+1,17%). Veja o que observar na reabertura de 28/12: Focus, VAMO3 e cripto.",
+ "focus_kw": "fechamento semana de Natal Ibovespa reabertura B3 28 dezembro",
+ "tags": [
+  "Fechamento",
+  "Ibovespa",
+  "B3 Natal",
+  "Boletim Focus",
+  "Bitcoin",
+  "VAMO3",
+  "Selic"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 25/12 - 18h (Drive id 1zXMaUCbFditd8uF6ajz78BW4onHtqBBTSxFAQKTCniQ)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "B3 fechada no Natal; último pregão foi 23/12, com Ibovespa a 166.987 pontos (+0,63% no dia e +1,17% na semana)",
+  "Boletim Focus e Data-Com de VAMO3 marcam a reabertura de 28/12",
+  "Selic segue em 13,75% ao ano; bitcoin opera em torno de R$ 280 mil, com índice de medo extremo"
+ ],
+ "image": "assets/covers/fechamento-de-natal-ibovespa-sobe-1-17-na-semana-curta-b3-reabre-em-28-12-e-bitcoin-segue-em-medo-extremo.jpg",
+ "image_alt": "Mesa com tablet mostrando gráfico em alta, notas de real e árvore de Natal ao fundo",
+ "canva_media_id": "MAHexiYiVxs",
+ "body": [
+  {
+   "type": "p",
+   "text": "**O mercado fecha o Natal sem pregão no Brasil**: a B3 ficou fechada nesta sexta-feira, 25 de dezembro, e só volta a operar na **segunda-feira, 28/12**. Por isso, o balanço da semana vale até o último pregão regular, em 23/12, numa semana encurtada de apenas três sessões."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-de-natal-ibovespa-sobe-1-17-na-semana-curta-b3-reabre-em-28-12-e-bitcoin-segue-em-medo-extremo-1.jpg",
+   "alt": "Imagem ilustrativa: avenida entre prédios de escritórios de vidro ao entardecer em São Paulo"
+  },
+  {
+   "type": "h2",
+   "text": "O balanço da semana curta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ibovespa:** fechou em 166.987 pontos, alta de 0,63% no último pregão e de 1,17% na semana. No ano, o acumulado é de 3,64%, segundo o relatório de referência.",
+    "**Dólar:** o dólar comercial ficou perto de R$ 5,65, praticamente estável na semana.",
+    "**Wall Street:** o S&P 500 subiu 1,78% na semana, aos 7.430,92 pontos, e acumula 8,6% em 2026. O Dow Jones fechou em 50.539 pontos e a Nasdaq em 25.187 pontos na sessão de 24/12.",
+    "**Juros:** a Selic segue em **13,75% ao ano**. O IPCA-15 de dezembro ficou em 0,67%, com 5,08% em 12 meses."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cripto trabalha no feriado e fica em alerta"
+  },
+  {
+   "type": "p",
+   "text": "O mercado de moedas digitais funciona 24 horas e foi o único grande mercado aberto hoje. O **bitcoin** circulava perto de US$ 49,5 mil, cerca de R$ 280 mil, com alta de 0,98% no dia, e o índice de Medo e Ganância estava em **15 de 100**, faixa de \"medo extremo\". A cautela vem do anúncio da corretora Coinbase, que confirmou um ataque que explorou um bug no processamento de depósitos e atingiu caixa corporativo. Segundo a empresa, recursos de clientes não foram afetados; rastreadores independentes estimam as retiradas suspeitas entre US$ 80 milhões e US$ 86 milhões. Criptoativos são voláteis e não têm garantia de retorno."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é a Data-Com?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Data-Com** é o último dia em que você precisa ter o ativo na carteira para ter direito a um provento já anunciado. Quem compra depois dessa data não recebe aquele pagamento."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: se um fundo imobiliário pagasse R$ 0,095 por cota e você tivesse 11 cotas, receberia cerca de R$ 1,05 no mês. O número serve só para treinar o raciocínio, não é promessa de ganho nem recomendação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar na reabertura de 28/12"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Boletim Focus:** o Banco Central divulga o último relatório de projeções do mercado em 2026, com expectativas para Selic e inflação.",
+    "**VAMO3:** a Data-Com do provento da empresa está marcada para 28/12. Cotada entre R$ 2,82 e R$ 2,94 no último pregão, é uma ação abaixo de R$ 10.",
+    "**BRST3:** Data-Com em 29/12, com valor de R$ 0,07 por ação.",
+    "**Dividendos de referência:** o relatório cita pagamento de R$ 0,352036 por ação de TAEE4 em 27/01/2027 e o calendário de BBAS3 em 2027, que fechou a R$ 14,44 no último pregão."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Esta matéria tem caráter informativo e educativo e não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros. Para entender melhor o cenário de juros, leia também [o guia sobre a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "callout",
+   "text": "Resumo: sem pregão no Brasil hoje, o Ibovespa fecha a semana em alta de 1,17%. A atenção se volta ao Boletim Focus e às Datas-Com de segunda-feira."
+  }
+ ]
+}
