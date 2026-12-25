@@ -1,0 +1,188 @@
+{
+ "slug": "focus-de-21-12-selic-de-2027-cai-a-12-75-e-ipca-de-2027-sobe-a-5-38-o-que-muda-na-renda-fixa-com-r-100",
+ "capa": "dia",
+ "title": "Focus de 21/12: Selic de 2027 cai a 12,75% e IPCA de 2027 sobe a 5,38%; o que muda na renda fixa com R$ 100",
+ "subtitle": "O mercado passou a projetar juros um pouco menores e inflação um pouco maior para 2027. Entenda o que o Boletim Focus mede e como isso mexe no juro real de quem investe em Tesouro e CDB.",
+ "category": "renda-fixa",
+ "date": "2026-12-25",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Boletim Focus de 21/12: Selic de 2027 a 12,75% e IPCA de 2027 a 5,38%. Veja o que muda no juro real do Tesouro Selic e do CDB, com exemplo de R$ 100.",
+ "focus_kw": "Boletim Focus Selic 2027",
+ "tags": [
+  "Boletim Focus",
+  "Selic 2027",
+  "IPCA 2027",
+  "Juro real",
+  "Tesouro Selic",
+  "CDB"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Relatório de Mercado Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem seção de renda fixa no Relatório de Mercado de 25/12 12h do Drive; Selic e CDI de referência vieram do relatório, Focus de 21/12 apurado na imprensa)",
+ "source_topic": "Boletim Focus de 21/12/2026: Selic 2027 a 12,75%, IPCA 2027 a 5,38% e juro real em R$ 100",
+ "resumo": [
+  "Focus de 21/12: Selic no fim de 2027 passou de 13,00% para 12,75%; IPCA de 2027 foi de 5,32% para 5,38%",
+  "A Selic atual segue em 13,75% ao ano; o Copom só volta a se reunir em 26 e 27/01",
+  "Exemplo ilustrativo: R$ 100 a 13,75% contra IPCA de 5,38% dão juro real de cerca de 7,9% ao ano, antes de impostos"
+ ],
+ "image": "assets/covers/focus-de-21-12-selic-de-2027-cai-a-12-75-e-ipca-de-2027-sobe-a-5-38-o-que-muda-na-renda-fixa-com-r-100.jpg",
+ "image_alt": "Mesa com cofrinho, calculadora, notas de real brasileiro e gráfico impresso em tom azul",
+ "canva_media_id": "MAHewLN3ThY",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Boletim Focus** de segunda-feira, 21/12, trouxe uma mudança pequena, mas útil para quem investe em renda fixa: segundo a imprensa especializada, os analistas passaram a ver a **Selic em 12,75% ao final de 2027**, contra 13,00% na semana anterior, e a **inflação (IPCA) de 2027 em 5,38%**, contra 5,32%. Hoje a Selic está em **13,75% ao ano**, mantida pelo Copom na reunião de 8 e 9/12."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Boletim Focus"
+  },
+  {
+   "type": "p",
+   "text": "O Focus é uma pesquisa semanal do **Banco Central** com bancos, gestoras e consultorias. Cada um informa o que espera para juros, inflação, PIB e dólar; o boletim divulga a **mediana** dessas respostas. Não é uma previsão oficial nem uma promessa: é a **expectativa do mercado**, e ela muda toda semana."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Projeção (mediana)",
+    "Semana anterior",
+    "Focus de 21/12"
+   ],
+   "rows": [
+    [
+     "IPCA 2026",
+     "5,20%",
+     "5,20%"
+    ],
+    [
+     "IPCA 2027",
+     "5,32%",
+     "5,38%"
+    ],
+    [
+     "Selic no fim de 2027",
+     "13,00%",
+     "12,75%"
+    ],
+    [
+     "Selic no fim de 2028",
+     "11,00%",
+     "11,00%"
+    ],
+    [
+     "Dólar no fim de 2026",
+     "R$ 5,60",
+     "R$ 5,68"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Expectativa não é garantia. A Selic só muda por decisão do Copom, e a próxima reunião é em 26 e 27/01. Até lá, o Tesouro Selic e o CDB pós-fixado seguem acompanhando os 13,75%."
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para o seu dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "Juros que devem cair devagar e inflação um pouco mais alta significam um **juro real** (o ganho acima da inflação) um pouco menor lá na frente. Para o investidor iniciante, vale separar três ideias: o **pós-fixado** (Tesouro Selic, CDB a 100% do CDI) acompanha a Selic; o **prefixado** trava uma taxa na compra; e o **IPCA+** soma uma taxa fixa à inflação."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: juro real com R$ 100 (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Conta simples, só para entender a ideia, sem impostos e sem taxas: **R$ 100** rendendo 13,75% em um ano viram R$ 113,75. Com a inflação de 5,38% projetada para 2027, o ganho acima dela é de **cerca de 7,9% ao ano** (1,1375 ÷ 1,0538 − 1)."
+    },
+    {
+     "type": "p",
+     "text": "Se a Selic fosse 12,75%, os mesmos R$ 100 virariam R$ 112,75 e o juro real cairia para **cerca de 7,0%**. A diferença é de aproximadamente **R$ 1 a cada R$ 100** ao ano. Exemplo hipotético: o CDI e o Imposto de Renda regressivo mudam o resultado real, e rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Focus e renda fixa",
+   "center": "Focus de 21/12",
+   "branches": [
+    {
+     "label": "O que mudou",
+     "items": [
+      "Selic 2027: 13,00% para 12,75%",
+      "IPCA 2027: 5,32% para 5,38%"
+     ]
+    },
+    {
+     "label": "Pós-fixado",
+     "items": [
+      "Tesouro Selic",
+      "CDB a 100% do CDI",
+      "Acompanha a Selic"
+     ]
+    },
+    {
+     "label": "Prefixado e IPCA+",
+     "items": [
+      "Taxa travada na compra",
+      "IPCA+ soma inflação",
+      "Preço oscila antes do prazo"
+     ]
+    },
+    {
+     "label": "O que observar",
+     "items": [
+      "Copom de 26 e 27/01",
+      "Próximos Focus",
+      "Juro real"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui para a frente"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "O Focus seguinte e o rumo da inflação: ele mostra se a expectativa de juros menores se confirma.",
+    "A reunião do Copom de 26 e 27/01, quando a Selic pode ser mantida ou alterada.",
+    "O prazo do seu objetivo: dinheiro de reserva pede liquidez diária; metas longas permitem comparar prefixado e IPCA+."
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O Focus define a Selic?",
+     "a": "Não. O Focus reúne expectativas do mercado. Quem decide a Selic é o Copom, do Banco Central."
+    },
+    {
+     "q": "Selic menor em 2027 significa que o Tesouro Selic vai render menos?",
+     "a": "Se a Selic cair, o rendimento do Tesouro Selic e do CDB pós-fixado acompanha a queda. Hoje a Selic é de 13,75% ao ano."
+    },
+    {
+     "q": "O que é juro real?",
+     "a": "É o ganho acima da inflação. Quanto maior o IPCA, menos sobra do juro nominal."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a base: [O que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [Renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
