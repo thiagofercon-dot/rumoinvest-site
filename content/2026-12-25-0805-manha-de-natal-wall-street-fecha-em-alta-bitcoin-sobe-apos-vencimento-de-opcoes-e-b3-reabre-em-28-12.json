@@ -1,0 +1,108 @@
+{
+  "slug": "manha-de-natal-wall-street-fecha-em-alta-bitcoin-sobe-apos-vencimento-de-opcoes-e-b3-reabre-em-28-12",
+  "capa": "dia",
+  "title": "Manhã de Natal: Wall Street fecha em alta, bitcoin sobe após vencimento de opções e B3 reabre em 28/12",
+  "subtitle": "Com a bolsa brasileira fechada, o mercado olha para o fechamento positivo em Nova York, para o dólar perto de R$ 5,65 e para a agenda de proventos da semana que vem.",
+  "category": "mercado",
+  "date": "2026-12-25",
+  "time": "08:05",
+  "sentiment": "Otimista",
+  "meta": "B3 fechada no Natal. S&P 500 sobe 0,71%, Dow passa de 50 mil pontos e dólar fica perto de R$ 5,65. Veja o que observar na reabertura de 28/12.",
+  "focus_kw": "abertura mercado Natal 2026 B3 reabertura 28 dezembro",
+  "tags": [
+    "Abertura do mercado",
+    "B3 Natal",
+    "Wall Street",
+    "Dólar hoje",
+    "Bitcoin",
+    "VAMO3",
+    "Selic"
+  ],
+  "sources": [
+    {
+      "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+      "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+    }
+  ],
+  "source_doc": "Relatório de Mercado - 25/12 - 07h (Drive id 1twB8rlmB0fDfw0jIXq_zKin7iyMS04TKcksKly2e8HA)",
+  "source_topic": "abertura",
+  "resumo": [
+    "B3 fechada hoje (Natal); último pregão regular foi 23/12, com Ibovespa a 166.987 pontos (+0,63%)",
+    "Em Nova York, S&P 500 subiu 0,71% e o Dow Jones fechou em 50.539 pontos na sessão de 24/12",
+    "B3 reabre em 28/12; Selic segue em 13,75% ao ano"
+  ],
+  "image": "assets/covers/manha-de-natal-wall-street-fecha-em-alta-bitcoin-sobe-apos-vencimento-de-opcoes-e-b3-reabre-em-28-12.jpg",
+  "image_alt": "Mesa com tablet mostrando gráfico em alta, notas de real e árvore de Natal ao fundo",
+  "canva_media_id": "MAHeuyds7CM",
+  "body": [
+    {
+      "type": "p",
+      "text": "**A abertura do mercado nesta sexta-feira, 25 de dezembro, é de silêncio na B3**: a bolsa brasileira não funciona no Natal e só volta a operar na **segunda-feira, 28/12**. Por isso, os números oficiais do Brasil continuam sendo os do último pregão regular, em 23/12. O que mexeu com o humor dos investidores nas últimas horas veio de fora."
+    },
+    {
+      "type": "image",
+      "src": "assets/figuras/manha-de-natal-wall-street-fecha-em-alta-bitcoin-sobe-apos-vencimento-de-opcoes-e-b3-reabre-em-28-12-1.jpg",
+      "alt": "Avenida vazia entre prédios de vidro no centro financeiro ao nascer do sol"
+    },
+    {
+      "type": "h2",
+      "text": "O que fechou e o que está parado"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Ibovespa:** 166.987 pontos (+0,63%) no último pregão regular, em 23/12. Na semana, a alta era de 1,17%.",
+        "**Dólar:** perto de R$ 5,65, praticamente estável no dia, segundo o relatório de referência desta manhã.",
+        "**S&P 500:** subiu 0,71% e fechou em 7.430,92 pontos na sessão curta de 24/12.",
+        "**Dow Jones:** avançou 0,86%, para 50.539 pontos. **Nasdaq:** subiu 0,63%, para 25.187 pontos.",
+        "**Selic:** meta de 13,75% ao ano, sem mudança."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cripto trabalha no feriado"
+    },
+    {
+      "type": "p",
+      "text": "Diferentemente das bolsas, o mercado de moedas digitais funciona 24 horas por dia. Nesta madrugada, o bitcoin subiu após o vencimento trimestral de opções na Deribit, plataforma internacional de derivativos, e passou a circular perto de US$ 50,6 mil (cerca de R$ 285,7 mil). O índice de Medo e Ganância do setor, porém, ainda marcava 15 de 100, faixa de \"medo extremo\". Ou seja: houve alívio, mas o clima segue cauteloso. Criptoativos são voláteis e não têm garantia de retorno."
+    },
+    {
+      "type": "giga",
+      "title": "Giga explica: por que o mercado de fora mexe com a B3?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Quando a bolsa daqui está fechada, o mundo continua trabalhando. Se Nova York sobe, é comum que investidores estrangeiros cheguem mais animados à reabertura brasileira; se cai, o efeito pode ser o contrário. Não é regra: o preço das ações também depende de resultados das empresas, juros e notícias locais."
+        },
+        {
+          "type": "p",
+          "text": "Exemplo ilustrativo: imagine R$ 100 aplicados em um título que paga 13,75% ao ano, antes do Imposto de Renda. Em 12 meses, o rendimento bruto seria de cerca de R$ 13,75. Os números são só para treinar o raciocínio e não representam promessa de ganho."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "O que observar na reabertura de 28/12"
+    },
+    {
+      "type": "p",
+      "text": "A agenda de proventos mostra datas-com próximas: VAMO3 (JCP) em 28/12 e BRST3 em 29/12, segundo o relatório de referência. A \"data-com\" é o último dia em que quem tem a ação na carteira garante o direito ao pagamento. Vale conferir sempre o comunicado oficial da empresa, que traz valores e prazos corretos. Entre os FIIs, o IFIX fechou em 3.626,87 pontos (+1,85%) em 23/12, e os fundos populares como MXRF11 e GARE11 seguem sendo acompanhados pelo preço da cota e pelo rendimento mensal."
+    },
+    {
+      "type": "callout",
+      "text": "Ponto de atenção: o mercado americano discute a chance de um novo aperto de juros pelo Fed em janeiro de 2027. Juros mais altos lá fora costumam pesar sobre ativos de risco no mundo todo."
+    },
+    {
+      "type": "h2",
+      "text": "Resumo para quem está começando"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Feriado não é motivo para decisões por impulso: a B3 só volta a negociar em 28/12.",
+        "Dados de cotação mudam rápido; confira sempre a fonte oficial antes de qualquer decisão.",
+        "Este conteúdo é informativo e educativo, não é recomendação de compra ou venda."
+      ]
+    }
+  ]
+}
