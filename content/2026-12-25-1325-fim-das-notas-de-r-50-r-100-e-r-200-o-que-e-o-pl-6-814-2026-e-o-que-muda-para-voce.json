@@ -1,0 +1,200 @@
+{
+ "slug": "fim-das-notas-de-r-50-r-100-e-r-200-o-que-e-o-pl-6-814-2026-e-o-que-muda-para-voce",
+ "time": "13:25",
+ "date": "2026-12-25",
+ "category": "educacao",
+ "title": "Fim das notas de R$ 50, R$ 100 e R$ 200? O que é o PL 6.814/2026 e o que muda para você",
+ "subtitle": "Projeto em fase inicial propõe retirar as cédulas de maior valor de circulação. Entenda em 5 minutos o que é papel-moeda, o que está em discussão e como organizar seu dinheiro sem pânico.",
+ "sentiment": "Neutro",
+ "meta": "Fim das notas de R$ 50, R$ 100 e R$ 200? Entenda o PL 6.814/2026, o que muda para você e como o dinheiro digital e o Pix entram nessa conversa.",
+ "focus_kw": "notas de R$ 50, R$ 100 e R$ 200",
+ "tags": [
+  "PL 6.814/2026",
+  "Fim das notas de R$ 100",
+  "Papel-moeda",
+  "Dinheiro digital",
+  "Pix",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Câmara dos Deputados: portal de tramitação de proposições",
+   "url": "https://www.camara.leg.br/"
+  },
+  {
+   "t": "Banco Central do Brasil: meio circulante e cédulas",
+   "url": "https://www.bcb.gov.br/"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Projeto propõe retirar notas de R$ 50, R$ 100 e R$ 200 (PL 6.814/2026)",
+  "ref": "25/12"
+ },
+ "source_doc": "Relatório de Tendências - 25/12 - 12h20 (Drive id 1FtpZAjGcm2zo5L-07On8NWXxAyv4sNmpw5ow4q7qgt0)",
+ "source_topic": "Projeto propõe retirar notas de R$ 50, R$ 100 e R$ 200 (PL 6.814/2026)",
+ "image": "assets/covers/fim-das-notas-de-r-50-r-100-e-r-200-o-que-e-o-pl-6-814-2026-e-o-que-muda-para-voce.jpg",
+ "image_alt": "Notas de real brasileiro de R$ 50, R$ 100 e R$ 200 sobre mesa de madeira ao lado de um smartphone",
+ "canva_media_id": "MAHewIIIe1k",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **projeto que propõe retirar as notas de R$ 50, R$ 100 e R$ 200** é um dos assuntos em alta neste Natal. O PL 6.814/2026 foi protocolado na Câmara dos Deputados em 22/12 pelo deputado Paulo Teixeira (PT), segundo a imprensa. Antes de qualquer susto, o ponto principal: **é só uma proposta em fase inicial, sem aprovação e sem data de votação**. As notas que você tem continuam valendo normalmente."
+  },
+  {
+   "type": "h2",
+   "text": "O que o projeto propõe, em resumo"
+  },
+  {
+   "type": "p",
+   "text": "De acordo com a imprensa, a ideia é retirar essas cédulas de circulação de forma **gradual**, com **troca garantida nos bancos**. Hoje, as notas de maior valor somam cerca de **R$ 364,2 bilhões**, o equivalente a aproximadamente **93% do papel-moeda em circulação**, segundo os números divulgados. Para virar lei, o texto ainda precisaria passar pelas comissões, pelo plenário da Câmara, pelo Senado e pela sanção presidencial. Muitos projetos param pelo caminho, e a tramitação pode ser acompanhada no portal da Câmara."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fim-das-notas-de-r-50-r-100-e-r-200-o-que-e-o-pl-6-814-2026-e-o-que-muda-para-voce-1.jpg",
+   "alt": "Smartphone preto com tela apagada ao lado de uma barra dourada sobre uma pedra escura"
+  },
+  {
+   "type": "h2",
+   "text": "Papel-moeda e dinheiro digital: qual a diferença?"
+  },
+  {
+   "type": "p",
+   "text": "**Papel-moeda** é o dinheiro em espécie, emitido pelo Banco Central. **Dinheiro digital**, como o saldo da conta e o Pix, é o mesmo real registrado eletronicamente: um não é mais \"verdadeiro\" que o outro. A diferença está no uso. Notas e moedas funcionam sem internet; o Pix e os cartões dependem de celular, rede e conta bancária."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: e se você tiver R$ 300 em notas de R$ 100? (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios para estudo):** imagine que alguém guarde R$ 300 em três notas de R$ 100 dentro de casa. Se um dia houver troca, a proposta fala em garantir a conversão nos bancos, ou seja, o valor seria mantido, sem perda. O que já existe hoje, independentemente do projeto, é o risco de **furto, perda ou incêndio** do dinheiro guardado em casa, além de **não render nada** enquanto a inflação corrói o poder de compra."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Onde está o dinheiro (ilustrativo)",
+      "Exemplo com R$ 300",
+      "Ponto de atenção"
+     ],
+     "rows": [
+      [
+       "Notas em casa",
+       "R$ 300 em espécie",
+       "Sem rendimento e sujeito a perda ou furto"
+      ],
+      [
+       "Conta com Pix",
+       "R$ 300 de saldo",
+       "Prático, mas conferir tarifas e segurança do app"
+      ],
+      [
+       "Reserva em renda fixa",
+       "R$ 300 aplicados",
+       "Pode render e ter liquidez, conforme o produto; confira as regras"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os valores são apenas ilustrativos, não recomendação. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui para frente"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tramitação:** acompanhe se o projeto avança nas comissões; por enquanto, nada muda.",
+    "**Regras de troca:** só um texto aprovado definiria prazos, limites e como seria a conversão.",
+    "**Segurança:** com mais pagamentos digitais, desconfie de golpes por mensagem e nunca compartilhe senhas ou códigos.",
+    "**Organização:** tenha uma parte do dinheiro disponível em conta ou em uma reserva de fácil acesso."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Se você ainda não tem esse colchão, o guia [reserva de emergência: quanto guardar e onde deixar o dinheiro](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) mostra o passo a passo. E para entender por que o dinheiro parado perde para a inflação, leia [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Correr para trocar notas por medo, sem que nada tenha sido aprovado.",
+    "Achar que dinheiro digital é um \"dinheiro diferente\" do real em espécie.",
+    "Guardar grandes valores em casa sem nenhum controle ou proteção.",
+    "Cair em mensagens falsas que se aproveitam do assunto para pedir dados ou pagamentos."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: fim das notas de maior valor",
+   "center": "PL 6.814/2026",
+   "branches": [
+    {
+     "label": "O projeto",
+     "items": [
+      "Protocolado em 22/12",
+      "Fase inicial",
+      "Sem data de votação"
+     ]
+    },
+    {
+     "label": "Notas em debate",
+     "items": [
+      "R$ 50, R$ 100 e R$ 200",
+      "~R$ 364,2 bi",
+      "~93% do papel-moeda"
+     ]
+    },
+    {
+     "label": "Como seria",
+     "items": [
+      "Retirada gradual",
+      "Troca garantida nos bancos"
+     ]
+    },
+    {
+     "label": "Para você",
+     "items": [
+      "Notas seguem valendo",
+      "Reserva organizada",
+      "Atenção a golpes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "As notas de R$ 100 e R$ 200 deixaram de valer?",
+     "a": "Não. O PL 6.814/2026 é apenas uma proposta em fase inicial, sem aprovação. Enquanto não houver lei e regras oficiais, as notas continuam valendo normalmente."
+    },
+    {
+     "q": "Quem apresentou o projeto?",
+     "a": "Segundo a imprensa, o deputado Paulo Teixeira (PT), com protocolo na Câmara em 22/12."
+    },
+    {
+     "q": "Vou perder dinheiro se tiver notas em casa?",
+     "a": "A proposta fala em troca garantida nos bancos. Mesmo assim, só um texto aprovado definiria os detalhes. Acompanhe a tramitação em fontes oficiais."
+    },
+    {
+     "q": "O Pix substitui o dinheiro em espécie?",
+     "a": "São formas diferentes de usar o mesmo real. O Pix depende de conta, celular e internet; a nota funciona sem eles."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Organize o seu dinheiro com calma",
+   "text": "Entenda como montar uma base antes de pensar em investir: [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}

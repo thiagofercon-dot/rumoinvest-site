@@ -1,0 +1,191 @@
+{
+ "slug": "financiar-imovel-agora-ou-esperar-a-selic-cair-como-comparar-juros-e-parcela-com-r-100-mil",
+ "time": "13:25",
+ "date": "2026-12-25",
+ "category": "educacao",
+ "title": "Financiar imóvel agora ou esperar a Selic cair em 2027? Como comparar juros e custo total",
+ "subtitle": "Uma simulação divulgada pela imprensa diz que financiar já pode sair mais barato do que esperar. Entenda a conta, os limites dela e o que olhar antes de decidir, em 5 minutos.",
+ "sentiment": "Alerta",
+ "meta": "Financiar imóvel agora ou esperar a Selic cair em 2027? Entenda como comparar juros, valorização e custo total, com exemplo em reais e sem recomendação.",
+ "focus_kw": "financiamento imobiliário Selic 2027",
+ "tags": [
+  "Financiamento imobiliário",
+  "Selic 2027",
+  "Juros do financiamento",
+  "Crédito imobiliário",
+  "Selic a 13,75%",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: taxa Selic e Copom",
+   "url": "https://www.bcb.gov.br/"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Financiar imóvel agora vs. esperar a Selic cair em 2027",
+  "ref": "25/12"
+ },
+ "source_doc": "Relatório de Tendências - 25/12 - 12h20 (Drive id 1FtpZAjGcm2zo5L-07On8NWXxAyv4sNmpw5ow4q7qgt0)",
+ "source_topic": "Financiar imóvel agora vs. esperar a Selic cair em 2027",
+ "image": "assets/covers/financiar-imovel-agora-ou-esperar-a-selic-cair-como-comparar-juros-e-parcela-com-r-100-mil.jpg",
+ "image_alt": "Casal analisando plantas e uma maquete de casa sobre a mesa, em busca de financiamento imobiliário",
+ "canva_media_id": "MAHewHPA2A8",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Financiar imóvel agora ou esperar a Selic cair em 2027?** A pergunta virou assunto em alta depois que uma simulação da gestora Gravus Capital, divulgada pela imprensa, apontou que financiar um imóvel de **R$ 500 mil** hoje pode sair **até R$ 32,2 mil mais barato** do que esperar o crédito cair de 12,5% para algo entre 11% e 12% ao ano em 2027. Vale entender como essa conta é feita antes de tirar qualquer conclusão."
+  },
+  {
+   "type": "h2",
+   "text": "Por que a Selic mexe no financiamento"
+  },
+  {
+   "type": "p",
+   "text": "A **Selic** é a taxa básica de juros, hoje em **13,75% ao ano**, segundo o Banco Central. Quando ela está alta, o crédito em geral fica mais caro, inclusive o imobiliário. Se a Selic cair, a expectativa é que as taxas dos bancos também recuem com o tempo, mas isso não é automático nem garantido. Se quiser a base do conceito, leia [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/financiar-imovel-agora-ou-esperar-a-selic-cair-como-comparar-juros-e-parcela-com-r-100-mil-1.jpg",
+   "alt": "Edifícios residenciais modernos com varandas e áreas verdes sob céu azul"
+  },
+  {
+   "type": "h2",
+   "text": "O que a simulação considera (e por que importa)"
+  },
+  {
+   "type": "p",
+   "text": "Segundo a imprensa, a comparação leva em conta dois efeitos que andam em sentidos opostos: **de um lado**, juros menores em 2027 reduziriam a parcela; **do outro**, o imóvel pode **se valorizar** enquanto você espera, e hoje há **descontos de 5% a 10%** em estoques. Resultado: esperar pode custar mais caro, na conta apresentada. Mas é uma simulação com premissas, não uma previsão. Se os juros caírem menos, ou o imóvel não se valorizar, a conta muda."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto 1,5 ponto de juros muda em R$ 100 mil (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios, simplificados para estudo):** imagine uma dívida de R$ 100 mil e olhe só os juros do primeiro ano, sem amortização. A diferença entre as taxas já mostra o tamanho do efeito."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Taxa ao ano (ilustrativa)",
+      "Juros em 1 ano sobre R$ 100 mil",
+      "Diferença"
+     ],
+     "rows": [
+      [
+       "12,5%",
+       "R$ 12.500",
+       "—"
+      ],
+      [
+       "11,0%",
+       "R$ 11.000",
+       "R$ 1.500 a menos por ano"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Num financiamento real, o saldo devedor cai todo mês e o prazo é de muitos anos, então a conta final depende de prazo, sistema de amortização, seguros e taxas. Por isso, peça sempre a simulação completa ao banco e compare o **custo efetivo total (CET)**. Os números são ilustrativos, não recomendação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que olhar antes de decidir"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Parcela cabe no orçamento?** Uma regra comum de educação financeira é não comprometer demais a renda mensal; avalie o seu caso.",
+    "**Entrada e reserva:** não zere a reserva de emergência para pagar a entrada.",
+    "**CET, não só a taxa:** compare o custo efetivo total, que inclui seguros e tarifas.",
+    "**Possibilidade de renegociar:** informe-se sobre portabilidade e amortização antecipada, que podem ajudar se os juros caírem depois.",
+    "**Imóvel como moradia ou investimento:** objetivos diferentes pedem contas diferentes."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Antes de assumir uma dívida longa, garanta a base com a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). E para ver como a Selic alta também afeta quem investe em imóveis por fundos, leia [FIIs com Selic a 13,75%](#materia-fiis-com-selic-a-13-75-o-que-e-p-vp-dividend-yield-e-vacancia-e-como-ler-os-numeros)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Decidir olhando só a taxa de juros e esquecer seguros, tarifas e o CET.",
+    "Apostar que a Selic vai cair e que isso garantirá parcela menor: ninguém sabe ao certo.",
+    "Comprometer a renda ao limite, sem folga para imprevistos.",
+    "Usar toda a reserva na entrada do imóvel."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: financiar agora ou esperar?",
+   "center": "Financiar imóvel",
+   "branches": [
+    {
+     "label": "Juros",
+     "items": [
+      "Selic a 13,75%",
+      "Crédito hoje: ~12,5%",
+      "Expectativa 2027: 11% a 12%"
+     ]
+    },
+    {
+     "label": "Prós de agir agora",
+     "items": [
+      "Descontos de 5% a 10% em estoques",
+      "Imóvel pode se valorizar"
+     ]
+    },
+    {
+     "label": "Prós de esperar",
+     "items": [
+      "Parcela menor se os juros caírem",
+      "Mais tempo para juntar entrada"
+     ]
+    },
+    {
+     "label": "Checklist",
+     "items": [
+      "Comparar o CET",
+      "Parcela no orçamento",
+      "Manter a reserva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Financiar agora sempre sai mais barato do que esperar?",
+     "a": "Não. A simulação divulgada pela imprensa depende de premissas, como valorização do imóvel e queda dos juros. Cada caso precisa de conta própria."
+    },
+    {
+     "q": "A Selic caindo derruba automaticamente os juros do financiamento?",
+     "a": "Não automaticamente. A Selic influencia o custo do crédito, mas cada banco define suas taxas."
+    },
+    {
+     "q": "O que é CET?",
+     "a": "Custo efetivo total: soma os juros e os demais custos do financiamento, como seguros e tarifas. É o número certo para comparar propostas."
+    },
+    {
+     "q": "Posso pagar menos se os juros caírem depois de eu financiar?",
+     "a": "Em alguns casos é possível renegociar ou levar a dívida para outro banco (portabilidade). Pergunte as regras antes de assinar."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Antes de assumir uma dívida longa",
+   "text": "Confira se a sua base está pronta: [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de compra de imóvel ou de qualquer ativo. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
