@@ -1,0 +1,195 @@
+{
+ "slug": "tarifaco-de-trump-o-que-e-tarifa-de-importacao-e-como-ela-afeta-exportadoras-e-o-seu-bolso",
+ "time": "08:20",
+ "date": "2026-12-26",
+ "category": "educacao",
+ "title": "Tarifaço de Trump: o que é tarifa de importação e como ela afeta exportadoras e o seu bolso",
+ "subtitle": "Um ano de tarifas americanas sobre produtos brasileiros reacendeu o debate. Entenda o mecanismo, a conta em reais e o que observar, em 5 minutos.",
+ "sentiment": "Alerta",
+ "meta": "Tarifaço de Trump: entenda o que é tarifa de importação, como ela atinge exportadoras brasileiras e o dólar, com exemplo em reais e sem recomendação.",
+ "focus_kw": "tarifaço Trump ações brasileiras",
+ "tags": [
+  "Tarifaço Trump",
+  "Tarifa de importação",
+  "Exportadoras B3",
+  "EMBJ3",
+  "GGBR4",
+  "Dólar e exportações"
+ ],
+ "sources": [
+  {
+   "t": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC): comércio exterior",
+   "url": "https://www.gov.br/mdic/pt-br"
+  },
+  {
+   "t": "Banco Central do Brasil: câmbio e setor externo",
+   "url": "https://www.bcb.gov.br/"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Tarifaço de Trump já custa US$ 7,2 bi a US$ 11 bi ao Brasil",
+  "ref": "26/12"
+ },
+ "source_doc": "Relatório de Tendências - 26/12 - 07h20 (Drive id 1lSgCGffhz8TwtlImszgtd7dj4nyQLOycvXvYspmaewk)",
+ "source_topic": "Tarifaço de Trump já custa US$ 7,2 bi a US$ 11 bi ao Brasil",
+ "image": "assets/covers/tarifaco-de-trump-o-que-e-tarifa-de-importacao-e-como-ela-afeta-exportadoras-e-o-seu-bolso.jpg",
+ "image_alt": "Porto de contêineres com navio cargueiro e guindastes ao amanhecer",
+ "canva_media_id": "MAHe0w4_jlY",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **tarifaço de Trump** completou um ano e voltou ao noticiário: segundo levantamento da Apex-Brasil e da Amcham divulgado pela imprensa, as tarifas americanas já custaram ao Brasil entre **US$ 7,2 bilhões e US$ 11 bilhões** em exportações. Para quem está começando, a pergunta é simples: o que é uma tarifa de importação e por que ela pode mexer com empresas listadas na bolsa?"
+  },
+  {
+   "type": "h2",
+   "text": "O que é tarifa de importação"
+  },
+  {
+   "type": "p",
+   "text": "Tarifa de importação é um imposto cobrado pelo país **comprador** sobre o produto que vem de fora. Quando os Estados Unidos aplicam 25% sobre um produto brasileiro, quem paga a tarifa é o importador americano, e o produto fica mais caro nas prateleiras de lá. O resultado costuma ser menos pedidos para o exportador brasileiro ou uma margem menor, se ele reduzir o preço para continuar vendendo."
+  },
+  {
+   "type": "h2",
+   "text": "O que o noticiário mostra até aqui"
+  },
+  {
+   "type": "p",
+   "text": "De acordo com a imprensa, o caso foi levado à Organização Mundial do Comércio (OMC) e há uma ameaça de elevar a tarifa de 25% para **37,5%** sobre itens como jatos da Embraer e açúcar. A mesma cobertura aponta que cerca de **20% das exportações brasileiras aos EUA** foram atingidas e que a Gerdau fechou uma unidade em Divinópolis (MG). São fatos reportados pela imprensa; confira sempre os comunicados oficiais das empresas e do governo."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/tarifaco-de-trump-o-que-e-tarifa-de-importacao-e-como-ela-afeta-exportadoras-e-o-seu-bolso-1.jpg",
+   "alt": "Jato executivo branco em pista molhada ao nascer do sol"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto uma tarifa muda o preço (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios):** imagine uma peça brasileira vendida por **R$ 100** a um importador americano. Veja o custo para ele com cada tarifa:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tarifa",
+      "Custo para o importador",
+      "Diferença"
+     ],
+     "rows": [
+      [
+       "0%",
+       "R$ 100,00",
+       "—"
+      ],
+      [
+       "25%",
+       "R$ 125,00",
+       "+ R$ 25,00"
+      ],
+      [
+       "37,5%",
+       "R$ 137,50",
+       "+ R$ 37,50"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Para continuar competitivo, o exportador pode baixar o preço, perdendo margem, ou procurar outro comprador. Os números são ilustrativos e não representam nenhuma empresa."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para quem investe"
+  },
+  {
+   "type": "p",
+   "text": "Empresas que vendem muito para o exterior, como as de aviação, siderurgia e agronegócio, podem ter **receita e margem afetadas** por tarifas. Mas o efeito varia: depende de quanto da receita vem dos EUA, de contratos, do câmbio e de mercados alternativos. Papéis como **EMBJ3** e **GGBR4** aparecem no debate por serem sensíveis ao tema, o que não é indicação de compra nem de venda."
+  },
+  {
+   "type": "p",
+   "text": "O **dólar** também entra na conta: um real mais fraco ajuda o exportador a compensar parte do impacto. Veja como funciona em [dólar alto: como ele afeta preços, juros e investimentos](#materia-dolar-alto-como-ele-afeta-precos-juros-e-investimentos)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Reagir à manchete do dia vendendo ou comprando por impulso.",
+    "Achar que toda empresa exportadora sofre do mesmo jeito.",
+    "Ignorar o peso dos EUA na receita de cada empresa.",
+    "Concentrar tudo em um único setor, sem diversificar."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: tarifaço e investidor",
+   "center": "Tarifa de importação",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Imposto do país comprador",
+      "Encarece o produto lá fora"
+     ]
+    },
+    {
+     "label": "Notícias",
+     "items": [
+      "Tarifa de 25%",
+      "Ameaça de 37,5%",
+      "Caso na OMC"
+     ]
+    },
+    {
+     "label": "Quem sente",
+     "items": [
+      "Exportadoras",
+      "Siderurgia e aviação",
+      "Agro (açúcar)"
+     ]
+    },
+    {
+     "label": "O que observar",
+     "items": [
+      "Peso dos EUA na receita",
+      "Câmbio",
+      "Diversificação"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quem paga a tarifa de importação?",
+     "a": "Formalmente, o importador do país que cobra a tarifa. Na prática, o custo pode ser dividido com o exportador, que às vezes reduz o preço."
+    },
+    {
+     "q": "Toda empresa exportadora é prejudicada?",
+     "a": "Não. O efeito depende de quanto a empresa vende aos EUA, do câmbio e de quão fácil é achar outros compradores."
+    },
+    {
+     "q": "O dólar alto compensa a tarifa?",
+     "a": "Pode compensar parte, porque o exportador recebe em dólar. Mas não elimina o efeito e muda a cada momento."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e informativo, sem recomendação de compra ou venda."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Monte a base antes de olhar para o exterior",
+   "text": "Se você está começando, veja [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}

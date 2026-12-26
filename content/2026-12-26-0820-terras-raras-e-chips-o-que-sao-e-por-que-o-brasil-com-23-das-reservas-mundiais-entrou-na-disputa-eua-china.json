@@ -1,0 +1,192 @@
+{
+ "slug": "terras-raras-e-chips-o-que-sao-e-por-que-o-brasil-com-23-das-reservas-mundiais-entrou-na-disputa-eua-china",
+ "time": "08:20",
+ "date": "2026-12-26",
+ "category": "educacao",
+ "title": "Terras raras e chips: o que são e por que o Brasil, com 23% das reservas mundiais, entrou na disputa EUA × China",
+ "subtitle": "Ter a reserva não é o mesmo que ter o negócio. Entenda a cadeia das terras raras e o que isso ensina a quem investe, em 5 minutos.",
+ "sentiment": "Neutro",
+ "meta": "Terras raras e chips: entenda o que são, por que o Brasil tem 23% das reservas mundiais e o que a cadeia de valor ensina ao investidor iniciante.",
+ "focus_kw": "terras raras Brasil semicondutores",
+ "tags": [
+  "Terras raras",
+  "Terras raras Brasil",
+  "Chips EUA China",
+  "Semicondutores",
+  "Commodities",
+  "Cadeia de valor"
+ ],
+ "sources": [
+  {
+   "t": "Ministério de Minas e Energia: minerais críticos e estratégicos",
+   "url": "https://www.gov.br/mme/pt-br"
+  },
+  {
+   "t": "Serviço Geológico do Brasil (SGB): recursos minerais",
+   "url": "https://www.gov.br/sgb/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Disputa de chips EUA × China e terras raras do Brasil",
+  "ref": "26/12"
+ },
+ "source_doc": "Relatório de Tendências - 26/12 - 07h20 (Drive id 1lSgCGffhz8TwtlImszgtd7dj4nyQLOycvXvYspmaewk)",
+ "source_topic": "Disputa de chips EUA × China e terras raras do Brasil",
+ "image": "assets/covers/terras-raras-e-chips-o-que-sao-e-por-que-o-brasil-com-23-das-reservas-mundiais-entrou-na-disputa-eua-china.jpg",
+ "image_alt": "Wafer de silício de microchip ao lado de cristais minerais",
+ "canva_media_id": "MAHe0wccXV0",
+ "body": [
+  {
+   "type": "p",
+   "text": "As **terras raras** entraram no centro da disputa de chips entre Estados Unidos e China. Segundo dados do USGS divulgados pela imprensa, o Brasil tem cerca de **21 milhões de toneladas** em reservas, o equivalente a **23% do total mundial** e a segunda maior reserva do planeta. O detalhe: a mesma reportagem aponta que o país produziu apenas cerca de **20 toneladas** e não tem refino próprio. O que isso significa?"
+  },
+  {
+   "type": "h2",
+   "text": "O que são terras raras"
+  },
+  {
+   "type": "p",
+   "text": "Terras raras são um grupo de 17 elementos químicos usado em ímãs potentes, motores elétricos, turbinas eólicas, telas e eletrônicos. Apesar do nome, não são tão escassos na crosta terrestre; o difícil é **separar e refinar** esses elementos, um processo caro, complexo e com impacto ambiental."
+  },
+  {
+   "type": "h2",
+   "text": "Reserva, produção e refino: três coisas diferentes"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/terras-raras-e-chips-o-que-sao-e-por-que-o-brasil-com-23-das-reservas-mundiais-entrou-na-disputa-eua-china-1.jpg",
+   "alt": "Wafer de silício ao lado de cristais minerais sobre pedra escura"
+  },
+  {
+   "type": "p",
+   "text": "**Reserva** é o que existe no subsolo e pode ser explorado. **Produção** é o que de fato é extraído. **Refino** é a transformação do minério em material pronto para a indústria, onde está a maior parte do valor. Ter a reserva sem produção e refino é como ter um terreno: ele tem valor potencial, mas só vira renda depois de investimento, tecnologia e tempo."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que o refino concentra o valor (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios):** imagine uma cadeia em que o minério bruto é vendido por **R$ 100**. Depois de separado e refinado, o mesmo material sai por **R$ 500** e, transformado em componente, por **R$ 2.000**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Valor ilustrativo",
+      "Quem captura"
+     ],
+     "rows": [
+      [
+       "Minério bruto",
+       "R$ 100",
+       "Quem extrai"
+      ],
+      [
+       "Material refinado",
+       "R$ 500",
+       "Quem refina"
+      ],
+      [
+       "Componente final",
+       "R$ 2.000",
+       "Quem fabrica"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A lição: o país que domina as etapas finais captura mais valor. Os números são só uma ilustração, não valores de mercado."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que o assunto entrou na pauta"
+  },
+  {
+   "type": "p",
+   "text": "A imprensa informa que o governo brasileiro avalia usar o ativo como **moeda de troca** nas negociações sobre tarifas. É uma discussão em andamento: não há garantia de resultado nem de prazo. Para entender o contexto das tarifas, leia também sobre o [tarifaço de Trump e as exportadoras](#materia-tarifaco-de-trump-o-que-e-tarifa-de-importacao-e-como-ela-afeta-exportadoras-e-o-seu-bolso)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar como investidor"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Diferencie **anúncio** de **projeto em operação**: mineração leva anos para sair do papel.",
+    "Olhe a **cadeia completa**: extração, refino e fabricação.",
+    "Lembre que commodities oscilam com preço global, câmbio e política.",
+    "Evite decidir por manchete: confirme fatos em fontes oficiais e nos comunicados das empresas."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Se você segue a tese de **ações abaixo de R$ 10** e de dividendos, a regra é a mesma: entender o negócio, o caixa e os riscos antes de qualquer decisão. Reveja a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Isto não é recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: terras raras",
+   "center": "Terras raras",
+   "branches": [
+    {
+     "label": "Usos",
+     "items": [
+      "Ímãs e motores",
+      "Eletrônicos e chips"
+     ]
+    },
+    {
+     "label": "Brasil",
+     "items": [
+      "23% das reservas",
+      "Produção muito pequena",
+      "Sem refino próprio"
+     ]
+    },
+    {
+     "label": "Cadeia de valor",
+     "items": [
+      "Reserva",
+      "Extração",
+      "Refino",
+      "Componente"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Prazos longos",
+      "Preço global",
+      "Política e tarifas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Terras raras são raras de verdade?",
+     "a": "Nem tanto na natureza. O difícil e caro é separar e refinar os elementos."
+    },
+    {
+     "q": "Ter a segunda maior reserva torna o Brasil rico em terras raras?",
+     "a": "Não automaticamente. Valor vem da produção e do refino, que exigem investimento, tecnologia e tempo."
+    },
+    {
+     "q": "Isso significa que devo investir em mineradoras?",
+     "a": "Não. O conteúdo é educativo, sem recomendação de compra ou venda."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Aprenda a ler uma notícia de mercado",
+   "text": "Comece pela base: [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}

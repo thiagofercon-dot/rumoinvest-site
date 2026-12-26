@@ -1,0 +1,204 @@
+{
+ "slug": "fim-da-escala-6x1-escala-5x2-e-pejotizacao-o-que-muda-no-seu-orcamento-e-no-planejamento-financeiro",
+ "time": "08:20",
+ "date": "2026-12-26",
+ "category": "educacao",
+ "title": "Fim da escala 6x1, escala 5x2 e pejotização: o que muda no seu orçamento e no planejamento financeiro",
+ "subtitle": "A agenda trabalhista de 2027 mexe com jornada e tipo de contrato. Entenda os termos e faça a conta do seu orçamento, em 5 minutos.",
+ "sentiment": "Neutro",
+ "meta": "Fim da escala 6x1, escala 5x2 e pejotização: entenda os termos, compare CLT e PJ com exemplo em reais e veja como planejar seu orçamento em 2027.",
+ "focus_kw": "fim da escala 6x1 escala 5x2",
+ "tags": [
+  "Fim da escala 6x1",
+  "Escala 5x2",
+  "Pejotização",
+  "CLT ou PJ",
+  "Planejamento financeiro",
+  "Reserva de emergência"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Consolidação das Leis do Trabalho (CLT)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+  },
+  {
+   "t": "Presidência da República: Lei do FGTS (Lei nº 8.036/1990)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+  },
+  {
+   "t": "Câmara dos Deputados: acompanhamento de propostas",
+   "url": "https://www.camara.leg.br/"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Fim da escala 6×1, escala 5×2 e pejotização em 2027",
+  "ref": "26/12"
+ },
+ "source_doc": "Relatório de Tendências - 26/12 - 07h20 (Drive id 1lSgCGffhz8TwtlImszgtd7dj4nyQLOycvXvYspmaewk)",
+ "source_topic": "Fim da escala 6×1, escala 5×2 e pejotização em 2027",
+ "image": "assets/covers/fim-da-escala-6x1-escala-5x2-e-pejotizacao-o-que-muda-no-seu-orcamento-e-no-planejamento-financeiro.jpg",
+ "image_alt": "Equipe diversa conversando em escritório moderno e iluminado",
+ "canva_media_id": "MAHe00QLS4s",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **fim da escala 6x1** e a adoção da **escala 5x2** estão entre os temas da agenda trabalhista de 2027, ao lado da **pejotização**. A imprensa registra empresas que já ampliaram a escala 5x2, como a Pague Menos, cujo CEO falou em usar inteligência artificial e uma \"superfolga\" para reduzir a rotatividade. Mas o que esses termos significam e o que isso tem a ver com o seu dinheiro?"
+  },
+  {
+   "type": "h2",
+   "text": "Escala 6x1 e 5x2: o que são"
+  },
+  {
+   "type": "p",
+   "text": "Na **escala 6x1**, a pessoa trabalha seis dias e folga um. Na **5x2**, trabalha cinco dias e folga dois. A discussão sobre mudar a jornada passa pelo Congresso e por negociações entre empresas e trabalhadores; para saber em que fase está e o que vale hoje, consulte os sites oficiais da Câmara dos Deputados e do Senado Federal, porque o andamento muda."
+  },
+  {
+   "type": "h2",
+   "text": "Pejotização: o que é"
+  },
+  {
+   "type": "p",
+   "text": "**Pejotização** é quando a empresa contrata o profissional como pessoa jurídica (PJ), com CNPJ, em vez de CLT. A diferença no bolso é grande, porque o PJ não recebe automaticamente os direitos da CLT, como FGTS, 13º salário e férias com um terço adicional."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: CLT ou PJ, a conta do mês (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios, sem impostos):** imagine um salário de **R$ 3.000** na CLT. Veja quanto os direitos representam por mês:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Cálculo",
+      "Valor por mês"
+     ],
+     "rows": [
+      [
+       "FGTS (8% depositado pela empresa)",
+       "8% de R$ 3.000",
+       "R$ 240,00"
+      ],
+      [
+       "13º salário",
+       "R$ 3.000 ÷ 12",
+       "R$ 250,00"
+      ],
+      [
+       "Férias + 1/3",
+       "R$ 3.000 ÷ 12 × 4/3",
+       "R$ 333,33"
+      ],
+      [
+       "Total em direitos",
+       "",
+       "R$ 823,33"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Assim, um PJ de R$ 3.000 não equivale a um CLT de R$ 3.000: para chegar perto, o valor precisaria ser maior, antes de considerar impostos e custos do CNPJ. É só uma ilustração; faça a conta do seu caso."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como planejar o orçamento diante da mudança"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Compare o valor líquido**, não só o valor bruto da proposta.",
+    "**Monte a reserva de emergência**: quem tem renda variável ou contrato PJ precisa de uma reserva maior. Veja [quanto guardar e onde deixar o dinheiro](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Use o tempo livre a favor**: mais folga abre espaço para estudar finanças e organizar o orçamento.",
+    "**Evite assumir dívidas** contando com renda que ainda não está garantida."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Se a sua renda for variável, a base do planejamento é a mesma: gastar menos do que ganha e guardar. Veja o passo a passo em [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Aceitar proposta PJ olhando só o valor bruto.",
+    "Esquecer que o PJ paga os próprios impostos e não tem FGTS nem 13º automáticos.",
+    "Tratar uma proposta em discussão como lei já em vigor.",
+    "Ficar sem reserva de emergência em um contrato sem estabilidade."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: jornada e contrato",
+   "center": "Agenda trabalhista 2027",
+   "branches": [
+    {
+     "label": "Jornada",
+     "items": [
+      "Escala 6x1",
+      "Escala 5x2"
+     ]
+    },
+    {
+     "label": "Contrato",
+     "items": [
+      "CLT",
+      "PJ",
+      "Pejotização"
+     ]
+    },
+    {
+     "label": "Direitos CLT",
+     "items": [
+      "FGTS",
+      "13º salário",
+      "Férias + 1/3"
+     ]
+    },
+    {
+     "label": "Seu orçamento",
+     "items": [
+      "Comparar o líquido",
+      "Reserva de emergência",
+      "Evitar dívidas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A escala 6x1 já acabou?",
+     "a": "O tema está em discussão e o andamento muda. Consulte os sites oficiais da Câmara e do Senado para a situação atual."
+    },
+    {
+     "q": "O que é pejotização?",
+     "a": "É contratar o profissional como pessoa jurídica (PJ) em vez de CLT, o que muda direitos e impostos."
+    },
+    {
+     "q": "PJ ganha mais que CLT?",
+     "a": "Depende. O valor bruto pode ser maior, mas é preciso descontar impostos e considerar FGTS, 13º e férias, que a CLT inclui."
+    },
+    {
+     "q": "Isso é recomendação de investimento ou de contratação?",
+     "a": "Não. O conteúdo é educativo e informativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comece pela sua reserva",
+   "text": "Antes de qualquer mudança de contrato, confira [reserva de emergência: quanto guardar](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
