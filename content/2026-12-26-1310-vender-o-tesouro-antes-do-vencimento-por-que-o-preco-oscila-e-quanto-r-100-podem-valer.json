@@ -1,0 +1,182 @@
+{
+ "slug": "vender-o-tesouro-antes-do-vencimento-por-que-o-preco-oscila-e-quanto-r-100-podem-valer",
+ "capa": "dia",
+ "title": "Vender o Tesouro antes do vencimento: por que o preço oscila e quanto R$ 100 podem valer",
+ "subtitle": "Entre sexta (18/12) e segunda (21/12), R$ 10 mil em Tesouro IPCA+ 2040 passaram a valer R$ 158,24 a menos, enquanto o Tesouro Selic subiu. Entenda a marcação a mercado.",
+ "category": "renda-fixa",
+ "date": "2026-12-26",
+ "time": "13:10",
+ "sentiment": "Alerta",
+ "meta": "Venda antecipada do Tesouro Direto: entenda a marcação a mercado, por que o IPCA+ oscila mais que o Tesouro Selic e quanto R$ 100 podem valer. Exemplo ilustrativo.",
+ "focus_kw": "vender Tesouro antes do vencimento",
+ "tags": [
+  "Tesouro Direto",
+  "Marcação a mercado",
+  "Venda antecipada",
+  "Tesouro IPCA+",
+  "Tesouro Selic",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Nacional: Tesouro Direto, taxas e preços dos títulos",
+   "url": "https://www.tesourodireto.com.br/"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem seção de renda fixa no Relatório de Mercado de 26/12 12h do Drive, id 1svCoCKwfGqn2RwNGOyFZLXbgV4DnzYMli5_IqzzYETQ; taxas de 21/12 da tabela do Tesouro Nacional reproduzida pela imprensa)",
+ "source_topic": "Venda antecipada do Tesouro e marcação a mercado: IPCA+ 2040 de 18/12 a 21/12 e R$ 100 ilustrativos",
+ "resumo": [
+  "Quem vende um título do Tesouro antes do vencimento recebe o preço de mercado do dia, que pode ser menor ou maior que o aplicado",
+  "Entre 18/12 e 21/12, o preço do IPCA+ 2040 caiu de R$ 1.897,81 para R$ 1.867,78 (-1,58%); o Tesouro Selic seguiu subindo",
+  "Exemplo ilustrativo: R$ 100 viraram cerca de R$ 98,42 no IPCA+ 2040 nesse intervalo, antes de impostos e taxas"
+ ],
+ "image": "assets/covers/vender-o-tesouro-antes-do-vencimento-por-que-o-preco-oscila-e-quanto-r-100-podem-valer.jpg",
+ "image_alt": "Mesa de investidor com notas de real, calculadora, caderno aberto e balança de equilíbrio",
+ "canva_media_id": "MAHe2EgQ6pU",
+ "body": [
+  {
+   "type": "p",
+   "text": "Quem compra um título do Tesouro Direto e precisa do dinheiro antes do **vencimento** pode vender, mas recebe o **preço de mercado do dia**. Esse preço sobe e desce todos os dias conforme as taxas de juros, e é por isso que **vender o Tesouro antes do vencimento** pode render menos (ou mais) do que o combinado na compra. Em português claro, o nome dessa regra é **marcação a mercado**."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o preço do título muda"
+  },
+  {
+   "type": "p",
+   "text": "Quando você compra um título **prefixado** ou **IPCA+**, a taxa fica travada. Se, depois, o mercado passar a pagar taxas maiores em títulos novos, o seu, que paga menos, **vale menos** se for vendido antes da hora. É como uma gangorra: **taxa sobe, preço cai; taxa cai, preço sobe**. Quem segura até o vencimento recebe o combinado; quem vende no meio do caminho recebe o preço do dia."
+  },
+  {
+   "type": "callout",
+   "text": "A oscilação não é prejuízo garantido nem ganho garantido: é a diferença entre o preço de compra e o preço de venda no dia em que você decide sair."
+  },
+  {
+   "type": "h2",
+   "text": "Um caso real da semana: 18/12 contra 21/12"
+  },
+  {
+   "type": "p",
+   "text": "Segundo a imprensa especializada, que reproduziu a tabela do **Tesouro Nacional**, as taxas dos títulos longos subiram na segunda-feira, 21/12, em relação à sexta, 18/12. O **Tesouro IPCA+ 2040** passou de IPCA + 7,07% para IPCA + 7,20% ao ano, e o preço unitário foi de **R$ 1.897,81 para R$ 1.867,78**. Já o **Tesouro Selic**, que acompanha a taxa básica, não sofreu esse tipo de oscilação relevante no período."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Título",
+    "Preço em 18/12",
+    "Preço em 21/12",
+    "Variação"
+   ],
+   "rows": [
+    [
+     "Tesouro IPCA+ 2040",
+     "R$ 1.897,81",
+     "R$ 1.867,78",
+     "-1,58%"
+    ],
+    [
+     "R$ 10 mil aplicados no IPCA+ 2040",
+     "R$ 10.000,00",
+     "R$ 9.841,76",
+     "-R$ 158,24"
+    ],
+    [
+     "R$ 10 mil aplicados no Tesouro Selic",
+     "R$ 10.000,00",
+     "R$ 10.005,24",
+     "+R$ 5,24"
+    ]
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 na marcação a mercado (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Aplicando a mesma proporção da tabela, **R$ 100** no IPCA+ 2040 valeriam cerca de **R$ 98,42** se fossem vendidos em 21/12 (queda de 1,58% em relação a 18/12). No Tesouro Selic, o mesmo valor teria ganho cerca de **R$ 0,05** no mesmo intervalo."
+    },
+    {
+     "type": "p",
+     "text": "Atenção: é um exemplo hipotético, calculado antes de Imposto de Renda e taxas, e a oscilação de um intervalo curto não indica o resultado final. **Rentabilidade passada não garante resultados futuros.** O preço de amanhã pode ser maior ou menor."
+    }
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: venda antecipada do Tesouro",
+   "center": "Marcação a mercado",
+   "branches": [
+    {
+     "label": "O que é",
+     "items": [
+      "Preço de mercado do dia",
+      "Vale para venda antes do prazo"
+     ]
+    },
+    {
+     "label": "Quem oscila mais",
+     "items": [
+      "Prefixado",
+      "IPCA+ longo",
+      "Prazo maior, mais oscilação"
+     ]
+    },
+    {
+     "label": "Quem oscila menos",
+     "items": [
+      "Tesouro Selic",
+      "Acompanha a Selic"
+     ]
+    },
+    {
+     "label": "Como se proteger",
+     "items": [
+      "Casar prazo e objetivo",
+      "Reserva em liquidez diária",
+      "Segurar até o vencimento"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como pensar antes de comprar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prazo do objetivo:** se o dinheiro tem data para ser usado, o vencimento do título deve ser perto dessa data.",
+    "**Reserva de emergência:** pede liquidez e pouca oscilação; veja o guia de [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Selic atual:** a taxa básica segue em **13,75% ao ano**, mantida pelo Copom na reunião de 8 e 9/12; a próxima reunião é em 26 e 27/01.",
+    "**Custos e impostos:** a venda antecipada pode ter impostos e taxas; confira as regras no site do Tesouro Direto antes de decidir."
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é marcação a mercado no Tesouro Direto?",
+     "a": "É o preço de mercado do título em cada dia. Quem vende antes do vencimento recebe esse preço, que pode ser menor ou maior que o valor aplicado."
+    },
+    {
+     "q": "Posso perder dinheiro se vender antes do vencimento?",
+     "a": "O preço de venda pode ficar abaixo do de compra, principalmente em prefixados e IPCA+ longos. Segurando até o vencimento, vale a taxa combinada na compra."
+    },
+    {
+     "q": "Por que o Tesouro Selic oscila menos?",
+     "a": "Porque o rendimento dele acompanha a taxa Selic, e não uma taxa travada de longo prazo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a base: [O que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [Renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
