@@ -1,0 +1,122 @@
+{
+ "slug": "fechamento-semana-de-natal-ibovespa-sobe-1-17-bitcoin-recua-e-b3-reabre-em-28-12-com-focus-e-data-com-de-vamo3",
+ "capa": "noite",
+ "title": "Fechamento da semana de Natal: Ibovespa sobe 1,17%, bitcoin recua e B3 reabre em 28/12 com Focus e Data-Com de VAMO3",
+ "subtitle": "Com as bolsas fechadas no fim de semana, o balanço vai até 23/12; na segunda-feira, o mercado olha o último Boletim Focus de 2026 e os proventos de fim de ano.",
+ "category": "mercado",
+ "date": "2026-12-26",
+ "time": "19:00",
+ "sentiment": "Neutro",
+ "meta": "Ibovespa fechou a semana de Natal em alta de 1,17% e a B3 reabre em 28/12. Veja Focus, Data-Com de VAMO3, FIIs e o bitcoin em medo extremo.",
+ "focus_kw": "fechamento semana de Natal Ibovespa reabertura B3 28 dezembro",
+ "tags": [
+  "Fechamento",
+  "Ibovespa",
+  "Boletim Focus",
+  "Data-Com",
+  "VAMO3",
+  "Bitcoin",
+  "FIIs"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 26/12 - 18h (Drive id 1kikjxxoa9DMmjy6YziSEEP1cgK0Nej36RAQM0mzT7Gw)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Bolsas fechadas no fim de semana; Ibovespa fechou a semana de Natal em 166.987 pontos (+1,17%)",
+  "Boletim Focus e Data-Com de VAMO3 marcam a reabertura de 28/12",
+  "Selic segue em 13,75% ao ano; bitcoin em correção, com índice de medo extremo"
+ ],
+ "image": "assets/covers/fechamento-semana-de-natal-ibovespa-sobe-1-17-bitcoin-recua-e-b3-reabre-em-28-12-com-focus-e-data-com-de-vamo3.jpg",
+ "image_alt": "Mesa de trabalho à noite com tablet mostrando gráfico em alta, notas de real e luzes da cidade ao fundo",
+ "canva_media_id": "MAHe3jJCxjI",
+ "body": [
+  {
+   "type": "p",
+   "text": "**A semana do Natal terminou sem pregão neste sábado (26/12)**: a B3, Wall Street e as bolsas europeias seguem fechadas e só reabrem na **segunda-feira, 28/12**. O balanço vale, portanto, até o último fechamento oficial da bolsa brasileira, em 23/12, numa semana encurtada. Só o mercado de criptomoedas funciona sem pausa."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-semana-de-natal-ibovespa-sobe-1-17-bitcoin-recua-e-b3-reabre-em-28-12-com-focus-e-data-com-de-vamo3-1.jpg",
+   "alt": "Imagem ilustrativa: avenida entre prédios de escritórios de vidro ao entardecer em São Paulo"
+  },
+  {
+   "type": "h2",
+   "text": "O balanço da semana curta"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ibovespa:** fechou em 166.987 pontos, alta de 0,63% no dia e de 1,17% na semana, segundo o relatório de referência.",
+    "**Dólar:** a PTAX de venda ficou em R$ 5,6779 no fechamento de 23/12; o dólar à vista de referência estava perto de R$ 5,65.",
+    "**Wall Street:** o S&P 500 subiu 1,78% na semana, aos 7.430,92 pontos, na sessão de 24/12; Dow Jones e Nasdaq também avançaram.",
+    "**Juros e inflação:** a Selic segue em **13,75% ao ano**. O IPCA-15 de dezembro foi de 0,67%, e a inflação em 12 meses chegou a 5,08%.",
+    "**Tributos:** o início da cobrança de CBS, IBS e Imposto Seletivo foi adiado para 1º de março de 2027, o que trouxe alívio de curto prazo ao ambiente doméstico."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: correção moderada e medo extremo"
+  },
+  {
+   "type": "p",
+   "text": "O **bitcoin** era negociado perto de R$ 277,5 mil na tarde de sábado, com queda de cerca de 1,5% em 24 horas. O índice de Medo e Ganância está em **15 de 100**, faixa de \"medo extremo\". Por outro lado, ETFs de bitcoin registraram entradas líquidas de US$ 282 milhões no período do Natal. A Coinbase afirmou que a falha em depósitos foi corrigida e que os fundos de clientes não foram afetados. Criptoativos são muito voláteis e não têm garantia de retorno."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é a Data-Com?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Data-Com** é o último dia em que você precisa ter o ativo na carteira para ter direito a um provento já anunciado. Quem compra depois dela não recebe aquele pagamento."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: com R$ 100, seria possível simular a compra de 11 cotas de um fundo imobiliário a R$ 8,59 (R$ 94,49 no total). Se o fundo pagasse R$ 0,095 por cota no mês, o rendimento seria de cerca de R$ 1,05. O número serve só para treinar o raciocínio: não é promessa de ganho nem recomendação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar na reabertura de 28/12"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Boletim Focus:** o Banco Central divulga, às 8h25, o último relatório de projeções do mercado em 2026, com expectativas para IPCA, Selic e câmbio de 2027.",
+    "**VAMO3:** a Data-Com do provento está marcada para 28/12. A ação fechou entre R$ 2,82 e R$ 2,94, abaixo de R$ 10. Preço baixo não significa ação barata: vale olhar dívida e geração de caixa.",
+    "**BRST3:** provento de R$ 0,07 por ação, com Data-Com em 29/12.",
+    "**Agenda de janeiro:** CXSE3 (R$ 0,36 por ação, Data-Com em 04/01/2027), JCP de BMEB3/BMEB4 (pagamento em 13/01) e TAEE4 (R$ 0,352036 por ação, pagamento em 27/01)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários no fim do ano"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-semana-de-natal-ibovespa-sobe-1-17-bitcoin-recua-e-b3-reabre-em-28-12-com-focus-e-data-com-de-vamo3-2.jpg",
+   "alt": "Imagem ilustrativa: shopping center moderno e torre corporativa iluminados ao anoitecer"
+  },
+  {
+   "type": "p",
+   "text": "Entre os maiores FIIs, o relatório destaca **MXRF11** (R$ 8,44 a R$ 8,59), **GARE11** (R$ 7,83, com a 8ª emissão de cotas em andamento) e **HGLG11** (R$ 146,91). O IFIX avançou 1,85% na referência de 26/12. Para entender os juros que influenciam esses fundos, leia [o guia sobre a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "p",
+   "text": "Esta matéria tem caráter informativo e educativo e não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Resumo: sem pregão no fim de semana, o Ibovespa fecha a semana de Natal em alta de 1,17%, com a Selic em 13,75%. Na segunda, a atenção vai para o Boletim Focus e a Data-Com de VAMO3."
+  }
+ ]
+}
