@@ -1,0 +1,117 @@
+{
+ "slug": "fim-de-semana-sem-pregao-bolsas-fechadas-bitcoin-recua-a-r-276-mil-e-b3-reabre-em-28-12-com-o-focus",
+ "capa": "dia",
+ "title": "Fim de semana sem pregão: bolsas fechadas, bitcoin recua a R$ 276 mil e B3 reabre em 28/12 com o Focus",
+ "subtitle": "Com B3 e Wall Street fechadas até segunda, o investidor acompanha as criptomoedas, que operam 24 horas, e se prepara para a última semana útil de 2026.",
+ "category": "mercado",
+ "date": "2026-12-26",
+ "time": "08:05",
+ "sentiment": "Neutro",
+ "meta": "B3 e Wall Street fechadas até 28/12. Bitcoin recua a R$ 276 mil, Selic segue em 13,75% e datas-com de VAMO3 e BRST3 chegam na reabertura.",
+ "focus_kw": "mercado fim de semana B3 reabertura 28 dezembro bitcoin",
+ "tags": [
+  "Abertura do mercado",
+  "B3 reabre 28/12",
+  "Bitcoin hoje",
+  "Boletim Focus",
+  "Selic 13,75%",
+  "VAMO3",
+  "BRST3"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 26/12 - 07h (Drive id 1N5MxaHnOktUSTQBx_FLTCeaugL_2RwrXhrcaus3bA94)",
+ "source_topic": "abertura",
+ "resumo": [
+  "B3, Wall Street e bolsas europeias ficam fechadas neste sábado; a reabertura é na segunda-feira, 28/12",
+  "Último pregão regular da B3 (23/12): Ibovespa a 166.987 pontos (+0,63%); na semana, alta de 1,17%",
+  "Bitcoin recua cerca de 2% no dia, para perto de R$ 276 mil, e o índice de Medo e Ganância está em 15 de 100"
+ ],
+ "image": "assets/covers/fim-de-semana-sem-pregao-bolsas-fechadas-bitcoin-recua-a-r-276-mil-e-b3-reabre-em-28-12-com-o-focus.jpg",
+ "image_alt": "Avenida de São Paulo vazia ao amanhecer, entre prédios de vidro",
+ "canva_media_id": "MAHe08j9-os",
+ "body": [
+  {
+   "type": "p",
+   "text": "**O mercado financeiro tira o sábado de folga**: a B3, Wall Street, as bolsas europeias e os mercados futuros de commodities estão fechados e só voltam na **segunda-feira, 28 de dezembro**. Quem trabalha sem pausa é o mercado de criptomoedas, que opera 24 horas por dia, sete dias por semana."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fim-de-semana-sem-pregao-bolsas-fechadas-bitcoin-recua-a-r-276-mil-e-b3-reabre-em-28-12-com-o-focus-1.jpg",
+   "alt": "Avenida de escritórios em São Paulo vazia no início da manhã. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Onde pararam os números"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ibovespa:** 166.987 pontos (+0,63%) no último pregão regular, em 23/12. Na semana, a alta é de 1,17%, e no ano, de 3,64%.",
+    "**Dólar:** PTAX de R$ 5,6779; na semana, variação de -0,05%, e no mês, alta de 2,30%.",
+    "**S&P 500:** 7.430,92 pontos (+0,71%) na sessão de 24/12, com ganho de 1,78% na semana.",
+    "**Selic:** meta de 13,75% ao ano, estável. O CDI acumulado em 12 meses está em 14,15%.",
+    "**Petróleo Brent:** US$ 87,62 o barril (-0,94%) e **minério de ferro:** US$ 88,89 a tonelada (-0,12%), vetores para PETR4 e VALE3 na reabertura."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: bitcoin devolve parte do rali de Natal"
+  },
+  {
+   "type": "p",
+   "text": "O **bitcoin** recuou cerca de 1,95% neste sábado e era negociado perto de **US$ 49,1 mil (R$ 276,2 mil)**, uma realização parcial depois da alta natalina. O índice de Medo e Ganância do mercado cripto marca **15 de 100, zona de medo extremo**. Segundo o relatório de referência, os ETFs à vista de bitcoin tiveram entradas líquidas de US$ 282 milhões no feriado."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fim-de-semana-sem-pregao-bolsas-fechadas-bitcoin-recua-a-r-276-mil-e-b3-reabre-em-28-12-com-o-focus-2.jpg",
+   "alt": "Escultura circular em pedra escura e metal dourado sobre base de mármore. Imagem ilustrativa."
+  },
+  {
+   "type": "p",
+   "text": "Outro assunto no radar é a **Coinbase**, que informou ter corrigido uma falha no processamento de depósitos e disse que os ativos dos clientes não foram afetados. A empresa não confirmou oficialmente ligação com saques de US$ 80 milhões a US$ 85 milhões rastreados na blockchain, então o caso segue em apuração."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que a bolsa fecha, mas a cripto não?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bolsas como a B3 funcionam em horário fixo, com pregão aberto de segunda a sexta e fechado em fins de semana e feriados. Já as criptomoedas são negociadas em plataformas digitais que não param, por isso o preço pode mudar no sábado de madrugada. Exemplo ilustrativo: se você tivesse R$ 100 em bitcoin e o preço caísse 2% em um dia, o valor seria de R$ 98, mesmo sem a bolsa aberta. É uma das razões pelas quais esse mercado costuma ter oscilações mais fortes."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar na reabertura de 28/12"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Boletim Focus:** o último do ano chega na segunda e mostra as projeções do mercado para Selic e inflação.",
+    "**Datas-com:** VAMO3 em 28/12 e BRST3 em 29/12 (R$ 0,07 por ação), segundo o relatório. Quem compra a ação depois da data-com não recebe aquele provento.",
+    "**Proventos já anunciados:** TAEE4 paga R$ 0,352036 por ação em 27/01/2027 e BMEB3/BMEB4 pagam JCP em 13/01/2027."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Ponto de atenção: com liquidez baixa de fim de ano, os preços podem oscilar mais. As cotações citadas são de referência, mudam rápido e não constituem recomendação de compra ou venda."
+  },
+  {
+   "type": "h2",
+   "text": "Resumo para quem está começando"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fim de semana é pausa para a B3; só as criptomoedas seguem em movimento.",
+    "Datas-com definem quem tem direito ao provento: confira sempre o comunicado oficial da empresa.",
+    "Rentabilidade passada não garante resultados futuros."
+   ]
+  }
+ ]
+}
