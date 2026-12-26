@@ -1,0 +1,200 @@
+{
+ "slug": "adiamento-da-cbs-ibs-e-imposto-seletivo-para-1-de-marco-de-2027-o-que-sao-esses-tributos-e-o-que-muda",
+ "time": "13:25",
+ "date": "2026-12-26",
+ "category": "educacao",
+ "title": "Adiamento da CBS, IBS e Imposto Seletivo para 1º de março de 2027: o que são e o que muda",
+ "subtitle": "O STF homologou um acordo que empurra o início da cobrança dos novos tributos em dois meses. Entenda cada sigla e o efeito para empresas e investidores, em 5 minutos.",
+ "sentiment": "Neutro",
+ "meta": "Adiamento da CBS, IBS e Imposto Seletivo para 1º de março de 2027: entenda o que são os novos tributos, o que o STF decidiu e o que muda para empresas e você.",
+ "focus_kw": "adiamento CBS IBS Imposto Seletivo",
+ "tags": [
+  "Adiamento CBS e IBS",
+  "Reforma tributária 2027",
+  "Imposto Seletivo",
+  "O que é CBS",
+  "O que é IBS",
+  "STF reforma tributária"
+ ],
+ "sources": [
+  {
+   "t": "Supremo Tribunal Federal (STF): portal de notícias e decisões",
+   "url": "https://portal.stf.jus.br/"
+  },
+  {
+   "t": "Ministério da Fazenda: Reforma Tributária do Consumo",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/reforma-tributaria"
+  },
+  {
+   "t": "Presidência da República: Lei Complementar nº 214/2025",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "STF adia CBS, IBS e Imposto Seletivo para 1º/03/2027",
+  "ref": "26/12"
+ },
+ "source_doc": "Relatório de Tendências - 26/12 - 12h20 (Drive id 1rXRELR7sBTduUQGAIzEyFtNR2iH0xNq4Gk-jbjVZCwo)",
+ "source_topic": "STF adia CBS, IBS e Imposto Seletivo para 1º/03/2027",
+ "image": "assets/covers/adiamento-da-cbs-ibs-e-imposto-seletivo-para-1-de-marco-de-2027-o-que-sao-esses-tributos-e-o-que-muda.jpg",
+ "image_alt": "Profissionais analisando documentos fiscais em escritório moderno",
+ "canva_media_id": "MAHe2LHye5Y",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **adiamento da CBS, do IBS e do Imposto Seletivo** é um dos assuntos em alta no país. Em 21 de dezembro de 2026, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou um acordo que adia para **1º de março de 2027** o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. A cobrança estava prevista para janeiro. Mas o que são esses tributos?"
+  },
+  {
+   "type": "h2",
+   "text": "O que são CBS, IBS e Imposto Seletivo"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**CBS (Contribuição sobre Bens e Serviços):** tributo federal sobre o consumo, criado para substituir tributos como o PIS e a Cofins.",
+    "**IBS (Imposto sobre Bens e Serviços):** tributo de estados e municípios sobre o consumo, que vai substituir o ICMS e o ISS ao longo da transição.",
+    "**Imposto Seletivo (IS):** cobrado sobre bens e serviços considerados prejudiciais à saúde ou ao meio ambiente."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/adiamento-da-cbs-ibs-e-imposto-seletivo-para-1-de-marco-de-2027-o-que-sao-esses-tributos-e-o-que-muda-1.jpg",
+   "alt": "Imagem ilustrativa: arquitetura modernista de colunas brancas e espelho d'água em Brasília"
+  },
+  {
+   "type": "h2",
+   "text": "O que o STF decidiu"
+  },
+  {
+   "type": "p",
+   "text": "O acordo foi apresentado pela Advocacia-Geral da União e reúne a União, o Comitê Gestor do IBS e confederações do setor produtivo. Segundo a imprensa, o ministro estabeleceu que o adiamento é **excepcional, único e improrrogável** e que a decisão ainda será submetida ao plenário do tribunal. A **implantação completa** da reforma segue prevista para 2033."
+  },
+  {
+   "type": "p",
+   "text": "Enquanto isso, entre 1º de janeiro e 28 de fevereiro de 2027 continuam valendo tributos atuais, como PIS/Pasep, Cofins, IPI, ICMS e ISS. O período funciona como uma extensão dos testes iniciados em 2026, para as empresas adaptarem sistemas e notas fiscais."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que tributo no preço mexe com a margem (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com valores fictícios:** uma loja vende um produto a **R$ 100** e, depois de pagar fornecedor, tributos e despesas, sobram **R$ 8**. Isso é uma margem de 8%."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Preço",
+      "Sobra à loja"
+     ],
+     "rows": [
+      [
+       "Antes da mudança",
+       "R$ 100",
+       "R$ 8"
+      ],
+      [
+       "Se um custo extra de R$ 2 não for repassado",
+       "R$ 100",
+       "R$ 6"
+      ],
+      [
+       "Se o custo for repassado ao preço",
+       "R$ 102",
+       "R$ 8"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Por isso a data de início importa: ela muda **quando** as empresas precisam ajustar preços, sistemas e fluxo de caixa. Os números acima são só uma ilustração; o efeito real varia por setor."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que acompanhar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Efeito nas contas públicas:** estimativas divulgadas pela imprensa falam em perda de arrecadação de até R$ 16,9 bilhões com o adiamento, e a decisão determinou ajuste do orçamento de 2027.",
+    "**Adaptação das empresas:** quanto mais tempo para ajustar sistemas, menor o risco de erros em notas fiscais.",
+    "**Juros e inflação:** reformas de consumo e contas públicas aparecem no radar da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e da renda fixa.",
+    "**Setor de varejo e consumo:** acompanhe os comunicados das empresas; este texto não é recomendação sobre nenhuma ação."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para o investidor iniciante, a lição é separar **notícia** de **decisão de investimento**. Antes de qualquer movimento, monte a base com a [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e entenda a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: adiamento da reforma tributária",
+   "center": "CBS, IBS e IS",
+   "branches": [
+    {
+     "label": "Tributos",
+     "items": [
+      "CBS (federal)",
+      "IBS (estados e municípios)",
+      "Imposto Seletivo"
+     ]
+    },
+    {
+     "label": "Decisão",
+     "items": [
+      "Homologada em 21/12/2026",
+      "Nova data: 1º/03/2027",
+      "Adiamento único"
+     ]
+    },
+    {
+     "label": "Transição",
+     "items": [
+      "Tributos atuais até 28/02",
+      "Testes de 2026 seguem",
+      "Implantação plena em 2033"
+     ]
+    },
+    {
+     "label": "Impactos",
+     "items": [
+      "Sistemas das empresas",
+      "Preços e margens",
+      "Contas públicas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando passam a ser cobrados a CBS, o IBS e o Imposto Seletivo?",
+     "a": "A cobrança foi adiada para 1º de março de 2027, conforme a decisão homologada pelo STF."
+    },
+    {
+     "q": "O que continua valendo em janeiro e fevereiro de 2027?",
+     "a": "Os tributos atuais, como PIS/Pasep, Cofins, IPI, ICMS e ISS, segundo o que a imprensa registrou da decisão."
+    },
+    {
+     "q": "O adiamento muda o preço dos produtos?",
+     "a": "Não há efeito direto automático. O impacto depende de como cada setor repassa custos, e varia entre empresas."
+    },
+    {
+     "q": "Isso é recomendação de compra de ações do varejo?",
+     "a": "Não. O conteúdo é educativo e não recomenda compra ou venda de nenhum ativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda como os juros afetam seu bolso no guia da [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja como [começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de compra ou venda."
+  }
+ ]
+}
