@@ -1,0 +1,159 @@
+{
+ "slug": "abertura-de-semana-na-b3-28-12-boletim-focus-data-com-de-vamo3-e-o-mapa-de-dividendos-para-janeiro",
+ "capa": "dia",
+ "title": "Abertura de semana na B3 (28/12): Boletim Focus, Data-Com de VAMO3 e o mapa de dividendos para janeiro",
+ "subtitle": "Depois do fim de semana sem pregão, a bolsa reabre na segunda com o último Focus de 2026 e uma agenda de proventos que se estende até fevereiro.",
+ "category": "mercado",
+ "date": "2026-12-27",
+ "time": "08:05",
+ "sentiment": "Neutro",
+ "meta": "B3 reabre em 28/12: veja o Boletim Focus, a Data-Com de VAMO3 e BRST3 e os proventos de CXSE3, BMEB4 e TAEE4 em janeiro, com exemplo de R$ 100.",
+ "focus_kw": "agenda dividendos B3 28 dezembro 2026",
+ "tags": [
+  "Abertura de mercado",
+  "Boletim Focus",
+  "Data-Com",
+  "VAMO3",
+  "Dividendos",
+  "Bitcoin"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 27/12 - 07h (Drive id 1wihyDQpkUgNGyOIeiMiJppRcLYrRMOpfChMQYDtx7nE)",
+ "source_topic": "abertura",
+ "resumo": [
+  "B3, Wall Street e bolsas europeias fechadas no domingo; reabertura na segunda, 28/12",
+  "Boletim Focus às 08h25 e Data-Com de VAMO3 abrem a semana; BRST3 vem na terça",
+  "Bitcoin volta a superar R$ 280 mil, mas o índice de medo segue em 15 de 100"
+ ],
+ "image": "assets/covers/abertura-de-semana-na-b3-28-12-boletim-focus-data-com-de-vamo3-e-o-mapa-de-dividendos-para-janeiro.jpg",
+ "image_alt": "Mesa de trabalho ao amanhecer com tablet exibindo gráfico, notas de real e prédios de São Paulo ao fundo",
+ "canva_media_id": "MAHe6xVNsIA",
+ "body": [
+  {
+   "type": "p",
+   "text": "**A B3 reabre na segunda-feira, 28/12**, depois de um fim de semana sem negociação. Bolsas dos EUA, europeias e mercados de commodities também seguem fechados neste domingo; só as criptomoedas operam sem pausa. Os números de referência abaixo são, portanto, do **último pregão regular, em 23/12**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-de-semana-na-b3-28-12-boletim-focus-data-com-de-vamo3-e-o-mapa-de-dividendos-para-janeiro-1.jpg",
+   "alt": "Imagem ilustrativa: avenida entre prédios de escritórios de vidro em São Paulo ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "O ponto de partida da semana"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ibovespa:** fechou em 166.987 pontos (+0,63% no dia e +1,17% na semana), segundo o relatório de referência.",
+    "**Dólar:** PTAX de venda de R$ 5,6779; o dólar à vista de referência estava em R$ 5,6486.",
+    "**Selic:** segue em **13,75% ao ano**.",
+    "**Wall Street:** o S&P 500 fechou a 7.430,92 pontos em 24/12, alta semanal de 1,78%."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que movimenta a segunda-feira"
+  },
+  {
+   "type": "p",
+   "text": "O primeiro gatilho é o **[Boletim Focus](https://www.bcb.gov.br/publicacoes/focus)** do Banco Central, previsto para as **08h25**, o último de 2026. Ele reúne as projeções do mercado para inflação, juros e câmbio e costuma orientar a leitura dos investidores sobre a Selic. Para entender por que ela pesa tanto no bolso, veja [o guia sobre a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). O segundo é a **Data-Com de VAMO3 (Vamos Locação), em 28/12**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é a Data-Com?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Data-Com** é o último dia em que o ativo precisa estar na carteira para dar direito a um provento já anunciado. Quem compra depois dela não recebe aquele pagamento. Veja mais no guia [dividendos: data-com e pagamento](#dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo ilustrativo: com R$ 100 e uma ação a R$ 2,94 (referência de VAMO3), seria possível simular a compra de 34 ações no fracionário, ou R$ 99,96. Isso não é recomendação: ações oscilam e proventos não são garantidos. Cotação baixa também não significa que a ação está barata; é preciso olhar lucros, dívida e múltiplos."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mapa de proventos até fevereiro"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ativo",
+    "Evento",
+    "Data"
+   ],
+   "rows": [
+    [
+     "VAMO3",
+     "Data-Com de provento",
+     "28/12/2026"
+    ],
+    [
+     "BRST3 (Brisanet)",
+     "R$ 0,07 por ação",
+     "Data-Com em 29/12/2026"
+    ],
+    [
+     "CXSE3 (Caixa Seguridade)",
+     "R$ 0,36 por ação",
+     "Data-Com em 04/01/2027"
+    ],
+    [
+     "BMEB3 / BMEB4 (Banco Mercantil)",
+     "JCP de R$ 1,3076 (ON) e R$ 1,438359 (PN)",
+     "Pagamento em 13/01/2027"
+    ],
+    [
+     "TAEE4 (Taesa)",
+     "R$ 0,352036 por ação",
+     "Pagamento em 27/01/2027"
+    ],
+    [
+     "BBAS3 (Banco do Brasil)",
+     "Próximo ciclo, ainda a confirmar",
+     "Anúncio previsto em 17/02, Data-Com em 01/03 e pagamento em 10/03/2027"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As datas de BBAS3 vêm de agenda de terceiros consultada pelo portal e podem mudar; vale conferir o comunicado oficial da empresa. A BBAS3 fechou a R$ 14,44 na referência de 23/12."
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: recuperação com medo extremo"
+  },
+  {
+   "type": "p",
+   "text": "No domingo de manhã, o **bitcoin** voltou a superar R$ 280 mil, com alta de cerca de 0,8% desde a meia-noite (UTC), e o **Ethereum** se aproximou de US$ 1.600. O índice de Medo e Ganância, porém, segue em **15 de 100**, faixa de medo extremo. Criptoativos são muito voláteis e não têm garantia de retorno."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/abertura-de-semana-na-b3-28-12-boletim-focus-data-com-de-vamo3-e-o-mapa-de-dividendos-para-janeiro-2.jpg",
+   "alt": "Imagem ilustrativa: torre corporativa de vidro e galpão logístico ao amanhecer"
+  },
+  {
+   "type": "p",
+   "text": "Quem está começando pode ler também [renda fixa ou renda variável: qual a diferença](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) antes de decidir como lidar com tantas datas e números."
+  },
+  {
+   "type": "p",
+   "text": "Esta matéria tem caráter informativo e educativo e não é recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Resumo: B3 reabre na segunda, 28/12, com Boletim Focus às 08h25 e Data-Com de VAMO3. Selic em 13,75% e agenda de proventos se estende até março."
+  }
+ ]
+}
