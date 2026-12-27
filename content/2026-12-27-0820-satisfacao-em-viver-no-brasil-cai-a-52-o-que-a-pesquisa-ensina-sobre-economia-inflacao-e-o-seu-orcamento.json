@@ -1,0 +1,185 @@
+{
+ "slug": "satisfacao-em-viver-no-brasil-cai-a-52-o-que-a-pesquisa-ensina-sobre-economia-inflacao-e-o-seu-orcamento",
+ "title": "Satisfação em viver no Brasil cai a 52%: o que a pesquisa ensina sobre economia, inflação e o seu orçamento",
+ "subtitle": "O humor do país virou assunto em alta. Entenda como inflação e juros pesam na percepção das pessoas e por que decidir investimento pelo humor é arriscado.",
+ "category": "educacao",
+ "date": "2026-12-27",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "Satisfação em viver no Brasil cai a 52%: veja como inflação e juros afetam a percepção da economia e como proteger seu orçamento sem decidir pelo humor.",
+ "focus_kw": "satisfação em viver no Brasil",
+ "tags": [
+  "Satisfação em viver no Brasil",
+  "Pesquisa Datafolha",
+  "Inflação",
+  "Selic",
+  "Orçamento",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: Índice Nacional de Preços ao Consumidor Amplo (IPCA)",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
+  },
+  {
+   "t": "Banco Central do Brasil: metas para a inflação",
+   "url": "https://www.bcb.gov.br/controleinflacao/metaspoliticamonetaria"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Satisfação em viver no Brasil cai para 52%",
+  "ref": "27/12"
+ },
+ "source_doc": "Relatório de Tendências - 27/12 - 07h20 (Drive id 1UP77UncP3FPLFoEDBpdi9KYC0UfU1-VEBHd3mIwLptI)",
+ "source_topic": "Satisfação em viver no Brasil cai para 52%",
+ "image_alt": "Rua movimentada de cidade brasileira ao fim da tarde",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **satisfação em viver no Brasil** caiu para 52%, o menor patamar desde 2018, segundo pesquisa do Datafolha divulgada neste fim de semana (52% consideram o país ótimo ou bom para viver). O número é uma pesquisa de opinião: mede percepção, não é um dado econômico. Mesmo assim, ele ajuda a entender como o bolso e o humor se misturam."
+  },
+  {
+   "type": "h2",
+   "text": "Percepção não é indicador econômico"
+  },
+  {
+   "type": "p",
+   "text": "Uma pesquisa de satisfação mostra como as pessoas se sentem. Indicadores como inflação, juros e emprego mostram o que está acontecendo com preços, crédito e renda. Os dois se influenciam, mas não são a mesma coisa, e é útil separar: **o que você sente** e **o que os números oficiais registram**."
+  },
+  {
+   "type": "h2",
+   "text": "O que pesa no bolso: inflação e juros"
+  },
+  {
+   "type": "p",
+   "text": "Dois números ajudam a entender o contexto. O **IPCA-15 de dezembro** subiu 0,67% e acumulou 5,08% em 12 meses (dados do IBGE), acima do teto de 4,5% da meta de inflação (3%, com tolerância de 1,5 ponto para cima ou para baixo). E a **Selic** está em 13,75% ao ano. Inflação alta corrói o poder de compra; juro alto encarece o crédito e, ao mesmo tempo, melhora o rendimento da renda fixa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que 5,08% de inflação faz com R$ 100 (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** se uma cesta de compras custava **R$ 100** há 12 meses e os preços subissem 5,08%, a mesma cesta passaria a custar:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Cálculo",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Cesta há 12 meses",
+       "",
+       "R$ 100,00"
+      ],
+      [
+       "Aumento de 5,08%",
+       "R$ 100 × 0,0508",
+       "R$ 5,08"
+      ],
+      [
+       "Cesta hoje",
+       "R$ 100 + R$ 5,08",
+       "R$ 105,08"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Se o seu dinheiro rendeu menos que isso no período, o poder de compra caiu. Por isso se compara o rendimento com a inflação (o chamado juro real). Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que decidir pelo humor é arriscado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Viés de recência:** a notícia mais recente parece pesar mais do que pesa.",
+    "**Aversão a perdas:** perder dói mais do que ganhar alegra, e isso leva a vender na pressa.",
+    "**Efeito manada:** copiar o que todo mundo faz sem entender o motivo.",
+    "**Pessimismo ou euforia:** humor extremo costuma dar má conselheira."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que fazer com isso, na prática"
+  },
+  {
+   "type": "p",
+   "text": "Em vez de reagir a manchetes, monte uma base: ter uma [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro), entender [juro real](#materia-selic-a-13-75-e-ipca-de-4-63-o-que-e-juro-real-e-quanto-rende-r-100-no-cdb) e conhecer a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Para quem investe com pouco, a tese segue a mesma: ações abaixo de R$ 10, ações de dividendos (como BBAS3 e TAEE4) e FIIs populares (como MXRF11 e GARE11) exigem estudo de cada ativo, sem decidir pelo humor do dia. Conteúdo educativo, sem recomendação."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: humor e economia",
+   "center": "Satisfação e economia",
+   "branches": [
+    {
+     "label": "Percepção",
+     "items": [
+      "Pesquisa de opinião",
+      "Humor do país"
+     ]
+    },
+    {
+     "label": "Números oficiais",
+     "items": [
+      "IPCA-15: 5,08% em 12 meses",
+      "Selic: 13,75% ao ano"
+     ]
+    },
+    {
+     "label": "Armadilhas",
+     "items": [
+      "Viés de recência",
+      "Aversão a perdas",
+      "Efeito manada"
+     ]
+    },
+    {
+     "label": "Boas práticas",
+     "items": [
+      "Reserva de emergência",
+      "Comparar com a inflação",
+      "Estudar cada ativo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A pesquisa de satisfação indica o que vai acontecer com a bolsa?",
+     "a": "Não. É uma pesquisa de opinião e não prevê o comportamento de preços de ativos."
+    },
+    {
+     "q": "O que é o teto da meta de inflação?",
+     "a": "A meta é 3% ao ano, com tolerância de 1,5 ponto para cima ou para baixo; o teto é 4,5%. Os dados oficiais estão no Banco Central e no IBGE."
+    },
+    {
+     "q": "Com inflação alta, o que muda para quem guarda dinheiro?",
+     "a": "O poder de compra cai se o rendimento ficar abaixo da inflação. Por isso se compara o rendimento com o IPCA."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e informativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Organize o orçamento primeiro",
+   "text": "Veja [quanto sobra dos seus R$ 100 depois da inflação](#materia-focus-ipca-2027-sobe-a-5-32-quanto-sobra-dos-seus-r-100-depois-da-inflacao) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação. Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "image": "assets/covers/satisfacao-em-viver-no-brasil-cai-a-52-o-que-a-pesquisa-ensina-sobre-economia-inflacao-e-o-seu-orcamento.jpg",
+ "canva_media_id": "MAHe64tz7to"
+}

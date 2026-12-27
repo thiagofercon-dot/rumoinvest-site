@@ -1,0 +1,209 @@
+{
+ "slug": "prompts-de-ia-e-dinheiro-como-usar-a-inteligencia-artificial-para-organizar-suas-financas-sem-cair-em-erros",
+ "title": "Prompts de IA e dinheiro: como usar a inteligência artificial para organizar suas finanças sem cair em erros",
+ "subtitle": "Os pedidos à IA viraram assunto em alta no fim do ano. Veja como escrever bons prompts para o orçamento, o que nunca compartilhar e como conferir cada número, em 5 minutos.",
+ "category": "educacao",
+ "date": "2026-12-27",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Prompts de IA para finanças: aprenda a pedir ajuda à inteligência artificial com o orçamento, evitar erros e golpes e conferir números em fontes oficiais.",
+ "focus_kw": "prompts de IA finanças pessoais",
+ "tags": [
+  "Prompts de IA",
+  "Inteligência artificial",
+  "Finanças pessoais",
+  "Orçamento",
+  "Golpes financeiros",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Cidadania Financeira",
+   "url": "https://www.bcb.gov.br/cidadaniafinanceira"
+  },
+  {
+   "t": "CVM: Portal do Investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Prompts de IA mais usados pelos brasileiros em 2026",
+  "ref": "27/12"
+ },
+ "source_doc": "Relatório de Tendências - 27/12 - 07h20 (Drive id 1UP77UncP3FPLFoEDBpdi9KYC0UfU1-VEBHd3mIwLptI)",
+ "source_topic": "Prompts de IA mais usados pelos brasileiros em 2026",
+ "image_alt": "Mesa de trabalho com notebook, caderno e notas de real para organizar o orçamento",
+ "body": [
+  {
+   "type": "p",
+   "text": "Os **prompts de IA** (os pedidos que você escreve para uma ferramenta de inteligência artificial) são assunto em alta neste fim de ano: retrospectivas mostram que os brasileiros usaram a IA para criar imagens, melhorar fotos e estudar para concursos. A mesma ferramenta pode ajudar a organizar o dinheiro, desde que você saiba o que pedir e, principalmente, o que conferir."
+  },
+  {
+   "type": "h2",
+   "text": "O que é um prompt e por que ele muda o resultado"
+  },
+  {
+   "type": "p",
+   "text": "Prompt é a instrução que você dá à IA. Quanto mais claro o contexto, melhor a resposta. Um pedido vago, como \"me ajuda com dinheiro\", gera uma resposta genérica. Um pedido com objetivo, prazo e formato gera algo que você consegue usar."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Objetivo:** o que você quer resolver (organizar gastos, entender um termo, montar uma planilha).",
+    "**Contexto:** dados fictícios ou arredondados, sem informações pessoais.",
+    "**Formato:** tabela, passo a passo ou explicação em linguagem simples.",
+    "**Limite:** peça que a IA diga quando não souber, em vez de inventar."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prompts úteis para o seu orçamento"
+  },
+  {
+   "type": "p",
+   "text": "A IA é boa para organizar e explicar. Alguns pedidos que funcionam bem para quem está começando:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "\"Explique em linguagem simples o que é Selic e inflação, com um exemplo em reais.\"",
+    "\"Monte uma planilha de orçamento mensal com as categorias moradia, alimentação, transporte, lazer e reserva.\"",
+    "\"Crie uma lista de perguntas para eu fazer antes de contratar qualquer aplicação financeira.\"",
+    "\"Resuma, em 5 tópicos, as diferenças entre renda fixa e renda variável.\""
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: transformando um prompt em orçamento (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo (valores fictícios):** você pede à IA uma divisão simples para uma renda de **R$ 3.000** por mês, usando a regra 50/30/20 (50% necessidades, 30% desejos, 20% reserva e metas):"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Grupo",
+      "Percentual",
+      "Valor por mês"
+     ],
+     "rows": [
+      [
+       "Necessidades (moradia, comida, transporte)",
+       "50%",
+       "R$ 1.500"
+      ],
+      [
+       "Desejos (lazer, assinaturas)",
+       "30%",
+       "R$ 900"
+      ],
+      [
+       "Reserva e metas",
+       "20%",
+       "R$ 600"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A regra é só um ponto de partida: o seu orçamento real pode ser diferente. O valor da IA está em montar a tabela rápido; a decisão sobre os números é sua."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Os riscos: erros, dados pessoais e golpes"
+  },
+  {
+   "type": "p",
+   "text": "A IA pode errar com muita confiança: inventa taxa, data ou regra que não existe. Por isso, **nunca use um número da IA sem conferir** em fonte oficial, como o Banco Central, o IBGE, o Tesouro Nacional ou a CVM. Também não envie senhas, CPF, número de cartão ou extratos. E desconfie de mensagens, vídeos ou áudios \"gerados\" que prometem ganho garantido: rentabilidade garantida em investimento é sinal de alerta."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confira taxas, datas e regras em sites oficiais antes de agir.",
+    "Não compartilhe dados pessoais nem bancários em prompts.",
+    "Desconfie de promessa de retorno garantido ou de urgência para investir.",
+    "Lembre: rentabilidade passada não garante resultados futuros."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como a IA se conecta com a tese de investir com pouco"
+  },
+  {
+   "type": "p",
+   "text": "Quem investe com pouco dinheiro, em ações abaixo de R$ 10, dividendos (como BBAS3 e TAEE4) ou fundos imobiliários populares (como MXRF11 e GARE11), pode usar a IA para entender conceitos, como data-com e P/VP. Mas a análise de cada ativo deve partir de documentos oficiais, como os comunicados no site da CVM, e não de uma resposta pronta. Isto é conteúdo educativo, não recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IA e finanças",
+   "center": "Prompts de IA",
+   "branches": [
+    {
+     "label": "Bom prompt",
+     "items": [
+      "Objetivo claro",
+      "Contexto fictício",
+      "Formato pedido"
+     ]
+    },
+    {
+     "label": "Bons usos",
+     "items": [
+      "Explicar termos",
+      "Montar orçamento",
+      "Listar perguntas"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Número inventado",
+      "Dados vazados",
+      "Golpes"
+     ]
+    },
+    {
+     "label": "Conferir em",
+     "items": [
+      "Banco Central",
+      "IBGE e Tesouro",
+      "CVM"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "A IA pode dizer onde investir?",
+     "a": "Ela pode explicar conceitos, mas não conhece seu perfil nem garante resultado. Decisões de investimento são suas, com base em fontes oficiais."
+    },
+    {
+     "q": "Posso colocar meu extrato bancário no prompt?",
+     "a": "Não. Evite dados pessoais e bancários. Use valores fictícios ou arredondados."
+    },
+    {
+     "q": "Como saber se a IA errou?",
+     "a": "Confira o número na fonte oficial (Banco Central, IBGE, Tesouro Nacional, CVM). Se não achar, não use."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e informativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comece pelo básico",
+   "text": "Antes de pedir qualquer coisa à IA, entenda [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e monte sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação. Rentabilidade passada não garante resultados futuros."
+  }
+ ],
+ "image": "assets/covers/prompts-de-ia-e-dinheiro-como-usar-a-inteligencia-artificial-para-organizar-suas-financas-sem-cair-em-erros.jpg",
+ "canva_media_id": "MAHe6ytS4jw"
+}
