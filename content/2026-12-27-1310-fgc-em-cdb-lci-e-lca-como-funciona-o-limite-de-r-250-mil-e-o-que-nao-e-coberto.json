@@ -1,0 +1,185 @@
+{
+ "slug": "fgc-em-cdb-lci-e-lca-como-funciona-o-limite-de-r-250-mil-e-o-que-nao-e-coberto",
+ "capa": "dia",
+ "title": "FGC em CDB, LCI e LCA: como funciona o limite de R$ 250 mil e o que não é coberto",
+ "subtitle": "Antes de virar o ano, entenda a garantia do FGC: R$ 250 mil por CPF e por instituição, teto de R$ 1 milhão a cada quatro anos e o que fica de fora.",
+ "category": "renda-fixa",
+ "date": "2026-12-27",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "FGC em CDB, LCI e LCA: veja o limite de R$ 250 mil por CPF e instituição, o teto de R$ 1 milhão, o que não é coberto e um exemplo com R$ 100. Guia para iniciantes.",
+ "focus_kw": "FGC CDB LCI LCA limite",
+ "tags": [
+  "FGC",
+  "CDB",
+  "LCI e LCA",
+  "Garantia do FGC",
+  "Renda fixa",
+  "Limite de R$ 250 mil"
+ ],
+ "sources": [
+  {
+   "t": "gov.br/investidor: Títulos bancários (CDB, LCI, LCA e garantia do FGC)",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-bancarios"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem seção de renda fixa no Relatório de Mercado de 27/12 12h do Drive, id 1N_VN8oUrzD6AZ_NATsIeMYcDlGJDbfIANQuBB_9SGp8; regras do FGC conferidas no gov.br/investidor e no material do FGC de dez/2025)",
+ "source_topic": "FGC em CDB, LCI e LCA: limite de R$ 250 mil por CPF e instituição, teto de R$ 1 milhão e o que não é coberto",
+ "resumo": [
+  "O FGC devolve até R$ 250 mil por CPF e por instituição financeira em CDB, LCI, LCA e poupança, somando principal e rendimentos",
+  "Existe um teto global de R$ 1 milhão a cada quatro anos para o conjunto de pagamentos a um mesmo investidor",
+  "Fundos de investimento, LF e LIG não têm a garantia do FGC; vale conferir o que você comprou antes de aplicar"
+ ],
+ "image": "assets/covers/fgc-em-cdb-lci-e-lca-como-funciona-o-limite-de-r-250-mil-e-o-que-nao-e-coberto.jpg",
+ "image_alt": "Mesa de investidor com notas de real, escudo metálico, caderno e calculadora",
+ "canva_media_id": "MAHe8MUAOn0",
+ "body": [
+  {
+   "type": "p",
+   "text": "Quem investe em renda fixa no banco costuma ouvir que o dinheiro está \"protegido pelo FGC\". A frase é verdadeira, mas tem limites. Entender o **FGC em CDB, LCI e LCA** ajuda a decidir quanto colocar em cada instituição, sem criar falsa sensação de segurança. A Selic segue em **13,75% ao ano**, mantida pelo Copom em 8 e 9/12, e produtos bancários continuam no radar de quem quer renda fixa."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o FGC"
+  },
+  {
+   "type": "p",
+   "text": "O **Fundo Garantidor de Créditos (FGC)** é uma entidade privada, sem fins lucrativos, que devolve o dinheiro do investidor se um banco ou outra instituição associada quebrar. Segundo o portal do investidor do governo (gov.br/investidor), contam com a garantia **poupança, CDB, RDB, LCI e LCA**. Não é um seguro que paga rendimento extra: ele devolve o valor aplicado mais os rendimentos até o limite."
+  },
+  {
+   "type": "h2",
+   "text": "Os dois limites que você precisa conhecer"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Regra",
+    "Como funciona"
+   ],
+   "rows": [
+    [
+     "Limite por instituição",
+     "Até **R$ 250 mil por CPF** e por instituição financeira (ou conglomerado). O saldo conta principal + rendimentos."
+    ],
+    [
+     "Teto global",
+     "**R$ 1 milhão** a cada quatro anos para o conjunto de pagamentos do FGC a um mesmo investidor, em todo o sistema financeiro."
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "O limite é por CPF e por instituição, e não por produto: CDB, LCI e LCA do mesmo banco (ou do mesmo conglomerado) dividem os mesmos R$ 250 mil."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o limite na prática (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine que alguém tenha **R$ 300 mil** aplicados em um único banco, entre CDB e LCI. Se esse banco quebrasse, o FGC cobriria até **R$ 250 mil**; os outros **R$ 50 mil** ficariam sem a garantia. Se esse mesmo dinheiro estivesse dividido em dois bancos, com **R$ 150 mil** em cada, os dois valores estariam dentro do limite."
+    },
+    {
+     "type": "p",
+     "text": "E com **R$ 100**? O valor pequeno cabe com folga em qualquer banco, mas o saldo cresce com os rendimentos e conta para o limite. É um exemplo hipotético, sem cálculo de retorno: **rentabilidade passada não garante resultados futuros**, e a garantia só vale se a instituição for associada ao FGC."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que fica de fora da garantia"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fundos de investimento** de qualquer tipo, o que inclui VGBL e PGBL.",
+    "**Letra Financeira (LF) e Letra Imobiliária Garantida (LIG)**, que, segundo o gov.br/investidor, não contam com a garantia do FGC.",
+    "**Ações, FIIs e criptomoedas**, que são renda variável ou outros ativos, sem cobertura.",
+    "**Valores acima de R$ 250 mil** por CPF em uma mesma instituição."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: garantia do FGC",
+   "center": "FGC",
+   "branches": [
+    {
+     "label": "Cobre",
+     "items": [
+      "Poupança",
+      "CDB e RDB",
+      "LCI e LCA"
+     ]
+    },
+    {
+     "label": "Limites",
+     "items": [
+      "R$ 250 mil por CPF",
+      "Por instituição",
+      "Teto de R$ 1 milhão"
+     ]
+    },
+    {
+     "label": "Não cobre",
+     "items": [
+      "Fundos",
+      "LF e LIG",
+      "Ações e FIIs"
+     ]
+    },
+    {
+     "label": "Como se organizar",
+     "items": [
+      "Dividir por bancos",
+      "Conferir o emissor",
+      "Olhar prazo e liquidez"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como usar essa informação com cuidado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Conheça o emissor:** a garantia protege contra a quebra, mas não evita atraso ou perda de oportunidade no resgate.",
+    "**Some tudo no mesmo banco:** CDB, LCI, LCA e poupança entram na mesma conta do limite.",
+    "**Considere o imposto:** a LCI e a LCA mudam para IR de 5% em títulos emitidos a partir de 2027; veja o guia sobre [LCI e LCA com IR de 5%](#lci-e-lca-com-ir-de-5-a-partir-de-2027-o-que-muda-e-quanto-sobra-de-r-100).",
+    "**Reserva de emergência:** priorize liquidez; leia o guia de [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O FGC cobre CDB, LCI e LCA?",
+     "a": "Sim. CDB, RDB, LCI, LCA e poupança estão entre os produtos garantidos, até o limite de R$ 250 mil por CPF e por instituição."
+    },
+    {
+     "q": "O limite de R$ 250 mil vale por produto?",
+     "a": "Não. Vale por CPF e por instituição financeira (ou conglomerado), somando todos os produtos cobertos naquele banco."
+    },
+    {
+     "q": "O FGC cobre fundos de investimento?",
+     "a": "Não. O FGC não garante fundos de investimento de qualquer natureza, nem LF e LIG."
+    },
+    {
+     "q": "Existe um teto total?",
+     "a": "Sim. O teto global é de R$ 1 milhão a cada quatro anos para os pagamentos feitos a um mesmo investidor em todo o sistema financeiro."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Compare produtos no guia [CDB, LCI e LCA](#cdb-lci-e-lca-como-comparar-rendimento-imposto-e-seguranca-do-fgc) e entenda o juro em [O que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
