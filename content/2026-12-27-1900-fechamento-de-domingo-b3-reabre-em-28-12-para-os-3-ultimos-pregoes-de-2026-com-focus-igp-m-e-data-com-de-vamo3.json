@@ -1,0 +1,121 @@
+{
+  "slug": "fechamento-de-domingo-b3-reabre-em-28-12-para-os-3-ultimos-pregoes-de-2026-com-focus-igp-m-e-data-com-de-vamo3",
+  "capa": "noite",
+  "title": "Fechamento de domingo: B3 reabre em 28/12 para os 3 últimos pregões de 2026, com Focus, IGP-M e Data-Com de VAMO3",
+  "subtitle": "Com as bolsas fechadas, o balanço segue o pregão de 23/12; a semana final do ano traz Boletim Focus, IGP-M, desemprego e proventos de fim de ano.",
+  "category": "mercado",
+  "date": "2026-12-27",
+  "time": "19:00",
+  "sentiment": "Neutro",
+  "meta": "B3 reabre em 28/12 para os 3 últimos pregões de 2026. Veja Focus, IGP-M, PNAD, Data-Com de VAMO3 e BRST3, FIIs e cripto antes da abertura.",
+  "focus_kw": "B3 reabre 28 dezembro últimos pregões de 2026",
+  "tags": [
+    "Fechamento",
+    "Ibovespa",
+    "Boletim Focus",
+    "IGP-M",
+    "VAMO3",
+    "FIIs",
+    "Bitcoin"
+  ],
+  "sources": [
+    {
+      "t": "Banco Central do Brasil - Boletim Focus",
+      "url": "https://www.bcb.gov.br/publicacoes/focus"
+    },
+    {
+      "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+      "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+    }
+  ],
+  "source_doc": "Relatório de Mercado - 27/12 - 18h (Drive id 1V3bBkF_p5TOpTczHItsIe8dajX5Zaodwj8osC7VjlrA)",
+  "source_topic": "fechamento",
+  "resumo": [
+    "Bolsas fechadas no domingo; Ibovespa em 166.987 pontos no último pregão (23/12), alta de 1,17% na semana",
+    "B3 reabre em 28/12 com Focus e Data-Com de VAMO3; IGP-M e PNAD saem na terça",
+    "Bitcoin perto de R$ 281 mil no domingo; Selic segue em 13,75% ao ano"
+  ],
+  "image": "assets/covers/fechamento-de-domingo-b3-reabre-em-28-12-para-os-3-ultimos-pregoes-de-2026-com-focus-igp-m-e-data-com-de-vamo3.jpg",
+  "image_alt": "Mesa de trabalho à noite com tablet mostrando gráfico em alta, notas de real e luzes da cidade ao fundo",
+  "canva_media_id": "MAHe9pjwunw",
+  "body": [
+    {
+      "type": "p",
+      "text": "A **B3 e as bolsas de Nova York e da Europa ficaram fechadas neste domingo (27/12)** e reabrem na **segunda-feira (28/12)** para os **três últimos pregões de 2026**. Depois disso, o mercado brasileiro para em 31/12 e 01/01 e volta só em **04/01/2027**. Os números de referência seguem, portanto, o último fechamento regular, o de 23/12."
+    },
+    {
+      "type": "image",
+      "src": "assets/figuras/fechamento-de-domingo-b3-reabre-em-28-12-para-os-3-ultimos-pregoes-de-2026-com-focus-igp-m-e-data-com-de-vamo3-1.jpg",
+      "alt": "Imagem ilustrativa: avenida entre prédios de escritórios de vidro ao entardecer em São Paulo"
+    },
+    {
+      "type": "h2",
+      "text": "O ponto de partida: semana de Natal no azul"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Ibovespa:** 166.987 pontos (+0,63% no dia) e alta de **1,17% na semana**.",
+        "**Dólar:** referência de R$ 5,65 à vista, praticamente estável na semana.",
+        "**Selic:** meta de **13,75% ao ano**, sem mudança.",
+        "**Wall Street:** S&P 500 em 7.430,92 pontos (+1,78% na semana) e Dow Jones em 50.539 pontos, no fechamento de 24/12."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A agenda dos três pregões"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Segunda (28/12):** último **Boletim Focus** do ano, do Banco Central, e **Data-Com de VAMO3**.",
+        "**Terça (29/12):** **IGP-M** de dezembro, **desemprego (PNAD)** de novembro e Data-Com de BRST3.",
+        "**Quarta (30/12):** último pregão do ano, com Caged de novembro e a ata do Fomc, o comitê de juros dos EUA."
+      ]
+    },
+    {
+      "type": "giga",
+      "title": "Giga explica: o que é a Data-Com?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "É o **último dia em que comprar a ação dá direito ao provento** já anunciado. Quem tem o papel nessa data recebe o dinheiro depois, na data de pagamento. **Exemplo ilustrativo:** se uma empresa anunciar R$ 0,07 por ação e você tiver 100 ações na Data-Com, receberia R$ 7,00 antes de impostos, quando o pagamento ocorrer. Depois da Data-Com, o preço da ação costuma ser ajustado pelo valor do provento. Proventos não são garantidos."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dividendos e fundos imobiliários"
+    },
+    {
+      "type": "image",
+      "src": "assets/figuras/fechamento-de-domingo-b3-reabre-em-28-12-para-os-3-ultimos-pregoes-de-2026-com-focus-igp-m-e-data-com-de-vamo3-2.jpg",
+      "alt": "Imagem ilustrativa: torre corporativa e calçadão comercial iluminados ao anoitecer"
+    },
+    {
+      "type": "p",
+      "text": "Entre as ações abaixo de R$ 10, **VAMO3** (referência entre R$ 2,82 e R$ 2,94) tem Data-Com na segunda e **BRST3** na terça, com R$ 0,07 por ação anunciados. Entre os maiores fundos imobiliários, o **MXRF11** (referência entre R$ 8,44 e R$ 8,59) tem rendimento recente de R$ 0,095 por cota; já o **KNIP11**, atrelado à inflação, tende a ser observado de perto no dia do IGP-M."
+    },
+    {
+      "type": "p",
+      "text": "**Exemplo ilustrativo com R$ 100:** a R$ 8,59, caberiam 11 cotas de MXRF11 (R$ 94,49). Se o rendimento de R$ 0,095 por cota fosse mantido, seriam cerca de R$ 1,05 no mês. Rendimentos variam todo mês e não há garantia. Rentabilidade passada não garante resultados futuros."
+    },
+    {
+      "type": "h2",
+      "text": "Criptomoedas: o mercado que não fecha"
+    },
+    {
+      "type": "image",
+      "src": "assets/figuras/fechamento-de-domingo-b3-reabre-em-28-12-para-os-3-ultimos-pregoes-de-2026-com-focus-igp-m-e-data-com-de-vamo3-3.jpg",
+      "alt": "Imagem ilustrativa: prisma metálico sobre pedra escura com luzes noturnas desfocadas ao fundo"
+    },
+    {
+      "type": "p",
+      "text": "O mercado cripto funciona 24 horas. Neste domingo, o **bitcoin** tocou R$ 283.992,69 e estava perto de **R$ 281.099 (+0,96%)** no início da noite; o **ether** chegou a US$ 1.608,37 e estava em US$ 1.588,22 (+0,69%), devolvendo parte do ganho no fim da tarde. É um mercado de **alta volatilidade**: os preços podem mudar bastante em poucas horas."
+    },
+    {
+      "type": "callout",
+      "text": "**Termômetro de humor: Neutro.** Ganhos da semana do Natal de um lado, uma agenda cheia de indicadores de outro. Conteúdo informativo e educativo: não é recomendação de compra ou venda."
+    }
+  ]
+}
