@@ -1,0 +1,231 @@
+{
+ "slug": "ipva-e-iptu-2027-no-rio-a-vista-com-desconto-ou-parcelado-a-conta-que-decide",
+ "title": "IPVA e IPTU 2027 no Rio: à vista com desconto ou parcelado? A conta que decide",
+ "subtitle": "O IPVA tem 3% de desconto à vista e o IPTU do Rio, 7%. Entenda como comparar o desconto com o rendimento da renda fixa, com exemplos em reais.",
+ "category": "educacao",
+ "date": "2026-12-27",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "IPVA e IPTU 2027 no Rio: 3% e 7% de desconto à vista. Veja como comparar com a renda fixa e decidir entre pagar de uma vez ou parcelar, com exemplo em R$.",
+ "focus_kw": "IPVA IPTU 2027 à vista ou parcelado",
+ "tags": [
+  "IPVA 2027",
+  "IPTU 2027",
+  "Pagar à vista ou parcelado",
+  "Renda fixa",
+  "Selic",
+  "Planejamento financeiro"
+ ],
+ "sources": [
+  {
+   "t": "Secretaria de Estado de Fazenda do RJ: emissão de guia do IPVA 2027",
+   "url": "https://ipva2027.fazenda.rj.gov.br/"
+  },
+  {
+   "t": "Banco Central do Brasil: taxa Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "IPVA 2027 e IPTU 2027 no RJ: à vista com desconto ou parcelado?",
+  "ref": "27/12"
+ },
+ "source_doc": "Relatório de Tendências - 27/12 - 12h20 (Drive id 1mowLSpWgmSGUbUflP-oSbOLSWYuNVUa2c9LS5kjareI)",
+ "source_topic": "IPVA 2027 e IPTU 2027 no RJ: à vista com desconto ou parcelado?",
+ "image": "assets/covers/ipva-e-iptu-2027-no-rio-a-vista-com-desconto-ou-parcelado-a-conta-que-decide.jpg",
+ "image_alt": "Chaves de carro, calculadora e notas de real sobre uma mesa",
+ "canva_media_id": "MAHe8NhjY0Y",
+ "body": [
+  {
+   "type": "p",
+   "text": "**IPVA 2027 e IPTU 2027 no Rio**: os dois calendários já foram publicados e os dois oferecem desconto para quem paga de uma vez. O IPVA tem **3% à vista**, com vencimentos a partir de 19/01/2027 (Sefaz-RJ). O IPTU da capital tem **7% na cota única**, até 05/02/2027 (Prefeitura do Rio). A dúvida é clássica: pagar à vista ou parcelar e deixar o dinheiro rendendo? Este guia ensina a fazer a conta, passo a passo."
+  },
+  {
+   "type": "h2",
+   "text": "As regras de cada imposto"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "IPVA 2027 (estado do RJ)",
+    "IPTU 2027 (cidade do Rio)"
+   ],
+   "rows": [
+    [
+     "Desconto à vista",
+     "3% na cota única",
+     "7% na cota única"
+    ],
+    [
+     "Parcelamento",
+     "3 parcelas iguais, sem desconto",
+     "10 parcelas mensais, sem desconto"
+    ],
+    [
+     "Primeiro vencimento",
+     "A partir de 19/01/2027, conforme o final da placa",
+     "05/02/2027 (cota única e 1ª parcela)"
+    ],
+    [
+     "Quem cobra",
+     "Secretaria de Estado de Fazenda (Sefaz-RJ)",
+     "Prefeitura do Rio"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No IPVA, o vencimento da cota única e da 1ª parcela varia pelo final da placa: o final 0 vence em 19/01, o final 1 em 21/01 e assim por diante, até o final 9, em 03/02. Confira a data do seu veículo e emita a guia no portal da Fazenda do estado. Os valores do IPTU dependem do reajuste e do cadastro de cada imóvel, por isso use o valor da sua guia."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ipva-e-iptu-2027-no-rio-a-vista-com-desconto-ou-parcelado-a-conta-que-decide-1.jpg",
+   "alt": "Ampulheta sobre uma mesa de madeira ao lado de uma esfera metálica, diante de uma janela"
+  },
+  {
+   "type": "h2",
+   "text": "Como fazer a conta: desconto contra rendimento"
+  },
+  {
+   "type": "p",
+   "text": "Pagar à vista é, na prática, ganhar um retorno certo em troca de antecipar o pagamento. Parcelar só compensa se o dinheiro que fica com você render mais do que esse desconto, já descontados impostos. A Selic hoje está em 13,75% ao ano, o que equivale a cerca de 1,08% ao mês de rendimento bruto em uma aplicação que acompanhe a taxa (como o Tesouro Selic). Veja [o que é a Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: IPVA de R$ 1.000 (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, sem impostos e taxas de corretagem:** imagine um IPVA de **R$ 1.000**. À vista, com 3% de desconto, você paga **R$ 970,00**. Parcelado, paga 3 vezes de R$ 333,33 (final de placa 0: 19/01, 18/02 e 22/03)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Opção",
+      "Quanto você desembolsa",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "À vista",
+       "R$ 970,00 em 19/01",
+       "Economia certa de R$ 30,00"
+      ],
+      [
+       "Parcelado",
+       "R$ 1.000,00 em 3 vezes",
+       "R$ 666,67 ficam com você por cerca de 1 mês e R$ 333,33 por cerca de 2 meses"
+      ],
+      [
+       "Rendimento bruto do que fica aplicado",
+       "Cerca de R$ 14",
+       "Com Selic a 13,75% ao ano, antes do Imposto de Renda"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Nessa simulação, o rendimento bruto (cerca de R$ 14) fica abaixo do desconto de R$ 30. Rentabilidade passada não garante resultados futuros, e as taxas mudam. Cada caso depende do seu orçamento."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E o IPTU de 7%? A conta é ainda mais favorável ao desconto"
+  },
+  {
+   "type": "p",
+   "text": "Considere um IPTU ilustrativo de **R$ 1.000**. À vista, com 7% de desconto, são **R$ 930,00** em 05/02. Parcelando em 10 vezes de R$ 100,00, você paga a 1ª parcela na mesma data e fica com R$ 830,00 a mais no bolso, que devolve em 9 parcelas mensais de R$ 100,00. Isso equivale a pegar R$ 830,00 emprestados a uma taxa de cerca de **1,65% ao mês** (aproximação com parcelas mensais iguais). Como uma aplicação atrelada à Selic rende algo próximo de 1,08% ao mês bruto, o desconto à vista tende a ser mais vantajoso, mas confira com os valores reais da sua guia. Para um raciocínio parecido, leia [pagar IPTU à vista ou investir](#materia-pagar-iptu-a-vista-ou-investir-como-fazer-a-conta-com-a-restituicao-do-ir)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns na hora de decidir"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Usar a reserva de emergência para pagar à vista e ficar sem liquidez em caso de imprevisto.",
+    "Parcelar e não separar o dinheiro: o rendimento só existe se o valor realmente ficar aplicado.",
+    "Esquecer que o rendimento da renda fixa tem Imposto de Renda e que o desconto não tem.",
+    "Perder o prazo da cota única e pagar sem o desconto.",
+    "Comparar só o desconto, sem olhar a data de vencimento do seu final de placa."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar antes de decidir"
+  },
+  {
+   "type": "p",
+   "text": "Veja o valor exato da sua guia, o vencimento do seu final de placa, quanto da sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) pode ser usado sem risco e se você tem dívida mais cara (como cartão de crédito), que costuma pesar mais do que qualquer desconto. Em ativos de risco, como ações abaixo de R$ 10, BBAS3, TAEE4, MXRF11 e GARE11, os resultados não são garantidos, e este conteúdo não é recomendação de compra ou venda. Veja também [juro real e quanto rende R$ 100 no CDB](#materia-selic-a-13-75-e-ipca-de-4-63-o-que-e-juro-real-e-quanto-rende-r-100-no-cdb)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IPVA e IPTU à vista ou parcelado",
+   "center": "Decidir com a conta",
+   "branches": [
+    {
+     "label": "IPVA 2027 (RJ)",
+     "items": [
+      "3% à vista",
+      "3 parcelas iguais",
+      "Vence a partir de 19/01"
+     ]
+    },
+    {
+     "label": "IPTU 2027 (Rio)",
+     "items": [
+      "7% na cota única",
+      "10 parcelas",
+      "Cota única até 05/02"
+     ]
+    },
+    {
+     "label": "A conta",
+     "items": [
+      "Desconto certo",
+      "Rendimento líquido",
+      "Taxa implícita do parcelamento"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preservar a reserva",
+      "Dívidas mais caras primeiro",
+      "Não perder o prazo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual é o desconto do IPVA 2027 no RJ?",
+     "a": "Para pagamento em cota única, o desconto é de 3%. O parcelamento é em 3 parcelas iguais, sem desconto, conforme o calendário divulgado pela Sefaz-RJ."
+    },
+    {
+     "q": "Qual é o desconto do IPTU 2027 no Rio?",
+     "a": "A cota única tem 7% de desconto, com vencimento em 05/02/2027. O pagamento em 10 parcelas mensais não tem desconto."
+    },
+    {
+     "q": "Vale mais a pena pagar à vista ou investir?",
+     "a": "Depende da conta: o desconto é um ganho certo, e o rendimento da aplicação precisa superá-lo, já descontado o Imposto de Renda. Em exemplos ilustrativos com Selic a 13,75% ao ano, o desconto tende a ganhar, mas use os números da sua guia."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e informativo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Faça a conta com calma",
+   "text": "Pegue as suas guias, simule o desconto contra o rendimento e proteja antes a sua [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
