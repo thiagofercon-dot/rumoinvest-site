@@ -1,0 +1,187 @@
+{
+ "slug": "tesouro-ipca-com-juros-semestrais-como-funcionam-os-cupons-a-cada-6-meses-e-o-que-chega-dos-r-100",
+ "capa": "dia",
+ "title": "Tesouro IPCA+ com juros semestrais: como funcionam os cupons a cada 6 meses e o que chega dos R$ 100",
+ "subtitle": "Alguns títulos do Tesouro Direto pagam juros no meio do caminho, a cada seis meses. Entenda o cupom, o que acontece com o principal e o que muda para quem quer renda e não só acumular.",
+ "category": "renda-fixa",
+ "date": "2026-12-28",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro IPCA+ com juros semestrais: veja como funcionam os cupons a cada 6 meses, o que muda no imposto e no reinvestimento, com exemplo ilustrativo de R$ 100.",
+ "focus_kw": "Tesouro IPCA+ com juros semestrais",
+ "tags": [
+  "Tesouro IPCA+ com juros semestrais",
+  "Cupom semestral",
+  "Tesouro Direto",
+  "Renda fixa",
+  "Juro real"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Direto: O que são juros semestrais?",
+   "url": "https://www.tesourodireto.com.br/b/o-que-sao-juros-semestrais-"
+  },
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Lei nº 11.033/2004: tributação dos rendimentos de renda fixa",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (Relatório de Mercado de 28/12 12h do Drive, id 1VoTtYbezeSQPH-rwOkr8Hb-i3jGTfzFXE19awcGcrjQ, sem seção de renda fixa; regras dos cupons conferidas na página oficial do Tesouro Direto)",
+ "source_topic": "Tesouro IPCA+ com juros semestrais: cupom a cada 6 meses, principal no vencimento, IR e reinvestimento, com R$ 100 ilustrativos",
+ "resumo": [
+  "Tesouro IPCA+ com juros semestrais paga cupons a cada seis meses e devolve o valor investido, corrigido pela inflação, no vencimento",
+  "O cupom é calculado sobre o valor já corrigido pela inflação e não define sozinho a rentabilidade",
+  "Na hora de receber o cupom são cobrados impostos e taxas, então o valor reinvestido é menor que o cupom"
+ ],
+ "image": "assets/covers/tesouro-ipca-com-juros-semestrais-como-funcionam-os-cupons-a-cada-6-meses-e-o-que-chega-dos-r-100.jpg",
+ "image_alt": "Mesa de investidor com notas de real, cofre de moedas e xícara de café",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro IPCA+ com juros semestrais** é um título público que não espera o vencimento para pagar: a cada seis meses, o investidor recebe um \"cupom\" de juros. Com a Selic em **13,75% ao ano** (mantida pelo Copom em 8 e 9/12) e o último Boletim Focus de 2026 projetando IPCA de **5,21%** para o ano, entender como esse fluxo funciona ajuda quem pensa em renda recorrente."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o cupom semestral"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o próprio Tesouro Direto, existem dois títulos com esse formato: o **Tesouro Prefixado com juros semestrais** e o **Tesouro IPCA+ com juros semestrais**. O pagamento funciona de forma parecida com o recebimento de um aluguel: a cada seis meses cai um valor na conta, e o resto do dinheiro segue aplicado até o vencimento."
+  },
+  {
+   "type": "h2",
+   "text": "Como o valor do cupom é calculado"
+  },
+  {
+   "type": "p",
+   "text": "No IPCA+ com juros semestrais, o Tesouro dá como exemplo um cupom de **6% ao ano, o que equivale a cerca de 2,95% no semestre**, sempre aplicado sobre o valor **corrigido pela inflação**. Esse número é só um parâmetro do fluxo de pagamentos: a **rentabilidade contratada** é definida pela taxa fechada na compra, e não pelo cupom."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: um exemplo com R$ 100 (ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine, só como ilustração, **R$ 100** já corrigidos pela inflação e um cupom de 2,95% no semestre. A cada seis meses, o investidor receberia cerca de **R$ 2,95** antes de impostos e taxas. Em dois semestres seriam cerca de **R$ 5,90**, e os R$ 100 corrigidos continuariam aplicados."
+    },
+    {
+     "type": "p",
+     "text": "No vencimento, o investidor recebe o valor investido corrigido pela inflação e o último cupom. Os números são hipotéticos, não são oferta de taxa nem projeção de retorno: **rentabilidade passada não garante resultados futuros**."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Imposto e reinvestimento: o que muda"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o Tesouro, no recebimento de cada cupom são cobrados impostos e taxas, então o valor que sobra para reinvestir é **menor que o cupom pago**. Além disso, as taxas de mercado mudam: quem reinveste o cupom pode encontrar juros mais baixos ou mais altos do que os da compra do título. Sem cupons, os impostos só são cobrados no fim da aplicação."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ponto",
+    "Com juros semestrais",
+    "Sem juros semestrais"
+   ],
+   "rows": [
+    [
+     "Quando paga",
+     "Cupom a cada 6 meses e principal no fim",
+     "Tudo no vencimento"
+    ],
+    [
+     "Imposto",
+     "Cobrado no recebimento de cada cupom",
+     "Cobrado no final da aplicação"
+    ],
+    [
+     "Reinvestimento",
+     "Você decide o que fazer com o cupom",
+     "Os juros ficam acumulando no título"
+    ],
+    [
+     "Perfil",
+     "Quem quer fluxo de renda",
+     "Quem quer acumular"
+    ]
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juros semestrais no Tesouro",
+   "center": "Cupom semestral",
+   "branches": [
+    {
+     "label": "Títulos",
+     "items": [
+      "IPCA+ com juros semestrais",
+      "Prefixado com juros semestrais"
+     ]
+    },
+    {
+     "label": "Cálculo",
+     "items": [
+      "Base corrigida pelo IPCA",
+      "Taxa contratada define o retorno"
+     ]
+    },
+    {
+     "label": "Vencimento",
+     "items": [
+      "Valor investido corrigido",
+      "Último cupom"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Imposto em cada cupom",
+      "Risco de reinvestir",
+      "Preço oscila antes do fim"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Quem quer apenas acumular costuma olhar títulos sem cupom; quem prefere receber renda a cada semestre olha os com cupom. É uma questão de objetivo e prazo, não de qual é melhor. Para entender o básico, veja [Tesouro Direto com a Selic a 13,75%](#tesouro-direto-com-selic-a-13-75-entenda-tesouro-selic-prefixado-e-ipca)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O cupom é a rentabilidade do título?",
+     "a": "Não. Segundo o Tesouro Direto, o cupom é um parâmetro do fluxo de pagamentos; a rentabilidade contratada vem da taxa fechada na compra."
+    },
+    {
+     "q": "O que recebo no vencimento?",
+     "a": "O valor investido corrigido pela inflação e o último cupom de juros."
+    },
+    {
+     "q": "Pago imposto sobre o cupom?",
+     "a": "Sim: o Tesouro informa que no recebimento são cobrados impostos e taxas. Confira a tabela de IR vigente na Lei 11.033/2004."
+    },
+    {
+     "q": "Posso vender antes do vencimento?",
+     "a": "Pode, mas o preço varia com as taxas de mercado. Veja [vender o Tesouro antes do vencimento](#vender-o-tesouro-antes-do-vencimento-por-que-o-preco-oscila-e-quanto-r-100-podem-valer)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda o juro real em [Tesouro IPCA+ e o juro real prometido](#tesouro-ipca-a-ipca-7-74-o-que-e-juro-real-prometido-e-quanto-rendem-r-100) e a diferença entre as classes em [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
