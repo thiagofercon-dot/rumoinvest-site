@@ -1,5 +1,5 @@
 {
- "updated": "24/12/2026 07:40",
+ "updated": "28/12/2026 07:55",
  "itens": [
   {
    "t": "GARE11",
@@ -2388,6 +2388,94 @@
    "pg": "2027-01-10",
    "st": "anunciado",
    "f": "inv10fii"
+  },
+  {
+   "t": "BBDC3",
+   "n": "Bradesco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.33268544,
+   "com": "2026-12-28",
+   "pg": "2027-07-30",
+   "st": "anunciado",
+   "f": "sm_bbdc"
+  },
+  {
+   "t": "BBDC4",
+   "n": "Bradesco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.36595398,
+   "com": "2026-12-28",
+   "pg": "2027-07-30",
+   "st": "anunciado",
+   "f": "sm_bbdc"
+  },
+  {
+   "t": "RENT3",
+   "n": "Localiza",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.581011603,
+   "com": "2026-12-28",
+   "pg": "2027-02-17",
+   "st": "anunciado",
+   "f": "sm_rent"
+  },
+  {
+   "t": "VAMO3",
+   "n": "Vamos",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.19642717547,
+   "com": "2026-12-28",
+   "pg": "2027-04-01",
+   "st": "anunciado",
+   "f": "sm_vamo"
+  },
+  {
+   "t": "BRSR3",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.268965,
+   "com": "2026-12-29",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "fiibr"
+  },
+  {
+   "t": "BRSR5",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.268965,
+   "com": "2026-12-29",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "fiibr"
+  },
+  {
+   "t": "BRSR6",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.268965,
+   "com": "2026-12-29",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "fiibr"
+  },
+  {
+   "t": "BTAL11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2026-12-17",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "fiis_btal"
   }
  ],
  "fontes": {
@@ -2582,6 +2670,26 @@
   "fiis_knri": [
    "Fiis.com.br — dividendos do KNRI11 (dezembro de 2026)",
    "https://fiis.com.br/noticias/fundo-knri11-dividendos-dezembro-2026/"
+  ],
+  "sm_bbdc": [
+   "SpaceMoney — JCP do Bradesco, data-com 28/12",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/bradesco-bbdc4-jcp-data-com-2026-12-28"
+  ],
+  "sm_rent": [
+   "SpaceMoney — JCP da Localiza, data-com 28/12",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/localiza-rent3-jcp-data-com-2026-12-28"
+  ],
+  "sm_vamo": [
+   "SpaceMoney — JCP da Vamos, data-com 28/12",
+   "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/vamos-vamo3-jcp-data-com-2026-12-28"
+  ],
+  "fiibr": [
+   "FiiBrasil — dividendos da semana, 28 a 31 de dezembro",
+   "https://fiibrasil.com/noticia/dividendos-da-semana-28-a-31-de-dezembro-2026/"
+  ],
+  "fiis_btal": [
+   "Fiis.com.br — dividendos do BTAL11 (dezembro de 2026)",
+   "https://fiis.com.br/noticias/btal11-dividendos-dezembro-2026/"
   ]
  }
 }
