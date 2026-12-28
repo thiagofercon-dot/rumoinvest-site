@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "28/12/2026 14:45",
+ "updated": "28/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.430,93",
-     "v": 0.71
+     "p": "7.418,97",
+     "v": -0.16
     },
     {
      "t": "Dow Jones",
-     "p": "50.539,15",
-     "v": 0.86
+     "p": "50.481,92",
+     "v": -0.11
     },
     {
      "t": "Nasdaq",
-     "p": "25.187,15",
-     "v": 0.63
+     "p": "25.090,63",
+     "v": -0.38
     }
    ],
-   "fechamento": "24/12/2026"
+   "fechamento": "28/12/2026"
   },
   {
    "nome": "Europa",
@@ -83,14 +83,9 @@
    "data": "28/12/2026"
   },
   {
-   "title": "AP (via Yahoo Finance): How major US stock indexes fared Thursday 12/24/2026",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
-   "data": "24/12/2026"
-  },
-  {
-   "title": "Kalkine: S&P 500 sobe 0,71% para 7.430,93 na sessão de meio período da véspera de Natal",
-   "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-rise-071-to-743093-in-the-christmas-eve-half-day-session",
-   "data": "24/12/2026"
+   "title": "AP (via Yahoo Finance): How major US stock indexes fared Monday 12/28/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+   "data": "28/12/2026"
   },
   {
    "title": "Estadão Conteúdo (via Tribuna do Sertão): Bolsas europeias fecham em alta; Londres não opera e Lisboa recua",
