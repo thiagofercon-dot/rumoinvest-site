@@ -1,0 +1,207 @@
+{
+ "slug": "bbas3-e-o-indice-de-capital-principal-o-que-e-o-que-o-numero-de-10-8-significa-e-o-que-observar-em-2027",
+ "title": "BBAS3 e o índice de capital principal: o que é, o que o número de 10,8% significa e o que observar em 2027",
+ "subtitle": "Banco do Brasil divide opiniões entre gestores e investidores veteranos. Entenda, sem economês, o que é capital principal e por que ele importa.",
+ "category": "educacao",
+ "date": "2026-12-28",
+ "time": "08:20",
+ "sentiment": "Alerta",
+ "meta": "BBAS3 e índice de capital principal: entenda o que é, o que significa 10,8% frente ao mínimo de 8%, o papel do crédito rural e o que observar no Banco do Brasil em 2027.",
+ "focus_kw": "BBAS3 capital principal",
+ "tags": [
+  "BBAS3",
+  "Banco do Brasil",
+  "Índice de capital principal",
+  "Crédito rural",
+  "Dividendos bancários",
+  "Ações B3"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: estabilidade financeira e requisitos de capital",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira"
+  },
+  {
+   "t": "Comissão de Valores Mobiliários (CVM): Portal do Investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Banco do Brasil (BBAS3) e Comentários de Barsi",
+  "ref": "28/12"
+ },
+ "source_doc": "Relatório de Tendências - 28/12 - 07h20 (Drive id 1w6skESzlFhqLmgVpOWV03g6hXdUTIrjpcRq7oa5SQjs)",
+ "source_topic": "Banco do Brasil (BBAS3) e Comentários de Barsi",
+ "image": "assets/covers/bbas3-e-o-indice-de-capital-principal-o-que-e-o-que-o-numero-de-10-8-significa-e-o-que-observar-em-2027.jpg",
+ "image_alt": "Fachada de granito e vidro de edifício bancário no centro financeiro ao amanhecer",
+ "body": [
+  {
+   "type": "p",
+   "text": "A ação do **Banco do Brasil (BBAS3)**, que fechou a última cotação de referência em torno de R$ 14,44, virou assunto em alta por causa do **índice de capital principal**. Segundo a imprensa financeira, o indicador está em 10,8%, contra um mínimo regulatório de 8%. Ao mesmo tempo, gestores se mostram cautelosos com 2027, citando a pressão do agronegócio, e o investidor veterano Luiz Barsi declarou recentemente acreditar em recuperação ao longo do tempo. Este conteúdo é educativo e **não recomenda compra nem venda**."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o índice de capital principal"
+  },
+  {
+   "type": "p",
+   "text": "Todo banco precisa ter uma reserva de capital próprio para absorver perdas inesperadas, como calotes. O **capital principal** é a parte mais sólida dessa reserva, formada basicamente pelo patrimônio dos acionistas, e o índice compara esse valor com o total de ativos ponderados pelo risco. Quanto maior, maior a folga do banco. As regras de capital seguem padrões internacionais e são fiscalizadas pelo Banco Central."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/bbas3-e-o-indice-de-capital-principal-o-que-e-o-que-o-numero-de-10-8-significa-e-o-que-observar-em-2027-1.jpg",
+   "alt": "Fachada de granito e vidro de edifício bancário no centro financeiro ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "O que significa 10,8% contra 8%"
+  },
+  {
+   "type": "p",
+   "text": "Se o número citado está correto, o banco opera acima do piso, com folga de 2,8 pontos percentuais. Isso não significa ausência de risco: gestores discutem se, com a alta da inadimplência no crédito rural, o banco precisará fortalecer o capital, seja retendo mais lucro (e pagando menos dividendos), seja vendendo carteiras ou securitizando recebíveis do agro. Estimativas de analistas variam e devem ser vistas como opinião, não fato."
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para quem busca dividendos"
+  },
+  {
+   "type": "p",
+   "text": "BBAS3 é uma das ações da tese de dividendos do portal. Quando o banco precisa reforçar o capital, a distribuição de lucros pode ser afetada, porque lucro retido fica no banco. Para entender como o provento chega ao bolso, veja [como funcionam os dividendos](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: capital como colchão (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com números hipotéticos:** imagine um banco com **R$ 100** em empréstimos de risco. Com índice de 8%, ele teria R$ 8 de capital próprio; com 10,8%, teria R$ 10,80:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Índice",
+      "Cálculo",
+      "Capital sobre R$ 100"
+     ],
+     "rows": [
+      [
+       "8% (mínimo)",
+       "R$ 100 × 0,08",
+       "R$ 8,00"
+      ],
+      [
+       "10,8%",
+       "R$ 100 × 0,108",
+       "R$ 10,80"
+      ],
+      [
+       "Folga",
+       "R$ 10,80 - R$ 8,00",
+       "R$ 2,80"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Esse colchão ajuda o banco a absorver perdas. Os números são ilustrativos e simplificados."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao analisar um banco"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Olhar só o preço da ação e esquecer o balanço.",
+    "Achar que ação em queda é automaticamente barata.",
+    "Seguir a opinião de um gestor ou de um investidor famoso sem estudar.",
+    "Ignorar a concentração da carteira de crédito em um setor."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar em 2027"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Evolução do índice de capital principal nos próximos balanços, disponíveis no site de relações com investidores do banco e na CVM.",
+    "Inadimplência da carteira de crédito rural.",
+    "Política de dividendos e de juros sobre capital próprio.",
+    "Comunicados oficiais do banco e do Banco Central."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Veja também [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: BBAS3 e capital principal",
+   "center": "BBAS3",
+   "branches": [
+    {
+     "label": "Capital principal",
+     "items": [
+      "Reserva do banco",
+      "Índice 10,8%",
+      "Mínimo de 8%"
+     ]
+    },
+    {
+     "label": "Riscos",
+     "items": [
+      "Crédito rural",
+      "Inadimplência"
+     ]
+    },
+    {
+     "label": "Dividendos",
+     "items": [
+      "Lucro retido",
+      "Proventos futuros"
+     ]
+    },
+    {
+     "label": "O que acompanhar",
+     "items": [
+      "Balanços",
+      "Comunicados",
+      "Indicadores de risco"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é índice de capital principal?",
+     "a": "É a relação entre o capital mais sólido do banco e seus ativos ponderados pelo risco. Mostra a folga para absorver perdas."
+    },
+    {
+     "q": "10,8% é bom ou ruim?",
+     "a": "Está acima do mínimo regulatório citado de 8%, mas a análise depende de outros fatores, como a qualidade da carteira."
+    },
+    {
+     "q": "O banco pode deixar de pagar dividendos?",
+     "a": "A distribuição depende de lucro e de decisões do banco e dos órgãos reguladores. Acompanhe os comunicados oficiais."
+    },
+    {
+     "q": "Isso é recomendação sobre BBAS3?",
+     "a": "Não. O conteúdo é educativo e não indica compra, venda ou manutenção da ação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quer entender os proventos?",
+   "text": "Leia [como funcionam os dividendos](#materia-dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas) e veja [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "canva_media_id": "MAHfA9yp8gQ"
+}

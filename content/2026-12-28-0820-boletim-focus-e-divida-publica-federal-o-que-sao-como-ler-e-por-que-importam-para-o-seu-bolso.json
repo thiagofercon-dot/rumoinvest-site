@@ -1,0 +1,200 @@
+{
+ "slug": "boletim-focus-e-divida-publica-federal-o-que-sao-como-ler-e-por-que-importam-para-o-seu-bolso",
+ "title": "Boletim Focus e dívida pública federal: o que são, como ler e por que importam para o seu bolso",
+ "subtitle": "Último Focus de 2026 e relatório mensal da dívida saem hoje. Entenda, em 5 minutos, o que cada um mede e o que observar sem cair em armadilhas.",
+ "category": "educacao",
+ "date": "2026-12-28",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Boletim Focus e dívida pública: entenda o que são, como ler as projeções e por que juros, inflação e dólar mexem com o seu bolso. Guia simples com exemplo em R$.",
+ "focus_kw": "Boletim Focus",
+ "tags": [
+  "Boletim Focus",
+  "Dívida pública federal",
+  "Projeções do mercado",
+  "Selic",
+  "Inflação 2027",
+  "Como investir"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  },
+  {
+   "t": "Portal do Investidor: títulos públicos",
+   "url": "https://www.gov.br/investidor/pt-br/investir/tipos-de-investimentos/titulos-publicos"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Boletim Focus e Dívida Pública (28/12)",
+  "ref": "28/12"
+ },
+ "source_doc": "Relatório de Tendências - 28/12 - 07h20 (Drive id 1w6skESzlFhqLmgVpOWV03g6hXdUTIrjpcRq7oa5SQjs)",
+ "source_topic": "Boletim Focus e Dívida Pública (28/12)",
+ "image": "assets/covers/boletim-focus-e-divida-publica-federal-o-que-sao-como-ler-e-por-que-importam-para-o-seu-bolso.jpg",
+ "image_alt": "Mesa de trabalho com tablet exibindo gráficos de linhas, calculadora, notas de real e xícara de café",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Boletim Focus** e o **Relatório Mensal da Dívida Pública Federal** são dois documentos que ajudam a entender para onde caminham juros, inflação e as contas do governo. Nesta segunda-feira (28/12), o último Focus de 2026 é divulgado pelo Banco Central às 8h25 e o relatório mensal da dívida, às 14h30, num dia em que a B3 volta a funcionar para os três últimos pregões do ano. Vamos explicar cada um, sem economês."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Boletim Focus"
+  },
+  {
+   "type": "p",
+   "text": "O Focus é uma pesquisa semanal do Banco Central com bancos, gestoras e consultorias. Eles informam o que esperam para a **inflação (IPCA)**, a **taxa Selic**, o **dólar** e o **crescimento da economia (PIB)**. O boletim mostra a **mediana** dessas respostas, ou seja, o valor do meio. Importante: é uma **expectativa do mercado**, não uma meta nem uma previsão oficial do governo. Os números atuais estão sempre na [página do Boletim Focus no Banco Central](https://www.bcb.gov.br/publicacoes/focus)."
+  },
+  {
+   "type": "h2",
+   "text": "O que é a dívida pública federal"
+  },
+  {
+   "type": "p",
+   "text": "Quando o governo gasta mais do que arrecada, ele se financia vendendo **títulos públicos**, os mesmos do Tesouro Direto. A soma desses compromissos forma a dívida pública federal. O relatório mensal do Tesouro Nacional mostra o tamanho dessa dívida, quem a compra e como ela é composta, por exemplo, quanto está atrelado à Selic, à inflação ou a taxas prefixadas."
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para o seu bolso"
+  },
+  {
+   "type": "p",
+   "text": "As duas pontas se conectam. Se o mercado espera inflação mais alta, os juros tendem a ficar elevados por mais tempo, o que encarece o crédito e influencia o rendimento da renda fixa. A Selic está em 13,75% ao ano, como explica o guia sobre [o que é a Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Já a situação da dívida influencia o quanto o governo precisa pagar de juros, e isso pesa nas taxas que o Tesouro oferece. Para o investidor iniciante, o ganho está em usar essas informações para **entender o cenário**, não para tentar adivinhar o mercado."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como o Focus ajuda no seu planejamento (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, sem impostos e taxas:** imagine que você tenha **R$ 1.000** guardados e, hipoteticamente, o Focus indique inflação de 4% para o próximo ano. Para manter o poder de compra, seu dinheiro precisaria render pelo menos esse percentual:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Cálculo",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Valor guardado",
+       "",
+       "R$ 1.000,00"
+      ],
+      [
+       "Reposição da inflação hipotética",
+       "R$ 1.000 × 0,04",
+       "R$ 40,00"
+      ],
+      [
+       "Valor mínimo para manter o poder de compra",
+       "R$ 1.000 + R$ 40",
+       "R$ 1.040,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O percentual é apenas ilustrativo. Use o número real do Focus em vez desse exemplo. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao ler o Focus e a dívida"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar a projeção como certeza: o Focus muda toda semana.",
+    "Olhar um único número e ignorar a tendência das últimas semanas.",
+    "Achar que dívida alta, sozinha, define o que vai acontecer com a sua aplicação.",
+    "Tomar decisão de investimento por causa de uma única notícia."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui para frente"
+  },
+  {
+   "type": "p",
+   "text": "Compare o Focus desta semana com o das anteriores: as projeções de IPCA e Selic estão subindo ou caindo? No relatório da dívida, observe a composição por tipo de título. Para quem investe com pouco, a tese segue: ações abaixo de R$ 10, ações de dividendos (BBAS3 e TAEE4) e FIIs populares (MXRF11 e GARE11) pedem estudo de cada ativo, sem recomendação de compra. Veja também [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Focus e dívida pública",
+   "center": "Focus e dívida",
+   "branches": [
+    {
+     "label": "Focus",
+     "items": [
+      "Pesquisa semanal do BC",
+      "Mediana das respostas",
+      "Expectativa, não meta"
+     ]
+    },
+    {
+     "label": "Indicadores",
+     "items": [
+      "IPCA",
+      "Selic",
+      "Dólar",
+      "PIB"
+     ]
+    },
+    {
+     "label": "Dívida federal",
+     "items": [
+      "Títulos públicos",
+      "Relatório mensal do Tesouro",
+      "Composição por indexador"
+     ]
+    },
+    {
+     "label": "Seu bolso",
+     "items": [
+      "Juros e crédito",
+      "Renda fixa",
+      "Poder de compra"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o Boletim Focus?",
+     "a": "É uma pesquisa semanal do Banco Central com instituições financeiras sobre inflação, Selic, dólar e PIB. O boletim traz a mediana das respostas."
+    },
+    {
+     "q": "O Focus é uma previsão do governo?",
+     "a": "Não. É a expectativa do mercado financeiro. A meta de inflação é definida pelo governo e perseguida pelo Banco Central."
+    },
+    {
+     "q": "O que é a dívida pública federal?",
+     "a": "É o total que o governo deve a quem comprou seus títulos, como os do Tesouro Direto."
+    },
+    {
+     "q": "Preciso acompanhar o Focus toda semana?",
+     "a": "Não é obrigatório. Olhar de vez em quando ajuda a entender a tendência de juros e inflação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Quer entender melhor os juros?",
+   "text": "Leia o guia [o que é a Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ],
+ "canva_media_id": "MAHfA2yQbYY"
+}
