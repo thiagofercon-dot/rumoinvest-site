@@ -1,0 +1,191 @@
+{
+ "slug": "penny-stock-e-grupamento-de-acoes-o-que-sao-o-que-muda-para-o-investidor-e-o-caso-da-cvc-cvcb3",
+ "title": "Penny stock e grupamento de ações: o que são, o que muda para o investidor e o caso da CVC (CVCB3)",
+ "subtitle": "Assunto em alta: ações negociadas abaixo de R$ 1,00 e a possibilidade de grupamento. Entenda a regra e veja, em exemplo ilustrativo, que o valor do seu patrimônio não muda na hora.",
+ "category": "educacao",
+ "date": "2026-12-28",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Penny stock e grupamento de ações: entenda o que são, por que a B3 acompanha ações abaixo de R$ 1,00 e o que muda para o investidor. Exemplo em R$ e o caso CVCB3.",
+ "focus_kw": "penny stock grupamento de ações",
+ "tags": [
+  "Penny stock",
+  "Grupamento de ações",
+  "CVCB3",
+  "Ações abaixo de R$ 1",
+  "B3",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "B3: Ofícios e regras para companhias listadas",
+   "url": "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/"
+  },
+  {
+   "t": "CVM: Portal do Investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "CVC (CVCB3) e a regra de penny stock da B3",
+  "ref": "28/12"
+ },
+ "source_doc": "Relatório de Tendências - 28/12 - 12h20 (Drive id 104AVT4Rg54WzljoqVpBfpvFaYdqPKoYH1g_kkGtmcLg)",
+ "source_topic": "CVC (CVCB3) e a regra de penny stock da B3",
+ "image": "assets/covers/penny-stock-e-grupamento-de-acoes-o-que-sao-o-que-muda-para-o-investidor-e-o-cas.jpg",
+ "image_alt": "Sala de embarque de aeroporto ao entardecer com aviões na pista",
+ "body": [
+  {
+   "type": "p",
+   "text": "**Penny stock** é o nome popular para ações de preço muito baixo, em geral abaixo de R$ 1,00 no Brasil. O tema voltou a ser assunto em alta com o caso da **CVC (CVCB3)**, e traz uma dúvida comum: se a empresa fizer um **grupamento de ações**, o investidor perde dinheiro?"
+  },
+  {
+   "type": "h2",
+   "text": "O que é uma ação abaixo de R$ 1,00"
+  },
+  {
+   "type": "p",
+   "text": "A B3 mantém regras para companhias listadas cujas ações ficam por período prolongado cotadas abaixo de R$ 1,00. Nesses casos, a bolsa pode notificar a empresa para que busque o **reenquadramento** da cotação, e uma das alternativas é o grupamento. Os prazos e condições específicos de cada companhia constam nos comunicados oficiais dela e da B3."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/penny-stock-e-grupamento-de-acoes-1.jpg",
+   "alt": "Sala de embarque de aeroporto ao entardecer com aviões na pista"
+  },
+  {
+   "type": "h2",
+   "text": "O que é grupamento de ações"
+  },
+  {
+   "type": "p",
+   "text": "No grupamento, várias ações antigas viram **uma ação nova**, de preço proporcionalmente maior. É o contrário do desdobramento (split). O número de ações que você tem cai, e o preço de cada uma sobe na mesma proporção. Em tese, o **valor total** da sua posição não muda no momento da operação; o que acontece depois depende dos resultados da empresa e do mercado."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: grupamento de 10 para 1 (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo e hipotético** (não representa a CVC nem qualquer proposta real): suponha um grupamento de **10 ações antigas para 1 nova**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Antes",
+      "Depois"
+     ],
+     "rows": [
+      [
+       "Quantidade de ações",
+       "1.000",
+       "100"
+      ],
+      [
+       "Preço por ação",
+       "R$ 0,60",
+       "R$ 6,00"
+      ],
+      [
+       "Valor da posição",
+       "R$ 600,00",
+       "R$ 600,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O valor da posição é o mesmo no instante do grupamento. Se sobrarem frações de ação, elas costumam ser tratadas à parte, conforme o aviso da empresa. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que um preço baixo não diz"
+  },
+  {
+   "type": "p",
+   "text": "Preço baixo não significa ação barata. Uma ação de R$ 0,60 pode valer muito menos do que uma de R$ 60, ou o contrário: o que importa é o **valor da empresa** em relação ao preço pago, suas dívidas e sua geração de caixa. Na tese de ações abaixo de R$ 10, o preço sozinho nunca basta como critério. Veja a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e o guia de [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar em casos assim"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Comunicados e fatos relevantes da empresa, no site de RI e na CVM.",
+    "Endividamento e capacidade de gerar caixa.",
+    "Como a empresa pretende tratar frações de ações em um grupamento.",
+    "Liquidez: quanto da ação é negociado por dia."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: penny stock e grupamento",
+   "center": "Ação abaixo de R$ 1,00",
+   "branches": [
+    {
+     "label": "Regra",
+     "items": [
+      "B3 acompanha cotação",
+      "Empresa pode ser notificada",
+      "Prazo para reenquadrar"
+     ]
+    },
+    {
+     "label": "Grupamento",
+     "items": [
+      "Várias ações viram uma",
+      "Preço sobe, quantidade cai",
+      "Valor total igual na hora"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Preço baixo não é desconto",
+      "Olhar dívida e caixa",
+      "Frações de ações"
+     ]
+    },
+    {
+     "label": "Fontes",
+     "items": [
+      "Fatos relevantes",
+      "CVM",
+      "B3"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é penny stock?",
+     "a": "É uma ação de preço muito baixo, no Brasil geralmente abaixo de R$ 1,00."
+    },
+    {
+     "q": "No grupamento eu perco dinheiro?",
+     "a": "No momento da operação, o valor da posição não muda: menos ações, cada uma mais cara. O resultado futuro depende da empresa e do mercado."
+    },
+    {
+     "q": "Grupamento é o contrário de quê?",
+     "a": "Do desdobramento (split), em que uma ação vira várias, com preço menor."
+    },
+    {
+     "q": "Onde acompanho os comunicados?",
+     "a": "No site de relações com investidores da companhia e no sistema de fatos relevantes da CVM."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Aprenda antes de investir",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Continue em [renda fixa ou renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ]
+}

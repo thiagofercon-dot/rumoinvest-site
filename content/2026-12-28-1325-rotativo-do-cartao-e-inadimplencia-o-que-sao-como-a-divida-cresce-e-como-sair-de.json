@@ -1,0 +1,202 @@
+{
+ "slug": "rotativo-do-cartao-e-inadimplencia-o-que-sao-como-a-divida-cresce-e-como-sair-dela-antes-de-investir",
+ "title": "Rotativo do cartão e inadimplência: o que são, como a dívida cresce e como sair dela antes de investir",
+ "subtitle": "Assunto em alta: o crédito caro volta ao debate. Entenda o que é o rotativo, o que significa inadimplência e como fazer a conta antes de investir.",
+ "category": "educacao",
+ "date": "2026-12-28",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Rotativo do cartão e inadimplência: entenda o que são, como a dívida cresce com juros sobre juros e como priorizar a quitação antes de investir. Exemplo em R$.",
+ "focus_kw": "rotativo do cartão",
+ "tags": [
+  "Rotativo do cartão",
+  "Inadimplência",
+  "Juros do cartão",
+  "Como sair das dívidas",
+  "Educação financeira",
+  "Dívida antes de investir"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Estatísticas monetárias e de crédito",
+   "url": "https://www.bcb.gov.br/estatisticas/historicoestatisticasmonetariascredito"
+  },
+  {
+   "t": "Banco Central do Brasil: Cidadania financeira",
+   "url": "https://www.bcb.gov.br/cidadaniafinanceira"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Inadimplência recorde e rotativo do cartão",
+  "ref": "28/12"
+ },
+ "source_doc": "Relatório de Tendências - 28/12 - 12h20 (Drive id 104AVT4Rg54WzljoqVpBfpvFaYdqPKoYH1g_kkGtmcLg)",
+ "source_topic": "Inadimplência recorde e rotativo do cartão",
+ "image": "assets/covers/rotativo-do-cartao-e-inadimplencia-o-que-sao-como-a-divida-cresce-e-como-sair-de.jpg",
+ "image_alt": "Carteira de couro, chaves e caneca de café sobre mesa de madeira",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **rotativo do cartão de crédito** voltou ao centro das conversas sobre dinheiro. Todo mês o Banco Central divulga estatísticas de crédito, com o saldo do rotativo e a **inadimplência** (atraso de mais de 90 dias). Quando esses números chamam atenção, vale entender o que eles significam para o seu bolso, principalmente para quem está começando a investir."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o rotativo do cartão"
+  },
+  {
+   "type": "p",
+   "text": "É o crédito que o banco concede automaticamente quando você paga **menos que o valor total da fatura**. O saldo que sobra continua devendo e passa a render juros, que estão entre os mais altos do mercado. Parcelar a fatura é outra modalidade, em geral com juros menores, mas ainda caros."
+  },
+  {
+   "type": "h2",
+   "text": "O que é inadimplência"
+  },
+  {
+   "type": "p",
+   "text": "Inadimplência é o atraso no pagamento de uma dívida. Nas estatísticas do Banco Central, o indicador mais usado considera atrasos **acima de 90 dias** sobre o total de crédito. Um índice alto indica que mais famílias e empresas estão com dificuldade de pagar, e isso costuma levar os bancos a cobrar juros maiores para compensar o risco."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/rotativo-do-cartao-e-inadimplencia-1.jpg",
+   "alt": "Carteira de couro, chaves e caneca de café sobre mesa de madeira"
+  },
+  {
+   "type": "h2",
+   "text": "Por que a dívida cresce tão rápido"
+  },
+  {
+   "type": "p",
+   "text": "No rotativo, os juros incidem sobre o saldo que já inclui juros do mês anterior: são **juros compostos**. Por isso a dívida pode crescer muito em poucos meses. A lei atual limita o total cobrado em juros e encargos a **100% do valor original** da dívida, mas chegar perto desse teto já significa pagar quase o dobro. Veja a explicação completa em [juros compostos no cartão](#materia-juros-compostos-no-cartao-por-que-a-divida-do-rotativo-cresce-tao-rapido) e as [regras do CMN para o rotativo](#materia-rotativo-do-cartao-novas-regras-do-cmn-como-sair-da-divida-antes-de-investir)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 1.000 no rotativo (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com taxa hipotética de 12% ao mês** (a taxa real varia por banco e muda ao longo do tempo; consulte a sua fatura). Se você deixar R$ 1.000 no rotativo e não pagar mais nada:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mês",
+      "Cálculo",
+      "Dívida"
+     ],
+     "rows": [
+      [
+       "0",
+       "",
+       "R$ 1.000,00"
+      ],
+      [
+       "1",
+       "R$ 1.000 × 1,12",
+       "R$ 1.120,00"
+      ],
+      [
+       "2",
+       "R$ 1.120 × 1,12",
+       "R$ 1.254,40"
+      ],
+      [
+       "3",
+       "R$ 1.254,40 × 1,12",
+       "R$ 1.404,93"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Em três meses, a dívida hipotética passou de R$ 1.000 para cerca de R$ 1.405. Rentabilidade passada de investimentos não garante resultados futuros, mas os juros do cartão são certos: eles correm contra você."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pagar dívida ou investir? A conta de prioridade"
+  },
+  {
+   "type": "p",
+   "text": "Uma regra de bolso é comparar taxas. Se a dívida cobra bem mais por mês do que qualquer aplicação poderia render, **quitar a dívida tende a ser a decisão de maior efeito** no orçamento. Antes de investir em ações abaixo de R$ 10, ações de dividendos como BBAS3 e TAEE4 ou FIIs como MXRF11 e GARE11, o passo inicial é organizar o caixa. Veja o guia de [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e entenda [o que é a Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Pagar só o mínimo da fatura todos os meses.",
+    "Usar o cartão para pagar outro cartão.",
+    "Não saber a taxa que o banco cobra.",
+    "Investir a reserva enquanto mantém dívida cara."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: rotativo e inadimplência",
+   "center": "Crédito caro",
+   "branches": [
+    {
+     "label": "Rotativo",
+     "items": [
+      "Pagamento menor que a fatura",
+      "Juros sobre juros",
+      "Limite de 100% do valor original"
+     ]
+    },
+    {
+     "label": "Inadimplência",
+     "items": [
+      "Atraso acima de 90 dias",
+      "Indicador do Banco Central"
+     ]
+    },
+    {
+     "label": "Como sair",
+     "items": [
+      "Ver a taxa real",
+      "Negociar ou trocar por crédito mais barato",
+      "Cortar gastos"
+     ]
+    },
+    {
+     "label": "Depois",
+     "items": [
+      "Reserva de emergência",
+      "Começar a investir aos poucos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o rotativo do cartão?",
+     "a": "É o crédito automático usado quando a fatura é paga parcialmente. O saldo restante recebe juros altos."
+    },
+    {
+     "q": "O que significa inadimplência de 90 dias?",
+     "a": "É o indicador de atraso de pagamento acima de 90 dias, divulgado mensalmente pelo Banco Central."
+    },
+    {
+     "q": "Vale investir tendo dívida no cartão?",
+     "a": "Em geral, os juros do cartão superam o que investimentos conservadores rendem, então quitar a dívida costuma vir antes. Cada orçamento exige avaliação individual."
+    },
+    {
+     "q": "Existe limite para os juros do rotativo?",
+     "a": "Sim. Os juros e encargos totais são limitados a 100% do valor original da dívida."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Monte a sua base financeira antes de investir: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
