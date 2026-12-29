@@ -1,0 +1,111 @@
+{
+ "slug": "fechamento-ibovespa-sobe-0-82-a-168-361-pontos-com-petrobras-e-bbas3-dolar-a-r-5-68-e-ultimo-pregao-de-2026-amanha",
+ "capa": "noite",
+ "title": "Fechamento: Ibovespa sobe 0,82% a 168.361 pontos com Petrobras e BBAS3; dólar a R$ 5,68 e último pregão de 2026 amanhã",
+ "subtitle": "Volume de R$ 16,14 bi ficou na metade da média de dezembro; amanhã (30/12) é a data-com de PRIO3, CURY3, B3SA3 e BMGB4.",
+ "category": "mercado",
+ "date": "2026-12-29",
+ "time": "19:00",
+ "sentiment": "Otimista",
+ "meta": "Ibovespa fecha em alta de 0,82% a 168.361 pontos, dólar a R$ 5,68. Veja IGP-M, JCP com exemplo em reais e as datas-com do último pregão de 2026.",
+ "focus_kw": "fechamento Ibovespa hoje",
+ "tags": [
+  "Fechamento",
+  "Ibovespa",
+  "Dólar",
+  "Data-com",
+  "BBAS3",
+  "IFIX",
+  "IGP-M"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  },
+  {
+   "t": "IBGE - PNAD Contínua",
+   "url": "https://www.ibge.gov.br/"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 29/12 - 18h (Drive id 11j4t0pLs2EvJarhscYJrsnn39g4ijad2xVV5I_1Tdj0)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Ibovespa fechou em 168.361,06 pontos (+0,82%), com volume de R$ 16,14 bi; dólar a R$ 5,6778 (-0,03%)",
+  "IGP-M de dezembro +0,43% (6,73% em 2026); desemprego em 5,0%, mínima da série",
+  "Amanhã é o último pregão de 2026, com data-com de PRIO3, CURY3, B3SA3 e BMGB4"
+ ],
+ "image": "assets/covers/fechamento-ibovespa-sobe-0-82-a-168-361-pontos-com-petrobras-e-bbas3-dolar-a-r-5-68-e-ultimo-pregao-de-2026-amanha.jpg",
+ "image_alt": "Mesa com monitores de gráficos em alta, notas de real e skyline de cidade ao anoitecer",
+ "canva_media_id": "MAHfJowzqD8",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Ibovespa fechou em alta de 0,82% nesta terça-feira (29/12)**, aos **168.361,06 pontos**, no penúltimo pregão de 2026. O índice chegou a 168.840,11 pontos na máxima e a 166.998,56 na mínima. Quem puxou foi a **Petrobras (PETR4, +1,15%)**, o **Banco do Brasil (BBAS3, alta de mais de 2%)** após a confirmação de Rossano Maranhão para a presidência do banco, o **Assaí (ASAI3, +3,55%)** e a **CSN (CSNA3, +5,73%)**, com a venda de uma siderúrgica alemã por € 550 milhões."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-ibovespa-sobe-0-82-a-168-361-pontos-com-petrobras-e-bbas3-dolar-a-r-5-68-e-ultimo-pregao-de-2026-amanha-1.jpg",
+   "alt": "Panorama noturno do centro financeiro de São Paulo ao entardecer"
+  },
+  {
+   "type": "h2",
+   "text": "Dia de pouco volume e uma queda forte"
+  },
+  {
+   "type": "p",
+   "text": "O **volume financeiro foi de R$ 16,14 bilhões**, bem abaixo da média diária de dezembro, de R$ 31,36 bilhões. Com poucos negócios, notícias pontuais pesam mais no preço. Foi o caso da **MGLU3**, que chegou a cair 11,22% ao longo do dia após a varejista negar um acordo com a chinesa JD. No câmbio, o **dólar comercial ficou em R$ 5,6778 (-0,03%)**, praticamente estável; a PTAX de venda, taxa de referência do Banco Central, foi de R$ 5,6797."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que é a PTAX?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A PTAX é a taxa média do dólar calculada pelo Banco Central a partir de consultas feitas ao longo do dia. Ela serve de referência para contratos e liquidações. **Exemplo ilustrativo:** se uma conta em dólar de US$ 100 for acertada pela PTAX de R$ 5,68, o valor em reais seria de cerca de R$ 568. A taxa que você vê na casa de câmbio ou no app do banco costuma ser diferente, porque inclui spread e tarifas."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Indicadores do dia: IGP-M e emprego"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**IGP-M de dezembro:** alta de **0,43%**, fechando 2026 em **6,73%**. O índice corrige muitos contratos de aluguel. **Exemplo ilustrativo:** um aluguel de R$ 1.000, corrigido integralmente por 6,73%, iria a cerca de R$ 1.067, salvo negociação entre as partes.",
+    "**Emprego:** a taxa de desemprego da PNAD Contínua ficou em **5,0%**, a menor da série histórica.",
+    "**Juros:** a Selic segue em **13,75% ao ano**, e o DI para janeiro de 2028 ficou em 13,475%."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Data-com de amanhã e o imposto sobre o JCP"
+  },
+  {
+   "type": "p",
+   "text": "Amanhã (30/12) é o **último pregão de 2026** e também a **data-com** de PRIO3 (dividendo de R$ 1,456 por ação, pagamento em 21/01/2027), CURY3, B3SA3, PLPL3, EQTL3 e BMGB4 (JCP de R$ 0,30, ação abaixo de R$ 10). Hoje encerrou a data-com de ABCB4, BRSR6 e BRST3 (JCP de R$ 0,07, também abaixo de R$ 10). Lembre que o **dia seguinte à data-com** costuma abrir com a cotação descontada do provento."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-ibovespa-sobe-0-82-a-168-361-pontos-com-petrobras-e-bbas3-dolar-a-r-5-68-e-ultimo-pregao-de-2026-amanha-2.jpg",
+   "alt": "Galpão logístico e torres corporativas iluminadas ao entardecer"
+  },
+  {
+   "type": "p",
+   "text": "Desde janeiro de 2026, o **JCP tem retenção de 17,5% de IR na fonte**. **Exemplo ilustrativo:** de R$ 100,00 brutos de JCP, caem R$ 82,50 na conta. Se esse valor só for pago daqui a um ano, com a Selic em 13,75%, equivale a cerca de R$ 72,53 hoje. Por isso vale olhar o tipo de provento e a data de pagamento, não só o valor."
+  },
+  {
+   "type": "h2",
+   "text": "FIIs e cripto"
+  },
+  {
+   "type": "p",
+   "text": "O **IFIX**, índice dos fundos imobiliários, está em **3.607,95 pontos**. Entre os fundos de referência, **HGLG11** a R$ 147,80, **KNCR11** entre R$ 103,77 e R$ 104,61, **BTLG11** a R$ 97,64 e **KNIP11** a R$ 88,48. O **BTLG11** encerrou em 28/12 a apuração de uma consulta de R$ 798,5 milhões, e os gestores devem divulgar rendimentos de **MXRF11, HGLG11 e KNRI11** até amanhã. No mercado cripto, o **bitcoin** valia cerca de **R$ 272,3 mil** às 18h21, em queda de 2,18%, com o índice de medo e ganância em 12 (medo extremo)."
+  },
+  {
+   "type": "callout",
+   "text": "**Termômetro de humor: Otimista, com cautela.** A alta veio com volume fraco, típico de fim de ano. A B3 fecha em 31/12 e 01/01 e reabre em 04/01/2027. Conteúdo informativo e educativo: não é recomendação de compra ou venda, e rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
