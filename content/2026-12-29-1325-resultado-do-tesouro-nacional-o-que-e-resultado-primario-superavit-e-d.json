@@ -1,0 +1,185 @@
+{
+ "slug": "resultado-do-tesouro-nacional-o-que-e-resultado-primario-superavit-e-deficit-e-por-que-mexe-com-juros-e-dolar",
+ "title": "Resultado do Tesouro Nacional: o que é resultado primário, superávit e déficit e por que mexe com juros e dólar",
+ "subtitle": "Assunto em alta: o governo divulga hoje o Resultado do Tesouro. Entenda, em linguagem simples, o que os números significam para o seu bolso e para o mercado.",
+ "category": "educacao",
+ "date": "2026-12-29",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Resultado do Tesouro Nacional: entenda o que é resultado primário, superávit e déficit e por que as contas públicas influenciam juros, dólar e a Bolsa.",
+ "focus_kw": "Resultado do Tesouro Nacional",
+ "tags": [
+  "Resultado do Tesouro Nacional",
+  "Resultado primário",
+  "Superávit e déficit",
+  "Contas públicas",
+  "Juros e dólar",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Ministério da Fazenda: aviso de pauta, Resultado do Tesouro Nacional (29/12/2026)",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/avisos-de-pauta/2026/dezembro/resultado-do-tesouro-nacional-sera-divulgado-nesta-terca-feira-29-12"
+  },
+  {
+   "t": "Tesouro Transparente: Resultado do Tesouro Nacional",
+   "url": "https://www.tesourotransparente.gov.br/"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Resultado do Tesouro Nacional (nov/2026)",
+  "ref": "29/12"
+ },
+ "source_doc": "Relatório de Tendências - 29/12 - 12h20 (Drive id 10kAsxdh7djTSguLmj1hBvHD7WIW4GHFWPdSiNF2LdsE)",
+ "source_topic": "Resultado do Tesouro Nacional (nov/2026)",
+ "image": "assets/covers/resultado-do-tesouro-nacional-o-que-e-resultado-primario-superavit-e-deficit-e-por-que-mexe-com-juros-e-dolar.jpg",
+ "image_alt": "Fachada moderna de prédio público ao entardecer com calculadora em primeiro plano",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Resultado do Tesouro Nacional** é um dos assuntos em alta desta terça (29/12): o Ministério da Fazenda divulga hoje, à tarde, o dado referente a novembro de 2026, com entrevista coletiva. Parece coisa de especialista, mas o número ajuda a entender por que **juros, dólar e Bolsa** reagem às contas do governo. Aqui está o guia em 5 minutos."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o resultado primário"
+  },
+  {
+   "type": "p",
+   "text": "O **resultado primário** compara o que o governo central arrecadou (impostos e outras receitas) com o que gastou em despesas do dia a dia, **sem contar os juros da dívida**. Se arrecadou mais do que gastou, há **superávit primário**. Se gastou mais, há **déficit primário**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/resultado-do-tesouro-nacional-o-que-e-resultado-primario-superavit-e-deficit-e-por-que-mexe-com-juros-e-dolar-1.jpg",
+   "alt": "Pessoas caminhando em boulevard comercial arborizado em São Paulo"
+  },
+  {
+   "type": "h2",
+   "text": "Por que os juros ficam de fora"
+  },
+  {
+   "type": "p",
+   "text": "Porque o objetivo do indicador é mostrar se as contas do governo fecham antes de pagar a dívida acumulada. É como olhar o orçamento da sua casa antes de pagar as prestações antigas: diz se a rotina cabe no que entra."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o orçamento de uma família (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com números hipotéticos.** Uma família recebe R$ 5.000 por mês e gasta R$ 4.600 com despesas do dia a dia, sem contar a parcela de um empréstimo antigo. Sobram R$ 400: é o equivalente a um superávit primário. Se gastasse R$ 5.300, faltariam R$ 300: um déficit primário, que precisaria ser coberto com mais dívida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação (hipotética)",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Receita R$ 5.000 e despesa R$ 4.600",
+       "Superávit de R$ 400"
+      ],
+      [
+       "Receita R$ 5.000 e despesa R$ 5.300",
+       "Déficit de R$ 300"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que o mercado acompanha"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dívida pública:** déficits tendem a aumentar a necessidade de o governo se endividar, o que pode pressionar os juros dos títulos.",
+    "**Juros e Selic:** contas públicas mais frágeis podem tornar o combate à inflação mais difícil. Entenda a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes).",
+    "**Dólar:** a percepção de risco fiscal pode influenciar o câmbio.",
+    "**Bolsa:** juros mais altos costumam pesar sobre ações, principalmente de empresas endividadas. O efeito varia caso a caso."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Ele também aparece nas conversas sobre os indicadores do dia, como mostra o texto sobre [IGP-M, PNAD e Resultado do Tesouro](#materia-igp-m-pnad-e-resultado-do-tesouro-o-que-sao-os-indicadores-de-hoje-e-como-ler-cada-um). Lembre: um dado isolado não define tendência, e o mercado costuma comparar o número com as expectativas."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que um único mês define a situação fiscal do ano.",
+    "Confundir resultado primário com resultado nominal, que inclui os juros da dívida.",
+    "Tomar decisão de investimento só pela manchete do dia."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Resultado do Tesouro",
+   "center": "Contas públicas",
+   "branches": [
+    {
+     "label": "Resultado primário",
+     "items": [
+      "Receitas menos despesas",
+      "Sem juros da dívida"
+     ]
+    },
+    {
+     "label": "Superávit ou déficit",
+     "items": [
+      "Superávit: sobra",
+      "Déficit: falta"
+     ]
+    },
+    {
+     "label": "Efeitos",
+     "items": [
+      "Juros",
+      "Dólar",
+      "Bolsa"
+     ]
+    },
+    {
+     "label": "Como acompanhar",
+     "items": [
+      "Fazenda",
+      "Tesouro Transparente"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o Resultado do Tesouro Nacional?",
+     "a": "É o balanço mensal das receitas e despesas do governo central, divulgado pelo Tesouro Nacional e pelo Ministério da Fazenda."
+    },
+    {
+     "q": "Superávit é sempre bom e déficit sempre ruim?",
+     "a": "Em geral, superávit ajuda a reduzir a necessidade de dívida, mas o contexto importa, como investimentos e metas fiscais definidas."
+    },
+    {
+     "q": "Onde consultar os dados oficiais?",
+     "a": "No site do Tesouro Transparente e nos comunicados do Ministério da Fazenda."
+    },
+    {
+     "q": "Isso afeta o meu investimento em renda fixa?",
+     "a": "Pode afetar as taxas dos títulos públicos e, por consequência, de outros papéis. Veja também [o que o FGC cobre](#materia-fgc-em-cdb-lci-e-lca-como-funciona-o-limite-de-r-250-mil-e-o-que-nao-e-coberto) em CDB, LCI e LCA. Este texto é educativo e não é recomendação."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Entenda o contexto dos juros no guia [o que é a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ],
+ "canva_media_id": "MAHfIL0TVYc"
+}

@@ -1,0 +1,233 @@
+{
+ "slug": "calendario-do-inss-e-concursos-que-fecham-inscricao-como-organizar-o-orcamento-da-virada-do-ano",
+ "title": "Calendário do INSS e concursos com inscrição aberta: como organizar o orçamento na virada do ano",
+ "subtitle": "Assunto em alta: o INSS paga hoje o final 4 e dezenas de concursos encerram inscrições até 31/12. Veja como ler o calendário e planejar o dinheiro.",
+ "category": "educacao",
+ "date": "2026-12-29",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Calendário do INSS: entenda como ler as datas por final de benefício e como planejar o orçamento e os custos de concursos na virada do ano. Exemplo em R$.",
+ "focus_kw": "calendário do INSS",
+ "tags": [
+  "Calendário do INSS",
+  "Pagamento INSS dezembro",
+  "Concursos 2027",
+  "Orçamento familiar",
+  "Planejamento financeiro",
+  "Educação financeira"
+ ],
+ "sources": [
+  {
+   "t": "Gov.br: INSS, calendário de pagamentos",
+   "url": "https://www.gov.br/inss/pt-br"
+  },
+  {
+   "t": "Banco Central do Brasil: Cidadania financeira",
+   "url": "https://www.bcb.gov.br/cidadaniafinanceira"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "INSS final 4 e mais de 50 concursos fechando prazo",
+  "ref": "29/12"
+ },
+ "source_doc": "Relatório de Tendências - 29/12 - 12h20 (Drive id 10kAsxdh7djTSguLmj1hBvHD7WIW4GHFWPdSiNF2LdsE)",
+ "source_topic": "INSS final 4 e concursos fechando prazo",
+ "image": "assets/covers/calendario-do-inss-e-concursos-que-fecham-inscricao-como-organizar-o-orcamento-da-virada-do-ano.jpg",
+ "image_alt": "Cartão genérico, notebook e agenda aberta sobre mesa de escritório",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **calendário do INSS** é um dos assuntos em alta desta terça (29/12): hoje é dia de pagamento para beneficiários de até um salário mínimo com **final de benefício 4**. Ao mesmo tempo, **54 concursos públicos** encerram inscrições entre 28 e 31/12, segundo levantamento divulgado. Saber ler datas e planejar custos evita sustos no começo de 2027."
+  },
+  {
+   "type": "h2",
+   "text": "Como ler o calendário do INSS"
+  },
+  {
+   "type": "p",
+   "text": "O pagamento é organizado pelo **final do número do benefício** (sem contar o dígito depois do traço) e pelo valor recebido. Para quem recebe **até um salário mínimo**, o calendário de dezembro de 2026 divulgado pelo governo é este:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Final do benefício",
+    "Data de pagamento"
+   ],
+   "rows": [
+    [
+     "1",
+     "22/12"
+    ],
+    [
+     "2",
+     "23/12"
+    ],
+    [
+     "3",
+     "28/12"
+    ],
+    [
+     "4",
+     "29/12"
+    ],
+    [
+     "5",
+     "30/12"
+    ],
+    [
+     "6",
+     "04/01/2027"
+    ],
+    [
+     "7",
+     "05/01/2027"
+    ],
+    [
+     "8",
+     "06/01/2027"
+    ],
+    [
+     "9",
+     "07/01/2027"
+    ],
+    [
+     "0",
+     "08/01/2027"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Quem recebe **acima de um salário mínimo** começa a ser pago em 4 de janeiro, com previsão de encerramento em 8 de janeiro. Dúvidas sobre o número do benefício podem ser tiradas no aplicativo Meu INSS ou pelo telefone 135."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/calendario-do-inss-e-concursos-que-fecham-inscricao-como-organizar-o-orcamento-da-virada-do-ano-1.jpg",
+   "alt": "Jovem profissional observando o horizonte urbano pela janela com uma caneca na mão"
+  },
+  {
+   "type": "h2",
+   "text": "Por que a data importa para o orçamento"
+  },
+  {
+   "type": "p",
+   "text": "Quando o dinheiro entra em um dia e as contas vencem em outro, o descompasso vira **cheque especial ou rotativo**, que cobram juros altos. Uma boa prática é listar as contas fixas por data de vencimento e comparar com o dia em que a renda cai. Vencimentos antes do pagamento podem, em muitos casos, ser remarcados junto à empresa."
+  },
+  {
+   "type": "h2",
+   "text": "Concursos: planeje o custo antes de se inscrever"
+  },
+  {
+   "type": "p",
+   "text": "O levantamento divulgado cita ainda um radar de **8,1 mil vagas para 2027**. Antes de se inscrever, some os custos: taxa de inscrição, material de estudo, deslocamento para a prova. Cada edital informa sua taxa e as datas oficiais, então confira sempre o edital do concurso de interesse."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: orçamento de concursos (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com números hipotéticos.** Suponha que você pretenda prestar 3 concursos, com taxa de R$ 100 cada, e gaste R$ 150 em material. O custo total é R$ 450. Se separar R$ 75 por mês, em 6 meses você terá R$ 450 sem recorrer a dívida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item (hipotético)",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "3 inscrições de R$ 100",
+       "R$ 300"
+      ],
+      [
+       "Material de estudo",
+       "R$ 150"
+      ],
+      [
+       "Total",
+       "R$ 450"
+      ],
+      [
+       "Guardando por mês",
+       "R$ 75 x 6 meses"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Não anotar a data de pagamento e as datas de vencimento no mesmo calendário.",
+    "Pagar inscrição de concurso no cartão e entrar no rotativo.",
+    "Inscrever-se em vários concursos sem avaliar se há tempo para estudar.",
+    "Gastar a reserva antes do fim do mês. Veja [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: calendário e orçamento",
+   "center": "Organizar a virada",
+   "branches": [
+    {
+     "label": "INSS",
+     "items": [
+      "Final do benefício",
+      "Até 1 salário mínimo: 22/12 a 08/01",
+      "Acima: 04 a 08/01"
+     ]
+    },
+    {
+     "label": "Concursos",
+     "items": [
+      "54 encerram até 31/12",
+      "Ler o edital",
+      "Somar custos"
+     ]
+    },
+    {
+     "label": "Orçamento",
+     "items": [
+      "Contas por data",
+      "Evitar juros",
+      "Reserva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando o INSS paga o final 4?",
+     "a": "Para quem recebe até um salário mínimo, o final 4 é pago em 29/12. O final 5 recebe em 30/12 e o final 6 em 04/01/2027."
+    },
+    {
+     "q": "Como saber o final do meu benefício?",
+     "a": "É o último número antes do traço no número do benefício, sem contar o dígito verificador. Consulte o Meu INSS ou ligue para o 135."
+    },
+    {
+     "q": "Quem ganha mais de um salário mínimo recebe quando?",
+     "a": "Os pagamentos começam em 04/01/2027 e vão até 08/01, conforme o final do benefício."
+    },
+    {
+     "q": "Onde ver as regras de cada concurso?",
+     "a": "No edital oficial de cada concurso, que traz taxa, datas e vagas."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Próximo passo",
+   "text": "Organize o básico antes de investir: leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e veja o que é [a taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ],
+ "canva_media_id": "MAHfIO0TNtg"
+}
