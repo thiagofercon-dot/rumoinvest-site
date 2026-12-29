@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "28/12/2026 19:40",
+ "updated": "29/12/2026 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -27,17 +27,22 @@
    "nome": "Europa",
    "itens": [
     {
+     "t": "FTSE 100 (Londres)",
+     "p": "10.945,47",
+     "v": 0.07
+    },
+    {
      "t": "DAX (Frankfurt)",
-     "p": "26.442,09",
-     "v": 0.52
+     "p": "26.513,73",
+     "v": 0.22
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.401,16",
-     "v": 0.23
+     "p": "8.396,09",
+     "v": -0.06
     }
    ],
-   "fechamento": "28/12/2026"
+   "fechamento": "29/12/2026"
   },
   {
    "nome": "Ásia",
@@ -88,14 +93,19 @@
    "data": "28/12/2026"
   },
   {
-   "title": "Estadão Conteúdo (via Tribuna do Sertão): Bolsas europeias fecham em alta; Londres não opera e Lisboa recua",
-   "url": "https://www.tribunadosertao.com.br/geral/2026/12/28/1054523-bolsas-europeias-fecham-em-alta-londres-nao-opera-e-lisboa-recua",
-   "data": "28/12/2026"
+   "title": "Estadão Conteúdo (via InfoMoney): Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
+   "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-mistas-em-meio-a-tensoes-geopoliticas-e-expectativa-pelo-fed/",
+   "data": "29/12/2026"
   },
   {
-   "title": "El Fondo: European stock indexes finish higher in light trading",
-   "url": "https://www.el-fondo.com/en/news/european-stock-indexes-finish-higher-in-light-trading",
-   "data": "28/12/2026"
+   "title": "SpaceMoney: Praças europeias encerram divididas de olho na ata do Fed",
+   "url": "https://www.spacemoney.com.br/economia/exterior/pracas-europeias-fecham-divididas-ata-fed",
+   "data": "29/12/2026"
+  },
+  {
+   "title": "AVNews: DAX sobe 0,22% e Europa fecha mista: o risco que vem dos Treasuries",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/dax-sobe-022-e-europa-fecha-mista-o-risco-que-vem-dos-treasuries",
+   "data": "29/12/2026"
   }
  ]
 }
