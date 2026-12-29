@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "29/12/2026 14:45",
+ "updated": "29/12/2026 19:40",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.418,97",
-     "v": -0.16
+     "p": "7.393,40",
+     "v": -0.34
     },
     {
      "t": "Dow Jones",
-     "p": "50.481,92",
-     "v": -0.11
+     "p": "50.455,94",
+     "v": -0.05
     },
     {
      "t": "Nasdaq",
-     "p": "25.090,63",
-     "v": -0.38
+     "p": "24.936,33",
+     "v": -0.61
     }
    ],
-   "fechamento": "28/12/2026"
+   "fechamento": "29/12/2026"
   },
   {
    "nome": "Europa",
@@ -73,6 +73,11 @@
  ],
  "fontes": [
   {
+   "title": "AP (via Yahoo Finance): How major US stock indexes fared Tuesday 12/29/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+   "data": "29/12/2026"
+  },
+  {
    "title": "Dow Jones Newswires (via DGABC): Bolsas da Ásia fecham em baixa com temor de restrições dos EUA a chips para China",
    "url": "https://www.dgabc.com.br/Noticia/4376563/bolsas-da-asia-fecham-em-baixa-com-temor-de-restricoes-dos-eua-a-chips-para-china",
    "data": "28/12/2026"
@@ -85,11 +90,6 @@
   {
    "title": "The Standard (Hong Kong): Hong Kong tech stocks slide as trading resumes after Christmas holiday",
    "url": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
-   "data": "28/12/2026"
-  },
-  {
-   "title": "AP (via Yahoo Finance): How major US stock indexes fared Monday 12/28/2026",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
    "data": "28/12/2026"
   },
   {
