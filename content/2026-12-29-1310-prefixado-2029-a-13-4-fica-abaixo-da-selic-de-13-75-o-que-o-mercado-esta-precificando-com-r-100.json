@@ -1,0 +1,190 @@
+{
+ "slug": "prefixado-2029-a-13-4-fica-abaixo-da-selic-de-13-75-o-que-o-mercado-esta-precificando-com-r-100",
+ "capa": "dia",
+ "title": "Prefixado 2029 a 13,4% fica abaixo da Selic de 13,75%: o que o mercado está precificando, com R$ 100",
+ "subtitle": "O Tesouro Prefixado 2029 pagava cerca de 13,4% ao ano em 28/12, menos que a Selic atual. Entenda por que isso acontece e o que muda para quem compara taxa travada e Tesouro Selic.",
+ "category": "renda-fixa",
+ "date": "2026-12-29",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Tesouro Prefixado 2029 abaixo da Selic de 13,75%: entenda o que o mercado precifica, o ponto de equilíbrio e a conta ilustrativa com R$ 100.",
+ "focus_kw": "Tesouro Prefixado 2029 abaixo da Selic",
+ "tags": [
+  "Tesouro Prefixado 2029",
+  "Selic 13,75%",
+  "Tesouro Selic",
+  "Taxa prefixada",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Direto: preços e taxas dos títulos públicos",
+   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
+  },
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Lei nº 11.033/2004: tributação dos rendimentos de renda fixa",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (Relatório de Mercado de 29/12 12h do Drive, id 1AaEtl6LRLih1YAACDmqdUZ96bZ61aqVqTSxANWecLnk, sem seção de renda fixa; taxas do Tesouro Direto de 28/12 e Focus de 21/12 conferidos em mais de uma fonte)",
+ "source_topic": "Tesouro Prefixado 2029 (cerca de 13,4% ao ano em 28/12) abaixo da Selic de 13,75%: expectativa de queda de juros, ponto de equilíbrio e R$ 100 ilustrativos",
+ "resumo": [
+  "O Tesouro Prefixado 2029 pagava cerca de 13,4% ao ano em 28/12, abaixo da meta Selic de 13,75%",
+  "A diferença reflete a expectativa do mercado de Selic menor nos próximos anos: o Focus de 21/12 projeta 12,75% no fim de 2027",
+  "Se a Selic média ficar acima da taxa travada, o Tesouro Selic rende mais; se ficar abaixo, o prefixado rende mais"
+ ],
+ "image": "assets/covers/prefixado-2029-a-13-4-fica-abaixo-da-selic-de-13-75-o-que-o-mercado-esta-precificando-com-r-100.jpg",
+ "image_alt": "Mão segurando um smartphone ao lado de notas de real e um calendário de mesa",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Tesouro Prefixado 2029** pagava cerca de **13,4% ao ano** na compra em 28/12, segundo os preços e taxas publicados pelo Tesouro Direto. É um número menor que a **Selic de 13,75% ao ano**, mantida pelo Copom em 8 e 9 de dezembro. Para quem está começando, parece estranho: por que travar uma taxa menor que a do Tesouro Selic?"
+  },
+  {
+   "type": "h2",
+   "text": "O que a taxa prefixada está dizendo"
+  },
+  {
+   "type": "p",
+   "text": "A taxa do prefixado não é um palpite sobre hoje, e sim uma média do que o mercado espera para a Selic até o vencimento (1º de janeiro de 2029). Se os investidores acreditam que os juros vão cair, a taxa travada hoje fica abaixo da Selic atual. O Boletim Focus de 21/12 ajuda a entender essa lógica: a mediana para a Selic no fim de 2027 caiu de 13% para **12,75% ao ano**, e as de 2028 e 2029 são de 11% e 10,50%."
+  },
+  {
+   "type": "p",
+   "text": "Atenção: a taxa varia ao longo do dia. Em 28/12, duas páginas que reproduzem os dados do Tesouro mostravam **13,47%** (manhã) e **13,40%** (15h21) para esse título. Por isso, confira sempre a taxa do momento no site do Tesouro Direto antes de qualquer decisão."
+  },
+  {
+   "type": "h2",
+   "text": "O ponto de equilíbrio entre prefixado e Selic"
+  },
+  {
+   "type": "p",
+   "text": "Existe uma conta simples para comparar: o prefixado vence o Tesouro Selic se a Selic média até 2029 ficar **abaixo** da taxa travada (cerca de 13,4%), e perde se ficar **acima**. Ninguém sabe qual será a média, e é isso que torna a escolha uma questão de cenário, não de certeza. Veja também como o mercado compara [prefixado e Selic em 13,75%](#tesouro-prefixado-2029-paga-13-75-igual-a-selic-qual-a-diferenca) e [prefixado e IPCA+](#prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta com R$ 100 (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Considere R$ 100 aplicados por cerca de 2 anos, até o vencimento do título. Os valores abaixo são **brutos**, sem Imposto de Renda, sem taxa de custódia e sem o pequeno acréscimo que o Tesouro Selic paga sobre a Selic. São contas ilustrativas, não previsões:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário",
+      "Taxa usada por ano",
+      "R$ 100 viram (bruto)"
+     ],
+     "rows": [
+      [
+       "Prefixado 2029 travado",
+       "13,40%",
+       "R$ 128,60"
+      ],
+      [
+       "Selic fica em 13,75% todo o período",
+       "13,75%",
+       "R$ 129,39"
+      ],
+      [
+       "Selic média de 12,5% no período",
+       "12,50%",
+       "R$ 126,56"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na comparação, o Tesouro Selic ganha por pouco se a Selic ficar parada em 13,75%, e perde se os juros caírem como o Focus projeta. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que mais pesa na decisão"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prazo:** o prefixado só entrega a taxa contratada se for levado até o vencimento.",
+    "**Marcação a mercado:** vender antes pode render menos (ou mais) que o contratado, porque o preço oscila com as taxas.",
+    "**Imposto:** o Imposto de Renda é regressivo e depende do prazo, conforme a Lei 11.033/2004.",
+    "**Objetivo:** reserva de emergência costuma pedir liquidez; prazos longos pedem outro tipo de planejamento."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: prefixado abaixo da Selic",
+   "center": "Prefixado 2029 < Selic",
+   "branches": [
+    {
+     "label": "Por que acontece",
+     "items": [
+      "Mercado espera juros menores",
+      "Focus: Selic 12,75% em 2027"
+     ]
+    },
+    {
+     "label": "Prefixado",
+     "items": [
+      "Taxa travada na compra",
+      "Preço oscila antes do prazo"
+     ]
+    },
+    {
+     "label": "Tesouro Selic",
+     "items": [
+      "Acompanha a Selic",
+      "Menor oscilação de preço"
+     ]
+    },
+    {
+     "label": "Equilíbrio",
+     "items": [
+      "Selic média acima: Selic rende mais",
+      "Selic média abaixo: prefixado rende mais"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Este conteúdo é educativo e não recomenda a compra de nenhum título. As taxas mudam ao longo do dia e os números do exemplo são ilustrativos. Para entender a decisão do Copom, veja o [Focus de 21/12 e o que muda na renda fixa](#focus-de-21-12-selic-de-2027-cai-a-12-75-e-ipca-de-2027-sobe-a-5-38-o-que-muda-na-renda-fixa-com-r-100)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Por que o prefixado pode pagar menos que a Selic?",
+     "a": "Porque a taxa reflete a expectativa do mercado para os juros até o vencimento. Se a expectativa é de queda, a taxa travada hoje fica abaixo da Selic atual."
+    },
+    {
+     "q": "Quando o Tesouro Selic rende mais que o prefixado?",
+     "a": "Quando a Selic média até o vencimento fica acima da taxa travada no prefixado."
+    },
+    {
+     "q": "Posso vender o prefixado antes de 2029?",
+     "a": "Pode, mas o preço varia com as taxas de mercado e o valor recebido pode ser menor ou maior que o esperado na compra."
+    },
+    {
+     "q": "Quanto de Imposto de Renda incide?",
+     "a": "A alíquota é regressiva conforme o prazo, segundo a Lei 11.033/2004. Confira a tabela vigente."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Compare também [prefixado e IPCA+](#prefixado-ou-ipca-a-inflacao-que-faz-os-dois-empatarem) e veja como o mercado lê a Selic no [Focus](#focus-de-21-12-selic-de-2027-cai-a-12-75-e-ipca-de-2027-sobe-a-5-38-o-que-muda-na-renda-fixa-com-r-100)."
+  }
+ ]
+}
