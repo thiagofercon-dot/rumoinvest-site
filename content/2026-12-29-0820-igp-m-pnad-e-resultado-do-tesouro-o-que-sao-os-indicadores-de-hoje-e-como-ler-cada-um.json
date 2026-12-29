@@ -1,0 +1,198 @@
+{
+ "slug": "igp-m-pnad-e-resultado-do-tesouro-o-que-sao-os-indicadores-de-hoje-e-como-ler-cada-um",
+ "title": "IGP-M, PNAD e resultado do Tesouro: o que são os indicadores de hoje e como ler cada um",
+ "subtitle": "Três números saem na mesma manhã e mexem com aluguel, emprego e juros. Entenda, em 5 minutos, o que cada um mede e o que não mede.",
+ "category": "educacao",
+ "date": "2026-12-29",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "IGP-M, PNAD Contínua e resultado do Tesouro Nacional: entenda o que cada indicador mede e como eles se ligam a aluguel, emprego, Selic e renda fixa.",
+ "focus_kw": "IGP-M PNAD resultado do Tesouro",
+ "tags": [
+  "IGP-M",
+  "PNAD Contínua",
+  "Resultado do Tesouro",
+  "Selic",
+  "Renda fixa 2027"
+ ],
+ "sources": [
+  {
+   "t": "IBGE: PNAD Contínua",
+   "url": "https://www.ibge.gov.br/"
+  },
+  {
+   "t": "Tesouro Nacional: Tesouro Transparente",
+   "url": "https://www.tesourotransparente.gov.br/"
+  },
+  {
+   "t": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "IGP-M, PNAD e contas públicas (29/12)",
+  "ref": "29/12"
+ },
+ "source_doc": "Relatório de Tendências - 29/12 - 07h20 (Drive id 1ApnujR0lt5HFeC7birk5TDPPRR05mscfBwEVyrrH3Rg)",
+ "source_topic": "IGP-M, PNAD e Contas Públicas Hoje (29/12)",
+ "image": "assets/covers/igp-m-pnad-e-resultado-do-tesouro-o-que-sao-os-indicadores-de-hoje-e-como-ler-cada-um.jpg",
+ "image_alt": "Prancheta com gráficos, calculadora, notas de real e xícara de café sobre mesa de escritório",
+ "canva_media_id": "MAHfG-Oa8k8",
+ "body": [
+  {
+   "type": "p",
+   "text": "A agenda desta terça-feira (29/12) reúne o **IGP-M de dezembro**, a **PNAD Contínua** e o **resultado do Tesouro Nacional**. São três indicadores diferentes, e cada um conta uma parte da história da economia. Aqui vai um guia simples para ler cada um, sem previsões e sem recomendar investimentos."
+  },
+  {
+   "type": "h2",
+   "text": "IGP-M: o índice que reajusta aluguéis"
+  },
+  {
+   "type": "p",
+   "text": "O IGP-M é um índice de preços calculado pela FGV. Ele aparece em muitos **contratos de aluguel** como referência de reajuste, por isso interessa a inquilinos, proprietários e quem estuda FIIs. Importante: nem todo contrato usa o IGP-M; veja o que está escrito no seu."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/igp-m-pnad-e-resultado-do-tesouro-o-que-sao-os-indicadores-de-hoje-e-como-ler-cada-um-1.jpg",
+   "alt": "Prédio do Banco Central em Brasília ao amanhecer, refletido em espelho d'água"
+  },
+  {
+   "type": "h2",
+   "text": "PNAD Contínua: a taxa de desocupação"
+  },
+  {
+   "type": "p",
+   "text": "A PNAD Contínua, do IBGE, mede a **taxa de desocupação**, isto é, a parcela da força de trabalho que procura emprego e não encontra. Segundo as projeções de mercado divulgadas para hoje, a expectativa ficava entre 5,0% e 5,1%. É uma projeção; vale conferir o número oficial no IBGE. Emprego e renda influenciam consumo e, por tabela, a inflação."
+  },
+  {
+   "type": "h2",
+   "text": "Resultado do Tesouro: as contas do governo"
+  },
+  {
+   "type": "p",
+   "text": "O resultado do Tesouro Nacional mostra se o governo central arrecadou mais ou menos do que gastou no período. A projeção de mercado citada para hoje era de **déficit de R$ 9,517 bilhões**, número que também deve ser conferido no Tesouro Transparente. Contas públicas pesam nos juros que o governo precisa pagar."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o IGP-M no aluguel (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, com índice hipotético:** imagine um aluguel de **R$ 2.000** com reajuste anual de 5%:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Cálculo",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Aluguel atual",
+       "",
+       "R$ 2.000,00"
+      ],
+      [
+       "Reajuste hipotético",
+       "R$ 2.000 × 0,05",
+       "R$ 100,00"
+      ],
+      [
+       "Novo aluguel",
+       "R$ 2.000 + R$ 100",
+       "R$ 2.100,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O percentual é apenas ilustrativo; use o índice real e as regras do seu contrato."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como esses números se conectam à renda fixa"
+  },
+  {
+   "type": "p",
+   "text": "Inflação, emprego e contas públicas entram no debate sobre a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes), hoje em 13,75% ao ano. Isso afeta o rendimento da [renda fixa](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona). Para o iniciante, o ganho está em **entender o cenário**, não em tentar adivinhar o próximo número."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao ler indicadores"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tratar projeção como resultado final.",
+    "Olhar um único dado e ignorar a tendência dos meses.",
+    "Decidir investimento por uma única notícia."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: indicadores do dia",
+   "center": "Indicadores",
+   "branches": [
+    {
+     "label": "IGP-M",
+     "items": [
+      "Preços",
+      "Reajuste de aluguel"
+     ]
+    },
+    {
+     "label": "PNAD",
+     "items": [
+      "Desocupação",
+      "Renda e consumo"
+     ]
+    },
+    {
+     "label": "Tesouro",
+     "items": [
+      "Receitas e gastos",
+      "Resultado primário"
+     ]
+    },
+    {
+     "label": "Efeito",
+     "items": [
+      "Selic",
+      "Renda fixa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o IGP-M?",
+     "a": "Um índice de preços da FGV usado como referência em alguns contratos de aluguel."
+    },
+    {
+     "q": "O que a PNAD mede?",
+     "a": "A taxa de desocupação e outros dados do mercado de trabalho, pelo IBGE."
+    },
+    {
+     "q": "Déficit do Tesouro é ruim?",
+     "a": "Depende do tamanho e da duração. Ele indica que o governo gastou mais do que arrecadou no período."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e não indica compra ou venda."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [o que é a Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}

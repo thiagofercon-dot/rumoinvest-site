@@ -1,0 +1,194 @@
+{
+ "slug": "concurso-do-bacen-como-planejar-o-primeiro-salario-e-o-que-fazer-com-o-dinheiro-apos-a-aprovacao",
+ "title": "Concurso do Bacen: como planejar o primeiro salário e o que fazer com o dinheiro após a aprovação",
+ "subtitle": "O edital do Banco Central colocou o tema em alta. Entenda, em 5 minutos, como organizar um salário maior sem deixar o padrão de vida correr na frente.",
+ "category": "educacao",
+ "date": "2026-12-29",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Concurso Bacen: veja como planejar o primeiro salário, montar a reserva de emergência e entender renda fixa e renda variável, com exemplo em R$. Guia simples.",
+ "focus_kw": "concurso Bacen primeiro salário",
+ "tags": [
+  "Concurso Bacen",
+  "Primeiro salário",
+  "Planejamento financeiro",
+  "Reserva de emergência",
+  "Como investir",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: portal institucional",
+   "url": "https://www.bcb.gov.br/"
+  },
+  {
+   "t": "Portal do Investidor (CVM): educação financeira",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Concurso do Banco Central (Bacen) 2026",
+  "ref": "29/12"
+ },
+ "source_doc": "Relatório de Tendências - 29/12 - 07h20 (Drive id 1ApnujR0lt5HFeC7birk5TDPPRR05mscfBwEVyrrH3Rg)",
+ "source_topic": "Concurso do Banco Central (Bacen) 2026",
+ "image": "assets/covers/concurso-do-bacen-como-planejar-o-primeiro-salario-e-o-que-fazer-com-o-dinheiro-apos-a-aprovacao.jpg",
+ "image_alt": "Mesa de estudos com livros, caderno, calculadora e notas de real",
+ "canva_media_id": "MAHfG_87zkQ",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **concurso do Bacen** virou assunto em alta depois que o edital do Banco Central foi divulgado, com vagas para auditor e para técnico e salários iniciais acima de R$ 20 mil e de R$ 8,3 mil, segundo as informações divulgadas sobre o edital (confira sempre os números oficiais no edital). Mais do que a prova, uma pergunta aparece logo em seguida: **o que fazer com o primeiro salário alto?** Este guia mostra um caminho simples, sem recomendar nenhum investimento."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o primeiro salário merece um plano"
+  },
+  {
+   "type": "p",
+   "text": "Quando a renda sobe, o gasto costuma subir junto. É o chamado **aumento do padrão de vida**: aluguel maior, carro novo, parcelas. O problema é que a sobra no fim do mês pode continuar pequena, mesmo ganhando mais. Planejar antes de receber ajuda a transformar aumento de renda em **segurança financeira**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/concurso-do-bacen-como-planejar-o-primeiro-salario-e-o-que-fazer-com-o-dinheiro-apos-a-aprovacao-1.jpg",
+   "alt": "Jovem estudando em uma mesa de madeira com livros e caderno, em ambiente iluminado pela manhã"
+  },
+  {
+   "type": "h2",
+   "text": "Passo a passo para organizar a renda"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Conheça o líquido:** o que cai na conta, depois de descontos, é o que vale para o orçamento.",
+    "**Pague dívidas caras primeiro:** juros do rotativo do cartão pesam mais que qualquer rendimento.",
+    "**Monte a reserva de emergência:** dinheiro com liquidez para imprevistos. Veja o guia da [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro).",
+    "**Defina uma meta de aporte mensal** e automatize, para não depender de sobra."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do aporte (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo, sem impostos e taxas:** imagine uma renda líquida hipotética de **R$ 10.000** por mês e gastos fixos de **R$ 5.000**. Uma reserva de 6 meses de gastos seria:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Cálculo",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Gastos mensais",
+       "",
+       "R$ 5.000"
+      ],
+      [
+       "Reserva de 6 meses",
+       "R$ 5.000 × 6",
+       "R$ 30.000"
+      ],
+      [
+       "Aporte mensal hipotético",
+       "R$ 2.000 por mês",
+       "15 meses para completar"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os valores são apenas ilustrativos e não representam salário de nenhum cargo. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Depois da reserva: conhecer as classes de ativos"
+  },
+  {
+   "type": "p",
+   "text": "Com a reserva pronta, vale estudar a diferença entre [renda fixa e renda variável](#materia-renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e entender como a [taxa Selic](#materia-o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) influencia os rendimentos. O portal acompanha ações abaixo de R$ 10, ações de dividendos (BBAS3 e TAEE4) e FIIs populares (MXRF11 e GARE11) como assunto de estudo, **sem recomendação de compra**. Para começar do zero, leia [como começar a investir com pouco dinheiro](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns após a aprovação"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Financiar um bem caro logo no primeiro mês.",
+    "Investir sem reserva e precisar resgatar na hora errada.",
+    "Copiar a carteira de outra pessoa sem entender o próprio objetivo."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: primeiro salário",
+   "center": "Primeiro salário",
+   "branches": [
+    {
+     "label": "Orçamento",
+     "items": [
+      "Renda líquida",
+      "Gastos fixos",
+      "Meta de aporte"
+     ]
+    },
+    {
+     "label": "Proteção",
+     "items": [
+      "Reserva de emergência",
+      "Pagar dívidas caras"
+     ]
+    },
+    {
+     "label": "Aprender",
+     "items": [
+      "Renda fixa",
+      "Renda variável",
+      "Selic"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Padrão de vida",
+      "Sem promessas de retorno"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Qual o primeiro passo ao receber um salário maior?",
+     "a": "Conhecer a renda líquida, listar os gastos e quitar dívidas caras antes de investir."
+    },
+    {
+     "q": "Quanto guardar na reserva de emergência?",
+     "a": "Muitos guias educativos citam de 3 a 12 meses de gastos, conforme a estabilidade da renda. É uma referência, não uma regra."
+    },
+    {
+     "q": "Servidor precisa de reserva?",
+     "a": "Sim. Imprevistos de saúde, casa e família acontecem com qualquer profissão."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e não indica compra, venda ou manutenção de ativos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comece pelo básico",
+   "text": "Leia o guia de [reserva de emergência](#materia-reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e veja [como começar a investir com pouco](#materia-como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes)."
+  }
+ ]
+}
