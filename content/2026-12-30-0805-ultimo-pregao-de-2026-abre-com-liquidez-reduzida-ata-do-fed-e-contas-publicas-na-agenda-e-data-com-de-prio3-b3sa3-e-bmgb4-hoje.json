@@ -1,0 +1,173 @@
+{
+ "slug": "ultimo-pregao-de-2026-abre-com-liquidez-reduzida-ata-do-fed-e-contas-publicas-na-agenda-e-data-com-de-prio3-b3sa3-e-bmgb4-hoje",
+ "capa": "dia",
+ "title": "Último pregão de 2026 abre com liquidez reduzida: ata do Fed e contas públicas na agenda e Data-Com de PRIO3, B3SA3 e BMGB4 hoje",
+ "subtitle": "B3 só volta em 04/01/2027; veja a agenda de quarta-feira (30/12), o desempenho das bolsas e quem encerra o prazo para receber proventos.",
+ "category": "mercado",
+ "date": "2026-12-30",
+ "time": "08:05",
+ "sentiment": "Neutro",
+ "meta": "Último pregão de 2026 (30/12): agenda com contas públicas, Caged e ata do Fed, bolsas no mundo, Brent a US$ 88,87 e Data-Com de PRIO3, B3SA3 e BMGB4.",
+ "focus_kw": "último pregão 2026 B3",
+ "tags": [
+  "último pregão 2026",
+  "Data-Com 30/12",
+  "PRIO3",
+  "HGLG11",
+  "ata do Fed"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Taxa Selic (meta vigente)",
+   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+  },
+  {
+   "t": "Federal Reserve - calendário de reuniões do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 30/12 - 07h (Drive id 1WZM9ViWLOSwwBBxvbLVgUWP3gJt0LliV05ICjnFdZ6c)",
+ "source_topic": "abertura",
+ "resumo": [
+  "B3 só volta em 04/01/2027; agenda tem contas públicas, Caged e ata do Fed",
+  "Ásia fecha em alta e Nova York terminou terça em queda; Brent perto de US$ 88,87",
+  "Data-Com hoje: PRIO3, CURY3, BMGB4, B3SA3, PLPL3, VBBR3 e EQTL3"
+ ],
+ "image": "assets/covers/ultimo-pregao-de-2026-abre-com-liquidez-reduzida-ata-do-fed-e-contas-publicas-na-agenda-e-data-com-de-prio3-b3sa3-e-bmgb4-hoje.jpg",
+ "image_alt": "Mesa de escritório ao amanhecer com notebook mostrando gráfico e vista dos prédios de São Paulo",
+ "canva_media_id": "MAHfM65C4kg",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **último pregão de 2026** (quarta-feira, 30/12) abre com liquidez reduzida e o termômetro do portal em **neutro/alerta**. A B3 e os bancos fecham em 31/12 e 01/01 e só voltam na segunda-feira, 04/01/2027. Na véspera, o Ibovespa fechou em alta, acima dos 168 mil pontos, e o dólar ficou em torno de R$ 5,68."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ultimo-pregao-de-2026-abre-com-liquidez-reduzida-ata-do-fed-e-contas-publicas-na-agenda-e-data-com-de-prio3-b3sa3-e-bmgb4-hoje-1.jpg",
+   "alt": "Imagem ilustrativa: Ponte Estaiada e prédios de São Paulo ao amanhecer"
+  },
+  {
+   "type": "h2",
+   "text": "A agenda do dia (horário de Brasília)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**08h00:** contas públicas e dívida do governo, no Brasil",
+    "**11h45:** PMI de Chicago de dezembro, nos EUA",
+    "**12h30:** estoques semanais de petróleo (EIA), nos EUA",
+    "**14h30:** Novo Caged e fluxo cambial semanal do Banco Central",
+    "**16h00:** ata da reunião de dezembro do Federal Reserve (Fed), o banco central americano",
+    "**22h30:** PMIs da China de dezembro"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bolsas, petróleo e minério"
+  },
+  {
+   "type": "p",
+   "text": "Na Ásia, as bolsas fecharam em alta: **Nikkei +1,35%**, **Kospi +1,93%**, **Hang Seng +0,50%** e **Xangai +0,25%**. Na Europa, o Stoxx 600 abriu com leve alta de 0,07%. Em Nova York, o fechamento de terça foi de queda: **S&P 500 -0,34%**, Dow Jones -0,05% e Nasdaq -0,61%."
+  },
+  {
+   "type": "p",
+   "text": "Entre as commodities, o **petróleo Brent** (março/27) está em torno de **US$ 88,87 o barril** (+1,00% no último pregão), referência para empresas como PETR4 e PRIO3. O **minério de ferro** está em US$ 88,81 por tonelada, e os PMIs da China à noite podem dar pistas sobre a demanda por aço em 2027, o que interessa a VALE3."
+  },
+  {
+   "type": "h2",
+   "text": "Data-Com de hoje: quem encerra o prazo para receber proventos"
+  },
+  {
+   "type": "p",
+   "text": "**Data-Com** é o último dia em que é preciso ter a ação na carteira para ter direito ao provento. Quem compra a partir do dia seguinte não recebe, e o papel costuma abrir **descontado** (a chamada data ex). Como a B3 fecha nos próximos dias, a data ex dos papéis de hoje cai em **04/01/2027**."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Ticker",
+    "Tipo",
+    "Valor bruto por ação",
+    "Pagamento"
+   ],
+   "rows": [
+    [
+     "PRIO3",
+     "Dividendo",
+     "R$ 1,456",
+     "21/01/2027"
+    ],
+    [
+     "CURY3",
+     "Dividendo",
+     "R$ 0,392",
+     "14/01/2027"
+    ],
+    [
+     "BMGB4 (abaixo de R$ 10)",
+     "JCP",
+     "R$ 0,30",
+     "18/01/2027"
+    ],
+    [
+     "B3SA3",
+     "JCP",
+     "R$ 0,186",
+     "13/01/2027"
+    ],
+    [
+     "PLPL3",
+     "Dividendo",
+     "R$ 0,25",
+     "07/07/2027"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Também têm Data-Com hoje JCP de **VBBR3** (R$ 0,4655 por ação) e de **EQTL3** (R$ 0,0787 por ação), ambos com pagamento apenas em 2027. Já **BBAS3** tem JCP anunciado de R$ 196,9 milhões, com próximo pagamento previsto para 10/03/2027, e **TAEE4** pagou seu último dividendo de R$ 0,35 por ação, com crédito em 27/01/2027."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: JCP x dividendo, com R$ 30 na mão",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "O **dividendo** é a parte do lucro distribuída ao acionista. Já o **JCP** (juros sobre capital próprio) tem **17,5% de imposto de renda retido na fonte**, ou seja, o valor que cai na conta é menor que o valor bruto."
+    },
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** se você tivesse 100 ações de uma empresa que pagasse JCP de R$ 0,30 por ação, o valor bruto seria de R$ 30,00. O imposto de 17,5% seria R$ 5,25, e o valor líquido, R$ 24,75. Exemplo apenas didático, sem relação com recomendação para qualquer ativo."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fundos imobiliários: rodada de anúncios de fim de ano"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ultimo-pregao-de-2026-abre-com-liquidez-reduzida-ata-do-fed-e-contas-publicas-na-agenda-e-data-com-de-prio3-b3sa3-e-bmgb4-hoje-2.jpg",
+   "alt": "Imagem ilustrativa de edifício comercial e galpão logístico; não representa um fundo específico."
+  },
+  {
+   "type": "p",
+   "text": "No último pregão do ano, fundos como **MXRF11, HGLG11 e KNRI11** costumam divulgar os valores de distribuição para pagamento em janeiro de 2027. Na terça, **HGLG11** fechou a R$ 149,72 (+1,30%), **KNIP11** a R$ 89,66 (+1,33%), **BTLG11** a R$ 98,60 (+0,98%) e **KNCR11** a R$ 104,31 (+0,52%). O último rendimento do HGLG11 foi de R$ 1,17 por cota e o do MXRF11, de R$ 0,095 por cota. O rendimento passado não garante o futuro: acompanhe os comunicados oficiais de cada gestora."
+  },
+  {
+   "type": "h2",
+   "text": "Juros e criptomoedas"
+  },
+  {
+   "type": "p",
+   "text": "A **Selic** segue em **13,75% ao ano**. **Exemplo ilustrativo** da estimativa do relatório: R$ 100 em um CDB que pague 100% do CDI por 12 meses chegariam a cerca de R$ 111,26 líquidos de IR, e na poupança, a cerca de R$ 108,37. As simulações dependem das taxas e prazos de cada produto."
+  },
+  {
+   "type": "p",
+   "text": "No mercado de criptomoedas, o **Bitcoin** era negociado a cerca de R$ 274,3 mil na manhã de hoje (+0,63% desde a meia-noite UTC), enquanto o **Ethereum** estava em R$ 8.696 (-1,36%). O principal gatilho global do dia é a ata do Fed, às 16h, que pode calibrar as apostas para os juros dos EUA em 2027."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo, sem recomendação de compra ou venda. Cotações e proventos podem mudar ao longo do dia; confirme os comunicados oficiais das empresas e da B3."
+  }
+ ]
+}
