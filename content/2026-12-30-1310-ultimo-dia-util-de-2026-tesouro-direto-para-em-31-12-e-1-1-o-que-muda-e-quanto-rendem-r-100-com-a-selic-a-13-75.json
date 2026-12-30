@@ -1,0 +1,232 @@
+{
+ "slug": "ultimo-dia-util-de-2026-tesouro-direto-para-em-31-12-e-1-1-o-que-muda-e-quanto-rendem-r-100-com-a-selic-a-13-75",
+ "capa": "dia",
+ "title": "Último dia útil de 2026: Tesouro Direto para em 31/12 e 1º/1; o que muda e quanto rendem R$ 100 com a Selic a 13,75%",
+ "subtitle": "Hoje (30/12) é o último dia de pregão e de atendimento bancário do ano. Entenda o que acontece com compras e resgates de títulos públicos até a volta, em 4 de janeiro, e como funciona o Tesouro Reserva.",
+ "category": "renda-fixa",
+ "date": "2026-12-30",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Último dia útil de 2026: Tesouro Direto não opera em 31/12 e 1º/1. Veja horários, o que muda para compras e resgates e a conta de R$ 100 com Selic a 13,75%.",
+ "focus_kw": "Tesouro Direto fim de ano 2026",
+ "tags": [
+  "Tesouro Direto",
+  "Fim de ano 2026",
+  "Tesouro Selic",
+  "Tesouro Reserva",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Tesouro Direto: informações e preços dos títulos públicos",
+   "url": "https://www.tesourodireto.com.br/"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Banco Central do Brasil: Pix",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+  },
+  {
+   "t": "B3 e Tesouro Nacional: lançamento do Tesouro Reserva com operação 24x7 (11/05/2026)",
+   "url": "https://www.b3.com.br/pt_br/noticias/secretaria-do-tesouro-nacional-e-b3-lancam-tesouro-reserva-com-operacao-24h-nos-7-dias-da-semana-24x7-em-parceria-com-banco-do-brasil.htm"
+  },
+  {
+   "t": "Lei nº 11.033/2004: tributação dos rendimentos de renda fixa",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "1FDsGbknBcfqwDIdo13AlLdtLypp632A-huEZvKd4s0Q (Relatório de Mercado 30/12 12h, sem seção de renda fixa; calendário de fim de ano e regras do Tesouro Direto apurados em pesquisa própria)",
+ "source_topic": "Último dia útil de 2026: Tesouro Direto não opera em 31/12 e 1º/1; regras de compra e resgate e Tesouro Reserva, com R$ 100 ilustrativos",
+ "resumo": [
+  "Hoje (30/12) é o último dia útil de 2026: B3 e bancos retomam em 4/1/2027",
+  "Compras e resgates de títulos tradicionais do Tesouro Direto não são processados em 31/12 e 1º/1",
+  "O Tesouro Reserva, com liquidação por Pix a qualquer hora, é a exceção, hoje no Banco do Brasil"
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Hoje, 30/12, é o último dia útil de 2026 para a bolsa e para o atendimento bancário. Em 31/12 e 1º/1, a B3 não opera e o **Tesouro Direto** não processa movimentações dos títulos tradicionais; tudo volta na segunda-feira, 4 de janeiro de 2027. O Pix, porém, segue funcionando 24 horas. Para quem tem dinheiro em títulos públicos, vale entender o que isso muda."
+  },
+  {
+   "type": "h2",
+   "text": "O que funciona e o que não funciona na virada"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Data",
+    "B3 e Tesouro Direto (títulos tradicionais)",
+    "Bancos e Pix"
+   ],
+   "rows": [
+    [
+     "30/12 (quarta)",
+     "Funcionamento normal",
+     "Último dia de atendimento bancário do ano; Pix 24h"
+    ],
+    [
+     "31/12 (quinta)",
+     "Sem pregão e sem movimentação",
+     "Sem atendimento nas agências; Pix 24h"
+    ],
+    [
+     "1º/1/2027 (sexta)",
+     "Feriado, sem movimentação",
+     "Sem compensação (como TED); Pix 24h"
+    ],
+    [
+     "4/1/2027 (segunda)",
+     "Retomada",
+     "Retomada"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "As datas acima seguem o calendário divulgado pela imprensa financeira para 2026; confirme os horários da sua instituição, porque cada banco ou corretora pode ter regras próprias para atendimento e aplicativos."
+  },
+  {
+   "type": "h2",
+   "text": "Como ficam compras e resgates dos títulos tradicionais"
+  },
+  {
+   "type": "p",
+   "text": "Nos dias úteis, as operações dos títulos tradicionais acontecem em uma janela, das **9h30 às 18h**, pelo preço do momento. Fora dela, é possível enviar ordens, mas elas são liquidadas pelo preço de abertura do **próximo dia útil**. Pelas regras gerais do Tesouro Direto, um resgate pedido até as 13h de um dia útil costuma ser creditado no mesmo dia; depois disso, o dinheiro cai no dia útil seguinte. Hoje, portanto, o horário importa: um resgate feito à tarde só deve entrar na conta em 4 de janeiro."
+  },
+  {
+   "type": "callout",
+   "text": "Quem precisa do dinheiro na virada do ano deve olhar o relógio hoje, e não deixar para 31/12. Como as regras variam por instituição, confira o horário-limite no aplicativo da sua corretora ou banco."
+  },
+  {
+   "type": "h2",
+   "text": "E o Tesouro Reserva?"
+  },
+  {
+   "type": "p",
+   "text": "O **Tesouro Reserva**, lançado em maio de 2026, é o título do programa que rende pela Selic e pode ser negociado em qualquer hora, todos os dias da semana, com aplicação e resgate por Pix. Segundo o comunicado de lançamento, ele não tem marcação a mercado, o valor mínimo é de R$ 1 e o rendimento começa no primeiro dia útil após a aplicação. No lançamento, estava disponível para correntistas do Banco do Brasil, com outras instituições em fase de testes; confira no site do Tesouro Direto se isso mudou. Já falamos do título [neste texto sobre o melhor outubro da história do Tesouro Direto](#tesouro-direto-melhor-outubro-e-tesouro-reserva-no-fim-de-semana)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que R$ 100 rendem com a Selic a 13,75% (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A meta da Selic está em **13,75% ao ano**, mantida pelo Copom em dezembro. Se ela ficasse parada por um ano, R$ 100 aplicados em um título que acompanha a Selic virariam cerca de R$ 113,75, **valor bruto**, sem Imposto de Renda e sem taxas de custódia ou da instituição. É uma conta ilustrativa, não uma previsão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Período (ilustrativo, bruto)",
+      "R$ 100 viram"
+     ],
+     "rows": [
+      [
+       "1 mês (média)",
+       "cerca de R$ 101,08"
+      ],
+      [
+       "1 dia útil",
+       "cerca de R$ 100,05"
+      ],
+      [
+       "1 ano",
+       "R$ 113,75"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O ponto central: dinheiro parado entre 30/12 e 4/1 não 'trava' o rendimento, mas o resgate e a nova compra dos títulos tradicionais só se concretizam quando o Tesouro Direto reabre. O Imposto de Renda é regressivo e incide sobre o rendimento, conforme a Lei 11.033/2004. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar antes de agir"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Prazo do dinheiro:** reserva de emergência pede liquidez; objetivos longos pedem outro planejamento.",
+    "**Horário-limite:** confira, na sua instituição, até quando o pedido vale para hoje.",
+    "**Preço:** em títulos prefixados e IPCA+, vender antes do vencimento pode render menos (ou mais) que o contratado.",
+    "**Primeiro dia útil de 2027:** o preço de abertura de 4/1 pode ser diferente do de hoje, porque as taxas oscilam."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Tesouro Direto na virada do ano",
+   "center": "Fim de 2026",
+   "branches": [
+    {
+     "label": "Calendário",
+     "items": [
+      "30/12 último dia útil",
+      "31/12 e 1º/1 sem movimentação",
+      "Retomada em 4/1"
+     ]
+    },
+    {
+     "label": "Títulos tradicionais",
+     "items": [
+      "Janela 9h30 às 18h",
+      "Fora dela, preço do próximo dia útil"
+     ]
+    },
+    {
+     "label": "Tesouro Reserva",
+     "items": [
+      "Pix a qualquer hora",
+      "Rende pela Selic",
+      "Sem marcação a mercado"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Conferir horário-limite",
+      "IR regressivo",
+      "Sem promessa de retorno"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Este conteúdo é educativo e não recomenda a compra ou a venda de nenhum título. Os números do exemplo são ilustrativos. Para entender como a Selic se relaciona com o Tesouro, veja [Tesouro Selic paga Selic + 0,1096%](#tesouro-selic-mais-0-11-o-que-significa-esse-mais-e-quanto-rendem-r-100) e [Tesouro Selic ou CDB a 100% do CDI](#tesouro-selic-ou-cdb-100-do-cdi-quanto-rendem-r-100-em-1-ano)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Posso comprar Tesouro Direto em 31/12?",
+     "a": "Os títulos tradicionais não são processados em 31/12 e 1º/1, quando não há pregão. Ordens enviadas fora do horário são liquidadas no próximo dia útil. O Tesouro Reserva é uma exceção, por operar todos os dias via Pix, mas depende da instituição que o oferece."
+    },
+    {
+     "q": "Meu dinheiro deixa de render nesses dias?",
+     "a": "Títulos que acompanham a Selic seguem a taxa por dia útil; o que não acontece é a liquidação de compras e resgates enquanto o sistema está fechado."
+    },
+    {
+     "q": "O Pix funciona na virada?",
+     "a": "Sim. O Pix opera 24 horas por dia, todos os dias, segundo o Banco Central."
+    },
+    {
+     "q": "Qual é a Selic hoje?",
+     "a": "13,75% ao ano, mantida pelo Copom na reunião de 8 e 9 de dezembro de 2026."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja também [por que o preço do Tesouro oscila antes do vencimento](#vender-o-tesouro-antes-do-vencimento-por-que-o-preco-oscila-e-quanto-r-100-podem-valer) e compare com o [CDB de 100% do CDI](#cdb-100-do-cdi-o-que-significa-e-quanto-rendem-r-100-com-a-selic-a-13-75)."
+  }
+ ],
+ "image": "assets/covers/ultimo-dia-util-de-2026-tesouro-direto-para-em-31-12-e-1-1-o-que-muda-e-quanto-rendem-r-100-com-a-selic-a-13-75.jpg",
+ "image_alt": "Mão segurando um smartphone ao lado de notas de real e uma planta sobre uma mesa de escritório com vista da cidade",
+ "canva_media_id": "MAHfOBM18eo"
+}
