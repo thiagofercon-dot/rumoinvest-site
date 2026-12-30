@@ -1,5 +1,5 @@
 {
- "updated": "29/12/2026 08:05",
+ "updated": "30/12/2026 07:20",
  "itens": [
   {
    "t": "GARE11",
@@ -2520,6 +2520,61 @@
    "pg": "2027-02-16",
    "st": "anunciado",
    "f": "md_abcb"
+  },
+  {
+   "t": "LMAI11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.31,
+   "com": "2026-12-30",
+   "pg": "2027-01-08",
+   "st": "anunciado",
+   "f": "inv10fii"
+  },
+  {
+   "t": "ITUB3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018182,
+   "com": "2027-01-29",
+   "pg": "2027-03-01",
+   "st": "anunciado",
+   "f": "inv10_itub"
+  },
+  {
+   "t": "ITUB4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018182,
+   "com": "2027-01-29",
+   "pg": "2027-03-01",
+   "st": "anunciado",
+   "f": "inv10_itub"
+  },
+  {
+   "t": "FESA3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0449,
+   "com": "2026-12-28",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "md_jan27"
+  },
+  {
+   "t": "FESA4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0494,
+   "com": "2026-12-28",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "md_jan27"
   }
  ],
  "fontes": {
@@ -2746,6 +2801,14 @@
   "md_abcb": [
    "Meus Dividendos — JCP do ABC Brasil (ABCB4)",
    "https://www.meusdividendos.com/news/abcb4-aprova-jcp-de-r-117-por-acao-e-aumenta-capital-com-preferencia"
+  ],
+  "inv10_itub": [
+   "Investidor10 — proventos do Itaú Unibanco (ITUB4)",
+   "https://investidor10.com.br/acoes/itub4/"
+  ],
+  "md_jan27": [
+   "Meus Dividendos — agenda de janeiro de 2027",
+   "https://www.meusdividendos.com/agenda-dividendos/janeiro-2027"
   ]
  }
 }
