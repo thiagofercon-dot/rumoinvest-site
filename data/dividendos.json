@@ -1,5 +1,5 @@
 {
- "updated": "30/12/2026 07:20",
+ "updated": "30/12/2026 07:55",
  "itens": [
   {
    "t": "GARE11",
@@ -2575,6 +2575,61 @@
    "pg": "2027-01-11",
    "st": "anunciado",
    "f": "md_jan27"
+  },
+  {
+   "t": "CXSE3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.36,
+   "com": "2027-01-04",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "inv10_cxse3"
+  },
+  {
+   "t": "MDIA3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.03,
+   "com": "2027-01-21",
+   "pg": "2027-01-29",
+   "st": "anunciado",
+   "f": "inv10_mdia3"
+  },
+  {
+   "t": "PFRM3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.081559,
+   "com": "2027-01-29",
+   "pg": "2027-02-12",
+   "st": "anunciado",
+   "f": "inv10_pfrm3"
+  },
+  {
+   "t": "PLPL3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.246245,
+   "com": "2026-12-30",
+   "pg": "2027-07-07",
+   "st": "anunciado",
+   "f": "inv10_plpl3"
+  },
+  {
+   "t": "TIMS3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.183019,
+   "com": "2026-12-21",
+   "pg": "2027-01-22",
+   "st": "anunciado",
+   "f": "inv10_tims3"
   }
  ],
  "fontes": {
@@ -2809,6 +2864,26 @@
   "md_jan27": [
    "Meus Dividendos — agenda de janeiro de 2027",
    "https://www.meusdividendos.com/agenda-dividendos/janeiro-2027"
+  ],
+  "inv10_cxse3": [
+   "Investidor10 — proventos de CXSE3",
+   "https://investidor10.com.br/acoes/cxse3/"
+  ],
+  "inv10_mdia3": [
+   "Investidor10 — proventos de MDIA3",
+   "https://investidor10.com.br/acoes/mdia3/"
+  ],
+  "inv10_pfrm3": [
+   "Investidor10 — proventos de PFRM3",
+   "https://investidor10.com.br/acoes/pfrm3/"
+  ],
+  "inv10_plpl3": [
+   "Investidor10 — proventos de PLPL3",
+   "https://investidor10.com.br/acoes/plpl3/"
+  ],
+  "inv10_tims3": [
+   "Investidor10 — proventos de TIMS3",
+   "https://investidor10.com.br/acoes/tims3/"
   ]
  }
 }
