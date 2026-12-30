@@ -1,0 +1,107 @@
+{
+ "slug": "fechamento-dolar-sobe-a-r-5-73-e-fecha-2026-com-alta-de-4-39-apos-ata-dura-do-fed-ibovespa-fica-perto-de-168-mil-pontos",
+ "capa": "noite",
+ "title": "Fechamento: dólar sobe a R$ 5,73 e fecha 2026 com alta de 4,39% após ata dura do Fed; Ibovespa fica perto de 168 mil pontos",
+ "subtitle": "Dívida bruta a 83,6% do PIB e Caged negativo completam o dia; B3 só volta a negociar em 4 de janeiro, com ações e FIIs ex-proventos.",
+ "category": "mercado",
+ "date": "2026-12-30",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "Dólar fecha 2026 a R$ 5,73 (+4,39%) após ata dura do Fed; Ibovespa perto de 168 mil pontos. Veja o que muda na reabertura da B3 em 4 de janeiro.",
+ "focus_kw": "fechamento dólar Ibovespa 2026",
+ "tags": [
+  "Fechamento",
+  "Dólar",
+  "Ibovespa",
+  "Ata do Fed",
+  "BBAS3",
+  "FIIs",
+  "Data-com"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil - Estatísticas fiscais (dívida bruta e resultado primário)",
+   "url": "https://www.bcb.gov.br/estatisticas/estatisticasfiscais"
+  },
+  {
+   "t": "Federal Reserve - Calendário e documentos do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego - Novo Caged",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/novo-caged"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 30/12 - 18h (Drive id 1HhLLbKBzMH56p6xt_2QNvAKOJ9QWPtPWUOuXW_B6XUY)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Dólar a R$ 5,7298 (+0,9%) e alta de 4,39% em 2026; Ibovespa ao redor de 168 mil pontos",
+  "Ata do Fed indica mais altas em 2027; dívida bruta a 83,6% do PIB; Caged negativo",
+  "B3 reabre em 04/01 com ações e FIIs ex-proventos"
+ ],
+ "image": "assets/covers/fechamento-dolar-sobe-a-r-5-73-e-fecha-2026-com-alta-de-4-39-apos-ata-dura-do-fed-ibovespa-fica-perto-de-168-mil-pontos.jpg",
+ "image_alt": "Mesa de analista financeiro com monitores de gráficos, notas de real e skyline noturno",
+ "canva_media_id": "MAHfPiZ5rZs",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **dólar comercial fechou em R$ 5,7298 nesta quarta-feira (30/12)**, alta de cerca de 0,9% no dia, e terminou 2026 com **valorização de 4,39%** (o fechamento de 2025 foi R$ 5,4890). O **Ibovespa** ficou **ao redor de 168 mil pontos**, com leve queda no dia (as fontes consultadas divergem na casa de poucas dezenas de pontos, por isso não citamos um número exato), e acumula alta de pouco mais de 4% no ano. Foi o último pregão de 2026: a B3 fica fechada em 31/12 e 01/01 e volta na **segunda-feira, 04/01/2027**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-dolar-sobe-a-r-5-73-e-fecha-2026-com-alta-de-4-39-apos-ata-dura-do-fed-ibovespa-fica-perto-de-168-mil-pontos-1.jpg",
+   "alt": "Horizonte financeiro de São Paulo ao entardecer com torres de vidro iluminadas"
+  },
+  {
+   "type": "h2",
+   "text": "Ata do Fed pesou no câmbio"
+  },
+  {
+   "type": "p",
+   "text": "Às 16h (Brasília), o Federal Reserve, banco central dos Estados Unidos, divulgou a ata da última reunião. O texto mostrou **apoio unânime à alta de juros de dezembro** e indicou que a mediana dos dirigentes vê **mais 0,50 ponto percentual de aumentos em 2027**, com preocupação de que a inflação se torne persistente. Juros altos nos EUA tendem a atrair dinheiro para o dólar, e o mercado buscou proteção antes de quatro dias sem negociação na B3. O petróleo Brent, por sua vez, caiu 3,28%, a **US$ 84,32 o barril**, o que pressionou as ações do setor."
+  },
+  {
+   "type": "h2",
+   "text": "Brasil: dívida em alta e emprego formal fraco"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dívida bruta:** subiu para **83,6% do PIB** em novembro (R$ 13,11 trilhões), maior nível desde março de 2021; o setor público teve **déficit primário de R$ 12,4 bilhões** no mês.",
+    "**Novo Caged:** o país fechou **12.751 vagas formais** em novembro, pior novembro da série, contra expectativa de abertura de 20 mil. A taxa de desemprego da Pnad Contínua segue em 5,0%.",
+    "**Juros:** a Selic está em **13,75% ao ano**; o DI para janeiro de 2028 rondou 13,42%."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: dólar +4,39% e Ibovespa +4,2% no ano",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo:** quem tivesse R$ 100 em dólar no início de 2026 teria cerca de **R$ 104,39** hoje, antes de taxas e spread. Quem acompanhasse o Ibovespa teria algo próximo de **R$ 104,20 a R$ 104,40**. No mesmo período, o CDI acumulado em 12 meses foi de cerca de 14,15%. São ativos com riscos diferentes, e **rentabilidade passada não garante resultados futuros**."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ações e FIIs: o que muda em 4 de janeiro"
+  },
+  {
+   "type": "p",
+   "text": "O **Banco do Brasil (BBAS3)** abriu em alta com a confirmação de Rossano Maranhão para a presidência, mas devolveu os ganhos e fechou a **R$ 14,82 (-0,67%)**. Hoje foi a data-com de PRIO3, VBBR3, EQTL3, CURY3, BMGB4, B3SA3 e PLPL3: quem estava com a ação na carteira ao fim do pregão tem direito ao provento, e na reabertura os papéis negociam **ex-proventos**, com preço ajustado."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-dolar-sobe-a-r-5-73-e-fecha-2026-com-alta-de-4-39-apos-ata-dura-do-fed-ibovespa-fica-perto-de-168-mil-pontos-2.jpg",
+   "alt": "Torres corporativas iluminadas ao lado de centro logístico ao anoitecer"
+  },
+  {
+   "type": "p",
+   "text": "Entre os fundos imobiliários, a data-com semestral também foi hoje, com a regra de distribuir ao menos 95% do lucro caixa. O **MXRF11** fechou a **R$ 8,92** (P/VP de 0,96) e o **GARE11** a **R$ 8,15** (P/VP de 0,83); o **HGLG11** cedeu 0,27%, a **R$ 149,72**. Os pagamentos são esperados entre **7 e 15 de janeiro**. **Exemplo ilustrativo:** um rendimento de R$ 0,09 por cota, para quem tem 100 cotas, seria R$ 9,00 brutos; o valor real depende do comunicado de cada fundo."
+  },
+  {
+   "type": "callout",
+   "text": "Agenda: 31/12 e 01/01 sem pregão na B3 (o Pix segue funcionando). Segunda, 04/01: reabertura, Boletim Focus e a primeira reação plena ao tom do Fed. Conteúdo informativo, sem recomendação de compra ou venda."
+  }
+ ]
+}
