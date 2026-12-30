@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "29/12/2026 19:40",
+ "updated": "30/12/2026 06:10",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -49,26 +49,26 @@
    "itens": [
     {
      "t": "Nikkei 225 (Tóquio)",
-     "p": "59.947,27",
-     "v": -0.49
+     "p": "61.060,46",
+     "v": 0.5
     },
     {
      "t": "Hang Seng (Hong Kong)",
-     "p": "22.383,55",
-     "v": -1.38
+     "p": "22.723,81",
+     "v": 1.01
     },
     {
      "t": "Xangai Composto",
-     "p": "3.553,67",
-     "v": -0.11
+     "p": "3.583,57",
+     "v": 0.59
     },
     {
      "t": "Kospi (Seul)",
-     "p": "5.139,09",
-     "v": -2.05
+     "p": "5.177,80",
+     "v": -1.16
     }
    ],
-   "fechamento": "28/12/2026"
+   "fechamento": "30/12/2026"
   }
  ],
  "fontes": [
@@ -76,21 +76,6 @@
    "title": "AP (via Yahoo Finance): How major US stock indexes fared Tuesday 12/29/2026",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
    "data": "29/12/2026"
-  },
-  {
-   "title": "Dow Jones Newswires (via DGABC): Bolsas da Ásia fecham em baixa com temor de restrições dos EUA a chips para China",
-   "url": "https://www.dgabc.com.br/Noticia/4376563/bolsas-da-asia-fecham-em-baixa-com-temor-de-restricoes-dos-eua-a-chips-para-china",
-   "data": "28/12/2026"
-  },
-  {
-   "title": "AP (via KSAT): Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
-   "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
-   "data": "28/12/2026"
-  },
-  {
-   "title": "The Standard (Hong Kong): Hong Kong tech stocks slide as trading resumes after Christmas holiday",
-   "url": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
-   "data": "28/12/2026"
   },
   {
    "title": "Estadão Conteúdo (via InfoMoney): Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
@@ -106,6 +91,11 @@
    "title": "AVNews: DAX sobe 0,22% e Europa fecha mista: o risco que vem dos Treasuries",
    "url": "https://www.ativovirtual.com.br/avnews/artigos/dax-sobe-022-e-europa-fecha-mista-o-risco-que-vem-dos-treasuries",
    "data": "29/12/2026"
+  },
+  {
+   "title": "Agência Estado/AP (via DGABC): Bolsas da Ásia fecham mistas, com alta no Japão e queda na Coreia do Sul",
+   "url": "https://www.dgabc.com.br/Noticia/4376974/bolsas-da-asia-fecham-mistas-com-alta-no-japao-e-queda-na-coreia-do-sul",
+   "data": "30/12/2026"
   }
  ]
 }
