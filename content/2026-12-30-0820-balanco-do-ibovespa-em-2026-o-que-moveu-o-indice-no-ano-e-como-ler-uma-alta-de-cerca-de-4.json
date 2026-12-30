@@ -1,0 +1,194 @@
+{
+ "slug": "balanco-do-ibovespa-em-2026-o-que-moveu-o-indice-no-ano-e-como-ler-uma-alta-de-cerca-de-4",
+ "title": "Balanço do Ibovespa em 2026: o que moveu o índice no ano e como ler uma alta de cerca de 4%",
+ "subtitle": "O índice terminou 2025 em 161.125 pontos e fechou 28/12 em 166.996,88. Entenda em 5 minutos o que explica a trajetória e como interpretar um balanço anual.",
+ "category": "educacao",
+ "date": "2026-12-30",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "Balanço do Ibovespa em 2026: veja a alta de cerca de 3,6% no ano, o que moveu o índice (juros, eleição, exterior) e como ler a variação anual, com exemplo em R$.",
+ "focus_kw": "Ibovespa 2026 balanço",
+ "tags": [
+  "Ibovespa 2026",
+  "Balanço do ano",
+  "B3",
+  "Ações brasileiras",
+  "Como ler o Ibovespa"
+ ],
+ "sources": [
+  {
+   "t": "B3: Ibovespa, índice de ações",
+   "url": "https://www.b3.com.br"
+  },
+  {
+   "t": "Banco Central do Brasil: Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/copom"
+  },
+  {
+   "t": "CVM: portal do investidor",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "Balanço do Ibovespa em 2026 e último pregão do ano",
+  "ref": "30/12"
+ },
+ "source_doc": "Relatório de Tendências - 30/12 - 07h20 (Drive id 1seajAWLcURAVuqT76fGcKMbqTI6FLyZCfI3VfuW-bPE)",
+ "source_topic": "Balanço do Ibovespa em 2026 e último pregão do ano",
+ "image": "assets/covers/balanco-do-ibovespa-em-2026-o-que-moveu-o-indice-no-ano-e-como-ler-uma-alta-de-cerca-de-4.jpg",
+ "image_alt": "Mesa com notas de real e moedas diante de uma janela com a cidade ao entardecer e gráfico em alta",
+ "canva_media_id": "MAHfM4ls1fA",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **balanço do Ibovespa em 2026** é um dos assuntos em alta no último pregão do ano. O principal índice da bolsa brasileira terminou 2025 em **161.125 pontos** e, no pregão de **28/12/2026**, fechou em **166.996,88 pontos**, uma alta de cerca de **3,6% no ano**. Parece pouco perto do que o índice chegou a mostrar ao longo de 2026, e é justamente por isso que o balanço ensina tanto. Neste guia, você entende em poucos minutos o que é o Ibovespa, o que o fez subir e cair e como ler uma variação anual sem cair em conclusões apressadas."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o Ibovespa e o que significa a variação do ano"
+  },
+  {
+   "type": "p",
+   "text": "O **Ibovespa** é o principal indicador do desempenho médio das ações mais negociadas da B3. Ele é uma carteira teórica: quando as ações que o compõem sobem, o índice sobe; quando caem, ele cai. A variação do ano compara o fechamento mais recente com o último fechamento do ano anterior. Por isso, ela mostra só o ponto de partida e o de chegada: o caminho no meio pode ter sido bem mais agitado."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/balanco-do-ibovespa-em-2026-o-que-moveu-o-indice-no-ano-e-como-ler-uma-alta-de-cerca-de-4-1.jpg",
+   "alt": "Profissionais caminhando entre prédios comerciais no centro financeiro de São Paulo. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "O que moveu o índice em 2026"
+  },
+  {
+   "type": "p",
+   "text": "Segundo o levantamento de manchetes do ano feito pela Genial Investimentos, o índice reagiu a três grandes blocos de notícias:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cenário externo e geopolítico:** a guerra envolvendo o Irã, a alta do petróleo acima de US$ 100 em março, o cessar-fogo em abril e a tarifa de 25% imposta pelos EUA ao Brasil em julho.",
+    "**Juros:** o Banco Central iniciou o ciclo de cortes da Selic em março, de 15% para 14,75% ao ano. A taxa termina o ano em **13,75% ao ano**, patamar que ainda é alto e faz a renda fixa competir com a bolsa.",
+    "**Eleição e política fiscal:** o índice chegou a um recorde de fechamento de **209.067 pontos em 09/10**, mas caiu cerca de **13,9% em 26/10**, dia seguinte ao segundo turno, com acionamento do circuito de interrupção (circuit breaker). Em 26/11, subiu **6,07%** com a expectativa de um novo nome para a Fazenda, e em dezembro o pacote fiscal e o PIB fraco do 3º trimestre pesaram. Em dezembro, até 28/12, o índice acumulava queda de cerca de **6,4%**."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Ponto de atenção:** os dados acima vêm de coberturas de imprensa e de análises de mercado; confira sempre o fechamento oficial na B3. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que uma alta de 3,6% significa em R$ (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine que alguém tivesse aplicado **R$ 1.000** em uma carteira que replicasse exatamente o Ibovespa no fim de 2025. Com a variação de cerca de 3,6% até 28/12, esse valor seria de cerca de **R$ 1.036**, antes de taxas e impostos. Se a pessoa tivesse resgatado em 09/10, perto do recorde de 209.067 pontos, o número seria bem maior; e se tivesse resgatado após 26/10, bem menor. Esse é o recado: **o momento da entrada e da saída muda o resultado**, e a variação anual esconde a volatilidade. Exemplo meramente ilustrativo, sem recomendação."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como ler um balanço anual sem cair em armadilhas"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Olhe o caminho, não só o final:** um ano com alta moderada pode ter tido quedas fortes no meio.",
+    "**Compare com a renda fixa:** com a Selic a 13,75% ao ano, o índice precisa render mais que isso para compensar o risco extra. Veja o guia [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona).",
+    "**Lembre dos dividendos:** o índice de preços não conta os proventos pagos. Entenda como funcionam em [dividendos, data-com e pagamento](#dividendos-como-funcionam-data-com-e-pagamento-e-por-que-bbas3-e-taee4-sao-observadas).",
+    "**Não projete o passado:** o que aconteceu em 2026 não garante o que acontece em 2027."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao interpretar o Ibovespa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Achar que o índice representa a bolsa inteira: ele reúne só as ações de maior liquidez.",
+    "Confundir pontos com reais: pontos medem a carteira teórica, não o preço de uma ação.",
+    "Tomar decisão olhando só um dia de alta ou queda forte.",
+    "Esquecer da reserva de emergência antes de investir em renda variável; veja a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Na tese do portal, o balanço do ano é um bom momento para revisar o que você acompanha: ações abaixo de R$ 10, ações de dividendos como BBAS3 e TAEE4 e FIIs populares como MXRF11 e GARE11. A B3 reabre na segunda-feira, 04/01/2027. Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: balanço do Ibovespa em 2026",
+   "center": "Ibovespa 2026",
+   "branches": [
+    {
+     "label": "Números do ano",
+     "items": [
+      "Fim de 2025: 161.125 pts",
+      "28/12: 166.996,88 pts",
+      "Alta de cerca de 3,6%"
+     ]
+    },
+    {
+     "label": "Fatores externos",
+     "items": [
+      "Guerra e petróleo",
+      "Tarifas dos EUA",
+      "Cessar-fogo"
+     ]
+    },
+    {
+     "label": "Juros",
+     "items": [
+      "Selic de 15% a 13,75%",
+      "Renda fixa competitiva"
+     ]
+    },
+    {
+     "label": "Política e fiscal",
+     "items": [
+      "Eleição e recorde em 09/10",
+      "Queda de 26/10",
+      "Fazenda e pacote fiscal"
+     ]
+    },
+    {
+     "label": "Como ler",
+     "items": [
+      "Olhar o caminho",
+      "Contar dividendos",
+      "Evitar projeções"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quanto o Ibovespa subiu em 2026?",
+     "a": "Até o fechamento de 28/12/2026, em 166.996,88 pontos, a alta era de cerca de 3,6% sobre os 161.125 pontos do fim de 2025. O número final do ano depende do fechamento de 30/12, o último pregão."
+    },
+    {
+     "q": "O que é o Ibovespa?",
+     "a": "É o principal índice de desempenho das ações mais negociadas da B3, uma carteira teórica que serve de termômetro do mercado."
+    },
+    {
+     "q": "Quando a B3 volta a funcionar em 2027?",
+     "a": "Segundo o calendário divulgado, a B3 não opera em 31/12 e 01/01 e reabre na segunda-feira, 04/01/2027."
+    },
+    {
+     "q": "Uma alta anual garante lucro para quem investe?",
+     "a": "Não. O resultado depende do momento de entrada e saída, de custos e de impostos, e rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Comece pelo básico: leia [como começar a investir com pouco dinheiro](#como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e entenda [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  }
+ ]
+}
