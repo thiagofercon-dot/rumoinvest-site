@@ -1,0 +1,214 @@
+{
+ "slug": "novo-caged-negativo-em-novembro-o-que-o-saldo-de-empregos-diz-e-por-que-difere-do-desemprego-da-pnad",
+ "title": "Novo Caged negativo em novembro: o que o saldo de empregos diz e por que difere do desemprego da Pnad",
+ "subtitle": "O Caged fechou novembro com 12.751 vagas a menos, enquanto o desemprego medido pelo IBGE está em 5%. Entenda em 5 minutos como os dois números convivem e o que isso tem a ver com juros e renda fixa.",
+ "category": "educacao",
+ "date": "2026-12-30",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Novo Caged negativo em novembro (-12.751 vagas): entenda por que difere do desemprego de 5% da Pnad e o que isso significa para juros e renda fixa.",
+ "focus_kw": "Novo Caged negativo",
+ "tags": [
+  "Novo Caged",
+  "Caged novembro 2026",
+  "Desemprego Pnad",
+  "Selic e emprego",
+  "Como ler o Caged"
+ ],
+ "sources": [
+  {
+   "t": "Ministério do Trabalho e Emprego: Novo Caged (estatísticas)",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/novo-caged"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: saldo de empregos formais de janeiro a novembro de 2026",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/brasil-registra-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro-de-2026"
+  },
+  {
+   "t": "IBGE: Pesquisa Nacional por Amostra de Domicílios Contínua (Pnad Contínua)",
+   "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9171-pesquisa-nacional-por-amostra-de-domicilios-continua-mensal.html"
+  },
+  {
+   "t": "Banco Central do Brasil: Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/copom"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Novo Caged de novembro (-12.751 vagas formais)",
+  "ref": "30/12"
+ },
+ "source_doc": "Relatório de Tendências - 30/12 - 12h20 (Drive id 1z30FSGsjmCO2UIuIg1N1Ae1ZbBINbaeWZ3pj53cwYdM)",
+ "source_topic": "Novo Caged de novembro (-12.751 vagas formais)",
+ "image": "assets/covers/novo-caged-negativo-em-novembro-o-que-o-saldo-de-empregos-diz-e-por-que-difere-do-desemprego-da-pnad.jpg",
+ "image_alt": "Trabalhador de capacete e colete em um canteiro de obras com prédios em construção ao fundo",
+ "canva_media_id": "MAHfOMdnoQ8",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **Novo Caged negativo** de novembro virou assunto em alta: o Brasil fechou **12.751 vagas formais a mais do que abriu** no mês, o primeiro resultado negativo de 2026. Ao mesmo tempo, o desemprego medido pelo IBGE está em torno de **5%**, um dos menores da série. Como os dois números convivem? Neste guia, você entende em poucos minutos o que cada pesquisa mede e por que isso importa para os juros e para a sua renda fixa."
+  },
+  {
+   "type": "h2",
+   "text": "O que o Caged mostrou em novembro"
+  },
+  {
+   "type": "p",
+   "text": "O Caged é o cadastro do Ministério do Trabalho e Emprego que registra as **admissões e os desligamentos de empregados com carteira assinada (CLT)**. O saldo é a diferença entre eles. Em novembro, foram **1.909.758 admissões** e **1.922.509 desligamentos**, o que dá o saldo de **-12.751 vagas**."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Setor",
+    "Saldo em novembro"
+   ],
+   "rows": [
+    [
+     "Construção",
+     "-41.933"
+    ],
+    [
+     "Indústria",
+     "-36.691"
+    ],
+    [
+     "Agropecuária",
+     "-19.323"
+    ],
+    [
+     "Comércio",
+     "+55.969"
+    ],
+    [
+     "Serviços",
+     "+29.232"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Ou seja: alguns setores cortaram vagas, e outros, como comércio e serviços, ainda contrataram. No acumulado de **janeiro a novembro**, o saldo segue positivo em **1.248.384 vagas (+2,65%)**. Um mês negativo não apaga o ano, mas acende um sinal de atenção."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/novo-caged-negativo-em-novembro-o-que-o-saldo-de-empregos-diz-e-por-que-difere-do-desemprego-da-pnad-1.jpg",
+   "alt": "Profissionais caminhando por uma praça entre prédios comerciais no centro financeiro de São Paulo. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o Caged e a Pnad não dizem a mesma coisa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Caged:** conta só vagas formais (CLT) e registra o fluxo do mês, ou seja, quantos entraram e quantos saíram.",
+    "**Pnad Contínua (IBGE):** é uma pesquisa por amostra de domicílios e inclui informais, conta própria e outras formas de trabalho; mede a **taxa de desocupação**, não o saldo de vagas.",
+    "**Resultado:** o Caged pode cair enquanto a Pnad continua baixa, porque um olha o emprego com carteira e o outro olha toda a população ocupada (cerca de 103,8 milhões de pessoas na pesquisa mais recente)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Ponto de atenção:** o ministro do Trabalho, Luiz Marinho, atribuiu a desaceleração aos juros elevados. É uma leitura do governo; a análise de causas costuma levar mais de um mês de dados. Rentabilidade e cenário passados não garantem resultados futuros."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: como o emprego chega ao seu bolso (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine uma loja que contrata 10 pessoas e demite 11 no mesmo mês: o saldo é **-1 vaga**, mas a loja continua funcionando. Agora some milhares de lojas, fábricas e obras. É isso que o Caged faz. Já o Banco Central olha para o emprego, a renda e a inflação ao decidir a **Selic**, hoje em **13,75% ao ano**. Num exemplo ilustrativo, **R$ 1.000** aplicados por um ano a 13,75% ao ano, antes de impostos e taxas, renderiam cerca de **R$ 137,50**. Se o emprego esfriar de forma sustentada, a tendência é que a inflação perca força e o espaço para cortar juros aumente, mas isso depende de muitos fatores, e nada está garantido."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui para frente"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Os próximos Cageds:** um mês isolado é pouco; a tendência de vários meses vale mais.",
+    "**A Pnad do IBGE:** confirma ou não o enfraquecimento do mercado de trabalho como um todo.",
+    "**A ata e as decisões do Copom:** é lá que o Banco Central explica como lê o emprego e a inflação.",
+    "**Seu planejamento:** com mercado de trabalho incerto, a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) ganha importância antes de qualquer investimento de risco."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Na tese do portal, o emprego e os juros mexem com tudo que acompanhamos: ações abaixo de R$ 10, dividendos como BBAS3 e TAEE4 e FIIs populares como MXRF11 e GARE11. Mais emprego costuma significar mais consumo; juros altos encarecem o crédito das empresas. Para entender a base, leia também [o que é o Caged](#caged-o-que-e-e-como-ler-o-saldo-de-empregos-com-carteira). Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Novo Caged negativo",
+   "center": "Caged de novembro",
+   "branches": [
+    {
+     "label": "Os números",
+     "items": [
+      "-12.751 vagas",
+      "1.909.758 admissões",
+      "1.922.509 desligamentos"
+     ]
+    },
+    {
+     "label": "Setores",
+     "items": [
+      "Construção e indústria em queda",
+      "Agro em queda",
+      "Comércio e serviços em alta"
+     ]
+    },
+    {
+     "label": "Acumulado",
+     "items": [
+      "Jan–nov: +1.248.384",
+      "Alta de 2,65%"
+     ]
+    },
+    {
+     "label": "Caged x Pnad",
+     "items": [
+      "Caged: só CLT",
+      "Pnad: inclui informais",
+      "Desemprego em 5%"
+     ]
+    },
+    {
+     "label": "Para o seu bolso",
+     "items": [
+      "Selic em 13,75%",
+      "Reserva de emergência",
+      "Renda fixa"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que significa o Novo Caged negativo?",
+     "a": "Significa que, em novembro, houve mais desligamentos (1.922.509) do que admissões (1.909.758) de trabalhadores com carteira assinada, o que resultou em saldo de -12.751 vagas."
+    },
+    {
+     "q": "Se o Caged foi negativo, o desemprego subiu?",
+     "a": "Não necessariamente. O Caged mede só vagas formais; a taxa de desemprego vem da Pnad Contínua do IBGE, que inclui informais e conta própria, e está em torno de 5%."
+    },
+    {
+     "q": "O Caged negativo faz a Selic cair?",
+     "a": "Não de forma automática. O Copom considera inflação, expectativas, atividade e emprego. O Caged é uma peça entre várias."
+    },
+    {
+     "q": "O que fazer com a renda fixa depois desse dado?",
+     "a": "Este conteúdo é educativo e não recomenda investimentos. Compare prazos, liquidez e risco de cada título e mantenha sua reserva de emergência antes de assumir riscos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda a base dos juros em [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e veja a diferença entre [renda fixa e renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona)."
+  }
+ ]
+}

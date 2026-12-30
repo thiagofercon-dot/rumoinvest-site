@@ -1,0 +1,220 @@
+{
+ "slug": "regra-dos-95-nos-fiis-o-que-e-como-funciona-e-por-que-o-dividendo-de-fechamento-do-semestre-pode-mudar",
+ "title": "Regra dos 95% nos FIIs: o que é, como funciona e por que o dividendo de fechamento do semestre pode mudar",
+ "subtitle": "Dezembro encerra o 2º semestre, e muitos fundos imobiliários anunciam o rendimento de fechamento. Entenda em 5 minutos a regra de distribuir ao menos 95% do lucro de caixa.",
+ "category": "educacao",
+ "date": "2026-12-30",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Regra dos 95% nos FIIs: entenda por que o dividendo de fechamento do semestre pode mudar, com exemplos de MXRF11, HGLG11 e GARE11 em R$.",
+ "focus_kw": "regra 95% dividendos FIIs",
+ "tags": [
+  "FIIs",
+  "Regra dos 95%",
+  "MXRF11",
+  "HGLG11",
+  "Dividendos de FIIs"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Lei 8.668/1993 (fundos de investimento imobiliário)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm"
+  },
+  {
+   "t": "Presidência da República: Lei 11.033/2004 (isenção de rendimentos de FII)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  },
+  {
+   "t": "CVM: Portal do Investidor, fundos imobiliários",
+   "url": "https://www.gov.br/investidor/pt-br"
+  }
+ ],
+ "trend": {
+  "rank": 3,
+  "term": "164 FIIs com Data-Com e anúncios nesta quarta (30/12)",
+  "ref": "30/12"
+ },
+ "source_doc": "Relatório de Tendências - 30/12 - 12h20 (Drive id 1z30FSGsjmCO2UIuIg1N1Ae1ZbBINbaeWZ3pj53cwYdM)",
+ "source_topic": "164 FIIs com Data-Com e anúncios nesta quarta (30/12)",
+ "image": "assets/covers/regra-dos-95-nos-fiis-o-que-e-como-funciona-e-por-que-o-dividendo-de-fechamento-do-semestre-pode-mudar.jpg",
+ "image_alt": "Mesa com notas de real e vista de galpões logísticos e shopping pela janela",
+ "canva_media_id": "MAHfOISxWNQ",
+ "body": [
+  {
+   "type": "p",
+   "text": "A **regra dos 95% nos FIIs** é um dos assuntos em alta no último dia útil do ano: dezembro fecha o 2º semestre, e cerca de **164 fundos imobiliários** devem divulgar nesta quarta-feira (30/12) os proventos de fechamento. Por que o dividendo que cai em janeiro pode ser diferente do dos meses anteriores? A resposta está na lei, e é mais simples do que parece."
+  },
+  {
+   "type": "h2",
+   "text": "O que diz a regra dos 95%"
+  },
+  {
+   "type": "p",
+   "text": "Pela **Lei 8.668/1993**, um fundo imobiliário deve distribuir aos cotistas **pelo menos 95% dos lucros apurados no regime de caixa**, com base nos balanços de **30 de junho e 31 de dezembro**. Regime de caixa significa contar o que **efetivamente entrou** (aluguéis e juros recebidos, por exemplo), e não o que apenas foi registrado no papel."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/regra-dos-95-nos-fiis-o-que-e-como-funciona-e-por-que-o-dividendo-de-fechamento-do-semestre-pode-mudar-1.jpg",
+   "alt": "Vista aérea de um shopping moderno e torres corporativas cercados por áreas verdes. Imagem ilustrativa, não representa um fundo específico."
+  },
+  {
+   "type": "h2",
+   "text": "Por que o valor de janeiro pode mudar"
+  },
+  {
+   "type": "p",
+   "text": "Muitos fundos pagam todo mês, mas a conta da lei é **semestral**. Se, ao fechar o semestre, o fundo percebe que distribuiu menos de 95% do lucro de caixa, ele ajusta no último pagamento. Por isso, o rendimento de fechamento pode sair **maior ou menor** do que o habitual. A expectativa para este fechamento é de pagamentos entre **7 e 15 de janeiro**, conforme o calendário de cada fundo."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fundo",
+    "Rendimento pago em dezembro (referência)",
+    "P/VP"
+   ],
+   "rows": [
+    [
+     "HGLG11",
+     "R$ 1,17",
+     "0,90"
+    ],
+    [
+     "KNRI11",
+     "R$ 1,10",
+     "0,97"
+    ],
+    [
+     "KNCR11",
+     "R$ 1,00",
+     "n/d"
+    ],
+    [
+     "XPLG11",
+     "R$ 0,82",
+     "n/d"
+    ],
+    [
+     "MXRF11",
+     "R$ 0,095",
+     "0,96"
+    ],
+    [
+     "GARE11",
+     "R$ 0,083",
+     "0,83"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Atenção:** os valores acima são do mês anterior e servem só de referência. O fechamento do semestre pode sair diferente, e rendimentos passados não garantem resultados futuros. O HGLG11, por exemplo, reportou resultado de R$ 1,31 por cota contra R$ 1,17 pagos em dezembro; o que conta para a regra é o acumulado do semestre."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que isso vira em reais (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Com o rendimento de dezembro como referência, **1.000 cotas de MXRF11** a R$ 0,095 gerariam **R$ 95,00**; **1.000 cotas de GARE11** a R$ 0,083 gerariam **R$ 83,00**; e **10 cotas de HGLG11** a R$ 1,17 gerariam **R$ 11,70**. São contas meramente ilustrativas: o valor real de janeiro será o anunciado por cada fundo, e o preço da cota também muda. Só quem tem a cota na **data-com** recebe; veja como ler isso em [dividendos de FIIs: data-com e anúncio](#dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende)."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "E o Imposto de Renda?"
+  },
+  {
+   "type": "p",
+   "text": "Pela **Lei 11.033/2004**, o rendimento pago à pessoa física é isento de IR se o fundo cumprir condições como ter cotas negociadas em bolsa e ao menos 100 cotistas, e se o investidor tiver menos de 10% das cotas. O ganho na venda das cotas é tributado à parte. O tema ganhou novos capítulos com o projeto fiscal; entenda em [isenção de IR dos FIIs](#isencao-de-ir-dos-fiis-como-funciona-e-por-que-ficou-fora-do-ir-de-5)."
+  },
+  {
+   "type": "h2",
+   "text": "Erros comuns ao olhar o dividendo de fim de ano"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Projetar o valor de janeiro como se fosse fixo:** ele pode mudar com o ajuste do semestre.",
+    "**Olhar só o rendimento e ignorar o preço:** veja o [P/VP](#p-vp-de-fii-o-que-e-valor-patrimonial-e-por-que-cota-abaixo-de-1-nao-e-sinonimo-de-barata) e o [dividend yield](#dividend-yield-o-que-e-como-calcular-e-por-que-yield-alto-nem-sempre-e-bom-sinal).",
+    "**Esquecer a data-com:** quem compra depois dela não recebe aquele rendimento.",
+    "**Achar que cota abaixo do valor patrimonial é sinônimo de barata:** depende da qualidade dos ativos."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Na tese do portal, os FIIs populares como MXRF11 e GARE11 convivem com ações de dividendos como BBAS3 e TAEE4 e ações abaixo de R$ 10. Conteúdo educativo, sem recomendação de compra ou venda."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: regra dos 95% nos FIIs",
+   "center": "Regra dos 95%",
+   "branches": [
+    {
+     "label": "A regra",
+     "items": [
+      "Lei 8.668/1993",
+      "Mínimo de 95% do lucro de caixa",
+      "Balanços em 30/6 e 31/12"
+     ]
+    },
+    {
+     "label": "Na prática",
+     "items": [
+      "Pagamento mensal",
+      "Ajuste no fechamento do semestre"
+     ]
+    },
+    {
+     "label": "Exemplos de dezembro",
+     "items": [
+      "HGLG11 R$ 1,17",
+      "MXRF11 R$ 0,095",
+      "GARE11 R$ 0,083"
+     ]
+    },
+    {
+     "label": "Imposto",
+     "items": [
+      "Isento para pessoa física se cumpridas as condições",
+      "Ganho de capital tributado"
+     ]
+    },
+    {
+     "label": "Cuidados",
+     "items": [
+      "Data-com",
+      "P/VP e yield",
+      "Sem garantia de repetição"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é a regra dos 95% dos FIIs?",
+     "a": "É a exigência da Lei 8.668/1993 de distribuir aos cotistas, no mínimo, 95% dos lucros apurados pelo regime de caixa, com base nos balanços semestrais de 30 de junho e 31 de dezembro."
+    },
+    {
+     "q": "Por que o dividendo de janeiro pode ser diferente?",
+     "a": "Porque o fundo faz o ajuste do semestre. Se distribuiu menos de 95% do lucro de caixa, o último pagamento do período pode ser maior; se já distribuiu o necessário, pode ser menor."
+    },
+    {
+     "q": "O rendimento do FII paga Imposto de Renda?",
+     "a": "Para pessoa física, o rendimento mensal é isento se o fundo e o investidor cumprirem as condições da Lei 11.033/2004. O ganho na venda das cotas é tributado."
+    },
+    {
+     "q": "O valor de dezembro garante o de janeiro?",
+     "a": "Não. Rendimentos passados servem de referência e não garantem repetição."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Aprenda a ler o anúncio em [dividendos de FIIs: data-com e como calcular quanto rende](#dividendos-de-fiis-data-com-como-ler-o-anuncio-e-calcular-quanto-rende) e compare com [P/VP de FII](#p-vp-de-fii-o-que-e-valor-patrimonial-e-por-que-cota-abaixo-de-1-nao-e-sinonimo-de-barata)."
+  }
+ ]
+}
