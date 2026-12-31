@@ -1,0 +1,203 @@
+{
+ "slug": "juro-real-em-2026-selic-a-13-75-e-ipca-15-de-5-08-quanto-sobra-de-verdade-em-r-100",
+ "capa": "dia",
+ "title": "Juro real em 2026: Selic a 13,75% e IPCA-15 de 5,08%, quanto sobra de verdade em R$ 100?",
+ "subtitle": "A inflação em 12 meses passou do teto da meta, mas a renda fixa ainda rende acima dos preços. Entenda o cálculo do juro real com um exemplo de R$ 100.",
+ "category": "renda-fixa",
+ "date": "2026-12-31",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Juro real em 2026: com Selic a 13,75% e IPCA-15 em 5,08%, veja como calcular quanto a renda fixa rende acima da inflação, com exemplo ilustrativo de R$ 100.",
+ "focus_kw": "juro real 2026",
+ "tags": [
+  "Juro real",
+  "Selic 13,75%",
+  "IPCA-15",
+  "Inflação 2026",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "IBGE: IPCA-15, Índice Nacional de Preços ao Consumidor Amplo 15",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+  },
+  {
+   "t": "Lei nº 11.033/2004: tributação dos rendimentos de renda fixa",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (relatório de Mercado 31/12 12h do Drive sem seção/imagem de renda fixa; IPCA-15 e Selic apurados na web)",
+ "source_topic": "Juro real: Selic a 13,75% e IPCA-15 de dezembro (5,08% em 12 meses), com R$ 100 ilustrativos",
+ "resumo": [
+  "Selic mantida em 13,75% ao ano pelo Copom em dezembro",
+  "IPCA-15 de dezembro acumula 5,08% em 12 meses, acima do teto de 4,5%",
+  "Num exemplo ilustrativo, R$ 100 a 13,75% ao ano rendem cerca de 5,96% acima da inflação, já com IR"
+ ],
+ "image": "assets/covers/juro-real-em-2026-selic-a-13-75-e-ipca-15-de-5-08-quanto-sobra-de-verdade-em-r-100.jpg",
+ "image_alt": "Pilhas crescentes de notas de real sobre uma mesa ao lado de um pequeno broto em um vaso",
+ "canva_media_id": "MAHfUEy7NbQ",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **juro real** é o que sobra do rendimento depois de descontar a inflação. Com a Selic em **13,75% ao ano** e o IPCA-15 de dezembro acumulando **5,08% em 12 meses**, a renda fixa segue pagando acima dos preços, mas a distância diminuiu e a inflação está acima do teto da meta."
+  },
+  {
+   "type": "h2",
+   "text": "O que dizem os números oficiais"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Selic:** o Copom manteve a meta em 13,75% ao ano na reunião de 8 e 9 de dezembro de 2026, segundo o Banco Central.",
+    "**Inflação:** o IPCA-15 de dezembro, prévia medida pelo IBGE, subiu 0,67% no mês e acumula 5,08% em 12 meses, ante 4,64% no mês anterior.",
+    "**Meta:** a meta de inflação é de 3%, com tolerância de 1,5 ponto para mais ou para menos. O teto, portanto, é 4,5%, e a prévia ficou acima dele."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Como calcular o juro real sem complicação"
+  },
+  {
+   "type": "p",
+   "text": "A conta correta divide o fator do rendimento pelo fator da inflação: (1 + juro) ÷ (1 + inflação) − 1. Subtrair um número do outro dá só uma aproximação. Com 13,75% e 5,08%, o juro real **bruto** fica em cerca de **8,25% ao ano**, antes do Imposto de Renda."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 com juro de 13,75% e inflação de 5,08% (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine R$ 100 aplicados por um ano em um investimento que rendesse 13,75% ao ano, taxa igual à meta da Selic só para facilitar a conta. Não é uma previsão: taxas e inflação mudam, e cada produto tem custos e regras próprias."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa (ilustrativo)",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "R$ 100 após 1 ano, bruto",
+       "R$ 113,75"
+      ],
+      [
+       "Imposto de Renda de 17,5% sobre o ganho de R$ 13,75 (prazo de 361 a 720 dias)",
+       "cerca de R$ 2,41"
+      ],
+      [
+       "Valor líquido",
+       "cerca de R$ 111,34"
+      ],
+      [
+       "R$ 100 corrigidos pela inflação de 5,08%",
+       "R$ 105,08"
+      ],
+      [
+       "Ganho real líquido",
+       "cerca de R$ 6,26, ou 5,96% sobre o poder de compra"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Em outras palavras: dos R$ 13,75 de rendimento bruto, uma parte (R$ 5,08) apenas **mantém o poder de compra** e o restante é ganho acima dos preços. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que isso importa para quem está começando"
+  },
+  {
+   "type": "p",
+   "text": "Olhar só a taxa nominal engana. Um rendimento de 13,75% parece alto, mas o que muda a vida do investidor é quanto o dinheiro compra depois de um ano. Se a inflação sobe e os juros ficam parados, o juro real encolhe. É por isso que o mercado acompanha a prévia do IPCA, a ata do Copom e as projeções do boletim Focus."
+  },
+  {
+   "type": "p",
+   "text": "O relatório do dia também registra o Ibovespa com alta de 4,33% em 2026 até o último pregão de 30/12, enquanto a Selic seguiu em 13,75%. Comparações assim ajudam a ver que risco e retorno andam juntos, mas não são recomendação para nenhum ativo."
+  },
+  {
+   "type": "h2",
+   "text": "O que observar daqui para a frente"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Próximas divulgações do IPCA** e da ata do Copom, que indicam se o BC pretende manter os juros altos.",
+    "**Imposto de Renda:** em renda fixa tributada, a alíquota cai conforme o prazo, de 22,5% a 15%. Prazo maior reduz o imposto sobre o ganho.",
+    "**Prazo e liquidez:** títulos e CDBs com prazos diferentes têm regras diferentes de resgate. Confira antes de aplicar.",
+    "**Calendário:** a B3 e o Tesouro Direto reabrem em 4/1/2027, depois do feriado de Ano-Novo."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: juro real",
+   "center": "Juro real",
+   "branches": [
+    {
+     "label": "Juro nominal",
+     "items": [
+      "Selic 13,75% ao ano",
+      "Rendimento bruto"
+     ]
+    },
+    {
+     "label": "Inflação",
+     "items": [
+      "IPCA-15: 5,08% em 12 meses",
+      "Acima do teto de 4,5%"
+     ]
+    },
+    {
+     "label": "Conta",
+     "items": [
+      "(1 + juro) ÷ (1 + inflação) − 1",
+      "Bruto de cerca de 8,25%"
+     ]
+    },
+    {
+     "label": "Descontos",
+     "items": [
+      "Imposto de Renda regressivo",
+      "Custos do produto"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Os valores em reais são ilustrativos, calculados com a meta da Selic como referência. Para entender a base dessa conta, leia [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [quanto sobra do rendimento da renda fixa](#inflacao-desacelera-em-outubro-e-selic-a-13-75-quanto-sobra-do-rendimento-da-renda-fixa)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é juro real?",
+     "a": "É o rendimento depois de descontada a inflação. Mostra quanto o seu dinheiro cresceu em poder de compra."
+    },
+    {
+     "q": "A Selic de 13,75% é o que eu recebo?",
+     "a": "Não necessariamente. A Selic é a meta do Banco Central; cada produto paga uma taxa própria, com imposto, custos e prazo diferentes."
+    },
+    {
+     "q": "Por que o IPCA-15 é importante?",
+     "a": "É uma prévia da inflação, medida pelo IBGE, que ajuda a antecipar o IPCA do mês e a discussão sobre juros."
+    },
+    {
+     "q": "O juro real vai continuar nesse nível?",
+     "a": "Ninguém sabe. Depende da inflação e das decisões do Copom, e as taxas mudam ao longo do tempo."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Compare com [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e veja como montar a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
