@@ -1,27 +1,27 @@
 {
  "fechamento": "27/11/2026",
- "updated": "30/12/2026 19:40",
+ "updated": "31/12/2026 19:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
    "itens": [
     {
      "t": "S&P 500",
-     "p": "7.331,44",
-     "v": -0.84
+     "p": "7.265,61",
+     "v": -0.9
     },
     {
      "t": "Dow Jones",
-     "p": "49.962,51",
-     "v": -0.98
+     "p": "49.520,78",
+     "v": -0.88
     },
     {
      "t": "Nasdaq",
-     "p": "24.729,82",
-     "v": -0.83
+     "p": "24.493,17",
+     "v": -0.96
     }
    ],
-   "fechamento": "30/12/2026"
+   "fechamento": "31/12/2026"
   },
   {
    "nome": "Europa",
@@ -73,9 +73,9 @@
  ],
  "fontes": [
   {
-   "title": "AP (via Yahoo Finance): How major US stock indexes fared Wednesday 12/30/2026",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
-   "data": "30/12/2026"
+   "title": "AP (via Yahoo Finance): How major US stock indexes fared Thursday 12/31/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+   "data": "31/12/2026"
   },
   {
    "title": "Estadão Conteúdo (via InfoMoney): Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
