@@ -1,0 +1,100 @@
+{
+ "slug": "wall-street-fecha-2026-em-queda-brent-sobe-a-us-90-e-cobre-salta-10-b3-reabre-em-04-01",
+ "capa": "noite",
+ "title": "Wall Street fecha 2026 em queda, Brent sobe a US$ 90 e cobre salta 10%; B3 reabre em 04/01",
+ "subtitle": "Juros americanos de 10 anos a 5,19% pesam no último dia do ano; Ibovespa encerrou 2026 em 168 mil pontos, com alta de 4,33%.",
+ "category": "mercado",
+ "date": "2026-12-31",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "S&P 500 cai cerca de 1,35% no último dia de 2026, Brent vai a US$ 90,33 e cobre sobe 10%. Veja o que olhar na reabertura da B3 em 4 de janeiro.",
+ "focus_kw": "fechamento 2026 Wall Street Brent",
+ "tags": [
+  "Fechamento",
+  "Wall Street",
+  "Petróleo Brent",
+  "Cobre",
+  "Ibovespa",
+  "FIIs",
+  "Dólar"
+ ],
+ "sources": [
+  {
+   "t": "Federal Reserve - Calendário e documentos do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 31/12 - 18h (Drive id 1-EwNHb4SyScOsw0OeDuxa0wGSnVy59HqZ2is1CeKqso)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "S&P 500 recua cerca de 1,35% e Treasury de 10 anos vai a 5,19%",
+  "Brent a US$ 90,33 (+7,13%) e cobre +10% antes de tarifa dos EUA",
+  "B3 reabre em 04/01; Ibovespa fechou 2026 em 168 mil pontos (+4,33%)"
+ ],
+ "image": "assets/covers/wall-street-fecha-2026-em-queda-brent-sobe-a-us-90-e-cobre-salta-10-b3-reabre-em-04-01.jpg",
+ "image_alt": "Plataforma de petróleo no mar ao entardecer com gráficos financeiros ao fundo",
+ "canva_media_id": "MAHfVrkZVnI",
+ "body": [
+  {
+   "type": "p",
+   "text": "O último dia de 2026 foi de **aversão a risco em Nova York**. Segundo os dados mais recentes do relatório de fechamento (colhidos por volta das 13h05 em Nova York), o **S&P 500 recuava cerca de 1,35%**, em torno de **7.232 pontos**, com Nasdaq (-1,58%) e Dow Jones (-1,28%) também no vermelho e os 11 setores do S&P 500 em queda. O índice americano acumula alta de cerca de 5,7% no ano. No Brasil, a **B3 não negocia em 31/12 nem em 01/01** e só volta na **segunda-feira, 04/01/2027**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/wall-street-fecha-2026-em-queda-brent-sobe-a-us-90-e-cobre-salta-10-b3-reabre-em-04-01-1.jpg",
+   "alt": "Horizonte financeiro de São Paulo ao anoitecer da véspera de Ano-Novo, com luzes douradas refletidas no rio"
+  },
+  {
+   "type": "h2",
+   "text": "Juros americanos e petróleo no centro do dia"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Juros nos EUA:** o rendimento do Treasury de 10 anos foi a **5,193%**, ante 5,06% no dia anterior, após a ata do Fed, que sinalizou viés de aperto: mediana de duas novas altas de 0,25 ponto percentual em 2027.",
+    "**Petróleo:** o Brent subiu **7,13%, a US$ 90,33 o barril**, após relatos de possíveis novos ataques dos EUA ao Irã; o WTI foi a US$ 80,87.",
+    "**Cobre:** saltou cerca de **10%, a US$ 6,03 por libra-peso**, antes da tarifa de 15% dos EUA sobre o cobre refinado, que passa a valer em 01/01/2027.",
+    "**Ouro:** reagiu cerca de 0,4% a 1%, mas encerra o ano com queda de 17% a 18%."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Para o investidor brasileiro, o recado é de **volatilidade na reabertura**: petróleo em alta costuma ser lido como favorável a petroleiras como PETR4 e PRIO3, mas juros externos altos pressionam o dólar e o custo do dinheiro no mundo todo. São leituras de mercado, não projeções: o que acontecerá em 04/01 só se saberá no pregão."
+  },
+  {
+   "type": "h2",
+   "text": "Onde a B3 parou em 2026"
+  },
+  {
+   "type": "p",
+   "text": "O último pregão foi em 30/12: o **Ibovespa fechou em 168.104 pontos (-0,07%)**, com **alta de 4,33% em 2026**, e o **dólar comercial ficou em R$ 5,73 (+0,92% no dia, +4,39% no ano)**. A Selic segue em **13,75% ao ano**. Entre as ações, o BBAS3 fechou a R$ 14,82 (-0,67%)."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 no início de 2026",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Exemplo ilustrativo**, antes de taxas e impostos: R$ 100 seguindo a Selic (cerca de 13,75% ao ano) viram aproximadamente **R$ 113,75 brutos**; seguindo o Ibovespa, cerca de **R$ 104,33**; e seguindo o IFIX, índice dos fundos imobiliários (-3,97% no ano, sem contar os rendimentos pagos), cerca de **R$ 96,03**. Cada investimento tem riscos diferentes, e **rentabilidade passada não garante resultados futuros**."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que olhar na reabertura, em 04/01"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ações e FIIs passam a negociar **ex-proventos**: o preço já não inclui o direito ao pagamento declarado, e por isso pode aparecer ajustado. É o caso de MXRF11, KNCR11, KNRI11, HGLG11, VISC11, GARE11 e XPLG11.",
+    "Pagamentos de janeiro já anunciados: GARE11 em 08/01; MXRF11 e KNCR11 por volta de 14/01; KNRI11 e XPLG11 em 15/01. O MXRF11 anunciou R$ 0,095 por cota: quem tem 100 cotas receberia R$ 9,50 brutos (**exemplo ilustrativo**).",
+    "Na agenda da primeira semana do ano, o foco está no relatório de emprego dos EUA (*payroll*).",
+    "Em 01/01 entram em vigor o salário mínimo de R$ 1.743 e a alíquota de 5% de IR sobre rendimentos de LCI e LCA, segundo o relatório consultado."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo. Não é recomendação de compra ou venda. Valores do exterior são intradiários e podem diferir do fechamento oficial."
+  }
+ ]
+}
