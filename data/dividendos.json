@@ -1,281 +1,6 @@
 {
- "updated": "30/12/2026 07:55",
+ "updated": "01/01/2027 07:40",
  "itens": [
-  {
-   "t": "GARE11",
-   "n": "",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.083,
-   "com": "2026-10-30",
-   "pg": "2026-11-09",
-   "st": "anunciado",
-   "f": "fiis"
-  },
-  {
-   "t": "KNCR11",
-   "n": "Kinea Rendimentos Imobiliários",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.1,
-   "com": "2026-10-30",
-   "pg": "2026-11-13",
-   "st": "anunciado",
-   "f": "rico"
-  },
-  {
-   "t": "HGLG11",
-   "n": "",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.17,
-   "com": "2026-10-30",
-   "pg": "2026-11-16",
-   "st": "anunciado",
-   "f": "rico"
-  },
-  {
-   "t": "MXRF11",
-   "n": "Maxi Renda",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.095,
-   "com": "2026-10-30",
-   "pg": "2026-11-16",
-   "st": "anunciado",
-   "f": "fiis"
-  },
-  {
-   "t": "VISC11",
-   "n": "Vinci Shopping Centers",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.84,
-   "com": "2026-10-30",
-   "pg": "2026-11-16",
-   "st": "anunciado",
-   "f": "fiis"
-  },
-  {
-   "t": "XPLG11",
-   "n": "XP Log",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.82,
-   "com": "2026-10-30",
-   "pg": "2026-11-16",
-   "st": "anunciado",
-   "f": "clube"
-  },
-  {
-   "t": "CXSE3",
-   "n": "Caixa Seguridade",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.35,
-   "com": "2026-11-03",
-   "pg": "2026-11-17",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "RENT4",
-   "n": "Localiza",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.5566,
-   "com": "2026-09-25",
-   "pg": "2026-11-18",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "BRAP3",
-   "n": "Bradespar",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.18,
-   "com": "2026-11-11",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "BRAP3",
-   "n": "Bradespar",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.59,
-   "com": "2026-11-11",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "BRAP4",
-   "n": "Bradespar",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.2,
-   "com": "2026-11-11",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "BRAP4",
-   "n": "Bradespar",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.64,
-   "com": "2026-11-11",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "PETR3",
-   "n": "Petrobras",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.6741,
-   "com": "2026-08-21",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "PETR4",
-   "n": "Petrobras",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.6741,
-   "com": "2026-08-21",
-   "pg": "2026-11-23",
-   "st": "anunciado",
-   "f": "xp"
-  },
-  {
-   "t": "BTLG11",
-   "n": "BTG Pactual Logística",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.81,
-   "com": "2026-11-13",
-   "pg": "2026-11-25",
-   "st": "anunciado",
-   "f": "fiis"
-  },
-  {
-   "t": "XPML11",
-   "n": "XP Malls",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.8,
-   "com": "2026-11-17",
-   "pg": "2026-11-25",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "BRBI11",
-   "n": "BR Partners",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.12,
-   "com": "2026-11-12",
-   "pg": "2026-11-26",
-   "st": "anunciado",
-   "f": "gaz"
-  },
-  {
-   "t": "MTRE3",
-   "n": "Mitre Realty",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.0378,
-   "com": "2026-11-16",
-   "pg": "2026-11-27",
-   "st": "anunciado",
-   "f": "gaz"
-  },
-  {
-   "t": "BMOB3",
-   "n": "Bemobi",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.19,
-   "com": "2026-11-17",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "CURY3",
-   "n": "Cury Construtora",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.65,
-   "com": "2026-11-13",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "EZTC3",
-   "n": "Eztec",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.0731,
-   "com": "2026-11-12",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "LOGG3",
-   "n": "Log Commercial Properties",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.99,
-   "com": "2026-11-13",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "MDIA3",
-   "n": "M. Dias Branco",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.03,
-   "com": "2026-11-19",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "VLID3",
-   "n": "Valid",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.18,
-   "com": "2026-11-16",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
-  {
-   "t": "VTRU3",
-   "n": "Vitru Educação",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.53,
-   "com": "2026-11-18",
-   "pg": "2026-11-30",
-   "st": "anunciado",
-   "f": "inv10"
-  },
   {
    "t": "BBDC3",
    "n": "Bradesco",
@@ -618,6 +343,16 @@
    "f": "infomoney"
   },
   {
+   "t": "KNRI11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.1,
+   "com": "2026-11-30",
+   "pg": "2026-12-14",
+   "st": "anunciado",
+   "f": "fiis_knri"
+  },
+  {
    "t": "MXRF11",
    "n": "Maxi Renda",
    "k": "fii",
@@ -860,6 +595,26 @@
    "f": "spacemoney"
   },
   {
+   "t": "ALZR11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.085,
+   "com": "2026-12-16",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
+   "t": "BPML11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.92,
+   "com": "2026-12-16",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
    "t": "BRSR3",
    "n": "Banrisul",
    "k": "acao",
@@ -959,6 +714,26 @@
    "f": "sec"
   },
   {
+   "t": "SNCI11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2026-12-15",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
+   "t": "SNEL11",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.1,
+   "com": "2026-12-15",
+   "pg": "2026-12-23",
+   "st": "anunciado",
+   "f": "gazfii"
+  },
+  {
    "t": "XPML11",
    "n": "XP Malls",
    "k": "fii",
@@ -968,6 +743,17 @@
    "pg": "2026-12-23",
    "st": "anunciado",
    "f": "inv10fii"
+  },
+  {
+   "t": "BTAL11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2026-12-17",
+   "pg": "2026-12-28",
+   "st": "anunciado",
+   "f": "fiis_btal"
   },
   {
    "t": "CGAS3",
@@ -1135,6 +921,16 @@
    "f": "inv10"
   },
   {
+   "t": "PFRM3",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.57,
+   "com": "2026-12-21",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
    "t": "RDOR3",
    "n": "Rede D'Or",
    "k": "acao",
@@ -1166,6 +962,17 @@
    "pg": "2026-12-30",
    "st": "anunciado",
    "f": "vn_tots"
+  },
+  {
+   "t": "WIZC3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.0549218942,
+   "com": "2026-12-22",
+   "pg": "2026-12-30",
+   "st": "anunciado",
+   "f": "vn_wizc",
+   "n": "Wiz Co"
   },
   {
    "t": "ABEV3",
@@ -1410,6 +1217,26 @@
    "f": "sd_alos"
   },
   {
+   "t": "POMO3",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.08,
+   "com": "2026-12-22",
+   "pg": "2027-01-06",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "POMO4",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.08,
+   "com": "2026-12-22",
+   "pg": "2027-01-06",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
    "t": "GARE11",
    "n": "",
    "k": "fii",
@@ -1417,8 +1244,85 @@
    "v": 0.083,
    "com": "2026-12-30",
    "pg": "2027-01-08",
-   "st": "projecao",
-   "f": "padrao"
+   "st": "anunciado",
+   "f": "fiis_dez31"
+  },
+  {
+   "t": "LMAI11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 0.31,
+   "com": "2026-12-30",
+   "pg": "2027-01-08",
+   "st": "anunciado",
+   "f": "inv10fii"
+  },
+  {
+   "t": "SMRE11",
+   "n": "Smart Real Estate",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.0,
+   "com": "2026-12-30",
+   "pg": "2027-01-10",
+   "st": "anunciado",
+   "f": "inv10fii"
+  },
+  {
+   "t": "BRSR3",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.268965,
+   "com": "2026-12-29",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "fiibr"
+  },
+  {
+   "t": "BRSR5",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.268965,
+   "com": "2026-12-29",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "fiibr"
+  },
+  {
+   "t": "BRSR6",
+   "n": "Banrisul",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.268965,
+   "com": "2026-12-29",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "fiibr"
+  },
+  {
+   "t": "FESA3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0449,
+   "com": "2026-12-28",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "md_jan27"
+  },
+  {
+   "t": "FESA4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.0494,
+   "com": "2026-12-28",
+   "pg": "2027-01-11",
+   "st": "anunciado",
+   "f": "md_jan27"
   },
   {
    "t": "DIRR3",
@@ -1443,6 +1347,16 @@
    "f": "vn_egie"
   },
   {
+   "t": "LREN3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.2485,
+   "com": "2026-12-22",
+   "pg": "2027-01-12",
+   "st": "anunciado",
+   "f": "vn_lren"
+  },
+  {
    "t": "SUZB3",
    "n": "Suzano",
    "k": "acao",
@@ -1452,6 +1366,28 @@
    "pg": "2027-01-12",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "B3SA3",
+   "n": "B3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.08566403,
+   "com": "2026-12-30",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "sd_b3sa"
+  },
+  {
+   "t": "B3SA3",
+   "n": "B3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.10078121,
+   "com": "2026-12-30",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "sd_b3sa"
   },
   {
    "t": "BMEB3",
@@ -1476,15 +1412,37 @@
    "f": "vn_bmeb"
   },
   {
+   "t": "CXSE3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.36,
+   "com": "2027-01-04",
+   "pg": "2027-01-13",
+   "st": "anunciado",
+   "f": "inv10_cxse3"
+  },
+  {
+   "t": "CURY3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.3922,
+   "com": "2026-12-30",
+   "pg": "2027-01-14",
+   "st": "anunciado",
+   "f": "suno_1230"
+  },
+  {
    "t": "KNCR11",
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 1.0,
+   "v": 1.15,
    "com": "2026-12-30",
-   "pg": "2027-01-13",
-   "st": "projecao",
-   "f": "padrao"
+   "pg": "2027-01-14",
+   "st": "anunciado",
+   "f": "fiis_dez31"
   },
   {
    "t": "SMFT3",
@@ -1505,8 +1463,19 @@
    "v": 1.17,
    "com": "2026-12-30",
    "pg": "2027-01-15",
-   "st": "projecao",
-   "f": "padrao"
+   "st": "anunciado",
+   "f": "fiis_dez31"
+  },
+  {
+   "t": "KNRI11",
+   "n": "",
+   "k": "fii",
+   "tipo": "Rendimento",
+   "v": 1.17,
+   "com": "2026-12-30",
+   "pg": "2027-01-15",
+   "st": "anunciado",
+   "f": "fiis_dez31"
   },
   {
    "t": "MXRF11",
@@ -1524,22 +1493,66 @@
    "n": "Vinci Shopping Centers",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 0.84,
+   "v": 0.86,
    "com": "2026-12-30",
    "pg": "2027-01-15",
-   "st": "projecao",
-   "f": "padrao"
+   "st": "anunciado",
+   "f": "fiis_dez31"
   },
   {
    "t": "XPLG11",
    "n": "XP Log",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 0.82,
+   "v": 0.8,
    "com": "2026-12-30",
    "pg": "2027-01-15",
-   "st": "projecao",
-   "f": "padrao"
+   "st": "anunciado",
+   "f": "fiis_dez31"
+  },
+  {
+   "t": "BMGB4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.3,
+   "com": "2026-12-30",
+   "pg": "2027-01-18",
+   "st": "anunciado",
+   "f": "suno_1230"
+  },
+  {
+   "t": "PINE3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.14,
+   "com": "2027-01-07",
+   "pg": "2027-01-19",
+   "st": "anunciado",
+   "f": "inv10_jan"
+  },
+  {
+   "t": "PINE4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.14,
+   "com": "2027-01-07",
+   "pg": "2027-01-19",
+   "st": "anunciado",
+   "f": "inv10_jan"
+  },
+  {
+   "t": "CSUD3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.41,
+   "com": "2027-01-04",
+   "pg": "2027-01-22",
+   "st": "anunciado",
+   "f": "inv10_jan"
   },
   {
    "t": "DEXP3",
@@ -1575,6 +1588,17 @@
    "f": "inv10"
   },
   {
+   "t": "TIMS3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.183019,
+   "com": "2026-12-21",
+   "pg": "2027-01-22",
+   "st": "anunciado",
+   "f": "inv10_tims3"
+  },
+  {
    "t": "FRAS3",
    "n": "Frasle Mobility",
    "k": "acao",
@@ -1584,6 +1608,16 @@
    "pg": "2027-01-25",
    "st": "anunciado",
    "f": "im_1512"
+  },
+  {
+   "t": "MOTV3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.1389,
+   "com": "2026-12-21",
+   "pg": "2027-01-26",
+   "st": "anunciado",
+   "f": "vn_motv"
   },
   {
    "t": "TAEE11",
@@ -1617,6 +1651,48 @@
    "pg": "2027-01-27",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "JSLG3",
+   "n": "JSL",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.36329143086,
+   "com": "2026-12-23",
+   "pg": "2027-01-29",
+   "st": "anunciado",
+   "f": "vn_jslg"
+  },
+  {
+   "t": "MDIA3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.03,
+   "com": "2027-01-21",
+   "pg": "2027-01-29",
+   "st": "anunciado",
+   "f": "inv10_mdia3"
+  },
+  {
+   "t": "PEAB3",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.79,
+   "com": "2026-12-21",
+   "pg": "2027-01-31",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "PEAB4",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.87,
+   "com": "2026-12-21",
+   "pg": "2027-01-31",
+   "st": "anunciado",
+   "f": "inv10n"
   },
   {
    "t": "BEES3",
@@ -1700,11 +1776,22 @@
    "n": "Kinea Rendimentos Imobiliários",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 1.0,
+   "v": 1.15,
    "com": "2027-01-29",
    "pg": "2027-02-12",
    "st": "projecao",
    "f": "padrao"
+  },
+  {
+   "t": "PFRM3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.081559,
+   "com": "2027-01-29",
+   "pg": "2027-02-12",
+   "st": "anunciado",
+   "f": "inv10_pfrm3"
   },
   {
    "t": "HGLG11",
@@ -1733,7 +1820,7 @@
    "n": "Vinci Shopping Centers",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 0.84,
+   "v": 0.86,
    "com": "2027-01-29",
    "pg": "2027-02-15",
    "st": "projecao",
@@ -1744,11 +1831,33 @@
    "n": "XP Log",
    "k": "fii",
    "tipo": "Rendimento",
-   "v": 0.82,
+   "v": 0.8,
    "com": "2027-01-29",
    "pg": "2027-02-15",
    "st": "projecao",
    "f": "padrao"
+  },
+  {
+   "t": "ABCB4",
+   "n": "Banco ABC Brasil",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.169,
+   "com": "2026-12-29",
+   "pg": "2027-02-16",
+   "st": "anunciado",
+   "f": "md_abcb"
+  },
+  {
+   "t": "RENT3",
+   "n": "Localiza",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.581011603,
+   "com": "2026-12-28",
+   "pg": "2027-02-17",
+   "st": "anunciado",
+   "f": "sm_rent"
   },
   {
    "t": "PETR3",
@@ -1771,6 +1880,28 @@
    "pg": "2027-02-22",
    "st": "anunciado",
    "f": "vn_petr"
+  },
+  {
+   "t": "ITUB3",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018182,
+   "com": "2027-01-29",
+   "pg": "2027-03-01",
+   "st": "anunciado",
+   "f": "inv10_itub"
+  },
+  {
+   "t": "ITUB4",
+   "n": "",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.018182,
+   "com": "2027-01-29",
+   "pg": "2027-03-01",
+   "st": "anunciado",
+   "f": "inv10_itub"
   },
   {
    "t": "ALOS3",
@@ -1815,6 +1946,16 @@
    "pg": "2027-03-15",
    "st": "anunciado",
    "f": "infomoney"
+  },
+  {
+   "t": "PGMN3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.24,
+   "com": "2026-12-22",
+   "pg": "2027-03-17",
+   "st": "anunciado",
+   "f": "inv10n"
   },
   {
    "t": "PETR3",
@@ -1883,6 +2024,39 @@
    "f": "inv10"
   },
   {
+   "t": "VAMO3",
+   "n": "Vamos",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.19642717547,
+   "com": "2026-12-28",
+   "pg": "2027-04-01",
+   "st": "anunciado",
+   "f": "sm_vamo"
+  },
+  {
+   "t": "ALLD3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.46893788778,
+   "com": "2027-01-08",
+   "pg": "2027-04-15",
+   "st": "anunciado",
+   "f": "im_1812",
+   "n": "Allied"
+  },
+  {
+   "t": "SHUL4",
+   "n": "Schulz",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.072955776,
+   "com": "2026-12-28",
+   "pg": "2027-04-20",
+   "st": "anunciado",
+   "f": "sm_shul"
+  },
+  {
    "t": "ISAE3",
    "n": "ISA Energia",
    "k": "acao",
@@ -1947,6 +2121,16 @@
    "pg": "2027-04-30",
    "st": "anunciado",
    "f": "sago2"
+  },
+  {
+   "t": "MYPK3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.25,
+   "com": "2026-12-21",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "inv10n"
   },
   {
    "t": "PSSA3",
@@ -1969,6 +2153,48 @@
    "pg": "2027-04-30",
    "st": "anunciado",
    "f": "inv10"
+  },
+  {
+   "t": "VIVT3",
+   "n": "Telefônica Brasil",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.21943924138,
+   "com": "2026-12-28",
+   "pg": "2027-04-30",
+   "st": "anunciado",
+   "f": "vn_vivt"
+  },
+  {
+   "t": "OFSA3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 1.3,
+   "com": "2026-12-23",
+   "pg": "2027-05-14",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "AUAU3",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.17,
+   "com": "2026-12-21",
+   "pg": "2027-05-17",
+   "st": "anunciado",
+   "f": "inv10n"
+  },
+  {
+   "t": "SLCE3",
+   "n": "SLC Agrícola",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.06036528,
+   "com": "2026-12-30",
+   "pg": "2027-05-19",
+   "st": "anunciado",
+   "f": "vn_slce"
   },
   {
    "t": "EMBJ3",
@@ -2048,6 +2274,39 @@
    "f": "sm_cmig"
   },
   {
+   "t": "PLPL3",
+   "n": "",
+   "k": "acao",
+   "tipo": "Dividendo",
+   "v": 0.246245,
+   "com": "2026-12-30",
+   "pg": "2027-07-07",
+   "st": "anunciado",
+   "f": "inv10_plpl3"
+  },
+  {
+   "t": "BBDC3",
+   "n": "Bradesco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.33268544,
+   "com": "2026-12-28",
+   "pg": "2027-07-30",
+   "st": "anunciado",
+   "f": "sm_bbdc"
+  },
+  {
+   "t": "BBDC4",
+   "n": "Bradesco",
+   "k": "acao",
+   "tipo": "JCP",
+   "v": 0.36595398,
+   "com": "2026-12-28",
+   "pg": "2027-07-30",
+   "st": "anunciado",
+   "f": "sm_bbdc"
+  },
+  {
    "t": "SAUD3",
    "n": "Bradsaúde",
    "k": "acao",
@@ -2103,56 +2362,22 @@
    "f": "sm_cmig"
   },
   {
-   "t": "HYPE3",
-   "n": "Hypera",
+   "t": "AFLT3",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.26304,
-   "com": "2026-12-28",
+   "v": 0.15,
+   "com": "2026-12-23",
    "pg": "2027-12-31",
    "st": "anunciado",
-   "f": "isd_hype"
+   "f": "inv10n"
   },
   {
-   "t": "B3SA3",
-   "n": "B3",
+   "t": "CEEB3",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.08566403,
-   "com": "2026-12-30",
-   "pg": "2027-01-13",
-   "st": "anunciado",
-   "f": "sd_b3sa"
-  },
-  {
-   "t": "B3SA3",
-   "n": "B3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.10078121,
-   "com": "2026-12-30",
-   "pg": "2027-01-13",
-   "st": "anunciado",
-   "f": "sd_b3sa"
-  },
-  {
-   "t": "JSLG3",
-   "n": "JSL",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.36329143086,
+   "v": 0.51,
    "com": "2026-12-23",
-   "pg": "2027-01-29",
-   "st": "anunciado",
-   "f": "vn_jslg"
-  },
-  {
-   "t": "AUAU3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.17,
-   "com": "2026-12-21",
-   "pg": "2027-05-17",
+   "pg": "2027-12-31",
    "st": "anunciado",
    "f": "inv10n"
   },
@@ -2177,114 +2402,15 @@
    "f": "tb_euca"
   },
   {
-   "t": "MOTV3",
+   "t": "HYPE3",
+   "n": "Hypera",
    "k": "acao",
    "tipo": "JCP",
-   "v": 0.1389,
-   "com": "2026-12-21",
-   "pg": "2027-01-26",
-   "st": "anunciado",
-   "f": "vn_motv"
-  },
-  {
-   "t": "MYPK3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.25,
-   "com": "2026-12-21",
-   "pg": "2027-04-30",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "PEAB3",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.79,
-   "com": "2026-12-21",
-   "pg": "2027-01-31",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "PEAB4",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.87,
-   "com": "2026-12-21",
-   "pg": "2027-01-31",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "PFRM3",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.57,
-   "com": "2026-12-21",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "LREN3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.2485,
-   "com": "2026-12-22",
-   "pg": "2027-01-12",
-   "st": "anunciado",
-   "f": "vn_lren"
-  },
-  {
-   "t": "PGMN3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.24,
-   "com": "2026-12-22",
-   "pg": "2027-03-17",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "POMO3",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.08,
-   "com": "2026-12-22",
-   "pg": "2027-01-06",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "POMO4",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.08,
-   "com": "2026-12-22",
-   "pg": "2027-01-06",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "AFLT3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.15,
-   "com": "2026-12-23",
+   "v": 0.26304,
+   "com": "2026-12-28",
    "pg": "2027-12-31",
    "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "CEEB3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.51,
-   "com": "2026-12-23",
-   "pg": "2027-12-31",
-   "st": "anunciado",
-   "f": "inv10n"
+   "f": "isd_hype"
   },
   {
    "t": "MOVI3",
@@ -2295,341 +2421,6 @@
    "pg": "2027-12-31",
    "st": "anunciado",
    "f": "vn_movi"
-  },
-  {
-   "t": "OFSA3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 1.3,
-   "com": "2026-12-23",
-   "pg": "2027-05-14",
-   "st": "anunciado",
-   "f": "inv10n"
-  },
-  {
-   "t": "WIZC3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 1.0549218942,
-   "com": "2026-12-22",
-   "pg": "2026-12-30",
-   "st": "anunciado",
-   "f": "vn_wizc",
-   "n": "Wiz Co"
-  },
-  {
-   "t": "ALLD3",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.46893788778,
-   "com": "2027-01-08",
-   "pg": "2027-04-15",
-   "st": "anunciado",
-   "f": "im_1812",
-   "n": "Allied"
-  },
-  {
-   "t": "KNRI11",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.1,
-   "com": "2026-11-30",
-   "pg": "2026-12-14",
-   "st": "anunciado",
-   "f": "fiis_knri"
-  },
-  {
-   "t": "SNCI11",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.0,
-   "com": "2026-12-15",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "gazfii"
-  },
-  {
-   "t": "BPML11",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.92,
-   "com": "2026-12-16",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "gazfii"
-  },
-  {
-   "t": "SNEL11",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.1,
-   "com": "2026-12-15",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "gazfii"
-  },
-  {
-   "t": "ALZR11",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.085,
-   "com": "2026-12-16",
-   "pg": "2026-12-23",
-   "st": "anunciado",
-   "f": "gazfii"
-  },
-  {
-   "t": "SMRE11",
-   "n": "Smart Real Estate",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.0,
-   "com": "2026-12-30",
-   "pg": "2027-01-10",
-   "st": "anunciado",
-   "f": "inv10fii"
-  },
-  {
-   "t": "BBDC3",
-   "n": "Bradesco",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.33268544,
-   "com": "2026-12-28",
-   "pg": "2027-07-30",
-   "st": "anunciado",
-   "f": "sm_bbdc"
-  },
-  {
-   "t": "BBDC4",
-   "n": "Bradesco",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.36595398,
-   "com": "2026-12-28",
-   "pg": "2027-07-30",
-   "st": "anunciado",
-   "f": "sm_bbdc"
-  },
-  {
-   "t": "RENT3",
-   "n": "Localiza",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.581011603,
-   "com": "2026-12-28",
-   "pg": "2027-02-17",
-   "st": "anunciado",
-   "f": "sm_rent"
-  },
-  {
-   "t": "VAMO3",
-   "n": "Vamos",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.19642717547,
-   "com": "2026-12-28",
-   "pg": "2027-04-01",
-   "st": "anunciado",
-   "f": "sm_vamo"
-  },
-  {
-   "t": "BRSR3",
-   "n": "Banrisul",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.268965,
-   "com": "2026-12-29",
-   "pg": "2027-01-11",
-   "st": "anunciado",
-   "f": "fiibr"
-  },
-  {
-   "t": "BRSR5",
-   "n": "Banrisul",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.268965,
-   "com": "2026-12-29",
-   "pg": "2027-01-11",
-   "st": "anunciado",
-   "f": "fiibr"
-  },
-  {
-   "t": "BRSR6",
-   "n": "Banrisul",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.268965,
-   "com": "2026-12-29",
-   "pg": "2027-01-11",
-   "st": "anunciado",
-   "f": "fiibr"
-  },
-  {
-   "t": "BTAL11",
-   "n": "",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 1.0,
-   "com": "2026-12-17",
-   "pg": "2026-12-28",
-   "st": "anunciado",
-   "f": "fiis_btal"
-  },
-  {
-   "t": "SHUL4",
-   "n": "Schulz",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.072955776,
-   "com": "2026-12-28",
-   "pg": "2027-04-20",
-   "st": "anunciado",
-   "f": "sm_shul"
-  },
-  {
-   "t": "VIVT3",
-   "n": "Telefônica Brasil",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.21943924138,
-   "com": "2026-12-28",
-   "pg": "2027-04-30",
-   "st": "anunciado",
-   "f": "vn_vivt"
-  },
-  {
-   "t": "SLCE3",
-   "n": "SLC Agrícola",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.06036528,
-   "com": "2026-12-30",
-   "pg": "2027-05-19",
-   "st": "anunciado",
-   "f": "vn_slce"
-  },
-  {
-   "t": "ABCB4",
-   "n": "Banco ABC Brasil",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 1.169,
-   "com": "2026-12-29",
-   "pg": "2027-02-16",
-   "st": "anunciado",
-   "f": "md_abcb"
-  },
-  {
-   "t": "LMAI11",
-   "n": "",
-   "k": "fii",
-   "tipo": "Rendimento",
-   "v": 0.31,
-   "com": "2026-12-30",
-   "pg": "2027-01-08",
-   "st": "anunciado",
-   "f": "inv10fii"
-  },
-  {
-   "t": "ITUB3",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.018182,
-   "com": "2027-01-29",
-   "pg": "2027-03-01",
-   "st": "anunciado",
-   "f": "inv10_itub"
-  },
-  {
-   "t": "ITUB4",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.018182,
-   "com": "2027-01-29",
-   "pg": "2027-03-01",
-   "st": "anunciado",
-   "f": "inv10_itub"
-  },
-  {
-   "t": "FESA3",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0449,
-   "com": "2026-12-28",
-   "pg": "2027-01-11",
-   "st": "anunciado",
-   "f": "md_jan27"
-  },
-  {
-   "t": "FESA4",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.0494,
-   "com": "2026-12-28",
-   "pg": "2027-01-11",
-   "st": "anunciado",
-   "f": "md_jan27"
-  },
-  {
-   "t": "CXSE3",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.36,
-   "com": "2027-01-04",
-   "pg": "2027-01-13",
-   "st": "anunciado",
-   "f": "inv10_cxse3"
-  },
-  {
-   "t": "MDIA3",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.03,
-   "com": "2027-01-21",
-   "pg": "2027-01-29",
-   "st": "anunciado",
-   "f": "inv10_mdia3"
-  },
-  {
-   "t": "PFRM3",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.081559,
-   "com": "2027-01-29",
-   "pg": "2027-02-12",
-   "st": "anunciado",
-   "f": "inv10_pfrm3"
-  },
-  {
-   "t": "PLPL3",
-   "n": "",
-   "k": "acao",
-   "tipo": "Dividendo",
-   "v": 0.246245,
-   "com": "2026-12-30",
-   "pg": "2027-07-07",
-   "st": "anunciado",
-   "f": "inv10_plpl3"
-  },
-  {
-   "t": "TIMS3",
-   "n": "",
-   "k": "acao",
-   "tipo": "JCP",
-   "v": 0.183019,
-   "com": "2026-12-21",
-   "pg": "2027-01-22",
-   "st": "anunciado",
-   "f": "inv10_tims3"
   }
  ],
  "fontes": {
@@ -2652,14 +2443,6 @@
   "fiis": [
    "Fiis.com.br — rendimentos anunciados",
    "https://fiis.com.br/mxrf11/"
-  ],
-  "rico": [
-   "Rico — calendário de FIIs de novembro",
-   "https://riconnect.rico.com.vc/analises/fiis-calendario-de-dividendos/"
-  ],
-  "clube": [
-   "Clube FII — tabela de dividendos",
-   "https://www.clubefii.com.br/fundos-imobiliarios/61818/tabela-de-dividendos"
   ],
   "padrao": [
    "Projeção do RumoInvest: último rendimento anunciado e padrão de datas do fundo",
@@ -2884,6 +2667,18 @@
   "inv10_tims3": [
    "Investidor10 — proventos de TIMS3",
    "https://investidor10.com.br/acoes/tims3/"
+  ],
+  "fiis_dez31": [
+   "Fiis.com.br — rendimentos do último dia útil de dezembro de 2026",
+   "https://fiis.com.br/noticias/dividendos-fiis-ultimo-dia-util-dezembro-2026/"
+  ],
+  "inv10_jan": [
+   "Investidor10 — agenda de dividendos de ações, janeiro de 2027",
+   "https://investidor10.com.br/acoes/dividendos/2027/janeiro/"
+  ],
+  "suno_1230": [
+   "Suno — último dia para garantir dividendos em dezembro de 2026",
+   "https://www.suno.com.br/noticias/dividendos-ultimo-dia-itau-b3-dezembro-2026/"
   ]
  }
 }
