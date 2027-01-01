@@ -1,0 +1,174 @@
+{
+ "slug": "pacote-fiscal-2027-o-que-muda-nos-impostos-a-partir-de-hoje-e-o-que-acompanhar-nos-bancos",
+ "title": "Pacote fiscal 2027: o que muda nos impostos a partir de hoje e o que acompanhar nos bancos",
+ "subtitle": "Lei 15.588/2026: IR de 5% em títulos antes isentos, CSLL maior para bancos e tributo sobre grandes plataformas digitais. Entenda em 5 minutos, com exemplo em reais.",
+ "category": "educacao",
+ "date": "2027-01-01",
+ "time": "13:25",
+ "sentiment": "Alerta",
+ "meta": "Pacote fiscal 2027: veja o que a Lei 15.588 muda em IR de LCI e LCA, CSLL dos bancos (20% para 25%) e CIDE digital, com exemplo em reais e datas.",
+ "focus_kw": "pacote fiscal 2027",
+ "tags": [
+  "pacote fiscal 2027",
+  "Lei 15.588",
+  "CSLL dos bancos",
+  "CIDE digital",
+  "IR LCI LCA"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Lei nº 15.588/2026",
+   "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+  }
+ ],
+ "trend": {
+  "rank": 2,
+  "term": "Pacote fiscal e novas regras tributárias de 2027",
+  "ref": "01/01"
+ },
+ "source_doc": "Relatório de Tendências - 01/01 - 12h20 (Drive id 1z5mfts0n7LbXhZpYjKNj3ETEaL_nUm65rFXH-IcO8qw)",
+ "source_topic": "Pacote fiscal e novas regras tributárias de 2027",
+ "image": "assets/covers/pacote-fiscal-2027-o-que-muda-nos-impostos-a-partir-de-hoje-e-o-que-acompanhar-nos-bancos.jpg",
+ "image_alt": "Balança de latão com moedas e um pequeno edifício de vidro",
+ "canva_media_id": "MAHfaBUNkeg",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **pacote fiscal de 2027** reúne mudanças de impostos que começam a valer em 2027 e que aparecem no noticiário do momento. O texto central é a **Lei 15.588/2026**, que cobra mais de alguns setores e de alguns investimentos para reforçar as contas públicas. Para quem investe, três pontos merecem atenção."
+  },
+  {
+   "type": "h2",
+   "text": "1) IR de 5% em títulos antes isentos"
+  },
+  {
+   "type": "p",
+   "text": "**LCI, LCA, CRI, CRA e LIG** emitidos e integralizados a partir de 1º de janeiro de 2027 passam a ter **5% de IR na fonte** sobre os rendimentos de pessoas físicas. Títulos emitidos e integralizados até 31/12/2026 seguem isentos, inclusive no mercado secundário. Nos fundos imobiliários e Fiagro, o imposto de 5% recai sobre os rendimentos que o **próprio fundo** recebe desses papéis, e a isenção dos rendimentos distribuídos a pessoas físicas é mantida, segundo análise jurídica da lei. Veja a conta completa em [IR de 5% em LCI e LCA](#ir-de-5-em-lci-e-lca-comeca-hoje-o-que-muda-quem-segue-isento-e-a-conta-contra-o-cdb)."
+  },
+  {
+   "type": "h2",
+   "text": "2) CSLL maior para os bancos"
+  },
+  {
+   "type": "p",
+   "text": "A alíquota da **CSLL** dos bancos sobe de **20% para 25%**, com efeito a partir de **abril de 2027**. Outras instituições financeiras não entram nessa alta. Para quem acompanha ações de bancos, como o **BBAS3**, o ponto é acompanhar os balanços e os comunicados das empresas para ver como o custo tributário aparece no resultado. Isso **não é recomendação de compra ou venda**."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/pacote-fiscal-2027-o-que-muda-nos-impostos-a-partir-de-hoje-e-o-que-acompanhar-nos-bancos-1.jpg",
+   "alt": "Terraço com jardim entre torres de vidro do centro financeiro. Imagem ilustrativa."
+  },
+  {
+   "type": "h2",
+   "text": "3) Tributo sobre grandes plataformas digitais"
+  },
+  {
+   "type": "p",
+   "text": "A lei cria a **CIDE-Digital**, de **5%** sobre a receita bruta mensal de serviços digitais (como intermediação e exploração de dados de usuários). Vale para empresas com receita global de ao menos **€ 750 milhões** e de **R$ 100 milhões no Brasil**, com vigência em **1º de abril de 2027**."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: o que 5% de IR significa",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**: um título novo rende **R$ 100** de ganho bruto."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Rendimento bruto",
+       "R$ 100,00"
+      ],
+      [
+       "IR de 5% (só sobre o ganho)",
+       "R$ 5,00"
+      ],
+      [
+       "Rendimento líquido",
+       "R$ 95,00"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O imposto incide sobre o **rendimento**, não sobre o valor aplicado. Antes de comparar com outro título, veja taxa, prazo, liquidez e garantia. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Atenção:** este texto é educativo e resume pontos da lei com base em fontes públicas. Detalhes e regulamentação podem mudar; confira o texto oficial e fale com um profissional habilitado se precisar."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: pacote fiscal 2027",
+   "center": "Lei 15.588/2026",
+   "branches": [
+    {
+     "label": "Renda fixa",
+     "items": [
+      "IR de 5% em novas LCI e LCA",
+      "Emitido até 31/12/2026 segue isento",
+      "Vale também para CRI, CRA e LIG"
+     ]
+    },
+    {
+     "label": "FIIs e Fiagro",
+     "items": [
+      "Fundo paga 5% em novos papéis",
+      "Cotista PF segue isento",
+      "Acompanhar comunicados"
+     ]
+    },
+    {
+     "label": "Bancos",
+     "items": [
+      "CSLL de 20% para 25%",
+      "Efeito a partir de abril",
+      "Acompanhar balanços"
+     ]
+    },
+    {
+     "label": "Big techs",
+     "items": [
+      "CIDE-Digital de 5%",
+      "Vigência em 01/04/2027",
+      "Só empresas muito grandes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O que é o pacote fiscal de 2027?",
+     "a": "É o conjunto de mudanças tributárias da Lei 15.588/2026, que inclui IR de 5% sobre novos títulos antes isentos, CSLL maior para bancos e a CIDE-Digital."
+    },
+    {
+     "q": "Minha LCI antiga passa a pagar IR?",
+     "a": "Se foi emitida e integralizada até 31/12/2026, segue isenta, inclusive no mercado secundário."
+    },
+    {
+     "q": "A CSLL maior afeta os dividendos dos bancos?",
+     "a": "Ainda não há como afirmar. O efeito depende dos resultados e das decisões de cada empresa; acompanhe os comunicados oficiais."
+    },
+    {
+     "q": "Isso é recomendação de investimento?",
+     "a": "Não. O conteúdo é educativo e não indica compra, venda ou manutenção de ativos."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Entenda [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes), veja [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e monte sua [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
