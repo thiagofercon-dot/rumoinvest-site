@@ -1,0 +1,136 @@
+{
+ "slug": "b3-fechada-em-1-de-janeiro-o-que-muda-em-2027-ir-de-5-em-lci-e-lca-tarifa-do-cobre-e-o-que-olhar-na-reabertura-de-04-01",
+ "capa": "dia",
+ "title": "B3 fechada em 1º de janeiro: o que muda em 2027 com o IR de 5% em LCI e LCA, a tarifa do cobre e o que olhar na reabertura de 04/01",
+ "subtitle": "Ibovespa fechou 2026 em 168.104 pontos e Wall Street terminou o ano em queda; a Lei 15.588 passa a valer hoje e a B3 só reabre na segunda-feira.",
+ "category": "mercado",
+ "date": "2027-01-01",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "B3 fechada em 01/01: veja o fechamento de 2026, o IR de 5% em novas LCI e LCA que vale hoje e o que observar na reabertura de 04/01, com exemplo em R$.",
+ "focus_kw": "B3 reabertura 04/01 IR LCI LCA 2027",
+ "tags": [
+  "Abertura",
+  "Ibovespa",
+  "Lei 15.588",
+  "LCI e LCA",
+  "FIIs",
+  "Dividendos",
+  "Petróleo Brent"
+ ],
+ "sources": [
+  {
+   "t": "Federal Reserve - Calendário e documentos do FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 01/01 - 07h (Drive id 1zYSbHftQfgVa8fDSGKvyk4gYFnf1V569q5F9ASfABJ8)",
+ "source_topic": "abertura",
+ "resumo": [
+  "B3, Tesouro e bancos fechados em 01/01; reabertura em 04/01",
+  "IR de 5% em novas LCI, LCA, CRI, CRA e LIG vale desde hoje",
+  "Brent a US$ 90,33 e cobre +10% no último pregão de Nova York de 2026"
+ ],
+ "image": "assets/covers/b3-fechada-em-1-de-janeiro-o-que-muda-em-2027-ir-de-5-em-lci-e-lca-tarifa-do-cobre-e-o-que-olhar-na-reabertura-de-04-01.jpg",
+ "image_alt": "Avenida com prédios comerciais ao amanhecer, céu em tons de azul e dourado",
+ "canva_media_id": "MAHfY_nGuXs",
+ "body": [
+  {
+   "type": "p",
+   "text": "A B3 não abre nesta sexta-feira, **1º de janeiro de 2027**, e só volta a negociar na **segunda-feira, 04/01**. Tesouro Direto e bancos também estão fechados. Quem segue em funcionamento é o mercado de criptomoedas, que opera 24 horas. Na última sessão do ano na B3, em 30/12, o **Ibovespa fechou em 168.104,05 pontos (-0,07%)**, com alta de 4,33% em 2026, e o **dólar comercial a R$ 5,73 (+0,92%)**, com valorização de 4,39% no ano."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/b3-fechada-em-1-de-janeiro-o-que-muda-em-2027-ir-de-5-em-lci-e-lca-tarifa-do-cobre-e-o-que-olhar-na-reabertura-de-04-01-1.jpg",
+   "alt": "Horizonte de prédios comerciais ao amanhecer, com ponte sobre um rio refletindo a luz dourada"
+  },
+  {
+   "type": "h2",
+   "text": "O que fechou em Nova York no último dia de 2026"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**S&P 500:** cerca de 7.265 pontos, queda de quase 0,9% no dia e alta de cerca de 6% em 2026. Foi o quarto mês seguido de baixa.",
+    "**Dow Jones:** 49.520 pontos (-0,88%); **Nasdaq:** 24.493 pontos (queda próxima de 1%).",
+    "**Juros americanos:** o Treasury de 10 anos chegou a 5,19% ao longo do dia, após a ata do Fed indicar viés de aperto, e recuou para cerca de 5,06% no fechamento.",
+    "**Petróleo e cobre:** o Brent subiu 7,13%, a US$ 90,33 o barril (+48,4% em 2026), e o cobre saltou 10,08%, a US$ 6,03 por libra-peso, antes de a tarifa americana de 15% sobre o metal passar a valer hoje."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que muda a partir de hoje no Brasil"
+  },
+  {
+   "type": "p",
+   "text": "Entra em vigor a **Lei 15.588/2026**: novas emissões de **LCI, LCA, CRI, CRA e LIG** passam a ter **5% de Imposto de Renda** sobre o rendimento. Títulos emitidos e liquidados até 31/12/2026 continuam isentos. Para entender o básico, veja a matéria [LCI e LCA com IR de 5% a partir de 2027](#lci-e-lca-com-ir-de-5-a-partir-de-2027-o-que-muda-e-quanto-sobra-de-r-100)."
+  },
+  {
+   "type": "p",
+   "text": "Nos fundos imobiliários, o ponto de atenção é outro: os **rendimentos distribuídos a pessoas físicas seguem isentos**, nas condições previstas em lei, mas fundos de papel (como MXRF11, KNCR11 e KNIP11) passam a sofrer os 5% sobre os rendimentos de novos CRIs comprados a partir de 2027. O estoque adquirido até 31/12/2026 segue pelas regras anteriores."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: quanto sobra de R$ 100 com o IR de 5%?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com CDI de 14,15% ao ano, prazo de 12 meses e conta simples, sem taxas:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aplicação (R$ 100)",
+      "Rendimento bruto",
+      "IR",
+      "Sobra líquida"
+     ],
+     "rows": [
+      [
+       "CDB a 100% do CDI (IR de 17,5%)",
+       "R$ 14,15",
+       "R$ 2,48",
+       "R$ 111,67"
+      ],
+      [
+       "LCI nova a 89,5% do CDI (IR de 5%)",
+       "R$ 12,66",
+       "R$ 0,63",
+       "R$ 112,03"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ou seja: com IR menor, uma LCI paga menos de CDI e ainda pode render o mesmo líquido. Em prazos acima de 720 dias, o CDB tem IR de 15% e o ponto de empate é de cerca de **89,5% do CDI** (85 ÷ 95). É uma conta de comparação, não uma indicação de produto; cada título tem prazo, risco e liquidez próprios."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cripto, dividendos e o que olhar na segunda-feira"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/b3-fechada-em-1-de-janeiro-o-que-muda-em-2027-ir-de-5-em-lci-e-lca-tarifa-do-cobre-e-o-que-olhar-na-reabertura-de-04-01-2.jpg",
+   "alt": "Cristais azuis sobre superfície escura refletindo feixes de luz dourada"
+  },
+  {
+   "type": "p",
+   "text": "Com as bolsas tradicionais paradas, as atenções desta manhã se voltam às criptomoedas: por volta das 7h42, o **bitcoin era cotado a cerca de R$ 282,8 mil** e o **ether a R$ 9,2 mil**. Hoje também ocorre o desbloqueio mensal de 1 bilhão de XRP em escrow pela Ripple. Criptoativos são de alta volatilidade e não fazem parte da tese do portal; citamos os números apenas como termômetro do humor do mercado."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ex-dividendos em 04/01:** os fundos com data-com em 30/12 passam a negociar sem o provento, entre eles MXRF11 (R$ 0,095 por cota, pagamento em 14 ou 15/01) e GARE11 (pagamento em 08/01).",
+    "**Ações:** CXSE3 tem data-com em 04/01 (R$ 0,36 por ação, pagamento em 13/01); TAEE4 tem provento de R$ 0,352 por ação com pagamento em 27/01.",
+    "**Petróleo acima de US$ 90:** tende a ser observado em PETR4 e PRIO3, enquanto juros americanos altos podem pressionar o dólar e a bolsa. São cenários a acompanhar, não previsões.",
+    "**Agenda:** nos EUA, o foco da primeira semana é o relatório de emprego (payroll)."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Termômetro: Alerta.** Cautela na virada do ano, com juros americanos altos e petróleo em disparada. Conteúdo educativo e informativo, sem recomendação de compra ou venda. Rentabilidade passada não garante resultados futuros."
+  }
+ ]
+}
