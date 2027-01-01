@@ -1,0 +1,99 @@
+{
+ "slug": "fechamento-de-01-01-bitcoin-cai-a-r-271-8-mil-com-medo-extremo-enquanto-a-b3-segue-fechada-e-o-que-olhar-na-reabertura-de-04-01",
+ "capa": "noite",
+ "title": "Fechamento de 01/01: bitcoin cai a R$ 271,8 mil com Medo Extremo enquanto a B3 segue fechada; o que olhar na reabertura de 04/01",
+ "subtitle": "Com bolsas paradas no feriado, as criptomoedas dominaram o dia; a B3 só volta na segunda-feira, com data-com de CXSE3 e FIIs ex-dividendos.",
+ "category": "mercado",
+ "date": "2027-01-01",
+ "time": "19:00",
+ "sentiment": "Alerta",
+ "meta": "B3 fechada em 01/01: bitcoin cai 3,59% a R$ 271,8 mil, Medo Extremo no cripto e agenda de dividendos e FIIs para a reabertura de 04/01, com exemplo em R$.",
+ "focus_kw": "fechamento 01/01 bitcoin B3 reabertura 04/01",
+ "tags": [
+  "Fechamento",
+  "Bitcoin",
+  "Criptomoedas",
+  "Reabertura da B3",
+  "FIIs",
+  "Dividendos"
+ ],
+ "sources": [],
+ "source_doc": "Relatório de Mercado - 01/01 - 18h (Drive id 1XnMphbY1FiKgNf-Mr3fZnuogDuySG1EwgDENuEHQ2VU)",
+ "source_topic": "fechamento",
+ "resumo": [
+  "Bitcoin a R$ 271.858 (-3,59%) e Medo Extremo no cripto; B3 fechada",
+  "Brent a US$ 90,33 e cobre +10% no último pregão de NY; novas regras fiscais em vigor",
+  "Reabertura em 04/01: data-com de CXSE3 e FIIs ex-dividendos"
+ ],
+ "image": "assets/covers/fechamento-de-01-01-bitcoin-cai-a-r-271-8-mil-com-medo-extremo-enquanto-a-b3-segue-fechada-e-o-que-olhar-na-reabertura-de-04-01.jpg",
+ "image_alt": "Avenida de São Paulo à noite com prédios comerciais iluminados e ruas vazias",
+ "canva_media_id": "MAHfbvLmUVE",
+ "body": [
+  {
+   "type": "p",
+   "text": "A B3, a bolsa de Nova York, o Tesouro Direto e os bancos brasileiros ficaram **fechados nesta sexta-feira, 1º de janeiro de 2027**, e só voltam na **segunda-feira, 04/01**. Quem trabalhou foi o mercado de criptomoedas, que funciona 24 horas por dia e teve um fim de tarde vendedor: entre 18h00 e 18h50, o **bitcoin recuou de R$ 279.041 para R$ 271.858,24**, queda de cerca de 2,6% em 50 minutos."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-de-01-01-bitcoin-cai-a-r-271-8-mil-com-medo-extremo-enquanto-a-b3-segue-fechada-e-o-que-olhar-na-reabertura-de-04-01-1.jpg",
+   "alt": "Avenida de São Paulo com prédios comerciais ao pôr do sol em dia de feriado"
+  },
+  {
+   "type": "h2",
+   "text": "Cripto: bitcoin e ether caem com liquidez reduzida"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Bitcoin:** R$ 271.858,24 às 18h50, queda de **3,59%** desde a meia-noite (UTC), segundo o relatório do dia.",
+    "**Ether:** R$ 8.937,34, baixa de **2,16%**, e perdeu o patamar de R$ 9 mil.",
+    "**Humor:** o Índice de Medo e Ganância marcava **19 pontos, na faixa de Medo Extremo**.",
+    "**Contexto:** feriado com pouco volume e atenção a relatos de movimentação de cerca de 34 mil bitcoins de carteiras associadas à antiga corretora Mt. Gox, o que alimenta cautela. É uma leitura de mercado, não uma causa confirmada."
+   ]
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-de-01-01-bitcoin-cai-a-r-271-8-mil-com-medo-extremo-enquanto-a-b3-segue-fechada-e-o-que-olhar-na-reabertura-de-04-01-2.jpg",
+   "alt": "Moedas douradas e pretas ao lado de blocos de cristal sobre uma mesa escura"
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 em um dia de feriado",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, sem taxas: se você tivesse R$ 100 em bitcoin à meia-noite, às 18h50 o saldo estaria perto de **R$ 96,41**. Em ether, cerca de **R$ 97,84**. Já uma LCI ou LCA nova com rendimento de 89,5% do CDI, com o CDI a 14,15% ao ano e IR de 5%, renderia em 12 meses algo como **R$ 12,03 líquidos**, segundo o cálculo do relatório. Lição: ativos de risco oscilam até em feriado, e por isso iniciantes costumam manter a reserva de emergência em renda fixa. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Petróleo, cobre e a virada tributária"
+  },
+  {
+   "type": "p",
+   "text": "O último fechamento em Nova York, em 31/12, deixou o **Brent a US$ 90,33 o barril (+7,13%)** e o **cobre a US$ 6,03 a libra-peso (+10,08%)**, com a tarifa de 15% sobre o metal nos EUA valendo desde hoje. No Brasil, passam a valer a **Lei 15.588/2026** (5% de IR sobre novas LCI, LCA, CRI, CRA e LIG), o **salário mínimo de R$ 1.743** e o pacote fiscal de 2027. Na B3, o último pregão foi em 30/12: **Ibovespa a 168.104 pontos (-0,07%)**, com alta de 4,33% em 2026, e **dólar a R$ 5,73**."
+  },
+  {
+   "type": "h2",
+   "text": "O que olhar na reabertura, em 04/01"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/fechamento-de-01-01-bitcoin-cai-a-r-271-8-mil-com-medo-extremo-enquanto-a-b3-segue-fechada-e-o-que-olhar-na-reabertura-de-04-01-3.jpg",
+   "alt": "Edifícios corporativos e galpão logístico cercados por palmeiras ao pôr do sol. Imagem ilustrativa."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ações:** data-com de **CXSE3**, dividendo de R$ 0,36 por ação, com pagamento em 13/01. Em janeiro também há pagamentos de proventos de DIRR3, LREN3, SUZB3 e **TAEE4** (R$ 0,352, em 27/01), conforme as agendas de mercado. BBAS3 fechou 2026 a R$ 14,82 e não tem provento previsto em janeiro.",
+    "**FIIs:** as cotas passam a negociar **ex-dividendos**. Pagamentos: GARE11 em 08/01; MXRF11 (R$ 0,095) e KNCR11 (R$ 1,15) em 14/01; KNRI11 e XPLG11 em 15/01. O IFIX fechou 2026 com queda de 3,97%.",
+    "**Renda fixa:** primeira precificação das novas LCI e LCA sob a lei de 5% de IR."
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Termômetro: Alerta.** Humor ruim no mercado cripto e cautela com a virada tributária. Conteúdo informativo e educativo, sem recomendação de compra ou venda. Datas e valores de proventos devem ser conferidos nos comunicados oficiais das empresas e fundos."
+  }
+ ]
+}
