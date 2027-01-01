@@ -1,6 +1,6 @@
 {
  "fechamento": "27/11/2026",
- "updated": "31/12/2026 19:45",
+ "updated": "01/01/2027 14:45",
  "regioes": [
   {
    "nome": "Estados Unidos",
@@ -28,21 +28,16 @@
    "itens": [
     {
      "t": "FTSE 100 (Londres)",
-     "p": "10.945,47",
-     "v": 0.07
-    },
-    {
-     "t": "DAX (Frankfurt)",
-     "p": "26.513,73",
-     "v": 0.22
+     "p": "10.954,15",
+     "v": 0.05
     },
     {
      "t": "CAC 40 (Paris)",
-     "p": "8.396,09",
-     "v": -0.06
+     "p": "8.377,92",
+     "v": -0.32
     }
    ],
-   "fechamento": "29/12/2026"
+   "fechamento": "31/12/2026"
   },
   {
    "nome": "Ásia",
@@ -78,24 +73,19 @@
    "data": "31/12/2026"
   },
   {
-   "title": "Estadão Conteúdo (via InfoMoney): Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
-   "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-mistas-em-meio-a-tensoes-geopoliticas-e-expectativa-pelo-fed/",
-   "data": "29/12/2026"
-  },
-  {
-   "title": "SpaceMoney: Praças europeias encerram divididas de olho na ata do Fed",
-   "url": "https://www.spacemoney.com.br/economia/exterior/pracas-europeias-fecham-divididas-ata-fed",
-   "data": "29/12/2026"
-  },
-  {
-   "title": "AVNews: DAX sobe 0,22% e Europa fecha mista: o risco que vem dos Treasuries",
-   "url": "https://www.ativovirtual.com.br/avnews/artigos/dax-sobe-022-e-europa-fecha-mista-o-risco-que-vem-dos-treasuries",
-   "data": "29/12/2026"
-  },
-  {
    "title": "Agência Estado/AP (via DGABC): Bolsas da Ásia fecham mistas, com alta no Japão e queda na Coreia do Sul",
    "url": "https://www.dgabc.com.br/Noticia/4376974/bolsas-da-asia-fecham-mistas-com-alta-no-japao-e-queda-na-coreia-do-sul",
    "data": "30/12/2026"
+  },
+  {
+   "title": "Estadão Conteúdo (via Jornal de Brasília): Bolsas da Europa fecham sem direção única no último pregão de 2026 com disparada de commodities",
+   "url": "https://jornaldebrasilia.com.br/noticias/mundo/bolsas-da-europa-fecham-sem-direcao-unica-no-ultimo-pregao-de-2026-com-disparada-de-commodities/",
+   "data": "31/12/2026"
+  },
+  {
+   "title": "Investing.com: Ações europeias fecham em alta pelo quarto ano consecutivo",
+   "url": "https://br.investing.com/news/stock-market-news/bolsas-europeias-recuam-na-vespera-de-ano-novo-mas-encerram-2026-com-alta-de-12-2163199",
+   "data": "31/12/2026"
   }
  ]
 }
