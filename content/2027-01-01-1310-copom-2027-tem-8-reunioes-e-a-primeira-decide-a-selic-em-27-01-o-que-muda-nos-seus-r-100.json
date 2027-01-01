@@ -1,0 +1,239 @@
+{
+ "slug": "copom-2027-tem-8-reunioes-e-a-primeira-decide-a-selic-em-27-01-o-que-muda-nos-seus-r-100",
+ "capa": "dia",
+ "title": "Copom 2027 tem 8 reuniões, e a primeira decide a Selic em 27/01: o que muda nos seus R$ 100",
+ "subtitle": "O calendário do ano já está definido. Veja as datas, o que o boletim Focus espera para os juros em 2027 e a conta ilustrativa de R$ 100 com a Selic em 13,75% e em 12,75%.",
+ "category": "renda-fixa",
+ "date": "2027-01-01",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Copom 2027: 8 reuniões, primeira decisão da Selic em 27/01. Veja as datas, o que o Focus projeta e a conta ilustrativa com R$ 100 na renda fixa.",
+ "focus_kw": "Copom 2027 calendário",
+ "tags": [
+  "Copom 2027",
+  "Calendário do Copom",
+  "Selic 13,75%",
+  "Boletim Focus",
+  "Renda fixa"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Banco Central do Brasil: Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  {
+   "t": "Banco Central do Brasil: metas para a inflação",
+   "url": "https://www.bcb.gov.br/controleinflacao/metainflacao"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (Relatório de Mercado de 01/01 12h do Drive, id 12bPAWKeN-wAh1y69cfo8vaJQZ3g5U19mxfztPmnmLdU, cujo tema de renda fixa, IR de 5% em LCI/LCA, já foi publicado às 08:20; calendário do Copom 2027 e Focus de 28/12 conferidos em mais de uma fonte)",
+ "source_topic": "Calendário do Copom 2027 (8 reuniões, primeira decisão em 27/01), Focus de 28/12 e R$ 100 ilustrativos com Selic a 13,75% e 12,75%",
+ "resumo": [
+  "O Copom terá 8 reuniões em 2027; a primeira é em 26 e 27 de janeiro, com decisão no dia 27",
+  "A Selic está em 13,75% ao ano; o Focus de 28/12 projeta 12,75% para o fim de 2027",
+  "Em R$ 100 por um ano, 1 ponto a menos de juro muda o resultado em cerca de R$ 1,00 bruto (ilustrativo)"
+ ],
+ "image": "assets/covers/copom-2027-tem-8-reunioes-e-a-primeira-decide-a-selic-em-27-01-o-que-muda-nos-seus-r-100.jpg",
+ "image_alt": "Calendário de mesa, notas de real e smartphone sobre uma mesa de trabalho",
+ "canva_media_id": "MAHfaI1yR6o",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **calendário do Copom em 2027** já está definido: serão **8 reuniões**, e a primeira acontece em **26 e 27 de janeiro**, com a decisão sobre a Selic divulgada no segundo dia, a partir das 18h30 (horário de Brasília). A meta hoje é de **13,75% ao ano**, mantida na reunião de 8 e 9 de dezembro de 2026, segundo a ata do Banco Central."
+  },
+  {
+   "type": "h2",
+   "text": "As datas das reuniões do Copom em 2027"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Reunião",
+    "Dias",
+    "Decisão da Selic"
+   ],
+   "rows": [
+    [
+     "1ª",
+     "26 e 27 de janeiro",
+     "27/01"
+    ],
+    [
+     "2ª",
+     "16 e 17 de março",
+     "17/03"
+    ],
+    [
+     "3ª",
+     "27 e 28 de abril",
+     "28/04"
+    ],
+    [
+     "4ª",
+     "15 e 16 de junho",
+     "16/06"
+    ],
+    [
+     "5ª",
+     "3 e 4 de agosto",
+     "04/08"
+    ],
+    [
+     "6ª",
+     "21 e 22 de setembro",
+     "22/09"
+    ],
+    [
+     "7ª",
+     "26 e 27 de outubro",
+     "27/10"
+    ],
+    [
+     "8ª",
+     "7 e 8 de dezembro",
+     "08/12"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Lembrete para quem investe: a B3 e o Tesouro Direto estão fechados hoje, 1º de janeiro, e reabrem na segunda-feira, 4 de janeiro. Datas de calendário podem ser alteradas pelo Banco Central, então vale conferir no site oficial."
+  },
+  {
+   "type": "h2",
+   "text": "O que o mercado espera para os juros"
+  },
+  {
+   "type": "p",
+   "text": "No último Boletim Focus de 2026, divulgado em 28/12, a mediana das projeções para a Selic no fim de 2027 ficou em **12,75% ao ano**, abaixo dos 13,75% de hoje. Para a inflação, as medianas foram de **5,21% em 2026** e **5,38% em 2027**, acima do teto da meta (3%, com tolerância de 1,5 ponto, ou seja, 4,5%). O Focus é uma pesquisa com economistas: mostra expectativas, não decisões do Copom."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: R$ 100 com Selic a 13,75% e a 12,75% (exemplo ilustrativo)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine R$ 100 em uma aplicação que rendesse exatamente a taxa de referência por um ano, só para facilitar a conta. Não é previsão nem oferta: cada produto paga uma taxa própria, e o imposto depende do prazo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cenário (ilustrativo)",
+      "Selic a 13,75%",
+      "Selic a 12,75%"
+     ],
+     "rows": [
+      [
+       "R$ 100 após 1 ano, bruto",
+       "R$ 113,75",
+       "R$ 112,75"
+      ],
+      [
+       "IR de 17,5% sobre o ganho (361 a 720 dias)",
+       "cerca de R$ 2,41",
+       "cerca de R$ 2,23"
+      ],
+      [
+       "Valor líquido",
+       "cerca de R$ 111,34",
+       "cerca de R$ 110,52"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A diferença de 1 ponto percentual ao ano vira cerca de R$ 1,00 por R$ 100 antes do imposto e cerca de R$ 0,82 depois dele. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Por que o calendário importa para a renda fixa"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pós-fixados** (Tesouro Selic, CDB atrelado ao CDI) acompanham a Selic: se ela cair, o rendimento dos novos aportes cai junto.",
+    "**Prefixados** travam a taxa na compra e já embutem a expectativa do mercado para os juros.",
+    "**Dias de decisão** costumam mexer nas taxas do Tesouro Direto; quem compra antes ou depois pode pegar taxas diferentes.",
+    "**A ata** sai na semana seguinte e mostra como o Copom enxerga inflação e economia."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: Copom 2027",
+   "center": "Copom 2027",
+   "branches": [
+    {
+     "label": "Calendário",
+     "items": [
+      "8 reuniões",
+      "1ª decisão em 27/01",
+      "Anúncio às 18h30"
+     ]
+    },
+    {
+     "label": "Juros hoje",
+     "items": [
+      "Selic 13,75% ao ano",
+      "Mantida em dezembro"
+     ]
+    },
+    {
+     "label": "Expectativas",
+     "items": [
+      "Focus: Selic 12,75% no fim de 2027",
+      "IPCA 2027: 5,38%"
+     ]
+    },
+    {
+     "label": "Na prática",
+     "items": [
+      "Pós-fixado segue a Selic",
+      "Prefixado trava a taxa",
+      "Exemplo de R$ 100"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Os valores em reais são ilustrativos. Para entender a base, leia [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e [o que o mercado precifica no Prefixado 2029](#prefixado-2029-a-13-4-fica-abaixo-da-selic-de-13-75-o-que-o-mercado-esta-precificando-com-r-100)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando é a próxima decisão do Copom?",
+     "a": "A primeira de 2027 é em 26 e 27 de janeiro, com o anúncio no dia 27, a partir das 18h30."
+    },
+    {
+     "q": "O Focus decide a Selic?",
+     "a": "Não. É uma pesquisa de expectativas de economistas divulgada pelo Banco Central. Quem decide é o Copom."
+    },
+    {
+     "q": "A Selic vai cair em janeiro?",
+     "a": "Ninguém sabe. A decisão depende da inflação e da avaliação do Copom na reunião."
+    },
+    {
+     "q": "Preciso fazer algo antes da reunião?",
+     "a": "Não há obrigação. O importante é conhecer o prazo, a liquidez e o imposto do produto antes de aplicar."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) e como montar a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
