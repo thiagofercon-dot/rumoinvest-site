@@ -1,0 +1,178 @@
+{
+ "slug": "ir-de-5-em-lci-e-lca-comeca-hoje-o-que-muda-quem-segue-isento-e-a-conta-contra-o-cdb",
+ "title": "IR de 5% em LCI e LCA começa hoje: o que muda, quem segue isento e a conta contra o CDB",
+ "subtitle": "A Lei 15.588/2026 passa a valer para títulos emitidos a partir de 1º de janeiro de 2027. Entenda em 5 minutos o que muda na prática.",
+ "category": "educacao",
+ "date": "2027-01-01",
+ "time": "08:20",
+ "sentiment": "Neutro",
+ "meta": "IR de 5% em LCI e LCA começa em 2027: veja quem segue isento, como comparar com o CDB e um exemplo ilustrativo em reais, passo a passo.",
+ "focus_kw": "IR de 5% em LCI e LCA",
+ "tags": [
+  "IR LCI LCA 2027",
+  "LCI ou CDB",
+  "Lei 15.588",
+  "renda fixa isenta",
+  "CDB vs LCI"
+ ],
+ "sources": [
+  {
+   "t": "Presidência da República: Lei nº 15.588/2026",
+   "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "IR de 5% em LCI, LCA, CRI, CRA e LIG entra em vigor",
+  "ref": "01/01"
+ },
+ "source_doc": "Relatório de Tendências - 01/01 - 07h20 (Drive id 1cTqAn5KvAYN0hKIoAi9bkvTS3faqRRLFcnDeLBYKzUo)",
+ "source_topic": "IR de 5% em LCI, LCA, CRI, CRA e LIG entra em vigor hoje",
+ "image": "assets/covers/ir-de-5-em-lci-e-lca-comeca-hoje-o-que-muda-quem-segue-isento-e-a-conta-contra-o-cdb.jpg",
+ "image_alt": "Mesa com pilhas de notas de real, calculadora e cofrinho",
+ "canva_media_id": "MAHfY5JZQSE",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **IR de 5% em LCI e LCA** é o assunto do momento porque, a partir de hoje (**1º de janeiro de 2027**), a **Lei 15.588/2026** passa a valer para esses títulos. Até aqui, LCI e LCA eram isentas de Imposto de Renda para pessoa física. Agora, as **novas emissões** têm **5% de IR retido na fonte**, cobrado só sobre o rendimento."
+  },
+  {
+   "type": "h2",
+   "text": "O que muda a partir de hoje"
+  },
+  {
+   "type": "p",
+   "text": "A regra vale para **LCI, LCA, CRI, CRA e LIG** emitidos e pagos (integralizados) a partir de 1º/01/2027. O imposto é de **5%**, independentemente do prazo, e incide apenas sobre o ganho, não sobre o valor que você aplicou."
+  },
+  {
+   "type": "h2",
+   "text": "Quem segue isento"
+  },
+  {
+   "type": "p",
+   "text": "Os títulos **emitidos e integralizados até 31/12/2026** continuam isentos, mesmo se forem negociados depois no mercado secundário e mesmo que vençam em 2027 ou mais tarde. Atenção: as **duas** condições valem. Um título emitido em dezembro, mas pago em janeiro, não entra na regra de transição. Se você tem renovação automática no banco, vale confirmar com a instituição se o novo papel é uma nova emissão."
+  },
+  {
+   "type": "h2",
+   "text": "E os fundos imobiliários?"
+  },
+  {
+   "type": "p",
+   "text": "Segundo a cobertura da Agência Brasil, a lei não altera, por si só, a isenção dos rendimentos que FIIs e Fiagro distribuem a pessoas físicas (respeitados os requisitos legais). Mas os próprios fundos passam a pagar 5% sobre o rendimento de novos CRIs, CRAs, LCIs, LCAs e LIGs que adquirirem a partir de 2027, o que pode reduzir o resultado disponível para distribuição. É um ponto para **acompanhar** nos fundos de papel, como [MXRF11](#selic-e-rendimentos-entenda-o-impacto-nos-fundos-imobiliarios-mxrf11-e-gare11), sem tirar conclusões antes dos comunicados dos gestores."
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/ir-de-5-em-lci-e-lca-comeca-hoje-o-que-muda-quem-segue-isento-e-a-conta-contra-o-cdb-1.jpg",
+   "alt": "Balança de latão sobre bancada escura ao sol da manhã. Imagem ilustrativa."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta contra o CDB",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, com o mesmo rendimento bruto de **R$ 100** em cada título:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Título",
+      "IR",
+      "Líquido dos R$ 100"
+     ],
+     "rows": [
+      [
+       "LCI nova",
+       "5% (R$ 5)",
+       "R$ 95"
+      ],
+      [
+       "CDB acima de 720 dias",
+       "15% (R$ 15)",
+       "R$ 85"
+      ],
+      [
+       "CDB até 180 dias",
+       "22,5% (R$ 22,50)",
+       "R$ 77,50"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Como a LCI nova ainda paga menos imposto que o CDB de longo prazo, ela empata com ele quando rende cerca de **89,5%** do que o CDB rende (0,85 ÷ 0,95). Abaixo disso, o CDB tende a ficar à frente; acima, a LCI. Compare sempre o **percentual do CDI**, o prazo, a liquidez e a garantia do FGC. Rentabilidade passada não garante resultados futuros."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Atenção:** os números acima são ilustrativos e usam a tabela regressiva do IR para CDB. Confira as condições reais de cada oferta antes de comparar."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: IR de 5% em LCI e LCA",
+   "center": "IR de 5% em 2027",
+   "branches": [
+    {
+     "label": "O que muda",
+     "items": [
+      "5% na fonte",
+      "Só sobre o rendimento",
+      "Novas emissões"
+     ]
+    },
+    {
+     "label": "Quem segue isento",
+     "items": [
+      "Emitido até 31/12/2026",
+      "Integralizado até 31/12/2026",
+      "Vale no secundário"
+     ]
+    },
+    {
+     "label": "Conta contra o CDB",
+     "items": [
+      "IR de 5% na LCI",
+      "IR de 15% a 22,5% no CDB",
+      "Empate perto de 89,5%"
+     ]
+    },
+    {
+     "label": "FIIs",
+     "items": [
+      "Cotista segue isento",
+      "Fundo paga 5% em novos papéis",
+      "Acompanhar comunicados"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "LCI e LCA deixaram de valer a pena?",
+     "a": "Não necessariamente. Elas perderam a isenção nas novas emissões, mas 5% ainda é menos que a alíquota do CDB de longo prazo. A comparação depende da taxa oferecida, do prazo e da liquidez."
+    },
+    {
+     "q": "Minha LCI antiga vai pagar IR?",
+     "a": "Se foi emitida e integralizada até 31/12/2026, segue isenta, inclusive no mercado secundário."
+    },
+    {
+     "q": "O cotista de FII passa a pagar IR sobre o rendimento por causa da lei?",
+     "a": "Segundo a cobertura da Agência Brasil, a lei não altera, por si só, a isenção dos rendimentos distribuídos a pessoas físicas. O que muda é o imposto pago pelo fundo sobre novos papéis."
+    },
+    {
+     "q": "O imposto incide sobre o valor investido?",
+     "a": "Não. Os 5% incidem apenas sobre o rendimento."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [renda fixa ou renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona), entenda [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes) e leia o resumo de [o que muda na B3 em 2027](#b3-fechada-em-1-de-janeiro-o-que-muda-em-2027-ir-de-5-em-lci-e-lca-tarifa-do-cobre-e-o-que-olhar-na-reabertura-de-04-01). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
