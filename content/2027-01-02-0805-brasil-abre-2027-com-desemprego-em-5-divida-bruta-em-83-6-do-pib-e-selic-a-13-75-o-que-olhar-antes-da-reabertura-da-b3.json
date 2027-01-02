@@ -1,0 +1,104 @@
+{
+ "slug": "brasil-abre-2027-com-desemprego-em-5-divida-bruta-em-83-6-do-pib-e-selic-a-13-75-o-que-olhar-antes-da-reabertura-da-b3",
+ "capa": "dia",
+ "title": "Brasil abre 2027 com desemprego em 5,0%, dívida bruta em 83,6% do PIB e Selic a 13,75%: o que olhar antes da reabertura da B3",
+ "subtitle": "Emprego na mínima histórica, dívida no maior nível desde 2021 e cripto sob Medo Extremo: o panorama do fim de semana antes do pregão de 04/01.",
+ "category": "mercado",
+ "date": "2027-01-02",
+ "time": "08:05",
+ "sentiment": "Alerta",
+ "meta": "Desemprego em 5,0%, dívida bruta em 83,6% do PIB e Selic a 13,75%: veja o panorama macro antes da reabertura da B3 em 04/01, com exemplos em R$.",
+ "focus_kw": "economia Brasil 2027 reabertura B3",
+ "tags": [
+  "Abertura",
+  "Desemprego",
+  "Dívida bruta",
+  "Selic",
+  "Ibovespa",
+  "Bitcoin"
+ ],
+ "sources": [
+  {
+   "t": "IBGE - Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua)",
+   "url": "https://www.ibge.gov.br/"
+  },
+  {
+   "t": "Banco Central do Brasil - Estatísticas fiscais e calendário do Copom",
+   "url": "https://www.bcb.gov.br/"
+  }
+ ],
+ "source_doc": "Relatório de Mercado - 02/01 - 07h (Drive id 1m3mKS9vr0YAqQkHTnmoJvY7JKFccZJchM2TlEtsbLeI)",
+ "source_topic": "abertura",
+ "resumo": [
+  "Desemprego de 5,0% no trimestre até novembro, menor da série do IBGE",
+  "Dívida bruta em 83,6% do PIB, maior nível desde março de 2021",
+  "B3 reabre em 04/01; Copom decide a Selic em 27/01"
+ ],
+ "image": "assets/covers/brasil-abre-2027-com-desemprego-em-5-divida-bruta-em-83-6-do-pib-e-selic-a-13-75-o-que-olhar-antes-da-reabertura-da-b3.jpg",
+ "image_alt": "Avenida arborizada do centro financeiro de São Paulo ao amanhecer, com torres espelhadas",
+ "body": [
+  {
+   "type": "p",
+   "text": "O Brasil começa 2027 com um retrato de contrastes. Enquanto a B3 segue fechada neste sábado (02/01) e só reabre na **segunda-feira, 04/01**, os números da economia real chegam fortes: a **taxa de desemprego caiu a 5,0%** no trimestre encerrado em novembro, a menor da série do IBGE. Do lado das contas públicas, a **dívida bruta do governo geral subiu a 83,6% do PIB** em novembro, segundo o Banco Central, o maior nível desde março de 2021."
+  },
+  {
+   "type": "h2",
+   "text": "O que os números dizem sobre o país"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Emprego:** desemprego de 5,0% significa mais gente com renda, o que sustenta consumo e arrecadação, mas também pode manter a inflação sob pressão.",
+    "**Dívida:** 83,6% do PIB quer dizer que tudo o que o governo deve equivale a 83,6% do que o país produz em um ano. Quanto maior, mais atenção do mercado ao ajuste das contas.",
+    "**Juros:** a **Selic está em 13,75% ao ano**. O mercado projeta 12,75% para o fim de 2027, e a primeira decisão do ano do Copom sai em **27/01**."
+   ]
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: por que juros altos pesam na dívida",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Imagine que você deve **R$ 1.000** no cartão, e os juros sobem. A parcela cresce sem você ter gastado nada a mais. Com o governo é parecido: juros altos encarecem a dívida. Por isso o mercado olha Selic, dívida e emprego juntos. Exemplo **ilustrativo**, apenas para explicar a ideia."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que fechou em 2026 e o que esperar na reabertura"
+  },
+  {
+   "type": "p",
+   "text": "No último pregão do ano, em 30/12, o **Ibovespa fechou em 168.104,05 pontos (-0,07%)**, com alta de 4,33% em 2026, e o **dólar comercial a R$ 5,73 (+0,92%)**. Investidores estrangeiros encerraram 2026 com saldo positivo de R$ 12,7 bilhões na B3. Lá fora, o **petróleo Brent fechou a US$ 90,33** e os Estados Unidos passaram a aplicar tarifa de 15% sobre o cobre, temas que devem repercutir em petroleiras e mineradoras na segunda-feira."
+  },
+  {
+   "type": "h2",
+   "text": "Cripto tem fim de semana de cautela"
+  },
+  {
+   "type": "image",
+   "src": "assets/figuras/brasil-abre-2027-com-desemprego-em-5-divida-bruta-em-83-6-do-pib-e-selic-a-13-75-o-que-olhar-antes-da-reabertura-da-b3-1.jpg",
+   "alt": "Discos metálicos dourados e pretos e prismas de cristal sobre uma mesa de ardósia escura"
+  },
+  {
+   "type": "p",
+   "text": "Como o mercado de criptomoedas funciona 24 horas, ele reage primeiro. Nesta manhã, o **bitcoin era negociado perto de R$ 269,7 mil**, com queda de cerca de 4,5% em 24 horas, e o índice de Medo e Ganância estava em **12 pontos, Medo Extremo**, em meio à tensão geopolítica entre EUA e Irã. Exemplo **ilustrativo**: uma queda de 4,5% faz **R$ 100 virarem R$ 95,50**. É a volatilidade que explica por que a reserva de emergência costuma ficar na renda fixa."
+  },
+  {
+   "type": "h2",
+   "text": "Renda fixa: a conta em reais"
+  },
+  {
+   "type": "p",
+   "text": "Com o CDI a 14,15% ao ano, um exemplo **ilustrativo** de **R$ 100 aplicados por 12 meses** em uma nova LCI ou LCA a 89,5% do CDI, com IR de 5% (Lei 15.588/2026), rende cerca de **R$ 112,03** líquidos. Rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo informativo e educativo. Nada aqui é recomendação de compra ou venda de ativos."
+  },
+  {
+   "type": "p",
+   "text": "**O que observar na segunda-feira:** a abertura da B3 após o feriado, o dólar, o petróleo e novos dados de dividendos e FIIs do início de janeiro."
+  }
+ ]
+}
