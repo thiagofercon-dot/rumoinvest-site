@@ -1,0 +1,231 @@
+{
+ "slug": "abono-salarial-pis-pasep-2027-quem-tem-direito-quanto-e-e-quando-cai-passo-a-passo",
+ "title": "Abono salarial PIS/Pasep 2027: quem tem direito, quanto é e quando cai, passo a passo",
+ "subtitle": "O calendário começa em 15 de fevereiro. Entenda em 5 minutos as regras, como calcular o valor proporcional e o que fazer com o dinheiro.",
+ "category": "educacao",
+ "date": "2027-01-02",
+ "time": "13:25",
+ "sentiment": "Neutro",
+ "meta": "Abono salarial PIS/Pasep 2027: veja quem tem direito, o limite de R$ 2.874, como o valor é calculado, o calendário a partir de 15/02 e como consultar.",
+ "focus_kw": "abono salarial PIS/Pasep 2027",
+ "tags": [
+  "abono salarial 2027",
+  "PIS/Pasep 2027",
+  "calendário do PIS",
+  "quem tem direito ao abono",
+  "como usar o dinheiro extra"
+ ],
+ "sources": [
+  {
+   "t": "Ministério do Trabalho e Emprego: Abono Salarial 2027 começa a ser pago em 15 de fevereiro a 25,4 milhões de trabalhadores",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores"
+  },
+  {
+   "t": "Ministério do Trabalho e Emprego: Abono Salarial",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/abono-salarial"
+  }
+ ],
+ "trend": {
+  "rank": 1,
+  "term": "Abono Salarial PIS/Pasep 2027 e Salário Mínimo",
+  "ref": "02/01"
+ },
+ "source_doc": "Relatório de Tendências - 02/01 - 12h20 (Drive id 1gk5RhzEthiF9To-Z6DR5bvUO95yg-NmFd2x54gJjFQY)",
+ "source_topic": "Abono Salarial PIS/Pasep 2027 e Salário Mínimo",
+ "image": "assets/covers/abono-salarial-pis-pasep-2027-quem-tem-direito-quanto-e-e-quando-cai-passo-a-passo.jpg",
+ "image_alt": "Mesa de madeira com notas de real, carteira de trabalho azul e celular",
+ "canva_media_id": "MAHfgOWrakI",
+ "body": [
+  {
+   "type": "p",
+   "text": "O **abono salarial PIS/Pasep 2027** é um dos assuntos do momento porque o governo já divulgou o calendário: os pagamentos começam em **15 de fevereiro de 2027** e devem alcançar cerca de **25,4 milhões de trabalhadores**, com desembolso projetado de aproximadamente **R$ 33,3 bilhões**. Vale entender as regras antes da data, para saber se você tem direito e quanto esperar."
+  },
+  {
+   "type": "h2",
+   "text": "Quem tem direito ao abono"
+  },
+  {
+   "type": "p",
+   "text": "O benefício de 2027 se refere ao **ano-base 2025**. Segundo o Ministério do Trabalho e Emprego, tem direito quem:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "recebeu **remuneração média mensal de até R$ 2.874** em 2025;",
+    "trabalhou **pelo menos 30 dias**, consecutivos ou não, com carteira assinada ou no serviço público;",
+    "está cadastrado no **PIS/Pasep há pelo menos cinco anos**;",
+    "teve os dados informados corretamente pelo empregador no **eSocial**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quanto é o valor"
+  },
+  {
+   "type": "p",
+   "text": "O abono pode chegar a **um salário mínimo**, hoje de **R$ 1.743** (veja [o que muda com o novo piso](#salario-minimo-de-2027-r-1-743-o-que-muda-no-seu-bolso-e-no-orcamento-passo-a-passo)). O valor é **proporcional ao número de meses trabalhados** no ano-base: quem trabalhou o ano todo recebe o valor cheio; quem trabalhou menos recebe uma fração."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: a conta do valor proporcional",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemplo **ilustrativo**, só para mostrar a lógica: cada mês trabalhado vale 1/12 do salário mínimo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Meses trabalhados em 2025",
+      "Conta",
+      "Valor aproximado"
+     ],
+     "rows": [
+      [
+       "12",
+       "12/12 x R$ 1.743",
+       "R$ 1.743,00"
+      ],
+      [
+       "6",
+       "6/12 x R$ 1.743",
+       "R$ 871,50"
+      ],
+      [
+       "3",
+       "3/12 x R$ 1.743",
+       "R$ 435,75"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O valor real de cada pessoa aparece na consulta oficial. Use a tabela apenas para entender o raciocínio."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Calendário: o pagamento segue o mês de nascimento"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Mês de nascimento",
+    "Data de pagamento"
+   ],
+   "rows": [
+    [
+     "Janeiro",
+     "15/02/2027"
+    ],
+    [
+     "Fevereiro",
+     "15/03/2027"
+    ],
+    [
+     "Março e abril",
+     "15/04/2027"
+    ],
+    [
+     "Maio e junho",
+     "17/05/2027"
+    ],
+    [
+     "Julho e agosto",
+     "15/06/2027"
+    ],
+    [
+     "Setembro e outubro",
+     "15/07/2027"
+    ],
+    [
+     "Novembro e dezembro",
+     "16/08/2027"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A **consulta** ao valor e à data abre em **5 de fevereiro**, pelo aplicativo **Carteira de Trabalho Digital** ou pelo portal **gov.br**. O crédito é feito pela Caixa (para trabalhadores da iniciativa privada, inclusive na poupança social digital pelo app Caixa Tem) e pelo Banco do Brasil (para correntistas e servidores do Pasep)."
+  },
+  {
+   "type": "h2",
+   "text": "O que fazer com o dinheiro"
+  },
+  {
+   "type": "p",
+   "text": "Dinheiro que chega uma vez por ano some rápido se não tiver destino. Um caminho simples é decidir **antes** de receber: primeiro quitar dívidas caras, depois formar a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro) e, só então, pensar em investir. Se a reserva já está pronta, entenda a diferença entre [renda fixa e renda variável](#renda-fixa-ou-renda-variavel-qual-a-diferenca-e-como-cada-uma-funciona) antes de escolher qualquer produto. Nada aqui é recomendação de investimento."
+  },
+  {
+   "type": "callout",
+   "text": "**Atenção:** valores e datas podem ser ajustados pelo governo. Confirme sempre nos canais oficiais (gov.br e Carteira de Trabalho Digital). Desconfie de mensagens que pedem senha ou taxa para liberar o abono."
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: abono salarial 2027",
+   "center": "Abono PIS/Pasep",
+   "branches": [
+    {
+     "label": "Quem recebe",
+     "items": [
+      "Renda média até R$ 2.874",
+      "30 dias trabalhados em 2025",
+      "PIS/Pasep há 5 anos"
+     ]
+    },
+    {
+     "label": "Quanto",
+     "items": [
+      "Até 1 salário mínimo",
+      "R$ 1.743 de teto",
+      "Proporcional aos meses"
+     ]
+    },
+    {
+     "label": "Quando",
+     "items": [
+      "Início em 15/02/2027",
+      "Por mês de nascimento",
+      "Consulta desde 05/02"
+     ]
+    },
+    {
+     "label": "Como usar",
+     "items": [
+      "Quitar dívidas caras",
+      "Reserva de emergência",
+      "Investir com calma"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "Quando começa o pagamento do abono salarial 2027?",
+     "a": "Em 15 de fevereiro de 2027, para quem nasceu em janeiro. Os demais meses seguem o calendário até 16 de agosto de 2027."
+    },
+    {
+     "q": "Qual é o limite de renda?",
+     "a": "Remuneração média mensal de até R$ 2.874 em 2025, segundo o Ministério do Trabalho e Emprego."
+    },
+    {
+     "q": "Como consultar se tenho direito?",
+     "a": "A partir de 5 de fevereiro, pela Carteira de Trabalho Digital ou pelo portal gov.br."
+    },
+    {
+     "q": "O valor é sempre R$ 1.743?",
+     "a": "Não. R$ 1.743 é o máximo; o valor é proporcional aos meses trabalhados em 2025."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja [como começar a investir com pouco dinheiro](#como-comecar-a-investir-com-pouco-dinheiro-guia-passo-a-passo-para-iniciantes) e entenda [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes). Conteúdo educativo, sem recomendação de investimento."
+  }
+ ]
+}
