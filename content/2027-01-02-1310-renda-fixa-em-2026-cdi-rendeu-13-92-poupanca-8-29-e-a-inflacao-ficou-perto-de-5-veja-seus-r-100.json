@@ -1,0 +1,188 @@
+{
+ "slug": "renda-fixa-em-2026-cdi-rendeu-13-92-poupanca-8-29-e-a-inflacao-ficou-perto-de-5-veja-seus-r-100",
+ "capa": "dia",
+ "title": "Renda fixa em 2026: CDI rendeu 13,92%, poupança 8,29% e a inflação ficou perto de 5%; veja seus R$ 100",
+ "subtitle": "O balanço do ano mostra a renda fixa na frente. Veja o que R$ 100 viraram no CDI e na poupança, antes e depois do imposto, e o que observar na reabertura de 04/01.",
+ "category": "renda-fixa",
+ "date": "2027-01-02",
+ "time": "13:10",
+ "sentiment": "Neutro",
+ "meta": "Balanço da renda fixa em 2026: CDI de 13,92%, poupança de 8,29% e IPCA-15 de 5,08%. Veja quanto R$ 100 renderam e o que observar em janeiro.",
+ "focus_kw": "renda fixa 2026 balanço",
+ "tags": [
+  "Renda fixa 2026",
+  "CDI 2026",
+  "Rendimento da poupança",
+  "Selic 13,75%",
+  "Juro real"
+ ],
+ "sources": [
+  {
+   "t": "Banco Central do Brasil: Ata da 283ª reunião do Copom (8 e 9/12/2026), Selic mantida em 13,75% ao ano",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+  },
+  {
+   "t": "Banco Central do Brasil: histórico das reuniões do Copom e meta da Selic",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicocopom"
+  },
+  {
+   "t": "IBGE: Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15)",
+   "url": "https://www.ibge.gov.br/"
+  }
+ ],
+ "source_doc": "Pesquisa própria do Claude (sem relatório de renda fixa no Relatório de Mercado de 02/01 12h do Drive, id 15MAE9BcZpv1IBwe4fX4MgrKHf7EkqGr571pUjp0KGOY; dados de CDI, poupança e IPCA-15 conferidos em mais de uma fonte)",
+ "source_topic": "Balanço da renda fixa em 2026: CDI 13,92%, poupança 8,29%, IPCA-15 5,08% e R$ 100 ilustrativos",
+ "resumo": [
+  "O CDI acumulou 13,92% em 2026 e a poupança 8,29%, segundo a consultoria Elos Ayta",
+  "O IPCA-15 de dezembro ficou em 5,08% em 12 meses; o IPCA oficial sai em janeiro",
+  "Em R$ 100, o CDI bruto deu R$ 113,92 e a poupança R$ 108,29 (ilustrativo)"
+ ],
+ "image": "assets/covers/renda-fixa-em-2026-cdi-rendeu-13-92-poupanca-8-29-e-a-inflacao-ficou-perto-de-5-veja-seus-r-100.jpg",
+ "image_alt": "Pilhas de notas de real, calculadora e calendário de mesa sobre uma mesa de trabalho",
+ "canva_media_id": "MAHfgGjBeQU",
+ "body": [
+  {
+   "type": "p",
+   "text": "O ano de 2026 fechou com a **renda fixa** na frente dos demais investimentos. Segundo o levantamento da consultoria Elos Ayta divulgado pela imprensa, o **CDI acumulou 13,92% no ano** e a **poupança, 8,29%**. Já a **inflação** medida pelo IPCA-15 chegou a **5,08% em 12 meses** até dezembro, segundo o IBGE. Neste texto, traduzimos esses números para os seus **R$ 100**."
+  },
+  {
+   "type": "h2",
+   "text": "O que é o CDI e por que ele serve de régua"
+  },
+  {
+   "type": "p",
+   "text": "O **CDI** é a taxa que os bancos usam entre si e anda muito perto da **Selic**. Por isso, CDB, Tesouro Selic e LCI/LCA costumam ser comparados com ele. A Selic começou 2026 em 15% ao ano e terminou em **13,75%** depois de cinco cortes de 0,25 ponto, e o Copom a manteve nesse patamar na reunião de 8 e 9 de dezembro, conforme a ata do Banco Central."
+  },
+  {
+   "type": "h2",
+   "text": "R$ 100 em 2026: o que sobrou em cada aplicação"
+  },
+  {
+   "type": "p",
+   "text": "A tabela abaixo usa o retorno **bruto** do ano, ou seja, antes de imposto e taxas. É uma conta **ilustrativa**: rentabilidade passada não garante resultados futuros."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Referência",
+    "Alta em 2026",
+    "R$ 100 viram (bruto)"
+   ],
+   "rows": [
+    [
+     "CDI",
+     "13,92%",
+     "R$ 113,92"
+    ],
+    [
+     "Poupança",
+     "8,29%",
+     "R$ 108,29"
+    ],
+    [
+     "Inflação (IPCA-15, 12 meses)",
+     "5,08%",
+     "R$ 105,08 para acompanhar os preços"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Em termos simples, quem ficou no CDI ganhou cerca de **8,4% acima da inflação** e quem ficou na poupança, cerca de **3,1% acima**, no cálculo bruto (113,92 ÷ 105,08 e 108,29 ÷ 105,08). O IPCA oficial de 2026 ainda será divulgado pelo IBGE em janeiro e pode mudar um pouco essa conta."
+  },
+  {
+   "type": "giga",
+   "title": "Giga explica: e depois do imposto?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Uma simulação divulgada pela imprensa, com aplicações de 30/12/2025 a 29/12/2026 e já **descontados IR e custódia**, mostrou que R$ 100 viraram cerca de **R$ 111,54** em um CDB de 100% do CDI, **R$ 111,46** no Tesouro Selic 2031, **R$ 111,41** em uma LCI/LCA de 82,5% do CDI e **R$ 108,24** na poupança. Repare: o imposto faz o CDB render menos que o CDI bruto, e a isenção de LCI/LCA compensa a taxa menor. Em 2027, as novas emissões de LCI e LCA passam a ter IR de 5%, então a comparação muda (veja [a conta contra o CDB](#lci-e-lca-com-ir-de-5-a-partir-de-2027-o-que-muda-e-quanto-sobra-de-r-100))."
+    },
+    {
+     "type": "p",
+     "text": "Lembrete: o exemplo é hipotético e educativo. O rendimento real depende do produto, do prazo, do banco e do imposto de cada investidor."
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "O que olhar agora, com o mercado fechado"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Segunda-feira, 04/01:** B3 e Tesouro Direto reabrem depois do feriado e do fim de semana.",
+    "**IPCA de 2026:** o IBGE divulga o número fechado do ano em janeiro.",
+    "**27/01:** o Copom decide a primeira Selic de 2027; o Focus de 28/12 projetou 12,75% para o fim do ano, mas é só uma expectativa de economistas.",
+    "**Perguntas de sempre:** prazo, liquidez, imposto e garantia do FGC antes de qualquer aplicação."
+   ]
+  },
+  {
+   "type": "mindmap",
+   "title": "Mapa mental: balanço da renda fixa em 2026",
+   "center": "Renda fixa 2026",
+   "branches": [
+    {
+     "label": "Retornos",
+     "items": [
+      "CDI 13,92%",
+      "Poupança 8,29%"
+     ]
+    },
+    {
+     "label": "Inflação",
+     "items": [
+      "IPCA-15: 5,08% em 12 meses",
+      "IPCA oficial sai em janeiro"
+     ]
+    },
+    {
+     "label": "Juros",
+     "items": [
+      "Selic 13,75%",
+      "Copom em 27/01"
+     ]
+    },
+    {
+     "label": "Na prática",
+     "items": [
+      "R$ 100 bruto e líquido",
+      "Imposto muda o resultado",
+      "LCI/LCA com IR de 5% em 2027"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Conteúdo educativo, sem recomendação de compra ou venda. Os valores em reais são ilustrativos. Leia também [o que é o CDI](#o-que-e-o-cdi-entenda-por-que-cdbs-e-lcis-pagam-um-percentual-do-cdi) e [o que é a taxa Selic](#o-que-e-a-taxa-selic-e-como-ela-afeta-o-seu-dinheiro-guia-para-iniciantes)."
+  },
+  {
+   "type": "faq",
+   "title": "Perguntas frequentes",
+   "items": [
+    {
+     "q": "O CDI de 2026 foi 13,92% ou 13,99%?",
+     "a": "Depende da janela de cálculo. 13,92% é o ano-calendário divulgado pela consultoria Elos Ayta; uma simulação com aplicação em 30/12/2025 e resgate em 29/12/2026 apontou 13,99%. Os dois mostram a mesma ordem de grandeza."
+    },
+    {
+     "q": "Por que usar o IPCA-15 e não o IPCA?",
+     "a": "Porque o IPCA fechado de 2026 só sai em janeiro. O IPCA-15 de dezembro é a prévia mais recente, com 5,08% em 12 meses."
+    },
+    {
+     "q": "A poupança perdeu para a inflação?",
+     "a": "No cálculo bruto deste texto, ficou acima da inflação do IPCA-15, mas bem atrás do CDI."
+    },
+    {
+     "q": "Isso quer dizer que 2027 será igual?",
+     "a": "Não. O resultado futuro depende da Selic, da inflação e do imposto, e rentabilidade passada não garante retorno futuro."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Continue aprendendo",
+   "text": "Veja o [CDB a 100% do CDI](#cdb-100-do-cdi-o-que-significa-e-quanto-rendem-r-100-com-a-selic-a-13-75) e como montar a [reserva de emergência](#reserva-de-emergencia-quanto-guardar-e-onde-deixar-o-dinheiro)."
+  }
+ ]
+}
